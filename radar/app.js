@@ -10,7 +10,14 @@
   }
 
   const EPS_API_URL = "https://api.brassivo.com/eps/data";
-  const EPS_ALIASES = { GOOG: "GOOGL" };
+  const EPS_ALIASES = {
+    GOOG: "GOOGL",
+    "HKG:0700": "TCEHY",
+    "SHE:000333": "000333.SZ",
+    "SHA:600036": "600036.SS",
+    "SHA:600900": "600900.SS"
+  };
+  const EPS_MARKET_LABELS = { US: "美股", A: "A股", HK: "港股" };
   const PERIOD_LABELS = ["Q1", "Q2", "FY1", "FY2"];
 
   const escapeHTML = (value) =>
@@ -59,7 +66,22 @@
 
   const lookupEps = (ticker) => {
     const key = String(ticker || "").toUpperCase();
-    return state.epsBySymbol.get(key) || (EPS_ALIASES[key] ? state.epsBySymbol.get(EPS_ALIASES[key]) : null) || null;
+    if (state.epsBySymbol.has(key)) return state.epsBySymbol.get(key);
+    if (EPS_ALIASES[key] && state.epsBySymbol.has(EPS_ALIASES[key])) {
+      return state.epsBySymbol.get(EPS_ALIASES[key]);
+    }
+    // Dynamic SA -> Yahoo/EPS symbol conversion for future Watchlist additions
+    if (key.startsWith("SHA:")) {
+      const alt = `${key.slice(4)}.SS`;
+      if (state.epsBySymbol.has(alt)) return state.epsBySymbol.get(alt);
+    } else if (key.startsWith("SHE:")) {
+      const alt = `${key.slice(4)}.SZ`;
+      if (state.epsBySymbol.has(alt)) return state.epsBySymbol.get(alt);
+    } else if (key.startsWith("HKG:")) {
+      const alt = `${key.slice(4)}.HK`;
+      if (state.epsBySymbol.has(alt)) return state.epsBySymbol.get(alt);
+    }
+    return null;
   };
 
   const renderEpsCell = (ticker) => {
@@ -70,7 +92,8 @@
     }
     const meta = classifyEps(eps);
     const total = Number(eps.score.total).toFixed(1);
-    const rank = eps.score?.rank ? `美股 #${eps.score.rank}` : "";
+    const mktPrefix = EPS_MARKET_LABELS[String(eps.market || "").toUpperCase()] || "";
+    const rank = eps.score?.rank ? `${mktPrefix} #${eps.score.rank}`.trim() : "";
     return `<a class="eps-badge is-${meta.dir}" href="/eps/" data-eps-link="1">EPS ${escapeHTML(total)} ${meta.arrow} ↗</a><span class="eps-badge-sub">${escapeHTML(meta.label)}${rank ? ` · ${escapeHTML(rank)}` : ""}</span>`;
   };
 
@@ -196,7 +219,7 @@
 
   const MARKET_META = [
     { code: "US", label: "美股", heading: "美股综合投资价值排序表", kicker: "US EQUITIES RANKING", sub: "美元口径 · 锚定 10Y 美债无风险基准 · EPS 边际列为只读参考" },
-    { code: "CN", label: "中国市场", heading: "中国市场（A 股 / 港股）综合投资价值排序表", kicker: "CHINA MARKET (A-SHARES & HK) RANKING", sub: "人民币/港元口径 · A 股与港股合并独立排行，不与美股混合排名" }
+    { code: "CN", label: "中国市场", heading: "中国市场（A 股 / 港股）综合投资价值排序表", kicker: "CHINA MARKET (A-SHARES & HK) RANKING", sub: "人民币/港元口径 · A 股与港股合并独立排行 · EPS 边际列为只读参考" }
   ];
 
   const inferMarket = (stock) => {
@@ -215,7 +238,7 @@
       if (sb !== sa) return sb - sa;
       return (b.bdmScore ?? -1) - (a.bdmScore ?? -1);
     });
-    const showEps = meta.code === "US";
+    const showEps = true;
     return `
       <div class="market-board" data-market="${escapeHTML(meta.code)}">
         <div class="section-heading">

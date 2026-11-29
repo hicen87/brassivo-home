@@ -149,10 +149,14 @@ test("Core US Radar hydrates read-only EPS badges and detail strip without alter
   const rootEl = { innerHTML: "", querySelector: () => null, querySelectorAll: () => [] };
   const dateEl = { textContent: "" };
   const mockEps = {
-    asOf: "2026-11-26",
+    asOf: "2026-11-27",
     stocks: [
-      { symbol: "META", score: { total: 27.1, rank: 6 }, estimateRevisionTrend: ["+0.87%", "-9.03%", "-6.42%", "-1.90%"] },
-      { symbol: "GOOGL", score: { total: 45.9, rank: 4 }, estimateRevisionTrend: ["-2.49%", "+1.85%", "-3.61%", "+1.50%"] }
+      { symbol: "META", market: "US", score: { total: 27.1, rank: 6 }, estimateRevisionTrend: ["+0.87%", "-9.03%", "-6.42%", "-1.90%"] },
+      { symbol: "GOOGL", market: "US", score: { total: 45.9, rank: 4 }, estimateRevisionTrend: ["-2.49%", "+1.85%", "-3.61%", "+1.50%"] },
+      { symbol: "000333.SZ", market: "A", score: { total: 41.0, rank: 3 }, estimateRevisionTrend: ["+0.50%", "+1.10%"] },
+      { symbol: "600036.SS", market: "A", score: { total: 44.6, rank: 1 }, estimateRevisionTrend: ["+0.20%", "+0.40%"] },
+      { symbol: "600900.SS", market: "A", score: { total: 42.6, rank: 2 }, estimateRevisionTrend: ["+0.10%", "+0.30%"] },
+      { symbol: "TCEHY", market: "HK", score: { total: 27.0, rank: 1 }, estimateRevisionTrend: ["-1.20%", "-0.80%"] }
     ]
   };
   vm.runInNewContext(app, {
@@ -167,6 +171,12 @@ test("Core US Radar hydrates read-only EPS badges and detail strip without alter
   await new Promise((r) => setTimeout(r, 10));
   assert.match(rootEl.innerHTML, /EPS 27\.1 ↓/);
   assert.match(rootEl.innerHTML, /EPS 45\.9 →/);
+  assert.match(rootEl.innerHTML, /EPS 41\.0 ↓/);
+  assert.match(rootEl.innerHTML, /EPS 44\.6 ↓/);
+  assert.match(rootEl.innerHTML, /EPS 42\.6 ↓/);
+  assert.match(rootEl.innerHTML, /EPS 27\.0 ↓/);
+  assert.match(rootEl.innerHTML, /A股 #1/);
+  assert.match(rootEl.innerHTML, /港股 #1/);
   assert.match(rootEl.innerHTML, /eps-readonly-strip/);
   assert.match(rootEl.innerHTML, /Q1 \+0\.87%/);
 });
