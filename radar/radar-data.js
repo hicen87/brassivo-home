@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-11-29 16:34 CST",
+  "updatedAt": "2026-11-29 17:19 CST",
   "latestDate": "2026-11-28",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-11-28",
@@ -22,10 +22,15 @@ window.BRASSIVO_RADAR_DATA = {
       "date": "2026-11-28",
       "benchmark10Y": "4.92%",
       "stockCount": 7,
+      "marketCounts": {
+        "US": 7
+      },
       "stocks": [
         {
           "ticker": "MSFT",
           "name": "微软 · Microsoft",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 微软（Microsoft / MSFT）全景研判",
           "benchmark10Y": "4.92%",
@@ -216,6 +221,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "META",
           "name": "Meta Platforms",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 Meta（Meta Platforms / META）全景研判",
           "benchmark10Y": "4.92%",
@@ -406,6 +413,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "TSM",
           "name": "台积电 · TSMC",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 台积电（TSMC / TSM）全景研判",
           "benchmark10Y": "4.92%",
@@ -597,6 +606,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "BRK.A",
           "name": "伯克希尔 · Berkshire",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 伯克希尔（BRK.A / BRK.B）全景研判",
           "benchmark10Y": "4.92%",
@@ -787,6 +798,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "GOOG",
           "name": "谷歌 · Alphabet",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 谷歌（Alphabet / GOOG）全景研判",
           "benchmark10Y": "4.92%",
@@ -977,6 +990,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "AMZN",
           "name": "亚马逊 · Amazon",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 亚马逊（Amazon / AMZN）全景研判",
           "benchmark10Y": "4.92%",
@@ -1167,6 +1182,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "AAPL",
           "name": "苹果 · Apple",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-28",
           "title": "2026-11-28 苹果（Apple / AAPL）全景研判：五步慢变量 × DCF 折现率 × 利益分析法 2.0",
           "benchmark10Y": "4.92%",
@@ -1378,10 +1395,15 @@ window.BRASSIVO_RADAR_DATA = {
       "date": "2026-11-27",
       "benchmark10Y": "4.92%",
       "stockCount": 2,
+      "marketCounts": {
+        "US": 2
+      },
       "stocks": [
         {
           "ticker": "META",
           "name": "Meta Platforms",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-27",
           "title": "2026-11-27 Meta（Meta Platforms / META）全景研判：五步慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "4.92%",
@@ -1594,6 +1616,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "AMZN",
           "name": "亚马逊 · Amazon",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-27",
           "title": "2026-11-27 亚马逊（Amazon / AMZN）全景研判：五步慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "4.92%",
@@ -1799,10 +1823,15 @@ window.BRASSIVO_RADAR_DATA = {
       "date": "2026-11-26",
       "benchmark10Y": "4.85%",
       "stockCount": 1,
+      "marketCounts": {
+        "US": 1
+      },
       "stocks": [
         {
           "ticker": "GOOG",
           "name": "谷歌 · Alphabet",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-26",
           "title": "2026-11-26 谷歌（Alphabet / GOOGL）全景研判：五步慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "4.85%",
@@ -2034,10 +2063,15 @@ window.BRASSIVO_RADAR_DATA = {
       "date": "2026-11-24",
       "benchmark10Y": "4.89%",
       "stockCount": 4,
+      "marketCounts": {
+        "US": 4
+      },
       "stocks": [
         {
           "ticker": "BRK.A",
           "name": "伯克希尔 · Berkshire",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-24",
           "title": "2026-11-24 伯克希尔哈撒韦（BRK.B）全景研判：慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "",
@@ -2207,6 +2241,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "MSFT",
           "name": "微软 · Microsoft",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-24",
           "title": "2026-11-24 微软（MSFT）全景研判：五步慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "4.89%",
@@ -2436,6 +2472,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "TSM",
           "name": "台积电 · TSMC",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-24",
           "title": "2026-11-24 台积电（TSM ADR）全景研判：五步慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "4.89%",
@@ -2628,6 +2666,8 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "ticker": "AAPL",
           "name": "苹果 · Apple",
+          "market": "US",
+          "marketLabel": "美股",
           "date": "2026-11-24",
           "title": "2026-11-24 苹果（AAPL）全景研判：五步慢变量估值 × 利益分析法 2.0",
           "benchmark10Y": "",

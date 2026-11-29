@@ -194,6 +194,84 @@
     `;
   };
 
+  const MARKET_META = [
+    { code: "US", label: "美股", heading: "美股综合投资价值排序表", kicker: "US EQUITIES RANKING", sub: "美元口径 · 锚定 10Y 美债无风险基准 · EPS 边际列为只读参考" },
+    { code: "CN", label: "A 股", heading: "A 股综合投资价值排序表", kicker: "A-SHARES RANKING", sub: "人民币口径 · 独立分榜排序，不与美股混合排名" },
+    { code: "HK", label: "港股", heading: "港股综合投资价值排序表", kicker: "HK EQUITIES RANKING", sub: "港元口径 · 独立分榜排序，不与美股/A 股混合排名" }
+  ];
+
+  const inferMarket = (stock) => {
+    if (stock?.market) return String(stock.market).toUpperCase();
+    const tk = String(stock?.ticker || "").toUpperCase();
+    if (tk.startsWith("SHA:") || tk.startsWith("SHE:")) return "CN";
+    if (tk.startsWith("HKG:")) return "HK";
+    return "US";
+  };
+
+  const renderMarketBoard = (meta, marketStocks, active) => {
+    const sorted = [...marketStocks].sort((a, b) => {
+      const sa = a.fourDimScore ?? -1;
+      const sb = b.fourDimScore ?? -1;
+      if (sb !== sa) return sb - sa;
+      return (b.bdmScore ?? -1) - (a.bdmScore ?? -1);
+    });
+    const showEps = meta.code === "US";
+    return `
+      <div class="market-board" data-market="${escapeHTML(meta.code)}">
+        <div class="section-heading">
+          <span>${escapeHTML(meta.kicker)}</span>
+          <h2>${escapeHTML(meta.heading)}（${escapeHTML(sorted.length)} 只）</h2>
+          <small>${escapeHTML(meta.sub)} · 点击任意行切换下方全景</small>
+        </div>
+        <div class="ranking-wrap">
+          <table class="ranking-table">
+            <thead>
+              <tr>
+                <th>${escapeHTML(meta.label)}排名</th>
+                <th>梯队</th>
+                <th>标的</th>
+                <th>SA 现价</th>
+                <th>核心 PE / PB</th>
+                <th>ROIC / ROE</th>
+                <th>四维得分</th>
+                <th>BDM 均衡</th>
+                ${showEps ? "<th>EPS 边际（只读）</th>" : ""}
+                <th>当前击球区 / 警示</th>
+              </tr>
+            </thead>
+            <tbody>
+              ${sorted.map((s, idx) => {
+                const rankNum = idx + 1;
+                const isSel = active && s.ticker === active.ticker;
+                const sc = s.fourDimScore ?? 0;
+                return `
+                  <tr class="${isSel ? "is-selected" : ""}" data-ticker="${escapeHTML(s.ticker)}">
+                    <td class="rank-num">#${escapeHTML(rankNum)}</td>
+                    <td><span class="tier-pill ${tierClass(s.tier)}">${escapeHTML(s.tier)}</span></td>
+                    <td class="stock-cell"><strong>${escapeHTML(s.ticker)}</strong><small>${escapeHTML(s.name)}</small></td>
+                    <td class="num"><strong>${escapeHTML(s.price)}</strong></td>
+                    <td class="num">${escapeHTML(s.pe)}</td>
+                    <td class="num">${escapeHTML(s.roic)}</td>
+                    <td>
+                      <div class="score-pill">${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"} <span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span></div>
+                      <div class="score-bar${sc < 68 ? " is-mid" : ""}" aria-hidden="true"><span style="width:${Math.min(100, Math.max(0, sc))}%"></span></div>
+                    </td>
+                    <td class="num"><strong>${s.bdmScore != null ? escapeHTML(s.bdmScore.toFixed(1)) : "—"}</strong> <small>${escapeHTML(s.bdmVerdict || "")}</small></td>
+                    ${showEps ? `<td>${renderEpsCell(s.ticker)}</td>` : ""}
+                    <td>
+                      <span class="zone-tag ${zoneClass(s.currentZone)}">${escapeHTML(s.currentZone)}</span>
+                      ${s.overboughtWarning ? `<br><span class="warn-badge">⚠️ RSI 超买警示</span>` : ""}
+                    </td>
+                  </tr>
+                `;
+              }).join("")}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    `;
+  };
+
   const render = () => {
     const week = weeks[state.weekIndex] || weeks[0];
     if (dateEl) dateEl.textContent = week.date;
@@ -202,85 +280,48 @@
     const active = stocks.find((s) => s.ticker === state.selectedTicker) || stocks[0];
     if (active) state.selectedTicker = active.ticker;
 
+    const grouped = new Map();
+    for (const m of MARKET_META) grouped.set(m.code, []);
+    for (const s of stocks) {
+      const code = inferMarket(s);
+      if (!grouped.has(code)) grouped.set(code, []);
+      grouped.get(code).push(s);
+    }
+    const activeMarkets = MARKET_META.filter((m) => (grouped.get(m.code) || []).length > 0);
+    const marketSummary = activeMarkets.map((m) => `${m.label} ${grouped.get(m.code).length}`).join(" · ");
+
     const bullCount = stocks.filter((s) => (s.fourDimVerdict || "").includes("多")).length;
     const warnCount = stocks.filter((s) => Boolean(s.overboughtWarning)).length;
-    const topStock = stocks[0];
+    const usTop = (grouped.get("US") || [])[0] || stocks[0];
+    const cnTop = (grouped.get("CN") || [])[0];
 
     root.innerHTML = `
       <div class="radar-toolbar">
         <label class="radar-week-picker">
           <span>周度快照归档</span>
           <select id="week-select" aria-label="选择周度快照">
-            ${weeks.map((w, i) => `<option value="${i}"${i === state.weekIndex ? " selected" : ""}>${escapeHTML(w.date)}（${escapeHTML(w.stockCount)} 只核心美股）</option>`).join("")}
+            ${weeks.map((w, i) => `<option value="${i}"${i === state.weekIndex ? " selected" : ""}>${escapeHTML(w.date)}（${escapeHTML(w.stockCount)} 只自选股）</option>`).join("")}
           </select>
         </label>
         <div class="radar-meta-pills">
           ${week.benchmark10Y ? `<span>10Y 美债基准：${escapeHTML(week.benchmark10Y)}</span>` : ""}
           ${state.epsAsOf ? `<span>EPS 边际截至：${escapeHTML(state.epsAsOf)}</span>` : ""}
+          <span>分市场独立排行：${escapeHTML(marketSummary || "—")}</span>
           <span>自动同步：${escapeHTML(dataset.updatedAt || week.date)}</span>
         </div>
       </div>
 
       <div class="kpi-strip">
-        <div class="kpi-card"><span>核心覆盖标的</span><strong>${escapeHTML(stocks.length)}</strong><small>周六 08:30 自动刷新</small></div>
+        <div class="kpi-card"><span>SA 自选覆盖</span><strong>${escapeHTML(stocks.length)}</strong><small>${escapeHTML(marketSummary || "周六 08:30 自动刷新")}</small></div>
         <div class="kpi-card"><span>四维评级看多</span><strong>${escapeHTML(bullCount)} / ${escapeHTML(stocks.length)}</strong><small>综合得分 ≥ 65 为看多</small></div>
-        <div class="kpi-card"><span>本期价值榜首</span><strong>${topStock ? escapeHTML(topStock.ticker) : "—"}</strong><small>${topStock ? `四维 ${escapeHTML(topStock.fourDimScore)} · BDM ${escapeHTML(topStock.bdmScore)}` : ""}</small></div>
+        <div class="kpi-card"><span>分榜榜首</span><strong>${usTop ? escapeHTML(usTop.ticker) : "—"}${cnTop ? ` / ${escapeHTML(cnTop.ticker)}` : ""}</strong><small>${usTop ? `美股 #1 ${escapeHTML(usTop.fourDimScore)}${cnTop ? ` · A股 #1 ${escapeHTML(cnTop.fourDimScore)}` : ""}` : ""}</small></div>
         <div class="kpi-card${warnCount > 0 ? " is-warn" : ""}"><span>RSI ≥ 70 超买警示</span><strong>${escapeHTML(warnCount)}</strong><small>${warnCount > 0 ? stocks.filter((s) => s.overboughtWarning).map((s) => escapeHTML(s.ticker)).join(" / ") : "全周期暂无超买红灯"}</small></div>
       </div>
 
-      <div class="section-heading">
-        <span>01 / VALUE RANKING</span>
-        <h2>综合投资价值排序表</h2>
-        <small>EPS 边际列为只读参考，不参与四维加权打分与排名 · 点击任意行切换下方全景</small>
-      </div>
-
-      <div class="ranking-wrap">
-        <table class="ranking-table">
-          <thead>
-            <tr>
-              <th>排名</th>
-              <th>梯队</th>
-              <th>标的</th>
-              <th>SA 现价</th>
-              <th>核心 PE / PB</th>
-              <th>ROIC</th>
-              <th>四维得分</th>
-              <th>BDM 均衡</th>
-              <th>EPS 边际（只读）</th>
-              <th>当前击球区 / 警示</th>
-            </tr>
-          </thead>
-          <tbody>
-            ${stocks.map((s) => {
-              const isSel = active && s.ticker === active.ticker;
-              const sc = s.fourDimScore ?? 0;
-              return `
-                <tr class="${isSel ? "is-selected" : ""}" data-ticker="${escapeHTML(s.ticker)}">
-                  <td class="rank-num">#${escapeHTML(s.rank)}</td>
-                  <td><span class="tier-pill ${tierClass(s.tier)}">${escapeHTML(s.tier)}</span></td>
-                  <td class="stock-cell"><strong>${escapeHTML(s.ticker)}</strong><small>${escapeHTML(s.name)}</small></td>
-                  <td class="num"><strong>${escapeHTML(s.price)}</strong></td>
-                  <td class="num">${escapeHTML(s.pe)}</td>
-                  <td class="num">${escapeHTML(s.roic)}</td>
-                  <td>
-                    <div class="score-pill">${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"} <span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span></div>
-                    <div class="score-bar${sc < 68 ? " is-mid" : ""}" aria-hidden="true"><span style="width:${Math.min(100, Math.max(0, sc))}%"></span></div>
-                  </td>
-                  <td class="num"><strong>${s.bdmScore != null ? escapeHTML(s.bdmScore.toFixed(1)) : "—"}</strong> <small>${escapeHTML(s.bdmVerdict || "")}</small></td>
-                  <td>${renderEpsCell(s.ticker)}</td>
-                  <td>
-                    <span class="zone-tag ${zoneClass(s.currentZone)}">${escapeHTML(s.currentZone)}</span>
-                    ${s.overboughtWarning ? `<br><span class="warn-badge">⚠️ RSI 超买警示</span>` : ""}
-                  </td>
-                </tr>
-              `;
-            }).join("")}
-          </tbody>
-        </table>
-      </div>
+      ${activeMarkets.map((m) => renderMarketBoard(m, grouped.get(m.code), active)).join("")}
 
       <div class="section-heading">
-        <span>02 / PANORAMIC DOSSIER</span>
+        <span>PANORAMIC DOSSIER</span>
         <h2>个股全景研判详情</h2>
         <small>五步慢变量 × DCF 折现率 × 利益分析法 2.0</small>
       </div>

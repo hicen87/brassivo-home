@@ -97,7 +97,11 @@ test("Core Radar dataset is public-safe and dynamically synced from SA Watchlist
     assert.ok(activeSet.has(s.ticker), `ticker ${s.ticker} should belong to activeWatchlist`);
   }
   for (let i = 1; i < latest.stocks.length; i++) {
-    assert.ok(latest.stocks[i - 1].fourDimScore >= latest.stocks[i].fourDimScore, "stocks must be sorted by fourDimScore desc");
+    const prev = latest.stocks[i - 1];
+    const curr = latest.stocks[i];
+    if ((prev.market || "US") === (curr.market || "US")) {
+      assert.ok(prev.fourDimScore >= curr.fourDimScore, "stocks within same market must be sorted by fourDimScore desc");
+    }
   }
   for (const s of latest.stocks) {
     assert.notEqual(s.pe, "—", `${s.ticker} should have parsed PE/PB`);
@@ -165,4 +169,39 @@ test("Core US Radar hydrates read-only EPS badges and detail strip without alter
   assert.match(rootEl.innerHTML, /EPS 45\.9 →/);
   assert.match(rootEl.innerHTML, /eps-readonly-strip/);
   assert.match(rootEl.innerHTML, /Q1 \+0\.87%/);
+});
+
+test("Core Radar renders separate independent ranking tables for US, A-shares, and HK without mixing", () => {
+  const app = read("radar/app.js");
+  const rootEl = { innerHTML: "", querySelector: () => null, querySelectorAll: () => [] };
+  const dateEl = { textContent: "" };
+  const multiMarketData = {
+    updatedAt: "2026-11-29 17:18 CST",
+    latestDate: "2026-11-29",
+    weeks: [{
+      date: "2026-11-29",
+      benchmark10Y: "4.45%",
+      stockCount: 4,
+      stocks: [
+        { ticker: "MSFT", name: "微软 · Microsoft", market: "US", rank: 1, tier: "第一梯队", price: "$492.85", pe: "25.7x", roic: "28.4%", fourDimScore: 71.1, fourDimVerdict: "看多", bdmScore: 60.0, bdmVerdict: "偏多", currentZone: "合理分批配置区" },
+        { ticker: "SHE:000333", name: "美的集团 · Midea", market: "CN", rank: 1, tier: "第一梯队", price: "¥92.99", pe: "14.8x", roic: "19.1%", fourDimScore: 72.5, fourDimVerdict: "看多", bdmScore: 58.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" },
+        { ticker: "SHA:600036", name: "招商银行 · CMB", market: "CN", rank: 2, tier: "第二梯队", price: "¥42.58", pe: "7.3x", roic: "15.2%", fourDimScore: 66.0, fourDimVerdict: "看多", bdmScore: 54.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" },
+        { ticker: "HKG:0700", name: "腾讯控股 · Tencent", market: "HK", rank: 1, tier: "第一梯队", price: "HK$352.00", pe: "11.7x", roic: "16.5%", fourDimScore: 70.0, fourDimVerdict: "看多", bdmScore: 57.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" }
+      ]
+    }]
+  };
+  vm.runInNewContext(app, {
+    window: { BRASSIVO_RADAR_DATA: multiMarketData, location: { hash: "" }, history: {} },
+    document: { querySelector: (s) => (s === "#radar-root" ? rootEl : s === "#radar-date" ? dateEl : null) }
+  });
+  assert.match(rootEl.innerHTML, /data-market="US"/);
+  assert.match(rootEl.innerHTML, /data-market="CN"/);
+  assert.match(rootEl.innerHTML, /data-market="HK"/);
+  assert.match(rootEl.innerHTML, /美股综合投资价值排序表（1 只）/);
+  assert.match(rootEl.innerHTML, /A 股综合投资价值排序表（2 只）/);
+  assert.match(rootEl.innerHTML, /港股综合投资价值排序表（1 只）/);
+  const usSection = rootEl.innerHTML.split('data-market="CN"')[0];
+  assert.match(usSection, /data-ticker="MSFT"/);
+  assert.doesNotMatch(usSection, /data-ticker="SHE:000333"/);
+  assert.doesNotMatch(usSection, /data-ticker="SHA:600036"/);
 });
