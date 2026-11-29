@@ -80,7 +80,7 @@ test("Interest Analysis 2.0 front-end renders four modules and escapes HTML", ()
   assert.doesNotMatch(target.innerHTML, /<script>alert/);
 });
 
-test("Core US Radar dataset is public-safe and ranks all 7 core US stocks including AAPL", () => {
+test("Core Radar dataset is public-safe and dynamically synced from SA Watchlist", () => {
   const js = read("radar/radar-data.js");
   assert.doesNotMatch(js, FORBIDDEN);
 
@@ -88,12 +88,13 @@ test("Core US Radar dataset is public-safe and ranks all 7 core US stocks includ
   vm.runInNewContext(js, ctx);
   const data = ctx.window.BRASSIVO_RADAR_DATA;
   assert.ok(data && Array.isArray(data.weeks) && data.weeks.length >= 1);
+  assert.ok(Array.isArray(data.activeWatchlist) && data.activeWatchlist.length >= 1, "expected dynamic activeWatchlist from SA");
 
   const latest = data.weeks[0];
-  assert.equal(latest.stocks.length, 7);
-  const tickers = new Set(latest.stocks.map((s) => s.ticker));
-  for (const tk of ["MSFT", "META", "TSM", "BRK.A", "GOOG", "AMZN", "AAPL"]) {
-    assert.ok(tickers.has(tk), `missing core ticker ${tk}`);
+  assert.ok(latest.stocks.length >= 1, "latest week must contain at least 1 active equity");
+  const activeSet = new Set(data.activeWatchlist);
+  for (const s of latest.stocks) {
+    assert.ok(activeSet.has(s.ticker), `ticker ${s.ticker} should belong to activeWatchlist`);
   }
   for (let i = 1; i < latest.stocks.length; i++) {
     assert.ok(latest.stocks[i - 1].fourDimScore >= latest.stocks[i].fourDimScore, "stocks must be sorted by fourDimScore desc");
