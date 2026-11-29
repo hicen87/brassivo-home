@@ -59,6 +59,8 @@
     "历史研究看板": "Archived research boards",
     "宏观观点": "Macro Views",
     "市场焦点": "Market Focus",
+    "独立事件分析": "Event Analysis",
+    "独立事件与案例台账": "Event & case ledger",
     "媒体焦点": "Media Focus",
     "主流媒体每日焦点": "Daily Media Focus",
     "跳到媒体焦点": "Skip to media focus",
@@ -297,6 +299,13 @@
       } else if (url.hostname === "brassivo.com" && url.pathname.startsWith("/media") && link.textContent.trim() === "媒体焦点") {
         link.textContent = "市场焦点";
       }
+    }
+    const epsLink = [...nav.querySelectorAll(":scope > a")].find(link => new URL(link.href, location.href).pathname.startsWith("/eps"));
+    if (epsLink && ![...nav.querySelectorAll(":scope > a")].some(link => new URL(link.href, location.href).pathname.startsWith("/events"))) {
+      const evLink = document.createElement("a");
+      evLink.href = "https://brassivo.com/events/";
+      evLink.textContent = "独立事件分析";
+      nav.insertBefore(evLink, epsLink);
     }
     if (nav.querySelector(".archive-nav")) return;
     const archived = [...nav.querySelectorAll(":scope > a")].filter(link => {

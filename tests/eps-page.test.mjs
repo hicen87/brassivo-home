@@ -31,6 +31,7 @@ test("EPS page is a public dashboard shell with no embedded portfolio data", () 
     "https://brassivo.com",
     "https://brassivo.com/media/",
     "https://brassivo.com/radar/",
+    "https://brassivo.com/events/",
     "https://brassivo.com/eps/"
   ]) assert.match(researchNav, new RegExp(`href=["']${href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}["']`));
   assert.match(researchNav, />市场焦点</);
@@ -107,7 +108,7 @@ test("homepage and public indexes link to the public EPS module", () => {
 
   const homepageLinks = [...homepage.matchAll(/<a class="card" href="([^"]+)"/g)].map((match) => match[1]);
   assert.deepEqual(homepageLinks, [
-    "/media/", "/radar/", "/eps/", "/macro/", "https://investment.brassivo.com",
+    "/media/", "/radar/", "/events/", "/eps/", "/macro/", "https://investment.brassivo.com",
     "https://stocks.brassivo.com/sectors.html", "https://china.brassivo.com/sectors.html",
     "https://stocks.brassivo.com", "https://china.brassivo.com"
   ]);

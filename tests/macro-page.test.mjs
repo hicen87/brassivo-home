@@ -127,6 +127,7 @@ test("macro view page is direct-file compatible and has public metadata", () => 
     "https://brassivo.com",
     "https://brassivo.com/media/",
     "https://brassivo.com/radar/",
+    "https://brassivo.com/events/",
     "https://brassivo.com/eps/"
   ]) assert.match(researchNav, new RegExp(`href=["']${href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}["']`));
   assert.match(researchNav, />市场焦点</);
