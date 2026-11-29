@@ -196,15 +196,15 @@
 
   const MARKET_META = [
     { code: "US", label: "美股", heading: "美股综合投资价值排序表", kicker: "US EQUITIES RANKING", sub: "美元口径 · 锚定 10Y 美债无风险基准 · EPS 边际列为只读参考" },
-    { code: "CN", label: "A 股", heading: "A 股综合投资价值排序表", kicker: "A-SHARES RANKING", sub: "人民币口径 · 独立分榜排序，不与美股混合排名" },
-    { code: "HK", label: "港股", heading: "港股综合投资价值排序表", kicker: "HK EQUITIES RANKING", sub: "港元口径 · 独立分榜排序，不与美股/A 股混合排名" }
+    { code: "CN", label: "中国市场", heading: "中国市场（A 股 / 港股）综合投资价值排序表", kicker: "CHINA MARKET (A-SHARES & HK) RANKING", sub: "人民币/港元口径 · A 股与港股合并独立排行，不与美股混合排名" }
   ];
 
   const inferMarket = (stock) => {
-    if (stock?.market) return String(stock.market).toUpperCase();
+    const rawMkt = String(stock?.market || "").toUpperCase();
+    if (rawMkt === "CN" || rawMkt === "HK") return "CN";
+    if (rawMkt === "US") return "US";
     const tk = String(stock?.ticker || "").toUpperCase();
-    if (tk.startsWith("SHA:") || tk.startsWith("SHE:")) return "CN";
-    if (tk.startsWith("HKG:")) return "HK";
+    if (tk.startsWith("SHA:") || tk.startsWith("SHE:") || tk.startsWith("HKG:")) return "CN";
     return "US";
   };
 
@@ -314,7 +314,7 @@
       <div class="kpi-strip">
         <div class="kpi-card"><span>SA 自选覆盖</span><strong>${escapeHTML(stocks.length)}</strong><small>${escapeHTML(marketSummary || "周六 08:30 自动刷新")}</small></div>
         <div class="kpi-card"><span>四维评级看多</span><strong>${escapeHTML(bullCount)} / ${escapeHTML(stocks.length)}</strong><small>综合得分 ≥ 65 为看多</small></div>
-        <div class="kpi-card"><span>分榜榜首</span><strong>${usTop ? escapeHTML(usTop.ticker) : "—"}${cnTop ? ` / ${escapeHTML(cnTop.ticker)}` : ""}</strong><small>${usTop ? `美股 #1 ${escapeHTML(usTop.fourDimScore)}${cnTop ? ` · A股 #1 ${escapeHTML(cnTop.fourDimScore)}` : ""}` : ""}</small></div>
+        <div class="kpi-card"><span>分榜榜首</span><strong>${usTop ? escapeHTML(usTop.ticker) : "—"}${cnTop ? ` / ${escapeHTML(cnTop.ticker)}` : ""}</strong><small>${usTop ? `美股 #1 ${escapeHTML(usTop.fourDimScore)}${cnTop ? ` · 中国市场 #1 ${escapeHTML(cnTop.fourDimScore)}` : ""}` : ""}</small></div>
         <div class="kpi-card${warnCount > 0 ? " is-warn" : ""}"><span>RSI ≥ 70 超买警示</span><strong>${escapeHTML(warnCount)}</strong><small>${warnCount > 0 ? stocks.filter((s) => s.overboughtWarning).map((s) => escapeHTML(s.ticker)).join(" / ") : "全周期暂无超买红灯"}</small></div>
       </div>
 

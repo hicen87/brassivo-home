@@ -171,12 +171,12 @@ test("Core US Radar hydrates read-only EPS badges and detail strip without alter
   assert.match(rootEl.innerHTML, /Q1 \+0\.87%/);
 });
 
-test("Core Radar renders separate independent ranking tables for US, A-shares, and HK without mixing", () => {
+test("Core Radar renders separate independent ranking tables for US and China (A-shares + HK) without mixing", () => {
   const app = read("radar/app.js");
   const rootEl = { innerHTML: "", querySelector: () => null, querySelectorAll: () => [] };
   const dateEl = { textContent: "" };
   const multiMarketData = {
-    updatedAt: "2026-11-29 17:18 CST",
+    updatedAt: "2026-11-29 17:27 CST",
     latestDate: "2026-11-29",
     weeks: [{
       date: "2026-11-29",
@@ -185,8 +185,8 @@ test("Core Radar renders separate independent ranking tables for US, A-shares, a
       stocks: [
         { ticker: "MSFT", name: "微软 · Microsoft", market: "US", rank: 1, tier: "第一梯队", price: "$492.85", pe: "25.7x", roic: "28.4%", fourDimScore: 71.1, fourDimVerdict: "看多", bdmScore: 60.0, bdmVerdict: "偏多", currentZone: "合理分批配置区" },
         { ticker: "SHE:000333", name: "美的集团 · Midea", market: "CN", rank: 1, tier: "第一梯队", price: "¥92.99", pe: "14.8x", roic: "19.1%", fourDimScore: 72.5, fourDimVerdict: "看多", bdmScore: 58.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" },
-        { ticker: "SHA:600036", name: "招商银行 · CMB", market: "CN", rank: 2, tier: "第二梯队", price: "¥42.58", pe: "7.3x", roic: "15.2%", fourDimScore: 66.0, fourDimVerdict: "看多", bdmScore: 54.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" },
-        { ticker: "HKG:0700", name: "腾讯控股 · Tencent", market: "HK", rank: 1, tier: "第一梯队", price: "HK$352.00", pe: "11.7x", roic: "16.5%", fourDimScore: 70.0, fourDimVerdict: "看多", bdmScore: 57.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" }
+        { ticker: "HKG:0700", name: "腾讯控股 · Tencent", market: "CN", rank: 2, tier: "第一梯队", price: "HK$352.00", pe: "11.7x", roic: "16.5%", fourDimScore: 70.0, fourDimVerdict: "看多", bdmScore: 57.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" },
+        { ticker: "SHA:600036", name: "招商银行 · CMB", market: "CN", rank: 3, tier: "第二梯队", price: "¥42.58", pe: "7.3x", roic: "15.2%", fourDimScore: 66.0, fourDimVerdict: "看多", bdmScore: 54.0, bdmVerdict: "偏多", currentZone: "高性价比击球区" }
       ]
     }]
   };
@@ -196,12 +196,14 @@ test("Core Radar renders separate independent ranking tables for US, A-shares, a
   });
   assert.match(rootEl.innerHTML, /data-market="US"/);
   assert.match(rootEl.innerHTML, /data-market="CN"/);
-  assert.match(rootEl.innerHTML, /data-market="HK"/);
+  assert.doesNotMatch(rootEl.innerHTML, /data-market="HK"/);
   assert.match(rootEl.innerHTML, /美股综合投资价值排序表（1 只）/);
-  assert.match(rootEl.innerHTML, /A 股综合投资价值排序表（2 只）/);
-  assert.match(rootEl.innerHTML, /港股综合投资价值排序表（1 只）/);
-  const usSection = rootEl.innerHTML.split('data-market="CN"')[0];
+  assert.match(rootEl.innerHTML, /中国市场（A 股 \/ 港股）综合投资价值排序表（3 只）/);
+  const [usSection, cnSection] = rootEl.innerHTML.split('data-market="CN"');
   assert.match(usSection, /data-ticker="MSFT"/);
   assert.doesNotMatch(usSection, /data-ticker="SHE:000333"/);
-  assert.doesNotMatch(usSection, /data-ticker="SHA:600036"/);
+  assert.doesNotMatch(usSection, /data-ticker="HKG:0700"/);
+  assert.match(cnSection, /data-ticker="SHE:000333"/);
+  assert.match(cnSection, /data-ticker="HKG:0700"/);
+  assert.match(cnSection, /data-ticker="SHA:600036"/);
 });
