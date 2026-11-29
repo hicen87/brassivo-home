@@ -289,7 +289,16 @@
 
   function installArchiveNav() {
     const nav = document.querySelector("header.site-header .research-nav");
-    if (!nav || nav.querySelector(".archive-nav")) return;
+    if (!nav) return;
+    for (const link of [...nav.querySelectorAll(":scope > a")]) {
+      const url = new URL(link.href, location.href);
+      if (url.hostname === "brassivo.com" && (url.pathname.startsWith("/macro") || url.pathname.startsWith("/honghao"))) {
+        link.remove();
+      } else if (url.hostname === "brassivo.com" && url.pathname.startsWith("/media") && link.textContent.trim() === "媒体焦点") {
+        link.textContent = "市场焦点";
+      }
+    }
+    if (nav.querySelector(".archive-nav")) return;
     const archived = [...nav.querySelectorAll(":scope > a")].filter(link => {
       const host = new URL(link.href).hostname;
       return ["investment.brassivo.com", "stocks.brassivo.com", "china.brassivo.com"].includes(host);
