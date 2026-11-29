@@ -5,7 +5,7 @@
 
   const dataset = window.BRASSIVO_RADAR_DATA;
   if (!dataset || !Array.isArray(dataset.weeks) || !dataset.weeks.length) {
-    root.innerHTML = `<p class="unavailable">暂无已发布的核心美股周度快照。</p>`;
+    root.innerHTML = `<p class="unavailable">暂无已发布的自选股研究周度快照。</p>`;
     return;
   }
 

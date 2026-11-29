@@ -59,6 +59,7 @@
     "历史研究看板": "Archived research boards",
     "宏观观点": "Macro Views",
     "市场焦点": "Market Focus",
+    "自选股研究": "Watchlist Research",
     "独立事件分析": "Event Analysis",
     "独立事件与案例台账": "Event & case ledger",
     "媒体焦点": "Media Focus",
@@ -298,6 +299,8 @@
         link.remove();
       } else if (url.hostname === "brassivo.com" && url.pathname.startsWith("/media") && link.textContent.trim() === "媒体焦点") {
         link.textContent = "市场焦点";
+      } else if (url.hostname === "brassivo.com" && url.pathname.startsWith("/radar") && link.textContent.trim() === "核心美股") {
+        link.textContent = "自选股研究";
       }
     }
     const epsLink = [...nav.querySelectorAll(":scope > a")].find(link => new URL(link.href, location.href).pathname.startsWith("/eps"));
