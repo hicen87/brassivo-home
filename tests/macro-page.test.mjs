@@ -127,11 +127,11 @@ test("macro view page is direct-file compatible and has public metadata", () => 
     "https://brassivo.com",
     "https://brassivo.com/media/",
     "https://brassivo.com/radar/",
-    "https://brassivo.com/macro/",
     "https://brassivo.com/eps/"
   ]) assert.match(researchNav, new RegExp(`href=["']${href.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}["']`));
-  assert.doesNotMatch(researchNav, /investment\.brassivo\.com|stocks\.brassivo\.com|china\.brassivo\.com/);
-  assert.equal((researchNav.match(/aria-current="page"/g) || []).length, 1);
+  assert.match(researchNav, />市场焦点</);
+  assert.doesNotMatch(researchNav, /\/macro\/|宏观观点|investment\.brassivo\.com|stocks\.brassivo\.com|china\.brassivo\.com/);
+  assert.equal((researchNav.match(/aria-current="page"/g) || []).length, 0);
   assert.match(html, /<header class="site-header">[\s\S]*?<img src="\/favicon\.svg" alt="" \/>[\s\S]*?BRASSIVO <b>RESEARCH<\/b>[\s\S]*?<span class="private-mark">MACRO LEDGER/);
   assert.doesNotMatch(html, /洪灏资产方向跟踪台账\.md|\.pdf|\.jpg/);
   assert.doesNotMatch(html, /HONG HAO|Hong Hao|洪灏/);

@@ -11,7 +11,9 @@ const dataJs = fs.readFileSync(path.join(root, "media/interest-analysis-data.js"
 const script = fs.readFileSync(path.join(root, "media/interest-analysis.js"), "utf8");
 
 test("public media page renders only Interest Analysis 2.0 without legacy AIHOT or conditional view", () => {
-  assert.match(html, /<h1 id="page-title">主流媒体/);
+  assert.match(html, /<h1 id="page-title">市场焦点<\/h1>/);
+  assert.match(html, /<a href="\/media\/" aria-current="page">市场焦点<\/a>/);
+  assert.doesNotMatch(html, /href="[^"]*\/macro\/"|宏观观点/);
   assert.match(html, /id="interest-analysis"/);
   assert.match(html, /interest-analysis-data\.js\?v=\d{8}-[a-f0-9]{8}/);
   assert.doesNotMatch(html, /id="media-focus"|bloomberg-daily\.js|AIHOT|短期条件判断/);

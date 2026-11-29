@@ -58,6 +58,7 @@
     "历史看板": "Archive boards",
     "历史研究看板": "Archived research boards",
     "宏观观点": "Macro Views",
+    "市场焦点": "Market Focus",
     "媒体焦点": "Media Focus",
     "主流媒体每日焦点": "Daily Media Focus",
     "跳到媒体焦点": "Skip to media focus",
