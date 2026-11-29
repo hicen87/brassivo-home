@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (rel) => fs.readFileSync(path.join(root, rel), "utf8");
 
-const FORBIDDEN = /\/Users\/|gmail\.com|mail\.google\.com|激活码/i;
+const FORBIDDEN = /\/Users\/|gmail\.com|mail\.google\.com|激活码|洪灏|Hong Hao|3111791437/i;
 
 test("events page shell, navigation, and public indexes are wired cleanly", () => {
   const html = read("events/index.html");
