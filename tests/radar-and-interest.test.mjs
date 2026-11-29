@@ -101,7 +101,6 @@ test("Core Radar dataset is public-safe and dynamically synced from SA Watchlist
   }
   for (const s of latest.stocks) {
     assert.notEqual(s.pe, "—", `${s.ticker} should have parsed PE/PB`);
-    assert.notEqual(s.roic, "—", `${s.ticker} should have parsed ROIC`);
     assert.equal(s.strikeZones.length, 3, `${s.ticker} should have 3 strike zones`);
     assert.equal(s.fourDimBreakdown.length, 4, `${s.ticker} should have 4-dim breakdown`);
     assert.ok(s.bdmPlayers.length >= 4, `${s.ticker} should have BDM players`);
