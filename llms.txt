@@ -8,6 +8,7 @@
 - [Macro View Ledger](https://brassivo.com/macro/): 宏观资产方向跟踪。按时间视角、证据等级、对应动作和反转条件整理公开文章观点，区分长期配置、短期交易和行情观察。
 - [市场焦点](https://brassivo.com/media/): 工作日自动归档 Bloomberg《亚洲早报》与 Markets Daily 利益分析 2.0（结构化四模块与高清长图），支持按日期回看。
 - [自选股研究](https://brassivo.com/radar/): 每周六自动同步 Stock Analysis Watchlist 活跃自选股（涵盖美股与中国市场），更新五步慢变量体检、10% 折现率反向 DCF、三档击球区、四维加权评分与利益分析 2.0 价值排序。
+- [资产配置模型](https://brassivo.com/portfolio/): 公开脱敏的纯百分比动态资产配置台账，展示宏观水位档位、SA 自选美股池与 SGOV 现金蓄水池权重、同因子集中度硬上限及双轨事件触发预案。
 - [独立事件分析](https://brassivo.com/events/): 专项新闻的利益分析法 2.0 博弈推演、创业案例商业模式拆解与事后复盘台账，支持分类、状态、标签与关键词检索。
 - [EPS Margin Tracker](https://brassivo.com/eps/): 公开展示脱敏结构化数据的盈利预期修正台账。工作日跟踪美股 Zacks Rank Factors 与 A股/港股 Yahoo Finance Normalized EPS Trend，区分今日真实变化和最近趋势延续；原始截图不公开。
 - [Global Stocks](https://stocks.brassivo.com/): AI 产业链选股表。将先进制程/封装、云平台、GPU、ASIC、半导体设备、EDA、电力基建、HBM存储、光模块等 15 个环节，按「利润池持续性（紧缺度×扩产难度×定价权）×边际变化×定价未充分程度」排序，附操作分层与 10 条可证伪条款。
