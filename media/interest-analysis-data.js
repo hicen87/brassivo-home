@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-11-30 06:08 CST",
+  "updatedAt": "2026-11-30 09:44 CST",
   "latestDate": "2026-11-30",
   "entries": [
     {
@@ -149,7 +149,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           }
         ]
       },
-      "chartWebp": "charts/asia_morning_2026-11-30.webp"
+      "chartWebp": null
     },
     {
       "id": "2026-11-27-markets_daily",
@@ -297,7 +297,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           }
         ]
       },
-      "chartWebp": "charts/markets_daily_2026-11-27.webp"
+      "chartWebp": null
     },
     {
       "id": "2026-11-27-asia_morning",
@@ -431,7 +431,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           }
         ]
       },
-      "chartWebp": "charts/asia_morning_2026-11-27.webp"
+      "chartWebp": null
     },
     {
       "id": "2026-11-26-markets_daily",
@@ -574,7 +574,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           }
         ]
       },
-      "chartWebp": "charts/markets_daily_2026-11-26.webp"
+      "chartWebp": null
     },
     {
       "id": "2026-11-26-asia_morning",
@@ -698,7 +698,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           }
         ]
       },
-      "chartWebp": "charts/asia_morning_2026-11-26.webp"
+      "chartWebp": null
     }
   ]
 };

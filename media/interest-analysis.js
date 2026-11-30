@@ -133,6 +133,7 @@
   const render = () => {
     const entry = pickEntry();
     state.id = entry.id;
+    if (!entry.chartWebp && state.view === "chart") state.view = "structured";
     const latestEl = document.querySelector("#interest-latest-date");
     if (latestEl) latestEl.textContent = dataset.latestDate || entry.date || "—";
     const list = currentList();
@@ -161,10 +162,11 @@
           </select>
         </label>
 
+        ${entry.chartWebp ? `
         <div class="ia-view-switch" role="group" aria-label="展示模式">
           <button type="button" class="ia-view-btn${state.view === "structured" ? " is-active" : ""}" data-view="structured">结构化四模块</button>
-          <button type="button" class="ia-view-btn${state.view === "chart" ? " is-active" : ""}" data-view="chart" ${entry.chartWebp ? "" : "disabled"}>高清研判长图</button>
-        </div>
+          <button type="button" class="ia-view-btn${state.view === "chart" ? " is-active" : ""}" data-view="chart">高清研判长图</button>
+        </div>` : ""}
       </div>
 
       <div class="ia-hero-card">
