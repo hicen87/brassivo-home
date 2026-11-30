@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-11-29 17:39 CST",
+  "updatedAt": "2026-11-30 22:32 CST",
   "latestDate": "2026-11-28",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-11-28",
@@ -17,6 +17,52 @@ window.BRASSIVO_RADAR_DATA = {
     "GOOG",
     "MSFT"
   ],
+  "goldMacro": {
+    "date": "2026-11-28",
+    "score": 41.0,
+    "verdict": "中性",
+    "summary": "临界偏弱，事件面与价格面利空均未出尽",
+    "metrics": [
+      {
+        "label": "COMEX GC 收盘价",
+        "value": "$3,668.50/oz（锚定 Stock Analysis GLD 与 COMEX 原始日线）"
+      },
+      {
+        "label": "日线 MA50 / MA200",
+        "value": "$4,049.78 / $4,415.82（明确空头排列）"
+      },
+      {
+        "label": "日线 RSI(14)",
+        "value": "38.9 中性"
+      },
+      {
+        "label": "10Y 美债 / 美元指数",
+        "value": "10Y 美债 ~4.94% ｜ DXY ~104.04"
+      },
+      {
+        "label": "利空出尽状态",
+        "value": "尚未出尽（事件面：12-09 FOMC 议息仍在发酵；价格面：仍双破日 MA50/MA200，无放量右侧反转确认）"
+      }
+    ],
+    "breakdown": [
+      {
+        "label": "宏观利率与美元（35%）",
+        "value": "33 分（加权 11.6） — 10Y 美债逼近 5.0% 与强势美元持续压制无息黄金估值分母。"
+      },
+      {
+        "label": "货币政策与地缘避险（25%）",
+        "value": "44 分（加权 11.0） — 霍尔木兹油轮触雷与高油价提供地缘溢价，但 12-09 FOMC 25bp 加息定价 97%–100% 限制上方空间。"
+      },
+      {
+        "label": "央行与供需（15%）",
+        "value": "68 分（加权 10.2） — WGC Q3 全球央行净购金 321 吨（+42% YoY）及亚洲实物逢低买盘构筑长期底座。"
+      },
+      {
+        "label": "技术面（COMEX GC，25%）",
+        "value": "32 分（加权 8.0） — 虽脱离 $3,515 低点，但仍远低于日 MA50/MA200，等待 12-09 议息落地与右侧企稳信号。"
+      }
+    ]
+  },
   "weeks": [
     {
       "date": "2026-11-28",

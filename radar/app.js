@@ -350,6 +350,47 @@
       </div>
 
       ${renderDetail(active)}
+
+      ${dataset.goldMacro ? `
+        <div class="section-heading">
+          <span>COMMODITY MACRO · GLD / COMEX GC</span>
+          <h2>黄金大宗慢变量观察（独立大宗框架）</h2>
+          <small>快照 ${escapeHTML(dataset.goldMacro.date || "—")} · 独立于权益评分，不含个人账户信息</small>
+        </div>
+        <section class="detail-card" id="gold-macro-card">
+          <div class="detail-head">
+            <div>
+              <span class="tier-pill tier-3">大宗商品独立框架</span>
+              <h3>黄金（GLD / COMEX GC）慢变量体检</h3>
+            </div>
+            <div class="detail-scores">
+              <div class="detail-score-box">
+                <span>大宗四维加权得分</span>
+                <strong>${dataset.goldMacro.score != null ? escapeHTML(dataset.goldMacro.score.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(dataset.goldMacro.verdict)}">${escapeHTML(dataset.goldMacro.verdict || "—")}</small></strong>
+              </div>
+            </div>
+          </div>
+          ${dataset.goldMacro.summary ? `<div class="positioning-box"><strong>核心状态：</strong>${escapeHTML(dataset.goldMacro.summary)}</div>` : ""}
+          <div class="metric-grid">
+            ${(dataset.goldMacro.metrics || []).map((m) => `
+              <div class="metric-box">
+                <span>${escapeHTML(m.label)}</span>
+                <strong>${escapeHTML(m.value)}</strong>
+              </div>
+            `).join("")}
+          </div>
+          ${dataset.goldMacro.breakdown?.length ? `
+            <div class="panel-box">
+              <h4>黄金大宗四维分项（利率美元 35% + 政策地缘 25% + 央行供需 15% + 技术面 25%）</h4>
+              <ul class="dim-list">
+                ${dataset.goldMacro.breakdown.map((d) => `
+                  <li><strong>${escapeHTML(d.label)}：</strong><span>${escapeHTML(d.value)}</span></li>
+                `).join("")}
+              </ul>
+            </div>
+          ` : ""}
+        </section>
+      ` : ""}
     `;
 
     const sel = root.querySelector("#week-select");
