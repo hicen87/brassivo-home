@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-01 14:59 CST",
+  "updatedAt": "2026-12-01 20:14 CST",
   "asOf": "2026-12-01",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-04 美国 11 月非农就业报告（NFP），大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-03 黄仁勋参议院银行委员会公开宣誓听证，大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -18,7 +18,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   },
   "macroAnchor": {
     "us10y": "4.92%",
-    "note": "10Y 美债基准 · 下个焦点：12-04 美国 11 月非农就业报告（NFP）"
+    "note": "10Y 美债基准 · 下个焦点：12-03 黄仁勋参议院银行委员会公开宣誓听证"
   },
   "summary": {
     "equityPct": 22.3,
@@ -163,9 +163,15 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   "eventTriggers": [
     {
       "date": "2026-12-01（周二）",
-      "event": "SGOV 除息低开 + NVDA 国会听证",
+      "event": "SGOV 除息低开 + NVDA 众院闭门听证 & ISM/JOLTS",
       "kind": "现金管理 / 观察",
-      "plan": "除息低开后配置 约 55%–65% 闲置资金切入 SGOV 吃息，留 约 15%–20% 机动活钱待命；NVDA 仅观察不参与。"
+      "plan": "除息低开后配置 约 55%–65% 闲置资金切入 SGOV 吃息，留 约 15%–20% 机动活钱待命；NVDA 仅观察不参与（同步关注 10Y 是否击穿 5.00% 红线）。"
+    },
+    {
+      "date": "2026-12-03（周四）",
+      "event": "黄仁勋参议院银行委员会公开宣誓听证",
+      "kind": "周中补录事件",
+      "plan": "周中补录（聚焦 AI 出口管制与国安审查，叠加白宫考虑政府入股 Nvidia 传闻）：NVDA 因双门禁未过仍严禁参与；重点评估听证是否升级对台积电/先进封装的 301/出口管制外溢风险，若引发 TSM 情绪错杀跌入高性价比区，仍坚持等 12-09 FOMC + 12-10 TSM 营收双靴子落地后再决定是否动用余量。"
     },
     {
       "date": "2026-12-04（周五）",
