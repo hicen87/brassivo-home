@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-01 14:48 CST",
+  "updatedAt": "2026-12-01 14:59 CST",
   "asOf": "2026-12-01",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-09 FOMC 议息靴子，大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-04 美国 11 月非农就业报告（NFP），大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -18,7 +18,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   },
   "macroAnchor": {
     "us10y": "4.92%",
-    "note": "10Y 美债基准 · 12-09 FOMC 议息临近"
+    "note": "10Y 美债基准 · 下个焦点：12-04 美国 11 月非农就业报告（NFP）"
   },
   "summary": {
     "equityPct": 22.3,
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 40.0,
-      "radarStatus": "66.8 看多 · 观察区间 · ⚠️超买",
+      "radarStatus": "66.8 看多 · 透支高估区 · ⚠️超买",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -156,7 +156,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "未通过(治理/SEC风险)",
       "weightPct": 0.0,
       "maxWeightPct": 0.0,
-      "radarStatus": "49.9 中性 · 合理分批配置区",
+      "radarStatus": "49.9 中性 · ⛔ 门禁熔断（仅观察）",
       "radarLink": "/radar/#NVDA"
     }
   ],
@@ -170,7 +170,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     {
       "date": "2026-12-04（周五）",
       "event": "美国 11 月非农就业报告（NFP）",
-      "kind": "周中补录事件",
+      "kind": "重大宏观窗口",
       "plan": "FOMC 静默期前最终定调数据（预期新增 +9.0 万、失业率 4.1%），直接检验债市“本轮再加息 3 次”定价；若数据偏热砸出 10Y >5% 黄金坑且双门禁美股入高性价比区则观察左侧分批，若温和降温则待 12-05 周六定锚后部署。"
     },
     {
@@ -194,7 +194,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     {
       "date": "任意交易日（突发）",
       "event": "极端价格硬触线 / 财报落地",
-      "kind": "企业基本面窗口",
+      "kind": "价格触发窗口",
       "plan": "任一双门禁美股跌进高性价比击球区，或涨进透支区 + RSI ≥70 超买，自动触发 4 问熔断检查并推 SGOV ↔ 股票调仓草案。"
     }
   ]

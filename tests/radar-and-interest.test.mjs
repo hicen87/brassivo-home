@@ -108,6 +108,12 @@ test("Core Radar dataset is public-safe and dynamically synced from SA Watchlist
     assert.equal(s.strikeZones.length, 3, `${s.ticker} should have 3 strike zones`);
     assert.equal(s.fourDimBreakdown.length, 4, `${s.ticker} should have 4-dim breakdown`);
     assert.ok(s.bdmPlayers.length >= 4, `${s.ticker} should have BDM players`);
+    if (s.ticker === "NVDA") {
+      assert.match(s.currentZone, /门禁熔断/, "NVDA must display double-gate circuit breaker, never buyable zone");
+    }
+    if (s.ticker === "BRK.A") {
+      assert.equal(s.currentZone, "透支高估区", "BRK.A overbought zone must be parsed accurately");
+    }
   }
 });
 

@@ -1,8 +1,8 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-11-30 22:32 CST",
+  "updatedAt": "2026-12-01 14:59 CST",
   "latestDate": "2026-11-28",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
-  "watchlistSnapshotDate": "2026-11-28",
+  "watchlistSnapshotDate": "2026-12-01",
   "activeWatchlist": [
     "AMZN",
     "NVDA",
@@ -689,7 +689,7 @@ window.BRASSIVO_RADAR_DATA = {
           "rsi": "64 / 70 / 69（周线 70.13 超买 ⚠️）",
           "overboughtWarning": "- SA 日 / 周 / 月 RSI：64 / 70 / 69（周线 70.13 超买 ⚠️）",
           "impliedReturn": "",
-          "currentZone": "观察区间",
+          "currentZone": "透支高估区",
           "fourDimScore": 66.8,
           "fourDimVerdict": "看多",
           "bdmScore": 61.2,
@@ -729,7 +729,7 @@ window.BRASSIVO_RADAR_DATA = {
               "detail": "BRK.B $546 – $575（BRK.A $81.9万–$86.3万）（PB 1.52x–1.60x ｜ 经营 PE 23x–24.5x）：质地极佳但赔率一般，仅适合底仓持有不新追。"
             },
             {
-              "tier": "fair",
+              "tier": "expensive",
               "label": "偏贵超买区",
               "detail": "BRK.B $580 以上（现折合 $581.86，周 RSI 70.13 超买！）（PB >1.61x ｜ 经营 PE ~25x）：避险抱团已拉至周线超买，严守不追高纪律。"
             }
@@ -1321,7 +1321,7 @@ window.BRASSIVO_RADAR_DATA = {
               "detail": "真正过关 10% 门槛，具厚安全边际；"
             },
             {
-              "tier": "fair",
+              "tier": "expensive",
               "label": "合理偏贵观察区（$260 – $315｜TTM PE 29.0x–35.1x｜回报 9.0%–9.8%）",
               "detail": "贴近 MA200（$304.82），仅适合等待；"
             },
@@ -1499,7 +1499,7 @@ window.BRASSIVO_RADAR_DATA = {
           "rsi": "38.3 / 36.0 / 46.0（全周期中性 · 深度空头排列）",
           "overboughtWarning": "",
           "impliedReturn": "16.2%",
-          "currentZone": "合理分批配置区",
+          "currentZone": "⛔ 门禁熔断（仅观察）",
           "fourDimScore": 49.9,
           "fourDimVerdict": "中性",
           "bdmScore": 45.5,
