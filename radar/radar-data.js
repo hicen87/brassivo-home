@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-01 21:56 CST",
+  "updatedAt": "2026-12-01 22:36 CST",
   "latestDate": "2026-12-01",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-01",
@@ -108,7 +108,7 @@ window.BRASSIVO_RADAR_DATA = {
       },
       {
         "kind": "bear",
-        "prob": 0,
+        "prob": 25,
         "text": "空头情景：10Y 美债突破 5.0% 且美联储点阵图更鹰，下探 $3,350–$3,500（25%）：实际利率再上台阶引发 CTA 二次止损抛压。"
       }
     ]
