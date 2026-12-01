@@ -368,6 +368,12 @@
                 <span>大宗四维加权得分</span>
                 <strong>${dataset.goldMacro.score != null ? escapeHTML(dataset.goldMacro.score.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(dataset.goldMacro.verdict)}">${escapeHTML(dataset.goldMacro.verdict || "—")}</small></strong>
               </div>
+              ${dataset.goldMacro.bdmScore != null ? `
+                <div class="detail-score-box">
+                  <span>BDM 博弈均衡</span>
+                  <strong>${escapeHTML(dataset.goldMacro.bdmScore.toFixed(1))}<small>${escapeHTML(dataset.goldMacro.bdmVerdict || "")}</small></strong>
+                </div>
+              ` : ""}
             </div>
           </div>
           ${dataset.goldMacro.summary ? `<div class="positioning-box"><strong>核心状态：</strong>${escapeHTML(dataset.goldMacro.summary)}</div>` : ""}
@@ -379,14 +385,47 @@
               </div>
             `).join("")}
           </div>
-          ${dataset.goldMacro.breakdown?.length ? `
-            <div class="panel-box">
-              <h4>黄金大宗四维分项（利率美元 35% + 政策地缘 25% + 央行供需 15% + 技术面 25%）</h4>
+          <div class="${dataset.goldMacro.bdmPlayers?.length ? "two-col" : ""}">
+            ${dataset.goldMacro.breakdown?.length ? `
+              <div class="panel-box">
+                <h4>黄金大宗四维分项（利率美元 35% + 政策地缘 25% + 央行供需 15% + 技术面 25%）</h4>
+                <ul class="dim-list">
+                  ${dataset.goldMacro.breakdown.map((d) => `
+                    <li><strong>${escapeHTML(d.label)}：</strong><span>${escapeHTML(d.value)}</span></li>
+                  `).join("")}
+                </ul>
+              </div>
+            ` : ""}
+            ${dataset.goldMacro.bdmPlayers?.length ? `
+              <div class="panel-box">
+                <h4>黄金利益分析法 2.0 · BDM 权力加权矩阵</h4>
+                <ul class="dim-list">
+                  ${dataset.goldMacro.bdmPlayers.map((p) => `
+                    <li><strong>${escapeHTML(p.actor)}：</strong><span>${escapeHTML(p.detail)}</span></li>
+                  `).join("")}
+                </ul>
+              </div>
+            ` : ""}
+          </div>
+          ${dataset.goldMacro.schelling?.length ? `
+            <div class="panel-box" style="margin-top:14px">
+              <h4>谢林信号真伪过滤</h4>
               <ul class="dim-list">
-                ${dataset.goldMacro.breakdown.map((d) => `
-                  <li><strong>${escapeHTML(d.label)}：</strong><span>${escapeHTML(d.value)}</span></li>
+                ${dataset.goldMacro.schelling.map((s) => `
+                  <li><strong>${escapeHTML(s.label)}：</strong><span>${escapeHTML(s.value)}</span></li>
                 `).join("")}
               </ul>
+            </div>
+          ` : ""}
+          ${dataset.goldMacro.scenarios?.length ? `
+            <h4 class="sub-heading">帕特南双层博弈与三情景概率</h4>
+            <div class="scenario-grid">
+              ${dataset.goldMacro.scenarios.map((s) => `
+                <div class="scen-card is-${escapeHTML(s.kind)}">
+                  <strong>${s.prob ? `${escapeHTML(s.prob)}%` : "情景推演"}</strong>
+                  <span>${escapeHTML(s.text)}</span>
+                </div>
+              `).join("")}
             </div>
           ` : ""}
         </section>
