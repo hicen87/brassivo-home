@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-01 20:14 CST",
+  "updatedAt": "2026-12-01 22:54 CST",
   "asOf": "2026-12-01",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-03 黄仁勋参议院银行委员会公开宣誓听证，大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-04 美国 11 月非农就业报告（NFP），大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -18,17 +18,17 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   },
   "macroAnchor": {
     "us10y": "4.92%",
-    "note": "10Y 美债基准 · 下个焦点：12-03 黄仁勋参议院银行委员会公开宣誓听证"
+    "note": "10Y 美债基准 · 下个焦点：12-04 美国 11 月非农就业报告（NFP）"
   },
   "summary": {
-    "equityPct": 22.3,
-    "cashPct": 77.7
+    "equityPct": 0,
+    "cashPct": 100.0
   },
   "factorCaps": [
     {
       "label": "AI 算力 / 大科技同因子",
       "kind": "max",
-      "currentPct": 22.3,
+      "currentPct": 0,
       "limitPct": 60.0,
       "members": "覆盖 MSFT / META / TSM / GOOG / AMZN / AAPL / NVDA",
       "note": "防止多只科技成长股在利率或 CapEx 周期中同涨同跌"
@@ -36,7 +36,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     {
       "label": "硬件 / 301 关税高敏感子因子",
       "kind": "max",
-      "currentPct": 22.3,
+      "currentPct": 0,
       "limitPct": 35.0,
       "members": "覆盖 TSM / AAPL / NVDA 等半导体与实体硬件供应链",
       "note": "控制单一地缘或关税冲击的组合最大回撤敞口"
@@ -44,7 +44,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     {
       "label": "低相关防御压舱石",
       "kind": "min",
-      "currentPct": 77.7,
+      "currentPct": 100.0,
       "limitPct": 40.0,
       "members": "SGOV 短期美债蓄水池 + BRK.A 实体保险基建",
       "note": "防守/均衡档 ≥40%，极端进攻档常备 ≥10% SGOV"
@@ -58,22 +58,10 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "role": "零久期生息现金蓄水池（低相关压舱石）",
       "gateCode": "CASH",
       "gateLabel": "生息现金底盘",
-      "weightPct": 77.7,
+      "weightPct": 100.0,
       "maxWeightPct": null,
       "radarStatus": "随时划拨击球区 · 吃无风险短端利息",
       "radarLink": ""
-    },
-    {
-      "ticker": "TSM",
-      "name": "台积电 · TSMC",
-      "assetClass": "equity",
-      "role": "AI 先进制程垄断收费站（硬件/关税子因子）",
-      "gateCode": "PASS_WITH_RESERVE",
-      "gateLabel": "通过(有保留)",
-      "weightPct": 22.3,
-      "maxWeightPct": 30.0,
-      "radarStatus": "67.0 看多 · 合理分批配置区",
-      "radarLink": "/radar/#TSM"
     },
     {
       "ticker": "MSFT",
@@ -88,16 +76,16 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "radarLink": "/radar/#MSFT"
     },
     {
-      "ticker": "META",
-      "name": "Meta Platforms",
+      "ticker": "TSM",
+      "name": "台积电 · TSMC",
       "assetClass": "equity",
-      "role": "社交效果广告水电厂（AI/大科技 · 免疫 301 关税）",
+      "role": "AI 先进制程垄断收费站（硬件/关税子因子）",
       "gateCode": "PASS_WITH_RESERVE",
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 30.0,
-      "radarStatus": "70.8 看多 · 合理分批配置区",
-      "radarLink": "/radar/#META"
+      "radarStatus": "67.0 看多 · 合理分批配置区",
+      "radarLink": "/radar/#TSM"
     },
     {
       "ticker": "BRK.A",
@@ -148,36 +136,36 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "radarLink": "/radar/#AAPL"
     },
     {
-      "ticker": "NVDA",
-      "name": "英伟达 · NVIDIA",
+      "ticker": "TSLA",
+      "name": "特斯拉",
       "assetClass": "equity",
-      "role": "算力硬件周期之王（双门禁未过 · 仅观察）",
+      "role": "SA 自选美股池",
       "gateCode": "FAIL",
-      "gateLabel": "未通过(治理/SEC风险)",
+      "gateLabel": "未通过(盈利<10年/单人依赖)",
       "weightPct": 0.0,
       "maxWeightPct": 0.0,
-      "radarStatus": "49.9 中性 · ⛔ 门禁熔断（仅观察）",
-      "radarLink": "/radar/#NVDA"
+      "radarStatus": "43.7 中性 · ⛔ 门禁熔断（仅观察）",
+      "radarLink": "/radar/#TSLA"
     }
   ],
   "eventTriggers": [
     {
       "date": "2026-12-01（周二）",
-      "event": "SGOV 除息低开 + NVDA 众院闭门听证 & ISM/JOLTS",
+      "event": "SGOV 除息 + 清仓转守",
       "kind": "现金管理 / 观察",
-      "plan": "除息低开后配置 约 55%–65% 闲置资金切入 SGOV 吃息，留 约 15%–20% 机动活钱待命；NVDA 仅观察不参与（同步关注 10Y 是否击穿 5.00% 红线）。"
+      "plan": "美股已清仓至 100% 美元现金（$719,933.84）；除息后可将 合规比例内转入 SGOV 吃息，留机动资金备 12-09 后建仓（注意 12-18 为年底二次除息日）。"
     },
     {
       "date": "2026-12-03（周四）",
       "event": "黄仁勋参议院银行委员会公开宣誓听证",
       "kind": "周中补录事件",
-      "plan": "周中补录（聚焦 AI 出口管制与国安审查，叠加白宫考虑政府入股 Nvidia 传闻）：NVDA 因双门禁未过仍严禁参与；重点评估听证是否升级对台积电/先进封装的 301/出口管制外溢风险，若引发 TSM 情绪错杀跌入高性价比区，仍坚持等 12-09 FOMC + 12-10 TSM 营收双靴子落地后再决定是否动用余量。"
+      "plan": "评估听证是否升级对台积电/先进封装的 301/出口管制外溢风险；空仓期严守观望纪律，不提前博弈。"
     },
     {
       "date": "2026-12-04（周五）",
       "event": "美国 11 月非农就业报告（NFP）",
       "kind": "重大宏观窗口",
-      "plan": "FOMC 静默期前最终定调数据（预期新增 +9.0 万、失业率 4.1%），直接检验债市“本轮再加息 3 次”定价；若数据偏热砸出 10Y >5% 黄金坑且双门禁美股入高性价比区则观察左侧分批，若温和降温则待 12-05 周六定锚后部署。"
+      "plan": "FOMC 静默期前最终定调数据（预期新增 +9.0 万、失业率 4.1%）；若数据偏热砸出 10Y >5% 黄金坑且双门禁美股入高性价比区则观察左侧分批，若温和降温则待 12-05 周六定锚后部署。"
     },
     {
       "date": "2026-12-05（周六）",
@@ -189,13 +177,13 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "date": "2026-12-09（周三）",
       "event": "美联储 FOMC 议息落地",
       "kind": "重大宏观窗口",
-      "plan": "基准/鸽派情景（10Y 回落至 <4.85%）：总股票水位上调至 40%–55%（均衡档下沿），优先分批建仓 MSFT（合理区 $470–$520 / 高性价比 $430–$465）与 META（合理区 $616–$680 / 高性价比 $540–$615）；鹰派砸盘情景：若砸入高性价比区且现卖压衰竭，分 2–3 批卖 SGOV 左侧分批吸纳。"
+      "plan": "基准/鸽派情景（10Y 回落至 <4.85%）：总股票水位由 0% 分批启动至 35%–50%，优先分批建仓 MSFT（合理区 $470–$520 / 高性价比 $430–$465）与 GOOG / TSM；鹰派砸盘情景：若砸入高性价比区且现卖压衰竭，分 2–3 批卖 SGOV 左侧分批吸纳。"
     },
     {
       "date": "2026-12-10（周四）",
       "event": "TSM 11 月营收公布",
       "kind": "企业基本面窗口",
-      "plan": "若 AI/CoWoS 营收延续高增且 12-09 靴子已落地、价格面企稳，评估动用距 30% 上限剩余约 约 7.7pp 合规余量加仓 TSM。"
+      "plan": "若 AI/CoWoS 营收延续高增且 12-09 靴子已落地、价格面企稳，评估重新分批建仓 TSM（严守 ≤30% 单股上限与 ≤35% 硬件关税同因子上限）。"
     },
     {
       "date": "任意交易日（突发）",
