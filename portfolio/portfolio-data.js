@@ -1,6 +1,6 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-01 22:54 CST",
-  "asOf": "2026-12-01",
+  "updatedAt": "2026-12-02 00:02 CST",
+  "asOf": "2026-12-02",
   "regime": {
     "key": "defensive",
     "label": "防守档",
@@ -151,9 +151,9 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   "eventTriggers": [
     {
       "date": "2026-12-01（周二）",
-      "event": "SGOV 除息 + 清仓转守",
+      "event": "SGOV 除息建仓（✅ 已落地）",
       "kind": "现金管理 / 观察",
-      "plan": "美股已清仓至 100% 美元现金（$719,933.84）；除息后可将 合规比例内转入 SGOV 吃息，留机动资金备 12-09 后建仓（注意 12-18 为年底二次除息日）。"
+      "plan": "美股清仓至 0%，已配置 69.7% SGOV 吃息 + 留 30.3% 美元活钱 备 12-09 后建仓（注意 12-18 为年底二次除息日）。"
     },
     {
       "date": "2026-12-03（周四）",
