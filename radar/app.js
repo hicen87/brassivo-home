@@ -145,60 +145,6 @@
 
         ${stock.overboughtWarning ? `<div class="overbought-banner" role="alert">${escapeHTML(stock.overboughtWarning)}</div>` : ""}
         ${renderEpsDetailStrip(stock.ticker)}
-        ${stock.positioning ? `<div class="positioning-box"><strong>核心定位：</strong>${escapeHTML(stock.positioning)}</div>` : ""}
-
-        <div class="metric-grid">
-          ${(stock.metrics || []).map((m) => `
-            <div class="metric-box">
-              <span>${escapeHTML(m.label)}</span>
-              <strong>${escapeHTML(m.value)}</strong>
-            </div>
-          `).join("")}
-        </div>
-
-        ${stock.strikeZones?.length ? `
-          <h4 class="sub-heading">三档击球区与 10% 折现率估值锚${stock.impliedReturn ? `（核心回报 ${escapeHTML(stock.impliedReturn)}）` : ""}</h4>
-          <div class="zones-grid">
-            ${stock.strikeZones.map((z) => `
-              <div class="zone-card is-${escapeHTML(z.tier)}">
-                <strong>${escapeHTML(z.label)}</strong>
-                <p>${escapeHTML(z.detail)}</p>
-              </div>
-            `).join("")}
-          </div>
-        ` : ""}
-
-        <div class="two-col">
-          <div class="panel-box">
-            <h4>四维加权量化评分卡</h4>
-            <ul class="dim-list">
-              ${(stock.fourDimBreakdown || []).map((d) => `
-                <li><strong>${escapeHTML(d.dim)}：</strong><span>${escapeHTML(d.detail)}</span></li>
-              `).join("")}
-            </ul>
-          </div>
-
-          <div class="panel-box">
-            <h4>利益分析法 2.0 · BDM 权力加权矩阵</h4>
-            <ul class="dim-list">
-              ${(stock.bdmPlayers || []).map((p) => `
-                <li><strong>${escapeHTML(p.actor)}：</strong><span>${escapeHTML(p.detail)}</span></li>
-              `).join("")}
-            </ul>
-          </div>
-        </div>
-
-        ${stock.scenarios?.length ? `
-          <h4 class="sub-heading">帕特南双层博弈与三情景概率</h4>
-          <div class="scenario-grid">
-            ${stock.scenarios.map((s) => `
-              <div class="scen-card is-${escapeHTML(s.kind)}">
-                <strong>${s.prob ? `${escapeHTML(s.prob)}%` : "情景推演"}</strong>
-                <span>${escapeHTML(s.text)}</span>
-              </div>
-            `).join("")}
-          </div>
-        ` : ""}
 
         ${stock.sections?.length ? `
           <div class="full-sections">
