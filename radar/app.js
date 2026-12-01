@@ -186,7 +186,7 @@
     });
     const showEps = true;
     return `
-      <div class="market-board" data-market="${escapeHTML(meta.code)}">
+      <div class="market-board jump-target" id="board-${escapeHTML(meta.code.toLowerCase())}" data-market="${escapeHTML(meta.code)}">
         <div class="section-heading">
           <span>${escapeHTML(meta.kicker)}</span>
           <h2>${escapeHTML(meta.heading)}（${escapeHTML(sorted.length)} 只）</h2>
@@ -259,10 +259,13 @@
     const activeMarkets = MARKET_META.filter((m) => (grouped.get(m.code) || []).length > 0);
     const marketSummary = activeMarkets.map((m) => `${m.label} ${grouped.get(m.code).length}`).join(" · ");
 
-    const bullCount = stocks.filter((s) => (s.fourDimVerdict || "").includes("多")).length;
-    const warnCount = stocks.filter((s) => Boolean(s.overboughtWarning)).length;
+    const usCount = (grouped.get("US") || []).length;
+    const cnCount = (grouped.get("CN") || []).length;
     const usTop = (grouped.get("US") || [])[0] || stocks[0];
     const cnTop = (grouped.get("CN") || [])[0];
+    const goldMeta = dataset.goldMacro
+      ? `四维 ${dataset.goldMacro.score != null ? dataset.goldMacro.score.toFixed(1) : "—"} ${dataset.goldMacro.verdict || ""}${dataset.goldMacro.bdmScore != null ? ` · BDM ${dataset.goldMacro.bdmScore.toFixed(1)}` : ""}`
+      : "独立大宗商品四维 × 利益分析 2.0";
 
     root.innerHTML = `
       <div class="radar-toolbar">
@@ -280,16 +283,32 @@
         </div>
       </div>
 
-      <div class="kpi-strip">
-        <div class="kpi-card"><span>SA 自选覆盖</span><strong>${escapeHTML(stocks.length)}</strong><small>${escapeHTML(marketSummary || "周六 08:30 自动刷新")}</small></div>
-        <div class="kpi-card"><span>四维评级看多</span><strong>${escapeHTML(bullCount)} / ${escapeHTML(stocks.length)}</strong><small>综合得分 ≥ 65 为看多</small></div>
-        <div class="kpi-card"><span>分榜榜首</span><strong>${usTop ? escapeHTML(usTop.ticker) : "—"}${cnTop ? ` / ${escapeHTML(cnTop.ticker)}` : ""}</strong><small>${usTop ? `美股 #1 ${escapeHTML(usTop.fourDimScore)}${cnTop ? ` · 中国市场 #1 ${escapeHTML(cnTop.fourDimScore)}` : ""}` : ""}</small></div>
-        <div class="kpi-card${warnCount > 0 ? " is-warn" : ""}"><span>RSI ≥ 70 超买警示</span><strong>${escapeHTML(warnCount)}</strong><small>${warnCount > 0 ? stocks.filter((s) => s.overboughtWarning).map((s) => escapeHTML(s.ticker)).join(" / ") : "全周期暂无超买红灯"}</small></div>
-      </div>
+      <nav class="kpi-strip" aria-label="页面框架快速跳转">
+        <button type="button" class="kpi-card kpi-jump" data-jump="#board-us">
+          <span class="jump-kicker">01 / US EQUITIES <i>↓</i></span>
+          <strong>美股价值排序</strong>
+          <small>${escapeHTML(usCount)} 只${usTop ? ` · 榜首 ${escapeHTML(usTop.ticker)} (${escapeHTML(usTop.fourDimScore)})` : ""}</small>
+        </button>
+        <button type="button" class="kpi-card kpi-jump" data-jump="#board-cn">
+          <span class="jump-kicker">02 / CHINA MARKET <i>↓</i></span>
+          <strong>中国市场排序</strong>
+          <small>${escapeHTML(cnCount)} 只${cnTop ? ` · 榜首 ${escapeHTML(cnTop.ticker)} (${escapeHTML(cnTop.fourDimScore)})` : ""}</small>
+        </button>
+        <button type="button" class="kpi-card kpi-jump" data-jump="#stock-detail-section">
+          <span class="jump-kicker">03 / PANORAMIC DOSSIER <i>↓</i></span>
+          <strong>个股全景研判</strong>
+          <small>当前：${active ? escapeHTML(active.ticker) : "—"} · 双门禁 × DCF × 利益分析</small>
+        </button>
+        <button type="button" class="kpi-card kpi-jump" data-jump="#gold-macro-section">
+          <span class="jump-kicker">04 / COMMODITY MACRO <i>↓</i></span>
+          <strong>黄金大宗框架</strong>
+          <small>${escapeHTML(goldMeta)}</small>
+        </button>
+      </nav>
 
       ${activeMarkets.map((m) => renderMarketBoard(m, grouped.get(m.code), active)).join("")}
 
-      <div class="section-heading">
+      <div class="section-heading jump-target" id="stock-detail-section">
         <span>PANORAMIC DOSSIER</span>
         <h2>个股全景研判详情</h2>
         <small>五步慢变量 × DCF 折现率 × 利益分析法 2.0</small>
@@ -298,7 +317,7 @@
       ${renderDetail(active)}
 
       ${dataset.goldMacro ? `
-        <div class="section-heading">
+        <div class="section-heading jump-target" id="gold-macro-section">
           <span>COMMODITY MACRO · GLD / COMEX GC</span>
           <h2>黄金大宗慢变量观察（独立大宗框架）</h2>
           <small>快照 ${escapeHTML(dataset.goldMacro.date || "—")} · 独立于权益评分，不含个人账户信息</small>
@@ -405,6 +424,15 @@
         render();
       });
     }
+
+    root.querySelectorAll("[data-jump]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const target = document.querySelector(btn.dataset.jump);
+        if (target?.scrollIntoView) {
+          target.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
 
     root.querySelectorAll("[data-eps-link]").forEach((link) => {
       link.addEventListener("click", (ev) => ev.stopPropagation());
