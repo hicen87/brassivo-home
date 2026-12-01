@@ -42,10 +42,10 @@
 
   const renderStructured = (entry) => `
     ${entry.highlights?.length ? `
-      <details class="ia-highlights" open>
+      <details class="ia-highlights">
         <summary>
           <span>核心情报与跨市场快照（${entry.highlights.length} 条）</span>
-          <small>点击收起/展开原始要点</small>
+          <small>点击展开原始要点</small>
         </summary>
         <ol class="ia-highlight-list">
           ${entry.highlights.map((h) => `<li>${escapeHTML(h)}</li>`).join("")}
