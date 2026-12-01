@@ -154,10 +154,12 @@ test("Core US Radar hydrates read-only EPS badges and detail strip without alter
 
   const rootEl = { innerHTML: "", querySelector: () => null, querySelectorAll: () => [] };
   const dateEl = { textContent: "" };
+  const firstUsTicker =
+    (dataCtx.window.BRASSIVO_RADAR_DATA.weeks[0].stocks.find((s) => s.market === "US" && s.ticker !== "GOOG") || { ticker: "MSFT" }).ticker;
   const mockEps = {
     asOf: "2026-11-27",
     stocks: [
-      { symbol: "META", market: "US", score: { total: 27.1, rank: 6 }, estimateRevisionTrend: ["+0.87%", "-9.03%", "-6.42%", "-1.90%"] },
+      { symbol: firstUsTicker, market: "US", score: { total: 27.1, rank: 6 }, estimateRevisionTrend: ["+0.87%", "-9.03%", "-6.42%", "-1.90%"] },
       { symbol: "GOOGL", market: "US", score: { total: 45.9, rank: 4 }, estimateRevisionTrend: ["-2.49%", "+1.85%", "-3.61%", "+1.50%"] },
       { symbol: "000333.SZ", market: "A", score: { total: 41.0, rank: 3 }, estimateRevisionTrend: ["+0.50%", "+1.10%"] },
       { symbol: "600036.SS", market: "A", score: { total: 44.6, rank: 1 }, estimateRevisionTrend: ["+0.20%", "+0.40%"] },
@@ -168,7 +170,7 @@ test("Core US Radar hydrates read-only EPS badges and detail strip without alter
   vm.runInNewContext(app, {
     window: {
       BRASSIVO_RADAR_DATA: dataCtx.window.BRASSIVO_RADAR_DATA,
-      location: { hash: "#META" },
+      location: { hash: `#${firstUsTicker}` },
       history: {},
       fetch: async () => ({ ok: true, json: async () => mockEps })
     },
