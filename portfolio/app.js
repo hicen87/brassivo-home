@@ -39,15 +39,20 @@
     { key: "offensive", title: "进攻档（股票 75%–90% / SGOV 10%–25%）", desc: "恐慌砸出大面积长坡错杀，常备 ≥10% SGOV，永不加杠杆" }
   ];
 
+  const recKey = data.regime?.key || "defensive";
+  const actKey = data.actualRegime?.key || recKey;
+  const alignLabel = data.alignment?.label || "";
+  const alignStatus = data.alignment?.status || "aligned";
+
   root.innerHTML = `
     <div class="kpi-strip">
-      <div class="kpi-card ${regimeClass(data.regime?.key)}">
-        <span>当前宏观水位</span>
-        <strong>${escapeHTML(data.regime?.label || "防守档")}</strong>
-        <small>${escapeHTML(data.regime?.targetBand || "股票 20%–45% / SGOV 55%–80%")}</small>
+      <div class="kpi-card ${regimeClass(recKey)}">
+        <span>★ 大环境适配档位</span>
+        <strong>★ ${escapeHTML(data.regime?.label || "防守档")}</strong>
+        <small>${escapeHTML(alignLabel || data.regime?.targetBand || "")}</small>
       </div>
       <div class="kpi-card">
-        <span>当前权益权重</span>
+        <span>当前权益权重（${escapeHTML(data.actualRegime?.label || "防守档")}）</span>
         <strong>${escapeHTML(fmtPct(equityPct))}</strong>
         <small>活跃权益标的 ${escapeHTML(activeHoldings.filter((a) => a.assetClass === "equity").length)} 只</small>
       </div>
@@ -81,15 +86,27 @@
           })
           .join("")}
       </div>
+      ${data.regime?.reason ? `
+        <div class="regime-verdict is-${escapeHTML(alignStatus)}">
+          <strong>★ 当前大环境研判：</strong>${escapeHTML(data.regime.reason)}
+          ${alignLabel ? `<span class="align-pill is-${escapeHTML(alignStatus)}">${escapeHTML(alignLabel)}</span>` : ""}
+        </div>
+      ` : ""}
       <div class="regime-scale">
         ${regimeTiers
-          .map(
-            (t) => `
-          <div class="regime-tier${data.regime?.key === t.key ? " is-active" : ""}">
+          .map((t) => {
+            const isRec = recKey === t.key;
+            const isAct = actKey === t.key;
+            return `
+          <div class="regime-tier${isRec ? " is-recommended" : ""}${isAct ? " is-actual" : ""}">
+            <div class="regime-badges">
+              ${isRec ? `<span class="badge-star">★ 当前大环境适配</span>` : ""}
+              ${isAct ? `<span class="badge-actual">● 当前实际仓位（${escapeHTML(fmtPct(equityPct))} 股）</span>` : ""}
+            </div>
             <strong>${escapeHTML(t.title)}</strong>
             <span>${escapeHTML(t.desc)}</span>
-          </div>`
-          )
+          </div>`;
+          })
           .join("")}
       </div>
     </div>

@@ -56,6 +56,8 @@ test("Portfolio front-end renders allocation bar, factor caps, triggers, and esc
     document: { querySelector: (s) => (s === "#portfolio-root" ? rootEl : s === "#portfolio-updated" ? updEl : null) }
   });
 
+  assert.match(rootEl.innerHTML, /★ 当前大环境适配/);
+  assert.match(rootEl.innerHTML, /● 当前实际仓位/);
   assert.match(rootEl.innerHTML, /组合同因子集中度硬上限/);
   assert.match(rootEl.innerHTML, /SA 自选美股池与 SGOV 配置权重表/);
   assert.match(rootEl.innerHTML, /双轨调仓事件触发清单/);

@@ -46,9 +46,18 @@ h1{margin:0;font-family:var(--display);font-size:clamp(36px,5vw,64px);font-weigh
 .alloc-legend{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:12px;font-size:13px;color:var(--muted)}
 .alloc-legend span{display:inline-flex;align-items:center;gap:7px}
 .alloc-dot{width:10px;height:10px;border-radius:2px;display:inline-block}
-.regime-scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
-.regime-tier{padding:11px 14px;border:1px solid var(--line);background:#fafbfc;font-size:12.5px}
-.regime-tier.is-active{border-color:var(--gold);background:#fdf6ee;box-shadow:inset 3px 0 0 var(--gold)}
+.regime-verdict{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-top:14px;padding:10px 14px;background:#fbf8f4;border-left:3px solid var(--gold);font-size:13px;color:var(--ink)}
+.align-pill{margin-left:auto;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:3px;white-space:nowrap}
+.align-pill.is-aligned{background:#eef8f4;color:var(--jade);border:1px solid #bfe3d6}
+.align-pill.is-underweight{background:#f0f4fa;color:var(--blue);border:1px solid #cdd8e8}
+.align-pill.is-overweight{background:#fdf3f1;color:var(--red);border:1px solid #f2cfc9}
+.regime-scale{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.regime-tier{padding:12px 14px;border:1px solid var(--line);background:#fafbfc;font-size:12.5px}
+.regime-tier.is-recommended{border-color:var(--gold);background:#fdf6ee;box-shadow:inset 4px 0 0 var(--gold)}
+.regime-tier.is-actual:not(.is-recommended){border-color:var(--blue);background:#f4f7fb;box-shadow:inset 4px 0 0 var(--blue)}
+.regime-badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px;min-height:22px}
+.badge-star{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:3px;background:var(--gold);color:#fff}
+.badge-actual{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:3px;background:#eaf1f9;color:var(--blue);border:1px solid #c6d5e8}
 .regime-tier strong{display:block;font-size:13.5px;color:var(--ink)}
 .regime-tier span{display:block;margin-top:2px;color:var(--muted);font-size:12px}
 

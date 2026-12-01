@@ -1,10 +1,20 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-11-30 20:13 CST",
-  "asOf": "2026-11-30",
+  "updatedAt": "2026-12-01 14:48 CST",
+  "asOf": "2026-12-01",
   "regime": {
     "key": "defensive",
     "label": "防守档",
+    "targetBand": "股票 20%–45% / SGOV 55%–80%",
+    "reason": "10Y 美债 4.92% 处 ≥4.80% 高压区且临近 12-09 FOMC 议息靴子，大环境适配防守档（SGOV 吃息守底盘）"
+  },
+  "actualRegime": {
+    "key": "defensive",
+    "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%"
+  },
+  "alignment": {
+    "status": "aligned",
+    "label": "实际仓位与大环境匹配 ✓"
   },
   "macroAnchor": {
     "us10y": "4.92%",
