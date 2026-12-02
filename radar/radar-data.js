@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-02 23:16 CST",
+  "updatedAt": "2026-12-02 23:27 CST",
   "latestDate": "2026-12-01",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-02",
@@ -28,11 +28,11 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "GLD / COMEX GC",
       "tag": "COMMODITY MACRO · GLD / COMEX GC",
       "date": "2026-11-28",
-      "score": 41.0,
-      "verdict": "中性",
+      "score": null,
+      "verdict": "",
       "bdmScore": 46.7,
       "bdmVerdict": "震荡",
-      "summary": "临界偏弱，事件面与价格面利空均未出尽",
+      "summary": "高利率压制与央行买盘拉锯，事件面与价格面利空均未出尽",
       "metrics": [
         {
           "label": "COMEX GC 收盘价",
@@ -55,24 +55,7 @@ window.BRASSIVO_RADAR_DATA = {
           "value": "尚未出尽（事件面：12-09 FOMC 议息仍在发酵；价格面：仍双破日 MA50/MA200，无放量右侧反转确认）"
         }
       ],
-      "breakdown": [
-        {
-          "label": "宏观利率与美元（35%）",
-          "value": "33 分（加权 11.6） — 10Y 美债逼近 5.0% 与强势美元持续压制无息黄金估值分母。"
-        },
-        {
-          "label": "货币政策与地缘避险（25%）",
-          "value": "44 分（加权 11.0） — 霍尔木兹油轮触雷与高油价提供地缘溢价，但 12-09 FOMC 25bp 加息定价 97%–100% 限制上方空间。"
-        },
-        {
-          "label": "央行与供需（15%）",
-          "value": "68 分（加权 10.2） — WGC Q3 全球央行净购金 321 吨（+42% YoY）及亚洲实物逢低买盘构筑长期底座。"
-        },
-        {
-          "label": "技术面（COMEX GC，25%）",
-          "value": "32 分（加权 8.0） — 虽脱离 $3,515 低点，但仍远低于日 MA50/MA200，等待 12-09 议息落地与右侧企稳信号。"
-        }
-      ],
+      "breakdown": [],
       "schelling": [
         {
           "label": "多头硬信号",
@@ -130,11 +113,11 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "USO / WTI·Brent",
       "tag": "COMMODITY MACRO · USO / CRUDE OIL",
       "date": "2026-12-02",
-      "score": 60.3,
-      "verdict": "中性",
+      "score": null,
+      "verdict": "",
       "bdmScore": 56.3,
       "bdmVerdict": "偏多震荡",
-      "summary": "偏多临界，地缘风险溢价强但中长期面临美企扩产与 BAAJA 审批松绑天花板",
+      "summary": "短期霍尔木兹地缘风险溢价强，但中长期面临 Exxon 扩产与 BAAJA 联邦审批松绑天花板",
       "metrics": [
         {
           "label": "USO / 布伦特原油",
@@ -157,24 +140,7 @@ window.BRASSIVO_RADAR_DATA = {
           "value": "短期地缘偏紧（霍尔木兹海峡航运风险仍在发酵）；中长期供给松绑（Exxon 明年日产提至 500 万桶 + 美国国会 249–176 通过 BAAJA 审批改革法案）"
         }
       ],
-      "breakdown": [
-        {
-          "label": "宏观利率与美元（35%）",
-          "value": "52 分（加权 18.2） — 10Y 美债击穿 5.05% 压制全球远期需求上限，但 10 月 JOLTS 774 万与 ISM 55.4 证明美国实体工业需求仍具韧性。"
-        },
-        {
-          "label": "货币政策与地缘（25%）",
-          "value": "72 分（加权 18.0） — 霍尔木兹油轮航运风险持续发酵、布油逼近 $96.29，地缘风险溢价强；但高油价本身反向锁死 12-09 FOMC 加息路径。"
-        },
-        {
-          "label": "供需基本面（15%）",
-          "value": "54 分（加权 8.1） — 短期现货贴水与库存偏紧支撑油价，但 ExxonMobil 宣布明年增产 10% 至 500 万桶/日（50 年新高）叠加 BAAJA 联邦审批大松绑，给 2027 年远期供给设下明显天花板。"
-        },
-        {
-          "label": "技术面（USO，25%）",
-          "value": "64 分（加权 16.0） — USO 单日放量上涨 +4.42% 至 $143.55，稳守 MA200（$131.01）上方并逼近 MA50（$149.58）阻力位，日线 RSI 49.0 中性。"
-        }
-      ],
+      "breakdown": [],
       "schelling": [
         {
           "label": "多头硬信号",
@@ -233,11 +199,11 @@ window.BRASSIVO_RADAR_DATA = {
     "subtitle": "GLD / COMEX GC",
     "tag": "COMMODITY MACRO · GLD / COMEX GC",
     "date": "2026-11-28",
-    "score": 41.0,
-    "verdict": "中性",
+    "score": null,
+    "verdict": "",
     "bdmScore": 46.7,
     "bdmVerdict": "震荡",
-    "summary": "临界偏弱，事件面与价格面利空均未出尽",
+    "summary": "高利率压制与央行买盘拉锯，事件面与价格面利空均未出尽",
     "metrics": [
       {
         "label": "COMEX GC 收盘价",
@@ -260,24 +226,7 @@ window.BRASSIVO_RADAR_DATA = {
         "value": "尚未出尽（事件面：12-09 FOMC 议息仍在发酵；价格面：仍双破日 MA50/MA200，无放量右侧反转确认）"
       }
     ],
-    "breakdown": [
-      {
-        "label": "宏观利率与美元（35%）",
-        "value": "33 分（加权 11.6） — 10Y 美债逼近 5.0% 与强势美元持续压制无息黄金估值分母。"
-      },
-      {
-        "label": "货币政策与地缘避险（25%）",
-        "value": "44 分（加权 11.0） — 霍尔木兹油轮触雷与高油价提供地缘溢价，但 12-09 FOMC 25bp 加息定价 97%–100% 限制上方空间。"
-      },
-      {
-        "label": "央行与供需（15%）",
-        "value": "68 分（加权 10.2） — WGC Q3 全球央行净购金 321 吨（+42% YoY）及亚洲实物逢低买盘构筑长期底座。"
-      },
-      {
-        "label": "技术面（COMEX GC，25%）",
-        "value": "32 分（加权 8.0） — 虽脱离 $3,515 低点，但仍远低于日 MA50/MA200，等待 12-09 议息落地与右侧企稳信号。"
-      }
-    ],
+    "breakdown": [],
     "schelling": [
       {
         "label": "多头硬信号",

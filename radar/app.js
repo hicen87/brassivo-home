@@ -274,8 +274,8 @@
           ...dataset.goldMacro,
         }] : []);
     const commodityMeta = commodities.length
-      ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} ${c.score != null ? c.score.toFixed(1) : "—"}`).join(" / ")}`
-      : "独立大宗商品四维 × 利益分析 2.0";
+      ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} BDM ${c.bdmScore != null ? c.bdmScore.toFixed(1) : "—"}`).join(" / ")}`
+      : "纯利益分析法 2.0（谢林 × BDM × 帕特南）";
 
     root.innerHTML = `
       <div class="radar-toolbar">
@@ -310,8 +310,8 @@
           <small>当前：${active ? escapeHTML(active.ticker) : "—"} · 双门禁 × DCF × 利益分析</small>
         </button>
         <button type="button" class="kpi-card kpi-jump" data-jump="#gold-macro-section">
-          <span class="jump-kicker">04 / COMMODITY MACRO <i>↓</i></span>
-          <strong>大宗商品框架</strong>
+          <span class="jump-kicker">04 / DERIVATIVES FRAMEWORK <i>↓</i></span>
+          <strong>衍生品框架</strong>
           <small>${escapeHTML(commodityMeta)}</small>
         </button>
       </nav>
@@ -328,22 +328,18 @@
 
       ${commodities.length ? `
         <div class="section-heading jump-target" id="gold-macro-section">
-          <span>COMMODITY MACRO · ${escapeHTML(commodities.map((c) => c.symbol || c.key).join(" / "))}</span>
-          <h2>大宗商品慢变量观察（独立大宗框架）</h2>
-          <small>随 Stock Analysis 自选大宗 ETF 自动增删（共 ${escapeHTML(commodities.length)} 只）· 独立于权益评分，不含个人账户信息</small>
+          <span>DERIVATIVES FRAMEWORK · ${escapeHTML(commodities.map((c) => c.symbol || c.key).join(" / "))}</span>
+          <h2>衍生品框架（利益分析法 2.0）</h2>
+          <small>随 Stock Analysis 自选大宗/衍生品 ETF 自动增删（共 ${escapeHTML(commodities.length)} 只）· 纯利益分析法 2.0 推演，不含个人账户信息</small>
         </div>
         ${commodities.map((item) => `
           <section class="detail-card" id="commodity-card-${escapeHTML(String(item.key || item.symbol || "item").toLowerCase())}" style="margin-bottom:20px">
             <div class="detail-head">
               <div>
-                <span class="tier-pill tier-3">大宗商品独立框架 · ${escapeHTML(item.date || "—")}</span>
-                <h3>${escapeHTML(item.name || item.symbol || "大宗商品")}（${escapeHTML(item.subtitle || item.symbol || "")}）慢变量体检</h3>
+                <span class="tier-pill tier-3">衍生品框架 · ${escapeHTML(item.date || "—")}</span>
+                <h3>${escapeHTML(item.name || item.symbol || "大宗商品")}（${escapeHTML(item.subtitle || item.symbol || "")}）利益分析 2.0</h3>
               </div>
               <div class="detail-scores">
-                <div class="detail-score-box">
-                  <span>大宗四维加权得分</span>
-                  <strong>${item.score != null ? escapeHTML(item.score.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(item.verdict)}">${escapeHTML(item.verdict || "—")}</small></strong>
-                </div>
                 ${item.bdmScore != null ? `
                   <div class="detail-score-box">
                     <span>BDM 博弈均衡</span>
