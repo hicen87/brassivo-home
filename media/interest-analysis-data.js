@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 10:36 CST",
+  "updatedAt": "2026-12-02 10:40 CST",
   "latestDate": "2026-12-02",
   "entries": [
     {
@@ -34,7 +34,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Opening & Market Snapshot",
           "headingZh": "导语与市场收盘快照",
-          "images": [],
           "pairs": [
             {
               "en": "**Good morning.** **Jensen Huang** says his affair with an alleged Chinese spy didn’t compromise security. **Meta’s** $299 Muse Charm hints at a future beyond smartphones. And **Major League Baseball** is on the brink of a work stoppage. — Samantha Stewart",
@@ -49,16 +48,14 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Top Stories",
           "headingZh": "核心头条",
-          "images": [
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuLQ_Kpdo.0c/v37/-1x-1.jpg",
-              "caption": "Nvidia Tries to Avoid Awkwardness at GTC Event（英伟达头条配图）"
-            }
-          ],
           "pairs": [
             {
               "en": "**After a roller coaster past few weeks, Jensen Huang** — clad in a suit rather than his iconic leather jacket — finally appeared on Capitol Hill. At a closed-door hearing, the recently-reinstated **Nvidia** chief executive officer told US lawmakers that he doesn’t believe he provided sensitive information to an alleged Chinese spy and that the chipmaker “complied with all applicable export control and national security laws.”",
-              "zh": "**经历过去几周的跌宕风波后，黄仁勋**脱下标志性皮衣、身着西装终于现身国会山。在一场闭门听证会上，这位刚复职的**英伟达** CEO 向美国议员表示，自己不认为曾向涉嫌中国间谍人员提供敏感信息，并强调公司“遵守了所有适用的出口管制与国家安全法律”。"
+              "zh": "**经历过去几周的跌宕风波后，黄仁勋**脱下标志性皮衣、身着西装终于现身国会山。在一场闭门听证会上，这位刚复职的**英伟达** CEO 向美国议员表示，自己不认为曾向涉嫌中国间谍人员提供敏感信息，并强调公司“遵守了所有适用的出口管制与国家安全法律”。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuLQ_Kpdo.0c/v37/-1x-1.jpg",
+                "caption": "Nvidia Tries to Avoid Awkwardness at GTC Event（英伟达头条配图）"
+              }
             },
             {
               "en": "• **Donald Trump** urged lawmakers to let Huang “get back to business.”",
@@ -97,16 +94,14 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Deep Dive: Rise of the AI Gadgets",
           "headingZh": "深度聚焦：AI 独立硬件终端的兴起",
-          "images": [
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iQAmTKNHPumY/v2/-1x-1.jpg",
-              "caption": "A Meta Muse Charm（Meta AI 终端 Muse Charm 配图）"
-            }
-          ],
           "pairs": [
             {
               "en": "**The Tamagotchi-inspired Muse Charm,** **Meta’s** $299 AI device powered by the Muse agent, can do everything from ordering food to booking a haircut. It offers an early glimpse of how dedicated AI gadgets may one day rival phones, Bloomberg’s **Mark Gurman** writes.",
-              "zh": "**灵感源自拓麻歌子的 Muse Charm** 是 **Meta** 售价 $299、搭载 Muse 智能体的 AI 设备，可包办从点餐到预约理发等任务。彭博记者 **Mark Gurman** 撰文指出，它让外界提前一窥专用 AI 硬件有朝一日挑战智能手机的雏形。"
+              "zh": "**灵感源自拓麻歌子的 Muse Charm** 是 **Meta** 售价 $299、搭载 Muse 智能体的 AI 设备，可包办从点餐到预约理发等任务。彭博记者 **Mark Gurman** 撰文指出，它让外界提前一窥专用 AI 硬件有朝一日挑战智能手机的雏形。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iQAmTKNHPumY/v2/-1x-1.jpg",
+                "caption": "A Meta Muse Charm（Meta AI 终端 Muse Charm 配图）"
+              }
             },
             {
               "en": "• **OpenAI** is working on its own family of products, including a hockey-puck-sized metal device slated for 2027 that will run its recently launched **Dots** agent, as companies race to build a device that will do for agentic AI what the iPhone did for apps and the mobile internet.",
@@ -125,68 +120,78 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "The Big Take",
           "headingZh": "深度特写",
-          "images": [
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMutUenIRg6s/v1/-1x-1.jpg",
-              "caption": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets（埃克森美孚深度特写配图）"
-            }
-          ],
           "pairs": [
             {
               "en": "**Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets** — **Darren Woods** bucks his industry, environmentalists and presidents of both parties. Will it keep paying off?",
-              "zh": "**埃克森美孚（Exxon）的石油暴利回报了 CEO 的逆向押注**——**Darren Woods** 逆着同行、环保人士与两党总统的潮流押注传统能源，这种豪赌还能持续奏效吗？"
+              "zh": "**埃克森美孚（Exxon）的石油暴利回报了 CEO 的逆向押注**——**Darren Woods** 逆着同行、环保人士与两党总统的潮流押注传统能源，这种豪赌还能持续奏效吗？",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMutUenIRg6s/v1/-1x-1.jpg",
+                "caption": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets（埃克森美孚深度特写配图）"
+              }
             }
           ]
         },
         {
           "headingEn": "Opinion & More Opinions",
           "headingZh": "专栏评论",
-          "images": [
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJcH3H.MUCiE/v1/-1x-1.jpg",
-              "caption": "What to Do With the Bank of Japan’s ¥100 Trillion Windfall?"
-            },
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.fN67oVGQyw/v1/-1x-1.jpg",
-              "caption": "Anthropic’s Latest Breakthrough Will Make Secrets Costlier"
-            }
-          ],
           "pairs": [
             {
               "en": "**Enduring appetite for Samyang Foods’ Buldak brand** may not be enough to recharge a stalling share rally, **Juliana Liu** writes. While consumers are still gobbling up the South Korean company’s hit product, investors have legitimate concerns about rising raw material costs, an appreciating currency and disruptions to its European business.",
               "zh": "**消费者对三养食品（Samyang Foods）火鸡面（Buldak）的持续追捧**，可能不足以重启其停滞的股价涨势，**Juliana Liu** 撰文指出：投资者对原料成本上升、本币升值以及欧洲业务受阻存在合理担忧。"
             },
             {
-              "en": "**More Opinions:** **What to Do With the Bank of Japan’s ¥100 Trillion Windfall?** (Gearoid Reidy) | **Anthropic’s Latest Breakthrough Will Make Secrets Costlier** (Parmy Olson).",
-              "zh": "**更多评论：** **日本央行 100 万亿日元账面浮盈该如何处置？**（Gearoid Reidy）｜**Anthropic 最新技术突破将让保守秘密的成本大幅上升**（Parmy Olson）。"
+              "en": "**More Opinions (Gearoid Reidy):** **What to Do With the Bank of Japan’s ¥100 Trillion Windfall?**",
+              "zh": "**更多评论（Gearoid Reidy）：** **日本央行 100 万亿日元账面浮盈该如何处置？**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJcH3H.MUCiE/v1/-1x-1.jpg",
+                "caption": "What to Do With the Bank of Japan’s ¥100 Trillion Windfall?（日本央行专栏配图）"
+              }
+            },
+            {
+              "en": "**More Opinions (Parmy Olson):** **Anthropic’s Latest Breakthrough Will Make Secrets Costlier.**",
+              "zh": "**更多评论（Parmy Olson）：** **Anthropic 最新技术突破将让保守秘密的成本大幅上升。**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.fN67oVGQyw/v1/-1x-1.jpg",
+                "caption": "Anthropic’s Latest Breakthrough Will Make Secrets Costlier（Anthropic 专栏配图）"
+              }
             }
           ]
         },
         {
           "headingEn": "Before You Go & A Few More",
           "headingZh": "临别简讯与其他快讯",
-          "images": [
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isaUT3Fniu9s/v5/-1x-1.jpg",
-              "caption": "Shohei Ohtani / MLB Lockout（美国职棒大联盟配图）"
-            },
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iq_yTwZrT_ok/v1/-1x-1.jpg",
-              "caption": "Michael Caine Dies at 93"
-            },
-            {
-              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9A7TXnLe1kM/v0/-1x-1.jpg",
-              "caption": "Starbucks’ Latest Viral Collectible"
-            }
-          ],
           "pairs": [
             {
               "en": "**Forget your peanuts and Cracker Jack:** **Major League Baseball** is on the brink of a lockout. Owners and players are deadlocked over a proposed salary cap, which players have rejected, arguing they deserve to negotiate contracts in an open market. High-rolling franchises like the **Dodgers** and **Mets** shell out more than $300 million a year on player payroll, while the **Marlins** spend less than $100 million.",
-              "zh": "**暂别花生与爆米花：** **美国职棒大联盟（MLB）**正濒临停摆。球队老板与球员工会围绕工资帽陷入僵局，球员拒绝设限并坚持在开放市场谈判薪资；**道奇队**与**大都会队**等豪门年薪支出超 $3 亿美元，而**马林鱼队**不足 $1 亿美元。"
+              "zh": "**暂别花生与爆米花：** **美国职棒大联盟（MLB）**正濒临停摆。球队老板与球员工会围绕工资帽陷入僵局，球员拒绝设限并坚持在开放市场谈判薪资；**道奇队**与**大都会队**等豪门年薪支出超 $3 亿美元，而**马林鱼队**不足 $1 亿美元。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isaUT3Fniu9s/v5/-1x-1.jpg",
+                "caption": "Shohei Ohtani / MLB Lockout（美国职棒大联盟配图）"
+              }
             },
             {
-              "en": "**A Few More:** **Michael Caine**, Cockney-Toned Star of 100-Plus Films, Dies at 93 | **A $10 Million Mission to Mine an Asteroid** | **Starbucks’ Latest Viral Collectible** Is Selling for Hundreds Online.",
-              "zh": "**其他快讯：** 出演超百部电影的英国伦敦腔传奇影星**迈克尔·凯恩**逝世，享年 93 岁｜**一项耗资 $1,000 万的小行星采矿任务**｜**星巴克最新爆款周边杯**在二手市场被炒至数百美元。"
+              "en": "**A Few More:** **Michael Caine**, Cockney-Toned Star of 100-Plus Films, Dies at 93.",
+              "zh": "**其他快讯：** 出演超百部电影的英国伦敦腔传奇影星**迈克尔·凯恩**逝世，享年 93 岁。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iq_yTwZrT_ok/v1/-1x-1.jpg",
+                "caption": "Michael Caine Dies at 93（迈克尔·凯恩配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **A $10 Million Mission to Mine an Asteroid.**",
+              "zh": "**其他快讯：** **一项耗资 $1,000 万的小行星采矿任务。**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ind2M5Uu_o4w/v0/-1x-1.jpg",
+                "caption": "A $10 Million Mission to Mine an Asteroid（小行星采矿配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **Starbucks’ Latest Viral Collectible** Is Selling for Hundreds Online.",
+              "zh": "**其他快讯：** **星巴克最新爆款周边杯**在二手市场被炒至数百美元。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9A7TXnLe1kM/v0/-1x-1.jpg",
+                "caption": "Starbucks’ Latest Viral Collectible（星巴克周边杯配图）"
+              }
             }
           ]
         }

@@ -61,20 +61,18 @@
                 <strong>${escapeHTML(sec.headingEn || "")}</strong>
                 <span>${escapeHTML(sec.headingZh || "")}</span>
               </div>
-              ${sec.images?.length ? `
-                <div class="ia-bilingual-imgs${sec.images.length === 1 ? " is-single" : ""}">
-                  ${sec.images.map((im) => `
-                    <figure class="ia-bilingual-fig">
-                      <img src="${escapeHTML(im.url)}" alt="${escapeHTML(im.caption || sec.headingEn || "")}" loading="lazy" referrerpolicy="no-referrer">
-                      ${im.caption ? `<figcaption>${escapeHTML(im.caption)}</figcaption>` : ""}
-                    </figure>
-                  `).join("")}
-                </div>
-              ` : ""}
               ${(sec.pairs || []).map((pair) => `
-                <div class="ia-bilingual-row">
-                  <div class="ia-bilingual-en">${renderInlineBold(pair.en)}</div>
-                  <div class="ia-bilingual-zh">${renderInlineBold(pair.zh)}</div>
+                <div class="ia-bilingual-item${pair.img ? " has-img" : ""}">
+                  ${pair.img?.url ? `
+                    <figure class="ia-bilingual-fig">
+                      <img src="${escapeHTML(pair.img.url)}" alt="${escapeHTML(pair.img.caption || sec.headingEn || "")}" loading="lazy" referrerpolicy="no-referrer">
+                      ${pair.img.caption ? `<figcaption>${escapeHTML(pair.img.caption)}</figcaption>` : ""}
+                    </figure>
+                  ` : ""}
+                  <div class="ia-bilingual-row">
+                    <div class="ia-bilingual-en">${renderInlineBold(pair.en)}</div>
+                    <div class="ia-bilingual-zh">${renderInlineBold(pair.zh)}</div>
+                  </div>
                 </div>
               `).join("")}
             </div>
