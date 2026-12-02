@@ -350,15 +350,6 @@
             </div>
             ${item.summary ? `<div class="positioning-box"><strong>核心状态：</strong>${escapeHTML(item.summary)}</div>` : ""}
 
-            <div class="metric-grid">
-              ${(item.metrics || []).map((m) => `
-                <div class="metric-box">
-                  <span>${escapeHTML(m.label)}</span>
-                  <strong>${escapeHTML(m.value)}</strong>
-                </div>
-              `).join("")}
-            </div>
-
             ${(item.schelling?.length || item.bdmPlayers?.length || item.putnam?.length || item.scenarios?.length) ? `
               <div class="framework-band" style="margin-top:6px">
                 <div class="framework-band-head">
