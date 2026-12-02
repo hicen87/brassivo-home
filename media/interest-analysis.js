@@ -40,6 +40,9 @@
     `;
   };
 
+  const renderInlineBold = (text) =>
+    escapeHTML(text || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+
   const renderStructured = (entry) => `
     ${entry.bilingualEmail?.length ? `
       <details class="ia-highlights">
@@ -60,8 +63,8 @@
               </div>
               ${(sec.pairs || []).map((pair) => `
                 <div class="ia-bilingual-row">
-                  <div class="ia-bilingual-en">${escapeHTML(pair.en || "")}</div>
-                  <div class="ia-bilingual-zh">${escapeHTML(pair.zh || "")}</div>
+                  <div class="ia-bilingual-en">${renderInlineBold(pair.en)}</div>
+                  <div class="ia-bilingual-zh">${renderInlineBold(pair.zh)}</div>
                 </div>
               `).join("")}
             </div>

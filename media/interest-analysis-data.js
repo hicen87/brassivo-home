@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 10:21 CST",
+  "updatedAt": "2026-12-02 10:27 CST",
   "latestDate": "2026-12-02",
   "entries": [
     {
@@ -50,40 +50,40 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "headingZh": "核心头条",
           "pairs": [
             {
-              "en": "After a roller coaster past few weeks, Jensen Huang — clad in a suit rather than his iconic leather jacket — finally appeared on Capitol Hill. At a closed-door hearing, the recently-reinstated Nvidia chief executive officer told US lawmakers that he doesn’t believe he provided sensitive information to an alleged Chinese spy and that the chipmaker “complied with all applicable export control and national security laws.”",
-              "zh": "经历过去几周的跌宕风波后，刚复职的英伟达 CEO 黄仁勋脱下标志性皮衣、身着西装终于现身国会山。在一场闭门听证会上，他向美国议员表示，自己不认为曾向涉嫌中国间谍人员提供敏感信息，并强调英伟达“遵守了所有适用的出口管制与国家安全法律”。"
+              "en": "**After a roller coaster past few weeks, Jensen Huang** — clad in a suit rather than his iconic leather jacket — finally appeared on Capitol Hill. At a closed-door hearing, the recently-reinstated **Nvidia** chief executive officer told US lawmakers that he doesn’t believe he provided sensitive information to an alleged Chinese spy and that the chipmaker “complied with all applicable export control and national security laws.”",
+              "zh": "**经历过去几周的跌宕风波后，黄仁勋**脱下标志性皮衣、身着西装终于现身国会山。在一场闭门听证会上，这位刚复职的**英伟达** CEO 向美国议员表示，自己不认为曾向涉嫌中国间谍人员提供敏感信息，并强调公司“遵守了所有适用的出口管制与国家安全法律”。"
             },
             {
-              "en": "• Donald Trump urged lawmakers to let Huang “get back to business.”",
-              "zh": "• 总统特朗普敦促国会议员放黄仁勋“回去做生意”。"
+              "en": "• **Donald Trump** urged lawmakers to let Huang “get back to business.”",
+              "zh": "• **特朗普**敦促国会议员放黄仁勋“回去做生意”。"
             },
             {
-              "en": "• Secretary of State Marco Rubio took a more hardline approach, saying the possible diversion of high-end chips to China should be investigated.",
-              "zh": "• 国务卿马尔科·卢比奥采取更强硬立场，称高端芯片可能被转口流向中国“应当接受调查”。"
+              "en": "• **Secretary of State Marco Rubio** took a more hardline approach, saying the possible diversion of high-end chips to China should be investigated.",
+              "zh": "• **国务卿卢比奥**采取更强硬立场，称高端芯片可能被转口流向中国“应当接受调查”。"
             },
             {
-              "en": "• Commerce Secretary Howard Lutnick is refusing to appear for a hearing before the Senate Banking Committee, a key senator said.",
-              "zh": "• 一位关键参议员透露，商务部长霍华德·卢特尼克正拒绝出席参议院银行委员会的听证会。"
+              "en": "• **Commerce Secretary Howard Lutnick** is refusing to appear for a hearing before the Senate Banking Committee, a key senator said.",
+              "zh": "• 一位关键参议员透露，**商务部长卢特尼克**正拒绝出席参议院银行委员会的听证会。"
             },
             {
-              "en": "• An Nvidia executive who reportedly had an affair with Huang is on leave, according to a person familiar.",
-              "zh": "• 据知情人士透露，被指与黄仁勋存在婚外情的英伟达高管目前已停职休假。"
+              "en": "• **An Nvidia executive** who reportedly had an affair with Huang is on leave, according to a person familiar.",
+              "zh": "• 据知情人士透露，被指与黄仁勋存在婚外情的**一名英伟达高管**目前已停职休假。"
             },
             {
-              "en": "China hit back at a White House advisory warning companies about the risks of doing business in the country, accusing the US of interfering in domestic affairs. China’s Ministry of Commerce also took aim at Washington’s own business restrictions, saying they disrupt global supply chains and hurt both American and Chinese firms.",
-              "zh": "针对白宫警告企业在华营商风险的提示，中方予以反击，指责美方干涉内政。中国商务部同时抨击华盛顿自身的商业限制措施，称其扰乱全球供应链并同时伤害中美企业。"
+              "en": "**China hit back** at a White House advisory warning companies about the risks of doing business in the country, accusing the US of interfering in domestic affairs. China’s Ministry of Commerce also took aim at Washington’s own business restrictions, saying they disrupt global supply chains and hurt both American and Chinese firms.",
+              "zh": "**中方予以反击**，针对白宫警告企业在华营商风险的提示，指责美方干涉内政。中国商务部同时抨击华盛顿自身的商业限制措施，称其扰乱全球供应链并同时伤害中美企业。"
             },
             {
-              "en": "Beijing has been working behind the scenes to end a bruising selloff that has turned China into one of the world’s worst-performing stock markets. Officials made multiple calls warning quants, insurers and other asset managers to dial back their selling or risk having their trading accounts restricted, people familiar said.",
-              "zh": "在近期惨烈抛售令中国股市沦为全球表现最差市场之一后，北京正幕后发力止跌。知情人士称，监管官员多次致电警告量化基金、保险机构及其他资管机构减少抛售，否则将面临交易账户受限的风险。"
+              "en": "**Beijing has been** working behind the scenes to end a bruising selloff that has turned China into one of the world’s worst-performing stock markets. Officials made multiple calls warning quants, insurers and other asset managers to dial back their selling or risk having their trading accounts restricted, people familiar said.",
+              "zh": "**北京正幕后发力**，试图终结这场令中国股市沦为全球表现最差市场之一的惨烈抛售。知情人士称，监管官员多次致电警告量化基金、保险机构及其他资管机构减少抛售，否则将面临交易账户受限的风险。"
             },
             {
-              "en": "Prime Minister Narendra Modi’s efforts to expand India’s parliament and reserve a third of its seats for women are gaining steam. The amendment passed the lower house with the required two-thirds majority Tuesday, paving the way for the most sweeping change in Indian politics in recent memory. It’s a key win for Modi after a previous attempt to enact the reforms was defeated in April.",
-              "zh": "印度总理纳伦德拉·莫迪推动扩大议会席位并保留三分之一女性席位的举措势头渐强。该宪法修正案周二以必需的三分之二多数通过下议院，为印度近年来最具颠覆性的政治变革铺平道路。这是莫迪继今年 4 月修宪尝试受挫后的关键胜利。"
+              "en": "**Prime Minister Narendra Modi’s** efforts to expand India’s parliament and reserve a third of its seats for women are gaining steam. The amendment passed the lower house with the required two-thirds majority Tuesday, paving the way for the most sweeping change in Indian politics in recent memory. It’s a key win for Modi after a previous attempt to enact the reforms was defeated in April.",
+              "zh": "**印度总理纳伦德拉·莫迪**推动扩大议会席位并保留三分之一女性席位的举措势头渐强。该宪法修正案周二以必需的三分之二多数通过下议院，为印度近年来最具颠覆性的政治变革铺平道路。这是莫迪继今年 4 月修宪尝试受挫后的关键胜利。"
             },
             {
-              "en": "Autos, autos and more autos. BYD posted its highest monthly sales in two years in November, as overseas demand offset a struggling electric-vehicle market in China. Nio fared worse, forecasting revenue below estimates amid the tough local conditions, while Geely Automobile Holdings delivered 312,237 cars. In the US, lawmakers are seeking to enshrine a ban on Chinese vehicles into law, even as tariffs and technology restrictions already effectively block them from the country.",
-              "zh": "汽车行业仍是焦点。比亚迪 11 月销量创两年新高，海外出口需求抵消了中国本土疲软的电动车市场；蔚来（Nio）表现更弱，受本土严峻环境拖累，营收指引低于预期；吉利汽车单月交付 312,237 辆。美国方面，国会议员正寻求将禁售中国汽车正式写入联邦法律，尽管关税与技术限制实际上已将其挡在门外。"
+              "en": "**Autos, autos and more autos. BYD** posted its highest monthly sales in two years in November, as overseas demand offset a struggling electric-vehicle market in China. **Nio** fared worse, forecasting revenue below estimates amid the tough local conditions, while **Geely Automobile Holdings** delivered 312,237 cars. In the US, lawmakers are seeking to enshrine a ban on Chinese vehicles into law, even as tariffs and technology restrictions already effectively block them from the country.",
+              "zh": "**汽车行业仍是焦点。比亚迪（BYD）**11 月销量创两年新高，海外出口需求抵消了中国本土疲软的电动车市场；**蔚来（Nio）**表现更弱，受本土严峻环境拖累，营收指引低于预期；**吉利汽车（Geely）**单月交付 312,237 辆。美国方面，国会议员正寻求将禁售中国汽车正式写入联邦法律，尽管关税与技术限制实际上已将其挡在门外。"
             }
           ]
         },
