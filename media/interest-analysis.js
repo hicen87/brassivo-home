@@ -41,7 +41,34 @@
   };
 
   const renderStructured = (entry) => `
-    ${entry.highlights?.length ? `
+    ${entry.bilingualEmail?.length ? `
+      <details class="ia-highlights">
+        <summary>
+          <span>邮件原文与双语对照（左英右中 · ${entry.bilingualEmail.reduce((n, sec) => n + (sec.pairs?.length || 0), 0)} 段）</span>
+          <small>点击展开逐段双语对照</small>
+        </summary>
+        <div class="ia-bilingual-wrap">
+          <div class="ia-bilingual-colhead">
+            <span>Original Email (English)</span>
+            <span>中文逐段精译</span>
+          </div>
+          ${entry.bilingualEmail.map((sec) => `
+            <div class="ia-bilingual-sec">
+              <div class="ia-bilingual-sec-head">
+                <strong>${escapeHTML(sec.headingEn || "")}</strong>
+                <span>${escapeHTML(sec.headingZh || "")}</span>
+              </div>
+              ${(sec.pairs || []).map((pair) => `
+                <div class="ia-bilingual-row">
+                  <div class="ia-bilingual-en">${escapeHTML(pair.en || "")}</div>
+                  <div class="ia-bilingual-zh">${escapeHTML(pair.zh || "")}</div>
+                </div>
+              `).join("")}
+            </div>
+          `).join("")}
+        </div>
+      </details>
+    ` : (entry.highlights?.length ? `
       <details class="ia-highlights">
         <summary>
           <span>核心情报与跨市场快照（${entry.highlights.length} 条）</span>
@@ -51,7 +78,7 @@
           ${entry.highlights.map((h) => `<li>${escapeHTML(h)}</li>`).join("")}
         </ol>
       </details>
-    ` : ""}
+    ` : "")}
 
     <div class="ia-module-grid">
       <article class="ia-module">

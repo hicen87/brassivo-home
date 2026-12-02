@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 09:54 CST",
+  "updatedAt": "2026-12-02 10:21 CST",
   "latestDate": "2026-12-02",
   "entries": [
     {
@@ -29,6 +29,124 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "深度剖析与宏观暗线：AI 硬件终端入口争夺战升温，10Y 美债破 5% 与传统能源反攻并存：",
         "Meta 推出 $299 的 AI 独立终端 Muse Charm（搭载 Muse 智能体，可直接执行点餐、预约理发等跨应用指令），OpenAI 则推进 2027 年上市、售价超 $300 的金属圆盘硬件（运行 Dots 智能体），试图争夺“后智能手机时代”的 AI 入口；但前代硬件折戟与 Nothing CEO Carl Pei 的保守判断表明，AI 硬件短期仍偏小众。",
         "宏观交叉暗线：尽管美股受白宫护航科技股情绪提振走高，但 10 年期美债收益率 12-01 单日跳涨至 5.05%–5.06%（首破 5% 关口）；同日埃克森美孚（Exxon）逆势押注石油斩获创纪录利润，日本央行面临 100 万亿日元浮盈处置博弈，显示高利率、能源紧绷与安全溢价仍是全球金融牌桌的底层硬约束。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Opening & Market Snapshot",
+          "headingZh": "导语与市场收盘快照",
+          "pairs": [
+            {
+              "en": "Good morning. Jensen Huang says his affair with an alleged Chinese spy didn’t compromise security. Meta’s $299 Muse Charm hints at a future beyond smartphones. And Major League Baseball is on the brink of a work stoppage. — Samantha Stewart",
+              "zh": "早安。黄仁勋称自己与涉嫌中国间谍人员的婚外情并未危及国家安全；Meta 售价 $299 的 Muse Charm 预示了超越智能手机的未来；美国职棒大联盟（MLB）正濒临停摆。—— Samantha Stewart"
+            },
+            {
+              "en": "Market Snapshot (as of 04:27 PM ET): Nvidia $156.80 (+2.8%) | BYD $7.60 (+1.7%) | S&P 500 7,404.20 (+0.8%).",
+              "zh": "市场收盘快照（截至美东 16:27）：英伟达（NVDA）$156.80（+2.8%）｜比亚迪（BYDDY）$7.60（+1.7%）｜标普 500 指数 7,404.20（+0.8%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "核心头条",
+          "pairs": [
+            {
+              "en": "After a roller coaster past few weeks, Jensen Huang — clad in a suit rather than his iconic leather jacket — finally appeared on Capitol Hill. At a closed-door hearing, the recently-reinstated Nvidia chief executive officer told US lawmakers that he doesn’t believe he provided sensitive information to an alleged Chinese spy and that the chipmaker “complied with all applicable export control and national security laws.”",
+              "zh": "经历过去几周的跌宕风波后，刚复职的英伟达 CEO 黄仁勋脱下标志性皮衣、身着西装终于现身国会山。在一场闭门听证会上，他向美国议员表示，自己不认为曾向涉嫌中国间谍人员提供敏感信息，并强调英伟达“遵守了所有适用的出口管制与国家安全法律”。"
+            },
+            {
+              "en": "• Donald Trump urged lawmakers to let Huang “get back to business.”",
+              "zh": "• 总统特朗普敦促国会议员放黄仁勋“回去做生意”。"
+            },
+            {
+              "en": "• Secretary of State Marco Rubio took a more hardline approach, saying the possible diversion of high-end chips to China should be investigated.",
+              "zh": "• 国务卿马尔科·卢比奥采取更强硬立场，称高端芯片可能被转口流向中国“应当接受调查”。"
+            },
+            {
+              "en": "• Commerce Secretary Howard Lutnick is refusing to appear for a hearing before the Senate Banking Committee, a key senator said.",
+              "zh": "• 一位关键参议员透露，商务部长霍华德·卢特尼克正拒绝出席参议院银行委员会的听证会。"
+            },
+            {
+              "en": "• An Nvidia executive who reportedly had an affair with Huang is on leave, according to a person familiar.",
+              "zh": "• 据知情人士透露，被指与黄仁勋存在婚外情的英伟达高管目前已停职休假。"
+            },
+            {
+              "en": "China hit back at a White House advisory warning companies about the risks of doing business in the country, accusing the US of interfering in domestic affairs. China’s Ministry of Commerce also took aim at Washington’s own business restrictions, saying they disrupt global supply chains and hurt both American and Chinese firms.",
+              "zh": "针对白宫警告企业在华营商风险的提示，中方予以反击，指责美方干涉内政。中国商务部同时抨击华盛顿自身的商业限制措施，称其扰乱全球供应链并同时伤害中美企业。"
+            },
+            {
+              "en": "Beijing has been working behind the scenes to end a bruising selloff that has turned China into one of the world’s worst-performing stock markets. Officials made multiple calls warning quants, insurers and other asset managers to dial back their selling or risk having their trading accounts restricted, people familiar said.",
+              "zh": "在近期惨烈抛售令中国股市沦为全球表现最差市场之一后，北京正幕后发力止跌。知情人士称，监管官员多次致电警告量化基金、保险机构及其他资管机构减少抛售，否则将面临交易账户受限的风险。"
+            },
+            {
+              "en": "Prime Minister Narendra Modi’s efforts to expand India’s parliament and reserve a third of its seats for women are gaining steam. The amendment passed the lower house with the required two-thirds majority Tuesday, paving the way for the most sweeping change in Indian politics in recent memory. It’s a key win for Modi after a previous attempt to enact the reforms was defeated in April.",
+              "zh": "印度总理纳伦德拉·莫迪推动扩大议会席位并保留三分之一女性席位的举措势头渐强。该宪法修正案周二以必需的三分之二多数通过下议院，为印度近年来最具颠覆性的政治变革铺平道路。这是莫迪继今年 4 月修宪尝试受挫后的关键胜利。"
+            },
+            {
+              "en": "Autos, autos and more autos. BYD posted its highest monthly sales in two years in November, as overseas demand offset a struggling electric-vehicle market in China. Nio fared worse, forecasting revenue below estimates amid the tough local conditions, while Geely Automobile Holdings delivered 312,237 cars. In the US, lawmakers are seeking to enshrine a ban on Chinese vehicles into law, even as tariffs and technology restrictions already effectively block them from the country.",
+              "zh": "汽车行业仍是焦点。比亚迪 11 月销量创两年新高，海外出口需求抵消了中国本土疲软的电动车市场；蔚来（Nio）表现更弱，受本土严峻环境拖累，营收指引低于预期；吉利汽车单月交付 312,237 辆。美国方面，国会议员正寻求将禁售中国汽车正式写入联邦法律，尽管关税与技术限制实际上已将其挡在门外。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Rise of the AI Gadgets",
+          "headingZh": "深度聚焦：AI 独立硬件终端的兴起",
+          "pairs": [
+            {
+              "en": "The Tamagotchi-inspired Muse Charm, Meta’s $299 AI device powered by the Muse agent, can do everything from ordering food to booking a haircut. It offers an early glimpse of how dedicated AI gadgets may one day rival phones, Bloomberg’s Mark Gurman writes.",
+              "zh": "彭博记者 Mark Gurman 撰文指出，Meta 售价 $299、灵感源自拓麻歌子（Tamagotchi）并搭载 Muse 智能体的 AI 设备 Muse Charm，可包办从点餐到预约理发等任务，让外界提前一窥专用 AI 硬件有朝一日挑战智能手机的雏形。"
+            },
+            {
+              "en": "• OpenAI is working on its own family of products, including a hockey-puck-sized metal device slated for 2027 that will run its recently launched Dots agent, as companies race to build a device that will do for agentic AI what the iPhone did for apps and the mobile internet.",
+              "zh": "• OpenAI 正在研发自有硬件家族，包括一款计划 2027 年推出、冰球大小的金属设备（运行新发布的 Dots 智能体）；科技公司正竞相打造一款能像 iPhone 定义移动互联网那样定义智能体 AI 的终端。"
+            },
+            {
+              "en": "• Initial attempts at such hardware have ranged from high-profile flops, like the Humane AI Pin and Rabbit R1, to more narrowly focused devices from Amazon, Plaud and others that record conversations throughout the day and use AI to analyze and summarize them.",
+              "zh": "• 早期探索褒贬不一：既有 Humane AI Pin 和 Rabbit R1 等高调翻车案例，也有 Amazon、Plaud 等专注全天录制对话并用 AI 分析纪要的细分设备。"
+            },
+            {
+              "en": "• Still, some in the industry don’t expect consumer AI to have a major breakthrough anytime soon, with Nothing Technology co-founder and CEO Carl Pei expecting such devices to have more niche appeal than become mainstream hits.",
+              "zh": "• 不过业内仍有冷静声音认为消费级 AI 硬件短期难迎重大突破——Nothing Technology 联合创始人兼 CEO Carl Pei 预计此类设备更多面向小众人群，尚难成为主流爆款。"
+            }
+          ]
+        },
+        {
+          "headingEn": "The Big Take",
+          "headingZh": "深度特写",
+          "pairs": [
+            {
+              "en": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets — Darren Woods bucks his industry, environmentalists and presidents of both parties. Will it keep paying off?",
+              "zh": "埃克森美孚（Exxon）的石油暴利回报了 CEO 的逆向押注——Darren Woods 逆着同行、环保人士与两党总统的潮流押注传统能源，这种豪赌还能持续奏效吗？"
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion & More Opinions",
+          "headingZh": "专栏评论",
+          "pairs": [
+            {
+              "en": "Enduring appetite for Samyang Foods’ Buldak brand may not be enough to recharge a stalling share rally, Juliana Liu writes. While consumers are still gobbling up the South Korean company’s hit product, investors have legitimate concerns about rising raw material costs, an appreciating currency and disruptions to its European business.",
+              "zh": "Juliana Liu 撰文称，消费者对韩国三养食品（Samyang Foods）火鸡面（Buldak）的持续追捧，可能不足以重启其停滞的股价涨势——投资者对原料成本上升、本币升值以及欧洲业务受阻存在合理担忧。"
+            },
+            {
+              "en": "More Opinions: What to Do With the Bank of Japan’s ¥100 Trillion Windfall? (Gearoid Reidy) | Anthropic’s Latest Breakthrough Will Make Secrets Costlier (Parmy Olson).",
+              "zh": "更多评论：日本央行 100 万亿日元账面浮盈该如何处置？（Gearoid Reidy）｜Anthropic 最新技术突破将让保守秘密的成本大幅上升（Parmy Olson）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go & A Few More",
+          "headingZh": "临别简讯与其他快讯",
+          "pairs": [
+            {
+              "en": "Forget your peanuts and Cracker Jack: Major League Baseball is on the brink of a lockout. Owners and players are deadlocked over a proposed salary cap, which players have rejected, arguing they deserve to negotiate contracts in an open market. High-rolling franchises like the Dodgers and Mets shell out more than $300 million a year on player payroll, while the Marlins spend less than $100 million.",
+              "zh": "暂别花生与爆米花：美国职棒大联盟（MLB）正濒临停摆。球队老板与球员工会围绕工资帽陷入僵局，球员拒绝设限并坚持在开放市场谈判薪资；道奇队与大都会队等豪门年薪支出超 $3 亿美元，而马林鱼队不足 $1 亿美元。"
+            },
+            {
+              "en": "A Few More: Michael Caine, Cockney-Toned Star of 100-Plus Films, Dies at 93 | A $10 Million Mission to Mine an Asteroid | Starbucks’ Latest Viral Collectible Is Selling for Hundreds Online.",
+              "zh": "其他快讯：出演超百部电影的英国伦敦腔传奇影星迈克尔·凯恩逝世，享年 93 岁｜一项耗资 $1,000 万的小行星采矿任务｜星巴克最新爆款周边杯在二手市场被炒至数百美元。"
+            }
+          ]
+        }
       ],
       "schelling": [
         {
@@ -196,6 +314,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "企业内部人抄底创 2025 年 5 月以来新高：11 月抛售将标普 500 砸入回调区后，上周企业高管内部人买/卖比飙升至 2025 年 5 月贸易战暴跌以来峰值。",
         "AI 四周年深度分化与盘前异动：ChatGPT 发布四年来美股总市值从 $42.4 万亿升至 $79.7 万亿（标普累计近 +90%、年化约 17%），但高弹性存储股大幅去泡沫（Sandisk 较峰值跌 69%、Western Digital 腰斩）；Bloom Energy 盘前 +5%（延续周一 +18%，SpaceX 拟以其系统为 $240 亿超算中心供电），Rubrik 盘前暴跌 -21%（下调下财年增速预期）；英国头部绩优基金因 AI 风险转向防御；盘后关注 Marvell（MRVL）、MongoDB、Okta、Trip.com 财报；Anthropic 披露 Claude 发现高级加密标准漏洞（称无迫在眉睫威胁）。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮 / 试探性放风（低制度约束，谨防过度外推）",
@@ -342,6 +461,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "地缘与亚太政治：台湾地方选举后北京呼吁与在野党加强沟通，杜特尔特海牙 ICC 受审作无罪抗辩：台湾地方选举执政党民进党（DPP）大胜、国民党（KMT）失利，彭博指出这对北京统一战略构成挫折；北京随后呼吁与包括国民党在内的台湾在野党加强沟通，重申坚持“九二共识”、反对“台独”。同日，菲律宾前总统杜特尔特（Rodrigo Duterte）在海牙国际刑事法院（ICC）就 2011–2019 年禁毒战争三项反人类罪指控正式受审并作无罪抗辩。",
         "深度剖析：陆上抗议逼迫 AI 算力“出海”，三星重工推进全球首个大型浮动数据中心：欧美多地爆发数据中心抗议（含阿姆斯特丹微软项目遭闯入）、澳大利亚开发商因民意反弹推迟建设、泰国出台 70 分贝噪声与散热硬限制。在此背景下，韩国三星重工（Samsung Heavy Industries）正与开发商 Mousterian 合作完成两座 50MW 浮动数据中心设计，拟部署于德克萨斯州河道（借河水/海水低成本冷却并规避公共用地审批），且已咨询 OpenAI、Anthropic、Nvidia 与 Google。暗线：AI 资本开支的真实瓶颈正从单纯芯片供给向电力、冷却水、土地与本地社区政治许可全面扩散。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮（低权重政治姿态与公关叙事）",
@@ -506,6 +626,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "欧亚联动与大宗商品：韩国 KOSPI 5,221.17（+6.2%）（当局激活 10.76 万亿韩元稳市基金并酝酿翻倍至 20 万亿韩元）｜日经 225 60,070.75（+2.3%）｜欧洲 Stoxx 600 645.22（+0.2%）｜布伦特原油期货 $91.57（+0.8%）（美军海上封锁致伊朗货币跌至历史新低）",
         "核心宏观与事件催化：白宫 NEC 主任凯文·哈塞特（Kevin Hassett）称若查实高端芯片流入中国将“收紧出口管制”；中国 11 月官方制造业 PMI 报 49.4（连续第二个月收缩，新订单 49.4 偏弱，高技术制造业 50.9 仍扩张），且中方停发追踪“国家队”买盘的实时 ETF 流向数据；瑞士化工巨头 Clariant 以 $47 亿收购美国同行 Ashland；本周焦点：12-01 黄仁勋赴国会听证、12-04（周五）美国 11 月非农就业报告（预期 +9.0 万、失业率 4.1%）及 Salesforce / Macy's / 加拿大六大行财报。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮 / 情绪级表态（低制度约束，谨防过度外推）",
@@ -655,6 +776,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "中东战事外溢至海湾豪宅基建：受伊朗战争影响，海湾金融中心富裕家庭与学校对地下防空掩体和安全屋（bunkers and safe rooms）的定制询盘激增，地缘安全溢价正转化为实体刚需；",
         "高层人事与美国“黑五”消费：评论专栏聚焦距五年一度党代会不足一年之际的中国政治局重要人事调整及其经济传导；另一侧，美国黑色星期五消费在电子产品需求带动下大幅跃升，消费者信心回暖。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮（低权重宣示与试探）",
@@ -799,6 +921,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "欧亚联动与大宗商品：欧洲 Stoxx 600 643.58（+1.0%）｜中国沪深 300 盘中飙涨达 +4%（国务院午间罕见发声挺市）｜现货黄金 $3,675.25（+3.0%）｜铜价 +6.5%（1 月以来最大单日涨幅）｜彭博美元指数 11 月 +1.9%（连涨三月、创 2024 来最长连涨，横扫全部 G10 货币）",
         "盘前核心异动：AI 硬件领涨（CoreWeave +7%、Micron +7.6%、Coherent +8.9%）；矿业股反弹（Freeport-McMoRan +6.2%、Newmont +5.4%、Coeur +7.5%）；医药分化（Vertex -7.4% 审评延期 vs. Vera Therapeutics +15%）；SAP 拟裁员 至少 10,000 人推进 AI 重组；Altria 拟联手日本烟草洽购帝国品牌。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮 / 战术级情绪脉冲（低制度约束，谨防过度外推）",
@@ -949,6 +1072,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "新西兰今日定乾坤：公布约 40 万张特殊选票（special votes）最终计票结果，可能翻盘三周前右翼微弱多数的初步格局，Opportunity Party 党魁 Qiulae Wong 与 Winston Peters 争夺“造王者”；",
         "东南亚防务对冲 & 巨头治理隐忧：评论专栏指出东盟军队被迫在购买中国无人机战力与避免“危险战略依赖”之间走钢丝；Chris Bryant 专栏再次警示黄仁勋“英伟达银行”困局依然高悬，日本电产（Nidec）创始人继任风波折射核心人物治理风险；此外，微短剧今年全球营收冲向 $200 亿（2031 年看 $320 亿），覆盖全球约十分之一人口。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮（低权重宣示与试探）",
@@ -1080,6 +1204,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "10 年期美债收益率：4.85%（-8bp，11-25 节前收盘）（今日美债现货随感恩节休市）",
         "欧亚联动与大宗商品：欧洲 Stoxx 600 636.05（+1.6%）｜日经 225 57,499.16（+0.9%）｜韩国 Kospi 4,711.21（+0.3%，内存股领涨）｜布伦特原油 $94.86（+0.3%）｜现货黄金 $3,558.12（-0.8%）"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "短期情绪脉冲 / 战术信号（高噪声，未改中期约束）",
@@ -1224,6 +1349,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         "美欧双线挤压中国出海电商：欧盟对快时尚加征进口费导致 Shein 夏季欧洲营收暴跌 28%（拖累总营收 -6%）；同日 Shein 同意支付 $1 亿美元和解美国 FTC 欺诈指控。",
         "跨行业风控信号：① FDA 强制要求诺和诺德/礼来 GLP-1 减肥药新增罕见失明（NAION）警告，全美诉讼已超 7,000 起；② 消费者用 AI Agent 砍账单/追订费遭亚马逊与摩根大通封杀，暴露 AI 应用层与巨头既得利益的直接冲突。"
       ],
+      "bilingualEmail": [],
       "schelling": [
         {
           "label": "廉价嘴炮（预期施压）",
