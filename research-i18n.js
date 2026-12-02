@@ -128,6 +128,7 @@
     "仅供研究参考，不构成投资建议 · ": "For research only, not investment advice · ",
     "返回首页 ↗": "Back to home ↗",
     "EPS修正": "EPS Revisions",
+    "盈利修正": "EPS Revisions",
     "全球流动性": "Global Liquidity",
     "美股板块": "US Sectors",
     "中国板块": "China Sectors",
