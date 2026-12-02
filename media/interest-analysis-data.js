@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 10:27 CST",
+  "updatedAt": "2026-12-02 10:30 CST",
   "latestDate": "2026-12-02",
   "entries": [
     {
@@ -36,12 +36,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "headingZh": "导语与市场收盘快照",
           "pairs": [
             {
-              "en": "Good morning. Jensen Huang says his affair with an alleged Chinese spy didn’t compromise security. Meta’s $299 Muse Charm hints at a future beyond smartphones. And Major League Baseball is on the brink of a work stoppage. — Samantha Stewart",
-              "zh": "早安。黄仁勋称自己与涉嫌中国间谍人员的婚外情并未危及国家安全；Meta 售价 $299 的 Muse Charm 预示了超越智能手机的未来；美国职棒大联盟（MLB）正濒临停摆。—— Samantha Stewart"
+              "en": "**Good morning.** **Jensen Huang** says his affair with an alleged Chinese spy didn’t compromise security. **Meta’s** $299 Muse Charm hints at a future beyond smartphones. And **Major League Baseball** is on the brink of a work stoppage. — Samantha Stewart",
+              "zh": "**早安。****黄仁勋**称自己与涉嫌中国间谍人员的婚外情并未危及国家安全；**Meta** 售价 $299 的 Muse Charm 预示了超越智能手机的未来；**美国职棒大联盟（MLB）**正濒临停摆。—— Samantha Stewart"
             },
             {
-              "en": "Market Snapshot (as of 04:27 PM ET): Nvidia $156.80 (+2.8%) | BYD $7.60 (+1.7%) | S&P 500 7,404.20 (+0.8%).",
-              "zh": "市场收盘快照（截至美东 16:27）：英伟达（NVDA）$156.80（+2.8%）｜比亚迪（BYDDY）$7.60（+1.7%）｜标普 500 指数 7,404.20（+0.8%）。"
+              "en": "**Market Snapshot** (as of 04:27 PM ET): **Nvidia** $156.80 (+2.8%) | **BYD** $7.60 (+1.7%) | **S&P 500** 7,404.20 (+0.8%).",
+              "zh": "**市场收盘快照**（截至美东 16:27）：**英伟达（NVDA）**$156.80（+2.8%）｜**比亚迪（BYDDY）**$7.60（+1.7%）｜**标普 500 指数** 7,404.20（+0.8%）。"
             }
           ]
         },
@@ -92,20 +92,20 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "headingZh": "深度聚焦：AI 独立硬件终端的兴起",
           "pairs": [
             {
-              "en": "The Tamagotchi-inspired Muse Charm, Meta’s $299 AI device powered by the Muse agent, can do everything from ordering food to booking a haircut. It offers an early glimpse of how dedicated AI gadgets may one day rival phones, Bloomberg’s Mark Gurman writes.",
-              "zh": "彭博记者 Mark Gurman 撰文指出，Meta 售价 $299、灵感源自拓麻歌子（Tamagotchi）并搭载 Muse 智能体的 AI 设备 Muse Charm，可包办从点餐到预约理发等任务，让外界提前一窥专用 AI 硬件有朝一日挑战智能手机的雏形。"
+              "en": "**The Tamagotchi-inspired Muse Charm,** **Meta’s** $299 AI device powered by the Muse agent, can do everything from ordering food to booking a haircut. It offers an early glimpse of how dedicated AI gadgets may one day rival phones, Bloomberg’s **Mark Gurman** writes.",
+              "zh": "**灵感源自拓麻歌子的 Muse Charm** 是 **Meta** 售价 $299、搭载 Muse 智能体的 AI 设备，可包办从点餐到预约理发等任务。彭博记者 **Mark Gurman** 撰文指出，它让外界提前一窥专用 AI 硬件有朝一日挑战智能手机的雏形。"
             },
             {
-              "en": "• OpenAI is working on its own family of products, including a hockey-puck-sized metal device slated for 2027 that will run its recently launched Dots agent, as companies race to build a device that will do for agentic AI what the iPhone did for apps and the mobile internet.",
-              "zh": "• OpenAI 正在研发自有硬件家族，包括一款计划 2027 年推出、冰球大小的金属设备（运行新发布的 Dots 智能体）；科技公司正竞相打造一款能像 iPhone 定义移动互联网那样定义智能体 AI 的终端。"
+              "en": "• **OpenAI** is working on its own family of products, including a hockey-puck-sized metal device slated for 2027 that will run its recently launched **Dots** agent, as companies race to build a device that will do for agentic AI what the iPhone did for apps and the mobile internet.",
+              "zh": "• **OpenAI** 正在研发自有硬件家族，包括一款计划 2027 年推出、冰球大小的金属设备（运行新发布的 **Dots** 智能体）；科技公司正竞相打造一款能像 iPhone 定义移动互联网那样定义智能体 AI 的终端。"
             },
             {
-              "en": "• Initial attempts at such hardware have ranged from high-profile flops, like the Humane AI Pin and Rabbit R1, to more narrowly focused devices from Amazon, Plaud and others that record conversations throughout the day and use AI to analyze and summarize them.",
-              "zh": "• 早期探索褒贬不一：既有 Humane AI Pin 和 Rabbit R1 等高调翻车案例，也有 Amazon、Plaud 等专注全天录制对话并用 AI 分析纪要的细分设备。"
+              "en": "• **Initial attempts at such hardware** have ranged from high-profile flops, like the **Humane AI Pin** and **Rabbit R1**, to more narrowly focused devices from **Amazon**, **Plaud** and others that record conversations throughout the day and use AI to analyze and summarize them.",
+              "zh": "• **早期硬件探索**褒贬不一：既有 **Humane AI Pin** 和 **Rabbit R1** 等高调翻车案例，也有 **Amazon**、**Plaud** 等专注全天录制对话并用 AI 分析纪要的细分设备。"
             },
             {
-              "en": "• Still, some in the industry don’t expect consumer AI to have a major breakthrough anytime soon, with Nothing Technology co-founder and CEO Carl Pei expecting such devices to have more niche appeal than become mainstream hits.",
-              "zh": "• 不过业内仍有冷静声音认为消费级 AI 硬件短期难迎重大突破——Nothing Technology 联合创始人兼 CEO Carl Pei 预计此类设备更多面向小众人群，尚难成为主流爆款。"
+              "en": "• **Still, some in the industry** don’t expect consumer AI to have a major breakthrough anytime soon, with **Nothing Technology** co-founder and CEO **Carl Pei** expecting such devices to have more niche appeal than become mainstream hits.",
+              "zh": "• **不过业内仍有冷静声音**认为消费级 AI 硬件短期难迎重大突破——**Nothing Technology** 联合创始人兼 CEO **Carl Pei** 预计此类设备更多面向小众人群，尚难成为主流爆款。"
             }
           ]
         },
@@ -114,8 +114,8 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "headingZh": "深度特写",
           "pairs": [
             {
-              "en": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets — Darren Woods bucks his industry, environmentalists and presidents of both parties. Will it keep paying off?",
-              "zh": "埃克森美孚（Exxon）的石油暴利回报了 CEO 的逆向押注——Darren Woods 逆着同行、环保人士与两党总统的潮流押注传统能源，这种豪赌还能持续奏效吗？"
+              "en": "**Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets** — **Darren Woods** bucks his industry, environmentalists and presidents of both parties. Will it keep paying off?",
+              "zh": "**埃克森美孚（Exxon）的石油暴利回报了 CEO 的逆向押注**——**Darren Woods** 逆着同行、环保人士与两党总统的潮流押注传统能源，这种豪赌还能持续奏效吗？"
             }
           ]
         },
@@ -124,12 +124,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "headingZh": "专栏评论",
           "pairs": [
             {
-              "en": "Enduring appetite for Samyang Foods’ Buldak brand may not be enough to recharge a stalling share rally, Juliana Liu writes. While consumers are still gobbling up the South Korean company’s hit product, investors have legitimate concerns about rising raw material costs, an appreciating currency and disruptions to its European business.",
-              "zh": "Juliana Liu 撰文称，消费者对韩国三养食品（Samyang Foods）火鸡面（Buldak）的持续追捧，可能不足以重启其停滞的股价涨势——投资者对原料成本上升、本币升值以及欧洲业务受阻存在合理担忧。"
+              "en": "**Enduring appetite for Samyang Foods’ Buldak brand** may not be enough to recharge a stalling share rally, **Juliana Liu** writes. While consumers are still gobbling up the South Korean company’s hit product, investors have legitimate concerns about rising raw material costs, an appreciating currency and disruptions to its European business.",
+              "zh": "**消费者对三养食品（Samyang Foods）火鸡面（Buldak）的持续追捧**，可能不足以重启其停滞的股价涨势，**Juliana Liu** 撰文指出：投资者对原料成本上升、本币升值以及欧洲业务受阻存在合理担忧。"
             },
             {
-              "en": "More Opinions: What to Do With the Bank of Japan’s ¥100 Trillion Windfall? (Gearoid Reidy) | Anthropic’s Latest Breakthrough Will Make Secrets Costlier (Parmy Olson).",
-              "zh": "更多评论：日本央行 100 万亿日元账面浮盈该如何处置？（Gearoid Reidy）｜Anthropic 最新技术突破将让保守秘密的成本大幅上升（Parmy Olson）。"
+              "en": "**More Opinions:** **What to Do With the Bank of Japan’s ¥100 Trillion Windfall?** (Gearoid Reidy) | **Anthropic’s Latest Breakthrough Will Make Secrets Costlier** (Parmy Olson).",
+              "zh": "**更多评论：** **日本央行 100 万亿日元账面浮盈该如何处置？**（Gearoid Reidy）｜**Anthropic 最新技术突破将让保守秘密的成本大幅上升**（Parmy Olson）。"
             }
           ]
         },
@@ -138,12 +138,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "headingZh": "临别简讯与其他快讯",
           "pairs": [
             {
-              "en": "Forget your peanuts and Cracker Jack: Major League Baseball is on the brink of a lockout. Owners and players are deadlocked over a proposed salary cap, which players have rejected, arguing they deserve to negotiate contracts in an open market. High-rolling franchises like the Dodgers and Mets shell out more than $300 million a year on player payroll, while the Marlins spend less than $100 million.",
-              "zh": "暂别花生与爆米花：美国职棒大联盟（MLB）正濒临停摆。球队老板与球员工会围绕工资帽陷入僵局，球员拒绝设限并坚持在开放市场谈判薪资；道奇队与大都会队等豪门年薪支出超 $3 亿美元，而马林鱼队不足 $1 亿美元。"
+              "en": "**Forget your peanuts and Cracker Jack:** **Major League Baseball** is on the brink of a lockout. Owners and players are deadlocked over a proposed salary cap, which players have rejected, arguing they deserve to negotiate contracts in an open market. High-rolling franchises like the **Dodgers** and **Mets** shell out more than $300 million a year on player payroll, while the **Marlins** spend less than $100 million.",
+              "zh": "**暂别花生与爆米花：** **美国职棒大联盟（MLB）**正濒临停摆。球队老板与球员工会围绕工资帽陷入僵局，球员拒绝设限并坚持在开放市场谈判薪资；**道奇队**与**大都会队**等豪门年薪支出超 $3 亿美元，而**马林鱼队**不足 $1 亿美元。"
             },
             {
-              "en": "A Few More: Michael Caine, Cockney-Toned Star of 100-Plus Films, Dies at 93 | A $10 Million Mission to Mine an Asteroid | Starbucks’ Latest Viral Collectible Is Selling for Hundreds Online.",
-              "zh": "其他快讯：出演超百部电影的英国伦敦腔传奇影星迈克尔·凯恩逝世，享年 93 岁｜一项耗资 $1,000 万的小行星采矿任务｜星巴克最新爆款周边杯在二手市场被炒至数百美元。"
+              "en": "**A Few More:** **Michael Caine**, Cockney-Toned Star of 100-Plus Films, Dies at 93 | **A $10 Million Mission to Mine an Asteroid** | **Starbucks’ Latest Viral Collectible** Is Selling for Hundreds Online.",
+              "zh": "**其他快讯：** 出演超百部电影的英国伦敦腔传奇影星**迈克尔·凯恩**逝世，享年 93 岁｜**一项耗资 $1,000 万的小行星采矿任务**｜**星巴克最新爆款周边杯**在二手市场被炒至数百美元。"
             }
           ]
         }
