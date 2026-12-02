@@ -81,12 +81,20 @@ h1{margin:0;font-family:var(--display);font-size:clamp(38px,5vw,66px);font-weigh
 .event-context{margin:16px 0;padding:14px 16px;background:#fafbfc;border-left:3px solid var(--line);font-size:13.5px;color:var(--muted);line-height:1.75}
 .event-context strong{color:var(--ink)}
 
-.bdm-strip{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin:16px 0;padding:14px 18px;background:#fafbfc;border:1px solid var(--line);border-radius:6px}
-.bdm-score-block span{display:block;font-size:11px;font-weight:700;color:var(--muted);letter-spacing:.06em}
-.bdm-score-block strong{font-family:var(--display);font-size:28px;line-height:1.1;font-variant-numeric:tabular-nums}
-.bdm-score-block.is-bull strong{color:var(--jade)}
-.bdm-score-block.is-bear strong{color:var(--rose)}
-.bdm-summary-text{flex:1 1 260px;margin:0;font-size:13.5px;color:var(--muted);line-height:1.7}
+.bdm-inline{margin-top:14px;padding:12px 14px;background:#fafbfc;border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:4px}
+.bdm-inline.is-bull{border-left-color:var(--jade)}
+.bdm-inline.is-bear{border-left-color:var(--rose)}
+.bdm-inline-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.bdm-inline-head span{font-size:12px;font-weight:700;color:var(--muted)}
+.bdm-inline-head strong{font-family:var(--display);font-size:24px;font-weight:600;color:var(--gold);font-variant-numeric:tabular-nums;line-height:1.1}
+.bdm-inline.is-bull .bdm-inline-head strong{color:var(--jade)}
+.bdm-inline.is-bear .bdm-inline-head strong{color:var(--rose)}
+.bdm-inline-head small{font-family:var(--body);font-size:12px;color:var(--muted);font-weight:600}
+.bdm-gauge{height:6px;background:#e5e9f0;border-radius:99px;overflow:hidden;margin-top:10px}
+.bdm-gauge span{display:block;height:100%;background:var(--gold);border-radius:99px}
+.bdm-inline.is-bull .bdm-gauge span{background:var(--jade)}
+.bdm-inline.is-bear .bdm-gauge span{background:var(--rose)}
+.bdm-summary-text{margin:10px 0 0;font-size:12.5px;color:var(--muted);line-height:1.65}
 
 .prob-bar{display:flex;gap:3px;margin:14px 0 18px;border-radius:4px;overflow:hidden;font-size:11.5px;font-weight:700;color:#fff}
 .prob-seg{padding:5px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:center}

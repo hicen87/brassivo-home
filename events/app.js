@@ -117,21 +117,6 @@
     if (!hasInterest) return "";
 
     return `
-      ${
-        entry.bdmScore != null || entry.bdmSummary
-          ? `
-        <div class="bdm-strip">
-          ${
-            entry.bdmScore != null
-              ? `<div class="bdm-score-block is-${bdmTone(entry.bdmScore)}"><span>BDM 博弈均衡分</span><strong>${escapeHTML(entry.bdmScore)}</strong></div>`
-              : ""
-          }
-          ${entry.bdmSummary ? `<p class="bdm-summary-text">${escapeHTML(entry.bdmSummary)}</p>` : ""}
-        </div>
-      `
-          : ""
-      }
-      ${renderScenarioBar(entry.tetlock?.scenarios)}
       <div class="module-grid">
         ${
           entry.schelling?.length
@@ -172,6 +157,20 @@
                 </tbody>
               </table>
             </div>
+            ${
+              entry.bdmScore != null
+                ? `
+              <div class="bdm-inline is-${bdmTone(entry.bdmScore)}">
+                <div class="bdm-inline-head">
+                  <span>BDM 加权博弈均衡点</span>
+                  <strong>${escapeHTML(entry.bdmScore)}<small> / 100</small></strong>
+                </div>
+                <div class="bdm-gauge" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, Number(entry.bdmScore) || 0))}%"></span></div>
+              </div>
+            `
+                : ""
+            }
+            ${entry.bdmSummary ? `<p class="bdm-summary-text">${escapeHTML(entry.bdmSummary)}</p>` : ""}
           </article>
         `
             : ""
