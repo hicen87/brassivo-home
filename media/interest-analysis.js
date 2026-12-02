@@ -121,6 +121,15 @@
             </tbody>
           </table>
         </div>
+        ${entry.bdmScore != null ? `
+          <div class="ia-bdm-inline is-${bdmTone(entry.bdmScore)}">
+            <div class="ia-bdm-inline-head">
+              <span>BDM 加权博弈均衡点</span>
+              <strong>${escapeHTML(entry.bdmScore.toFixed(1))}<small> / 100</small></strong>
+            </div>
+            <div class="ia-gauge" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, entry.bdmScore))}%"></span></div>
+          </div>
+        ` : ""}
         ${entry.bdmSummary ? `<p class="ia-bdm-note">${escapeHTML(entry.bdmSummary)}</p>` : ""}
       </article>
 
@@ -208,23 +217,13 @@
       </div>
 
       <div class="ia-hero-card">
-        <div class="ia-hero-top">
-          <div>
-            <div class="ia-badges">
-              <span class="ia-pill">${escapeHTML(entry.editionLabel)}</span>
-              <span class="ia-pill is-muted">${escapeHTML(entry.date)}</span>
-              <span class="ia-pill is-muted">${escapeHTML(entry.scheduleLabel)}</span>
-            </div>
-            <h3 class="ia-entry-title">${escapeHTML(entry.title)}</h3>
-            ${entry.snapshot ? `<p class="ia-snapshot">${escapeHTML(entry.snapshot)}</p>` : ""}
-          </div>
-          <div class="ia-bdm-box is-${tone}">
-            <span>BDM 博弈均衡点</span>
-            <strong>${entry.bdmScore != null ? escapeHTML(entry.bdmScore.toFixed(1)) : "—"}<small> / 100</small></strong>
-            <div class="ia-gauge" aria-hidden="true"><span style="width:${scorePct}%"></span></div>
-          </div>
+        <div class="ia-badges">
+          <span class="ia-pill">${escapeHTML(entry.editionLabel)}</span>
+          <span class="ia-pill is-muted">${escapeHTML(entry.date)}</span>
+          <span class="ia-pill is-muted">${escapeHTML(entry.scheduleLabel)}</span>
         </div>
-        ${renderScenarioBar(entry.tetlock?.scenarios)}
+        <h3 class="ia-entry-title">${escapeHTML(entry.title)}</h3>
+        ${entry.snapshot ? `<p class="ia-snapshot">${escapeHTML(entry.snapshot)}</p>` : ""}
       </div>
 
       ${state.view === "chart" ? renderChartView(entry) : renderStructured(entry)}
