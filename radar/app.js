@@ -359,12 +359,12 @@
               `).join("")}
             </div>
 
-            ${(item.schelling?.length || item.bdmPlayers?.length || item.scenarios?.length) ? `
+            ${(item.schelling?.length || item.bdmPlayers?.length || item.putnam?.length || item.scenarios?.length) ? `
               <div class="framework-band" style="margin-top:6px">
                 <div class="framework-band-head">
                   <span class="framework-tag">INTEREST ANALYSIS 2.0</span>
                   <h4>${escapeHTML(item.name || item.symbol || "大宗商品")}利益分析法 2.0</h4>
-                  <small>1. 谢林信号过滤 → 2. BDM 权力加权矩阵 → 3. 帕特南三情景推演</small>
+                  <small>1. 谢林信号过滤 → 2. BDM 权力加权矩阵 → 3. 帕特南双层博弈 → 4. 泰特洛克基准率与三情景概率</small>
                 </div>
                 <div class="framework-stack">
                   ${item.schelling?.length ? `
@@ -387,9 +387,20 @@
                       </ul>
                     </div>
                   ` : ""}
+                  ${item.putnam?.length ? `
+                    <div class="panel-box">
+                      <h4>3. 帕特南双层博弈（Win-Set 交集判定）</h4>
+                      <ul class="dim-list">
+                        ${item.putnam.map((p) => `
+                          <li><strong>${escapeHTML(p.label)}：</strong><span>${escapeHTML(p.value)}</span></li>
+                        `).join("")}
+                      </ul>
+                    </div>
+                  ` : ""}
                   ${item.scenarios?.length ? `
                     <div class="panel-box">
-                      <h4>3. 帕特南双层博弈与三情景概率</h4>
+                      <h4>4. 泰特洛克基准率与三情景概率（基于 1–3 步递进推演）</h4>
+                      ${item.baseRate ? `<p style="margin:6px 0 8px;color:var(--muted);font-size:13px"><strong>外部基准率：</strong>${escapeHTML(item.baseRate)}</p>` : ""}
                       <div class="scenario-grid" style="margin-top:8px">
                         ${item.scenarios.map((s) => `
                           <div class="scen-card is-${escapeHTML(s.kind)}">
