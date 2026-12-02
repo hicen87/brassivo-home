@@ -458,11 +458,7 @@
     root.querySelectorAll("details.event-card").forEach((el) => {
       el.addEventListener("toggle", () => {
         if (el.open) {
-          const id = el.getAttribute("data-entry-id") || "";
-          state.openId = id;
-          if (window.history && typeof window.history.replaceState === "function" && id) {
-            window.history.replaceState(null, "", `#${id}`);
-          }
+          state.openId = el.getAttribute("data-entry-id") || "";
         }
       });
     });
