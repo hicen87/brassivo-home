@@ -8,7 +8,7 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const read = (rel) => fs.readFileSync(path.join(root, rel), "utf8");
 
-const FORBIDDEN = /\/Users\/|gmail\.com|mail\.google\.com|@news\.bloomberg\.com|GOALS_当前目标与行动板|REVIEW_推演复盘记录|实盘持仓|实盘\s*\d+(?:\.\d+)?%|telegram_notify|激活码/i;
+const FORBIDDEN = /(?<!images)\/Users\/|gmail\.com|mail\.google\.com|@news\.bloomberg\.com|GOALS_当前目标与行动板|REVIEW_推演复盘记录|实盘持仓|实盘\s*\d+(?:\.\d+)?%|telegram_notify|激活码/i;
 
 test("Interest Analysis 2.0 dataset is public-safe and covers Asia Morning and Markets Daily", () => {
   const js = read("media/interest-analysis-data.js");

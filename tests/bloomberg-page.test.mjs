@@ -17,7 +17,7 @@ test("public media page renders only Interest Analysis 2.0 without legacy AIHOT 
   assert.match(html, /id="interest-analysis"/);
   assert.match(html, /interest-analysis-data\.js\?v=\d{8}-[a-f0-9]{8}/);
   assert.doesNotMatch(html, /id="media-focus"|bloomberg-daily\.js|AIHOT|短期条件判断/);
-  assert.doesNotMatch(dataJs, /\/Users\/|gmail\.com|mail\.google\.com|@news\.bloomberg\.com|Content-Type:|Message-ID:/i);
+  assert.doesNotMatch(dataJs, /(?<!images)\/Users\/|gmail\.com|mail\.google\.com|@news\.bloomberg\.com|Content-Type:|Message-ID:/i);
 });
 
 test("Interest Analysis 2.0 page updates latest archive date and renders entries cleanly", () => {

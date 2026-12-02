@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 10:30 CST",
+  "updatedAt": "2026-12-02 10:36 CST",
   "latestDate": "2026-12-02",
   "entries": [
     {
@@ -34,6 +34,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Opening & Market Snapshot",
           "headingZh": "导语与市场收盘快照",
+          "images": [],
           "pairs": [
             {
               "en": "**Good morning.** **Jensen Huang** says his affair with an alleged Chinese spy didn’t compromise security. **Meta’s** $299 Muse Charm hints at a future beyond smartphones. And **Major League Baseball** is on the brink of a work stoppage. — Samantha Stewart",
@@ -48,6 +49,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Top Stories",
           "headingZh": "核心头条",
+          "images": [
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuLQ_Kpdo.0c/v37/-1x-1.jpg",
+              "caption": "Nvidia Tries to Avoid Awkwardness at GTC Event（英伟达头条配图）"
+            }
+          ],
           "pairs": [
             {
               "en": "**After a roller coaster past few weeks, Jensen Huang** — clad in a suit rather than his iconic leather jacket — finally appeared on Capitol Hill. At a closed-door hearing, the recently-reinstated **Nvidia** chief executive officer told US lawmakers that he doesn’t believe he provided sensitive information to an alleged Chinese spy and that the chipmaker “complied with all applicable export control and national security laws.”",
@@ -90,6 +97,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Deep Dive: Rise of the AI Gadgets",
           "headingZh": "深度聚焦：AI 独立硬件终端的兴起",
+          "images": [
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iQAmTKNHPumY/v2/-1x-1.jpg",
+              "caption": "A Meta Muse Charm（Meta AI 终端 Muse Charm 配图）"
+            }
+          ],
           "pairs": [
             {
               "en": "**The Tamagotchi-inspired Muse Charm,** **Meta’s** $299 AI device powered by the Muse agent, can do everything from ordering food to booking a haircut. It offers an early glimpse of how dedicated AI gadgets may one day rival phones, Bloomberg’s **Mark Gurman** writes.",
@@ -112,6 +125,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "The Big Take",
           "headingZh": "深度特写",
+          "images": [
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMutUenIRg6s/v1/-1x-1.jpg",
+              "caption": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets（埃克森美孚深度特写配图）"
+            }
+          ],
           "pairs": [
             {
               "en": "**Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets** — **Darren Woods** bucks his industry, environmentalists and presidents of both parties. Will it keep paying off?",
@@ -122,6 +141,16 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Opinion & More Opinions",
           "headingZh": "专栏评论",
+          "images": [
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJcH3H.MUCiE/v1/-1x-1.jpg",
+              "caption": "What to Do With the Bank of Japan’s ¥100 Trillion Windfall?"
+            },
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.fN67oVGQyw/v1/-1x-1.jpg",
+              "caption": "Anthropic’s Latest Breakthrough Will Make Secrets Costlier"
+            }
+          ],
           "pairs": [
             {
               "en": "**Enduring appetite for Samyang Foods’ Buldak brand** may not be enough to recharge a stalling share rally, **Juliana Liu** writes. While consumers are still gobbling up the South Korean company’s hit product, investors have legitimate concerns about rising raw material costs, an appreciating currency and disruptions to its European business.",
@@ -136,6 +165,20 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         {
           "headingEn": "Before You Go & A Few More",
           "headingZh": "临别简讯与其他快讯",
+          "images": [
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isaUT3Fniu9s/v5/-1x-1.jpg",
+              "caption": "Shohei Ohtani / MLB Lockout（美国职棒大联盟配图）"
+            },
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iq_yTwZrT_ok/v1/-1x-1.jpg",
+              "caption": "Michael Caine Dies at 93"
+            },
+            {
+              "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9A7TXnLe1kM/v0/-1x-1.jpg",
+              "caption": "Starbucks’ Latest Viral Collectible"
+            }
+          ],
           "pairs": [
             {
               "en": "**Forget your peanuts and Cracker Jack:** **Major League Baseball** is on the brink of a lockout. Owners and players are deadlocked over a proposed salary cap, which players have rejected, arguing they deserve to negotiate contracts in an open market. High-rolling franchises like the **Dodgers** and **Mets** shell out more than $300 million a year on player payroll, while the **Marlins** spend less than $100 million.",
