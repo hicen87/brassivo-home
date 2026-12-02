@@ -1,7 +1,336 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 10:40 CST",
+  "updatedAt": "2026-12-02 20:14 CST",
   "latestDate": "2026-12-02",
   "entries": [
+    {
+      "id": "2026-12-02-markets_daily",
+      "date": "2026-12-02",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-02 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg Markets Daily: Buffett’s lessons（Wed, 02 Dec 2026 11:03:03 +0000，市场快照截至 06:01 AM ET）+ 外部权威信源交叉核验（黄仁勋 12 小时众议院闭门证词详情、10 月 JOLTS 774 万与 11 月 ISM 55.4 官方硬数据、众议院 249–176 通过 BAAJA 联邦审批改革法案）+ 本地 Data/latest_radar.md（Stock Analysis 12-02 快照）",
+      "snapshot": "美股期货：标普 500 期货（ES1）7,396.50（-0.3%）｜纳指 100 期货（NQ1）27,277.00（-1.0%）（AI 芯片股多日反弹正式受挫，科技股领跌盘前） ｜ 10 年期美债收益率（GT10）：5.05%（-0.01）（周二单日暴涨 +11bp 正式击穿 5.00% 心理与估值红线！核心推手为 12-01 公布的 10 月 JOLTS 职位空缺意外飙升至 774 万（预期 ~740 万）与 11 月 ISM 制造业 PMI 55.4（连续 11 个月扩张），德银利率策略师 Steven Zeng 指出“经济足以承受进一步加息，市场正向上重定价美联储路径”） ｜ 欧亚联动与大宗商品：欧洲 Stoxx 600 625.65（-2.0%）（欧股重挫）｜韩国 KOSPI 5,348.86（+1.2%）｜布伦特原油期货 $96.29（+1.6%）（油价继续向 $100 逼近，进一步强化再通胀压力）",
+      "bdmScore": 34.4,
+      "bdmSummary": "较昨日 41.9 / 100 大幅下挫 -7.5 分，正式跌破 40 分空头警戒线，滑入 30–40 偏空承压区间；反映 10Y 击穿 5.05% 与黄仁勋证词引发两党怒火已形成向下共振）。",
+      "validationWindow": "至 2026-12-15",
+      "highlights": [
+        "美股期货：标普 500 期货（ES1）7,396.50（-0.3%）｜纳指 100 期货（NQ1）27,277.00（-1.0%）（AI 芯片股多日反弹正式受挫，科技股领跌盘前）",
+        "10 年期美债收益率（GT10）：5.05%（-0.01）（周二单日暴涨 +11bp 正式击穿 5.00% 心理与估值红线！核心推手为 12-01 公布的 10 月 JOLTS 职位空缺意外飙升至 774 万（预期 ~740 万）与 11 月 ISM 制造业 PMI 55.4（连续 11 个月扩张），德银利率策略师 Steven Zeng 指出“经济足以承受进一步加息，市场正向上重定价美联储路径”）",
+        "欧亚联动与大宗商品：欧洲 Stoxx 600 625.65（-2.0%）（欧股重挫）｜韩国 KOSPI 5,348.86（+1.2%）｜布伦特原油期货 $96.29（+1.6%）（油价继续向 $100 逼近，进一步强化再通胀压力）",
+        "核心宏观、政治与个股催化：",
+        "沃伦·巴菲特（Warren Buffett）96 岁逝世：一代价值投资宗师离世，全球资管界集中追思其“把股票当企业、远离杠杆与高频交易、严控情绪”的行为铁律（本地 SA 12-02 快照显示 BRK.A 昨收 $859,800.02 / -0.12%）。",
+        "黄仁勋 12 小时众议院闭门听证首度改口，引发两党炮轰：黄仁勋在宣誓证词中推翻多年否认，承认英伟达高端 AI 芯片曾被转运流入中国；面对两党关于东南亚云商 Megaspeed 转运与尽职调查的连番质询，其频繁以“不知道/不记得”回应，遭众院外交委主席 Brian Mast 痛批“对国家安全故意视而不见”，令明天（12-03 周四）参议院银行委员会公开听证的政治烈度陡升。",
+        "AI 硬件/存储全线回撤、软件财报剧烈分化：盘前 Nvidia -2.3%、TSMC ADR -2.0%（昨收 $378.32）、AMD -3.5%、Arm ADR -4.2%；存储链 Micron -3.1%、Sandisk -5.9%、Western Digital -4.3%、Seagate -4.0%；Marvell（MRVL）-7.9%（指引未达最高预期）、MongoDB -11%；仅高景气软件股逆势爆发（GitLab +28%、Box +4.1%）；盘后关注 Salesforce（CRM） 与 Snowflake（SNOW） 财报。",
+        "美国能源与基建审批大松绑 + 传统能源扩产：众议院以 249–176 跨党派通过《美国可负担性与就业法案》（BAAJA，已过参院、送交特朗普签字），大幅削减能源、输电网与数据中心的联邦环评审批壁垒；ExxonMobil 宣布明年油气日产量将提高 10% 至 500 万桶/日（50 年新高）。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "Buffett Taught Generations of Fund Managers How to Invest in Stocks — Plus, 10-year Treasuries are back above 5%.",
+              "zh": "巴菲特教会了数代基金经理如何投资股票——此外，10 年期美债收益率重回 5% 上方。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 06:01 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 7,396.50 (-0.3%) | Nasdaq 100 futures: 27,277.00 (-1.0%) | Stoxx Europe 600 Index: 625.65 (-2.0%) | South Korea Kospi Index: 5,348.86 (+1.2%) | US 10-year Treasury yield: 5.05% (-0.01) | Brent crude oil futures: $96.29 (+1.6%).",
+              "zh": "标普 500 期货：7,396.50（-0.3%）｜纳指 100 期货：27,277.00（-1.0%）｜欧洲斯托克 600 指数：625.65（-2.0%）｜韩国 KOSPI 指数：5,348.86（+1.2%）｜美国 10 年期国债收益率：5.05%（-0.01）｜布伦特原油期货：$96.29（+1.6%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "Legendary value investor Warren Buffett has died at the age of 96.",
+              "zh": "传奇价值投资者沃伦·巴菲特逝世，享年 96 岁。"
+            },
+            {
+              "en": "Nvidia’s Jensen Huang said his company’s highly prized AI chips were diverted into China, reversing years of denials.",
+              "zh": "英伟达首席执行官黄仁勋承认，该公司备受追捧的 AI 芯片曾被转运流入中国，推翻了多年来的否认说法。"
+            },
+            {
+              "en": "A dayslong rebound in AI stocks is faltering after lawmakers criticized Huang’s conduct following his congressional testimony.",
+              "zh": "在国会议员于黄仁勋国会作证后批评其表现之际，AI 概念股持续数日的反弹正显露疲态。"
+            },
+            {
+              "en": "The House passed legislation to speed up approvals for energy projects, capping an effort to overhaul the byzantine US federal permitting system.",
+              "zh": "美国众议院通过了一项旨在加快能源项目审批的法案，为彻底改革繁冗复杂的美国联邦审批制度画上了句号。"
+            },
+            {
+              "en": "Major League Baseball entered its first work stoppage since 2021 with a lockout of its players, a move that jeopardizes this coming season.",
+              "zh": "美国职棒大联盟（MLB）实施球员停摆，进入 2021 年以来的首次劳资停工，此举危及即将到来的新赛季。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Buffett’s lessons",
+          "headingZh": "巴菲特的启示",
+          "pairs": [
+            {
+              "en": "For decades investors pored over Warren Buffett’s stock picks to try to ride his coattails. The real lessons he offered, though, were behavioral.",
+              "zh": "数十年来，投资者们反复研读沃伦·巴菲特的选股清单，试图顺风搭车。然而，他留下的真正财富却是行为与心性上的启示。"
+            },
+            {
+              "en": "Many of the things Wall Street promoted — rapid-fire trading, technical analysis, leverage — Buffett rejected.",
+              "zh": "华尔街所推崇的诸多做法——高频交易、技术分析、杠杆操作——全都被巴菲特拒之门外。"
+            },
+            {
+              "en": "His approach: Study a business, figure out what it’s worth, and then wait for the market to offer the stock to you at a bargain price. **But be willing to hold it for years without being swayed by the ups and downs of the market.**",
+              "zh": "他的方法直截了当：深入研究一家企业，算清它值多少钱，然后耐心等待市场以折扣价把股票递到你手里。**但同时必须愿意持有数年，绝不被市场的起起伏伏左右心志。**"
+            },
+            {
+              "en": "Buffett shared his approach with aspiring fund managers, inspiring a hardy band of followers around the world.",
+              "zh": "巴菲特将这套理念倾囊相授给有志于投资的基金经理们，在全球范围内激励了一批坚定执着的追随者。"
+            },
+            {
+              "en": "“He taught us that behind every stock lies a business and real people, and that this is how any investment should be analyzed,” said Javier Ruiz at Horos Asset Management in Madrid, adding that Buffett urged “an unwavering long-term perspective — allowing time to do its work and operate in our favor.”",
+              "zh": "马德里 Horos 资产管理公司的 Javier Ruiz 表示：“他教会我们，每一只股票背后都是一家真实的企业和活生生的人，这才是分析任何投资的正确方式。”他补充说，巴菲特一直强调“坚定不移的长期视角——让时间发挥复利作用，站在我们这一边。”"
+            },
+            {
+              "en": "For more on Buffett’s life and legacy: From Bloomberg Opinion, John Authers on Buffett’s superpower: his control over his own emotions. Also in Opinion, Jonathan Levin on how Buffett played the long game. Buffett claimed not to be in the business of making market predictions, but he made some timely big-picture calls. Buffett advised titans of industry on takeovers and discussed nuclear proliferation with heads of state. Read their reactions here.",
+              "zh": "更多关于巴菲特生平与遗产的报道：彭博观点专栏作家 John Authers 剖析巴菲特的超能力——对自身情绪的极致掌控；同样来自观点栏目，Jonathan Levin 阐述巴菲特如何践行长期主义；巴菲特虽宣称从不做市场预测，却屡次做出极为精准的宏观大势判断；他曾就并购交易向商界巨头建言献策，并与各国元首探讨核扩散议题，各方悼念反响汇总于此。"
+            },
+            {
+              "en": "Another big lesson from Buffett is that size is an impediment to investment success. He shot the lights out in his early years, when his relatively small portfolio could hold obscure, illiquid securities.",
+              "zh": "巴菲特留下的另一大启示是：资金规模是投资回报的天敌。早年当他的投资组合规模尚小时，他可以买入冷门、流动性低的证券，从而创造出惊人的超额收益。"
+            },
+            {
+              "en": "In his later years, when he was buying both stocks and entire businesses, he often bemoaned the fact that he needed an “elephant-sized deal” to put his huge sums of capital to work. Nothing else would move the needle. That’s a big reason he struggled to outperform the market in recent decades. Authers put it in a chart:",
+              "zh": "而在晚年，当他既买股票又整体收购企业时，他常感叹必须找到“大象级交易”才能让巨额资金派上用场，否则根本掀不起波澜。这正是他近几十年难以大幅跑赢大盘的重要原因。John Authers 用一张图呈现了这一规律："
+            },
+            {
+              "en": "Still, an investment of $10,000 in Berkshire Hathaway in May 1965, when Buffett took control of what was then a shrinking Massachusetts textile producer, was worth almost $450 million on the last trading day before Buffett’s retirement announcement. — Phil Serafino with Macarena Munoz Montijano",
+              "zh": "即便如此，如果在 1965 年 5 月巴菲特接管这家当时日渐萎缩的马萨诸塞州纺织厂时投入 10,000 美元买入伯克希尔·哈撒韦，截至巴菲特宣布退休前的最后一个交易日，这笔投资的价值已接近 4.5 亿美元。——Phil Serafino、Macarena Munoz Montijano",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i7LLHBLqwLn4/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "John Authers 专栏图表：伯克希尔长期超额收益与资金规模约束"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "Shares of companies tied to AI infrastructure fall in premarket trading after Jensen Huang appeared before lawmakers. **Nvidia** -2.3%, **TSMC** ADRs -2.0%, **AMD** -3.5% and **Arm** ADRs -4.2%.",
+              "zh": "在黄仁勋赴国会作证后，AI 基础设施相关个股盘前普跌。**英伟达** -2.3%、**台积电** ADR -2.0%、**AMD** -3.5%、**Arm** ADR -4.2%。"
+            },
+            {
+              "en": "Storage and memory stocks: **Micron Technology** -3.1%, **Sandisk** -5.9%, **Western Digital** -4.3% and **Seagate** -4.0%.",
+              "zh": "存储与内存板块：**美光科技** -3.1%、**闪迪** -5.9%、**西部数据** -4.3%、**希捷** -4.0%。"
+            },
+            {
+              "en": "**Marvell Technology** falls 7.9% after the chipmaker’s sales forecast fell short of the highest analyst estimates.",
+              "zh": "**迈威尔科技**下跌 7.9%，这家芯片制造商的营收指引未能达到分析师的最高预期。"
+            },
+            {
+              "en": "**MongoDB** falls 11% on underwhelming results from the software firm.",
+              "zh": "**MongoDB** 下跌 11%，该软件公司公布的财报业绩令人失望。"
+            },
+            {
+              "en": "**GitLab** jumps 28% after the software company reported better-than-expected results and hiked its revenue forecast.",
+              "zh": "**GitLab** 飙升 28%，该公司交出超预期财报并上调了营收指引。"
+            },
+            {
+              "en": "**Box** rises 4.1% after the software company increased its earnings and revenue forecasts.",
+              "zh": "**Box** 上涨 4.1%，该软件公司上调了盈利与营收预测。"
+            },
+            {
+              "en": "**Bank of Montreal** and **Bank of Nova Scotia** are slated to report before the opening bell. **Salesforce** and **Snowflake** are up after the close. — Subrat Patnaik",
+              "zh": "**蒙特利尔银行**与**丰业银行**定于盘前公布财报；**赛富时**与**Snowflake** 将于盘后发布业绩。——Subrat Patnaik"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Wall Street",
+          "headingZh": "华尔街声音",
+          "pairs": [
+            {
+              "en": "“The data is consistent with an economy that can withstand further rate hikes, and the market is repricing the Fed policy path higher.” — Steven Zeng, US rates strategist in the securities arm of Deutsche Bank.",
+              "zh": "“这些数据与一个能够承受进一步加息的经济体相吻合，市场正在将美联储的政策利率路径向上重定价。”——德意志银行证券部门美国利率策略师 Steven Zeng。"
+            },
+            {
+              "en": "The yield on the 10-year US Treasury note jumped 11 basis points Tuesday, climbing above 5% again, after a gauge of labor demand exceeded estimates. (Traders are already looking ahead to Fed rate cuts in late 2027.)",
+              "zh": "在一项劳动力需求指标超出市场预期后，美国 10 年期国债收益率周二跳升 11 个基点，再度突破 5% 大关。（交易员们则已开始提前押注美联储在 2027 年底降息。）"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "每日关键数字",
+          "pairs": [
+            {
+              "en": "5 million barrels a day — ExxonMobil’s planned daily output of oil and natural gas next year, a 10% increase and eclipsing the production of most OPEC nations. CEO Darren Woods has taken a long-term view that has helped Exxon outperform rivals.",
+              "zh": "每日 500 万桶——埃克森美孚（ExxonMobil）计划明年的石油与天然气日产量目标，较当前增长 10%，超过绝大多数欧佩克成员国的产量。首席执行官 Darren Woods 的长期主义布局已助力埃克森跑赢竞争对手。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "BlackRock Says Lofty Treasury Yields Should Limit Losses.",
+              "zh": "贝莱德称高企的美债收益率应会限制债市进一步下跌。"
+            },
+            {
+              "en": "A $4 Billion Market With A Few Stocks Is Asia’s Second Best.",
+              "zh": "一个市值仅 40 亿美元、仅有寥寥数只股票的市场跻身亚洲表现第二佳股市。"
+            },
+            {
+              "en": "Hedge Funds Emerge as ‘Shadow Dealers’ in Government Bonds.",
+              "zh": "对冲基金正崛起为政府债券市场中的“影子交易商”。"
+            },
+            {
+              "en": "The Trump Family’s Crypto Empire Just Took $650 Million Hit.",
+              "zh": "特朗普家族相关数字资产版图刚刚遭受 6.5 亿美元重创。"
+            },
+            {
+              "en": "A $34 Billion French Dairy Dynasty Elevates Its Next Generation.",
+              "zh": "市值 340 亿美元的法国乳业豪门提拔下一代接班人。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "华尔街关于“2027 年底美联储降息”的远期期权押注与 BlackRock 护盘表态",
+          "text": "在 10Y 收益率刚刚站上 5.05% 的当下，期权市场去博弈一年后的降息周期、资管巨头安抚“高票息限制美债跌幅”，均无法改变眼前 12-09 FOMC 加息与 5% 无风险利率对科技股估值的即时贴现杀伤。"
+        },
+        {
+          "label": "巴菲特逝世引发的短期媒体情绪脉冲",
+          "text": "巴菲特此前已退休并完成伯克希尔接班布局，悼念潮虽主导今日财经头条，但对美股大盘流动性与宏观定价并无实质冲击。"
+        },
+        {
+          "label": "MLB（美国职棒大联盟）2021 年以来首次停摆",
+          "text": "属局部体育劳资纠纷，对宏观与资本市场影响可忽略。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆硬数据、宣誓证词与联邦立法）",
+          "text": ""
+        },
+        {
+          "label": "10 年期美债收益率单日跳升 11bp 站上 5.05% + 布油逼近 $96.29（+1.6%）",
+          "text": "10 月 JOLTS 职位空缺 774 万与 ISM 55.4 属于硬宏观数据，债市用真金白银正式击穿 5.00% 红线并带动欧洲 Stoxx 600 暴跌 -2.0%、纳指期货下挫 -1.0%，彻底压垮昨日的短线逼空幻想。"
+        },
+        {
+          "label": "黄仁勋在国会宣誓证词中首度改口承认芯片转运中国",
+          "text": "这不是媒体传闻，而是写入国会转录记录的不可逆宣誓表态；两党罕见一致痛批其“故意视而不见”，大幅抬高了 12-03 参议院银行委员会公开听证及后续出口管制追责的硬风险。"
+        },
+        {
+          "label": "AI 产业链财报与股价的真金白银重定价",
+          "text": "Marvell 指引仅是不及“最高预期”即遭 -7.9% 抛售，MongoDB 跌 -11%，存储四巨头全线跌 3%–6%，证明在 5.05% 利率高压下，市场对 AI 硬件与高估值软件的容错率已降至冰点。"
+        },
+        {
+          "label": "国会两院通过 BAAJA 联邦审批改革法案（249–176 送交白宫签字）+ ExxonMobil 扩产至 500 万桶/日",
+          "text": "这是极具制度约束力的中长期供给侧硬动作，直指美国能源、电网与数据中心建设的行政瓶颈，为 2027 年后的通胀回落与 AI 电力供给埋下真实伏笔（但远水难解 12 月利率近渴）。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "在 10Y 站稳 5.05% 硬压力 与 黄仁勋证词触发两党国安反攻 的双重夹击下，市场放弃“无视利率反弹 AI 硬件”的短线博弈，在明天（12-03）参议院公开听证与周五（12-04）11 月非农报告落地前，迅速收缩至“减持高弹性 AI 硬件/存储、回避估值容错率低标的、静待 12-04 非农与 12-09 FOMC 落地”的防御聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 紧缩重杀与监管高压 ｜ 50 = 5% 利率压制与基建/软件局部韧性拉锯 ｜ 100 = 反转重启单边牛市",
+        "rows": [
+          {
+            "actor": "美联储鹰派与美债破 5% 利率定价盘",
+            "stance": "14",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "10Y 跳升 11bp 站上 5.05%，10 月 JOLTS 774 万与 ISM 55.4 坐实经济韧性，布油 $96.29 强化通胀；强力锁定 12-09 加息并上修政策路径"
+          },
+          {
+            "actor": "国会两党国安审查派（众院反攻 → 12-03 参院听证）",
+            "stance": "18",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "黄仁勋宣誓改口承认芯片转运中国，却在 Megaspeed 尽调上频称“不知情”，彻底激怒两党，12-03 参院公开听证升级管制追责"
+          },
+          {
+            "actor": "AI 硬件/存储去杠杆资金与业绩苛求派",
+            "stance": "26",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "Marvell -7.9%、MongoDB -11%、NVDA/TSM/AMD/存储全线杀跌，纳指期货 -1.0%、欧股 -2.0%，AI 多日反弹夭折"
+          },
+          {
+            "actor": "两党能源基建立法与传统能源扩产联盟（BAAJA + Exxon）",
+            "stance": "72",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "众院 249–176 通过联邦能源/数据中心审批改革法案送签，Exxon 明年日产提至 500 万桶，实质打通中长期供给瓶颈"
+          },
+          {
+            "actor": "长线债市承接与高景气软件多头（BlackRock + GitLab/Box）",
+            "stance": "65",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "BlackRock 称 5% 高息限制美债跌幅，期权市场押注 2027 年底降息，GitLab +28%/Box +4.1% 证明强盈利软件仍获承接"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（破 5% 利率触发跨市场抽血 + AI 供应链严苛分化）",
+          "text": "10Y 美债击穿 5.05% 后，风险偏好收缩迅速从美债传导至欧股（Stoxx 600 -2.0%）与美股高估值科技链（NQ1 -1.0%）。尽管韩国 KOSPI 仍靠本土政策惯性录得 +1.2%，且 GitLab（+28%）、Box（+4.1%）证明强业绩应用软件仍有结构性阿尔法，但 AI 算力与存储硬件正同时承受“5% 无风险利率折现 + 业绩容错率归零（Marvell -7.9%）+ 出口合规高压”三重挤压，商业牌桌已难以为指数提供普涨引擎。"
+        },
+        {
+          "label": "国内政治牌桌（对华国安共识铁板一块 vs. 能源基建罕见跨党派妥协）",
+          "text": "华府今日呈现出极度分裂的双轨结构——① 在能源与基建审批（BAAJA）上，两党罕见达成 249–176 的宽广 Win-Set，送交特朗普签字，试图用中长期供给扩张对冲油价与电力通胀；② 但在AI 芯片出口管制与国安审查上，黄仁勋 12 小时闭门证词中的“改口承认转运 + 细节一问三不知”彻底封死了温和妥协的 Win-Set，让共和党与民主党在明天（12-03）参议院银行委员会公开听证前形成空前一致的强硬阵线；③ 与此同时，JOLTS 774 万与布油 $96.29 把美联储的鸽派 Win-Set 彻底清零，12-09 加息已无悬念。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日盘前回调并非偶发噪音，而是5.05% 利率红线失守与国会听证升级引发的实质性下行重定价，双层 Win-Set 在未来 7 天内处于关闭收紧态。市场必须依次熬过三大硬关卡才有望重开缓和窗口：12-03（周四）黄仁勋参议院公开听证（检验出口管制是否进一步外溢至代工与封装链）→ 12-04（周五）美国 11 月非农报告（检验 10Y 是冲向 5.15% 还是回撤 5.00% 下方）→ 12-09（周三）美联储 FOMC 议息落地。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当 10 年期美债收益率放量有效突破 5.00% 整数心理关口 且叠加 核心领涨板块（AI 硬件）遭遇国会两党同步监管施压与龙头财报不及预期 时，美股成长股在随后 1–2 周内延续回调或回测前低的历史基准概率高达 60%–65%；而依靠远期降息预期（12 个月后）或长期基建法案在利率破 5% 首周即刻实现深 V 反转的历史概率不足 15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 50,
+            "headline": "5.05% 利率高压叠加听证阴云，纳指领跌消化前期反弹、大盘震荡下移",
+            "detail": "今日及明日盘面延续“硬件/存储承压、强业绩软件与防御板块局部抗跌”的弱势格局，市场在 12-03 参议院公开听证与 12-04 非农落地前不敢贸然抄底，标普 500 围绕前低上方做弱势拉锯。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 38,
+            "headline": "12-03 公开听证引爆新一轮管制法案或 12-04 非农过热推升 10Y 冲击 5.15%–5.20%，引发二次深踩",
+            "detail": "若明日参院公开听证曝出更严厉的第三方转运追责或芯片定位立法动议，叠加周五非农超预期/油价突破 $100 推动 10Y 持续上行，AI 算力链将拖累大盘有效击穿 11 月回调低点。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 12,
+            "headline": "12-04 非农显著降温把 10Y 砸回 4.90% 下方 + 听证雷声大雨点小",
+            "detail": "若今夜 Salesforce/Snowflake 财报强劲稳住软件情绪、明日公开听证未超出昨日闭门证词范围，且周五非农意外走软逆转债市恐慌、将 10Y 压回 4.90% 下方，市场才具备在 12-09 FOMC 前企稳反攻的条件。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-02-asia_morning",
       "date": "2026-12-02",
