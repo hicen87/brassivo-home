@@ -48,7 +48,7 @@
     status: "all",
     tag: "",
     query: "",
-    openId: initialHash || entries[0]?.id || ""
+    openId: initialHash || ""
   };
 
   const collectTags = () => {
