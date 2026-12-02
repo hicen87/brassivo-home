@@ -1,7 +1,337 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-02 20:14 CST",
-  "latestDate": "2026-12-02",
+  "updatedAt": "2026-12-03 06:09 CST",
+  "latestDate": "2026-12-03",
   "entries": [
+    {
+      "id": "2026-12-03-asia_morning",
+      "date": "2026-12-03",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 06:05 CST",
+      "title": "2026-12-03 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
+      "source": "Bloomberg Morning Briefing Asia（主题：Nvidia’s cheers and grilling，UTC 12-02 21:39 / 北京时间 05:39 送达）＋ 外部官方信源与本地 SA 雷达交叉核验",
+      "snapshot": "",
+      "bdmScore": 37.5,
+      "bdmSummary": "处于 「安全议题外溢 × 行政立法有限妥协」高压可控摩擦区 35–42，较昨日 38.4 小幅回落 -0.9 分；拉低项来自黄仁勋承认部分芯片转口中国及美中俄太空/核卫星博弈升级，缓冲项则是卢特尼克同意 12-17 闭门宣誓面谈化解了立即爆发传票冲突的风险，以及 12-14～15 迈阿密 G20“特习会”前的外交筹码铺垫）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条：黄仁勋现身 AI 博览会稳军心与国会围剿并行，卢特尼克妥协定档 12-17 闭门宣誓作证：",
+        "在向美国国会承认“部分芯片被转口流向中国”仅一天后，黄仁勋惊喜现身英伟达年度 AI 博览会收获欢呼，但股价收跌 -2.3%（$152.86），反映资本市场对 12 月 3 日（周四）参议院银行委员会公开听证仍高度戒备。同日，英伟达总法律顾问 Tim Teter 接受国会议员关于出口管制合规的闭门质询。",
+        "*华盛顿博弈关键转折（外部核验补全）：此前拒绝出席原定 12-10 公开听证的美国商务部长卢特尼克（Howard Lutnick），在参院银行委主席 Tim Scott 发出传票威胁后作出策略性让步，同意于 12 月 17 日接受参议员闭门宣誓笔录面谈（sworn, transcribed interview）*。这既拆除了行政与立法机构即刻爆发“藐视国会”宪政冲突的引信，也将芯片出口管制追责战线正式拉长至 12 月下旬。",
+        "AI 算力格局去单一化提速 & 消费电子/奢侈品承压：",
+        "Meta 正接近达成一项数十亿美元协议，向由黑石（Blackstone）与 Alphabet 支持的算力公司 Crux AI 租用 AI 芯片；此前 Meta 已通过 Google Cloud 租用算力，并正筹建自有云业务，叠加专栏文章直言“若黄仁勋是对的，他的客户就是在浪费钱”，显示超大规模云厂正实质性分散对英伟达单一算力体系的依赖；同日 OpenAI 向更多用户推送全天候智能体 Dots。",
+        "硬件与高端消费双暗线：苹果（AAPL）因屏幕开裂问题面临 iPhone Duo 屏幕及其他维修零部件短缺（结合本地 SA 雷达，AAPL 现价 $351.19、月 RSI 72.6 超买、保守 PE 锚 39.1x，估值容错极低）；开云集团（Kering）CEO Luca de Meo 预警本季度奢侈品需求走弱，直指中国通胀与家庭消费疲软仍是主要痛点，且法国动荡拖累欧洲高端酒店与短租预订。",
+        "大国太空军事化与核威慑暗线骤然升温：",
+        "美国国防部披露中国测试了一款天基武器（space-based weapon）；美中俄太空军备扩张全面提速，美国盟友更警告俄罗斯最快可能在本月（12 月）发射携带核弹头的卫星，美方则强调自身已具备保护美军的太空武器。叠加《深度特写》指出乌克兰与伊朗战争正推高全球军费（英国因财政拨款延误恐令本国国防工业落后数年），地缘安全溢价正从传统战区向近地轨道扩散。",
+        "迈阿密 G20“特习会”前哨战：金正恩访华强化北京筹码：",
+        "专栏分析指出，金正恩访华会晤习近平绝非礼节排场——其时间点紧接美中俄三边互动，且精准卡在 12 月 14–15 日佛罗里达迈阿密 G20 领导人峰会“特习会（Trump-Xi meeting）”（外部核验补全）之前。此举赋予北京在 G20 桌面上斡旋潜在美朝对话的外交杠杆，并将平壤更紧密地锚定在北京战略轨道内。",
+        "气候硬约束与投资时代落幕：11 月破 2°C 阈值，全球致敬沃伦·巴菲特（1930–2026）：",
+        "欧盟哥白尼气候监测机构数据显示，今年 11 月创有记录以来最热同期，首次较工业化前升温突破 2°C 关键阈值，超级厄尔尼诺正驱动洛杉矶暴雨与巴西亚马逊雨林野火，加剧能源与农产品供应链尾部波动。",
+        "深度专题致敬 沃伦·巴菲特（1930–2026）：奥马哈先知以“买好公司并持有数十年”的朴素原则缔造 $1,570 亿财富与超 6,000,000% 股东回报，其逝世象征着全球价值投资一个完整时代的落幕。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Opening & Market Snapshot",
+          "headingZh": "导语与市场收盘快照",
+          "pairs": [
+            {
+              "en": "**Good morning.** **Jensen Huang** makes a surprise appearance at **Nvidia’s** annual AI expo. The world pays tribute to **Warren Buffett**. And capsule toys capture hearts and minds in Tokyo. — Michelle Amponsah",
+              "zh": "**早安。****黄仁勋**惊喜现身**英伟达**年度 AI 博览会；全球深切缅怀**沃伦·巴菲特**；扭蛋玩具在东京俘获人心。—— Michelle Amponsah"
+            },
+            {
+              "en": "**Market Snapshot** (as of 04:08 PM ET): **S&P 500** 7,412.45 (+0.1%) | **Nasdaq 100** 27,367.55 (-0.6%) | **Nvidia** $152.86 (-2.3%) | **Anthropic** $112.14 (+1.2%).",
+              "zh": "**市场收盘快照**（截至美东 16:08）：**标普 500 指数** 7,412.45（+0.1%）｜**纳斯达克 100 指数** 27,367.55（-0.6%）｜**英伟达（Nvidia）**$152.86（-2.3%）｜**Anthropic** $112.14（+1.2%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "核心头条",
+          "pairs": [
+            {
+              "en": "**Jensen Huang’s surprise appearance** at **Nvidia’s** annual artificial intelligence exposition drew cheers from the crowd, a day after he told Congress some chips were diverted to China. General Counsel **Tim Teter** faced questioning in a closed-door briefing with US lawmakers about compliance with export controls. Huang is due to face a public Senate hearing Thursday. US Commerce Secretary **Howard Lutnick** will sit for an interview with senators Dec. 17.",
+              "zh": "**黄仁勋的惊喜现身**在**英伟达**年度人工智能博览会上赢得观众阵阵欢呼，而就在一天前他刚向美国国会承认部分芯片被转口流向中国。英伟达总法律顾问 **Tim Teter** 就出口管制合规问题接受了美国国会议员的闭门质询。黄仁勋将于周四面对参议院公开听证会；美国商务部长**霍华德·卢特尼克（Howard Lutnick）**将于 12 月 17 日接受参议员面谈质询。"
+            },
+            {
+              "en": "**Meta Platforms is closing in** on a multibillion-dollar deal to rent AI chips from **Crux AI**, a computing company backed by **Blackstone** and **Alphabet**, according to people familiar. Facebook’s parent company previously signed a deal to lease AI chips through **Google Cloud** and is developing plans for its own cloud business.",
+              "zh": "据知情人士透露，**Meta Platforms 正接近达成**一项数十亿美元协议，向由**黑石（Blackstone）**和 **Alphabet** 支持的算力公司 **Crux AI** 租用 AI 芯片。这家 Facebook 母公司此前已通过 **Google Cloud** 签署 AI 芯片租赁协议，并正在制定发展自有云业务的计划。"
+            },
+            {
+              "en": "**Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks**",
+              "zh": "**苹果因屏幕开裂问题面临 iPhone Duo 屏幕及其他维修零部件短缺**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR86raHcJaR4/v2/-1x-1.jpg",
+                "caption": "Apple Faces Shortages of iPhone Duo Screens and Other Repair Parts Amid Cracks（苹果 iPhone Duo 屏幕短缺配图）"
+              }
+            },
+            {
+              "en": "**Gucci owner Kering warned** that luxury demand is waning this quarter. China remains the main pain point, said CEO **Luca de Meo**, amid inflation and weak household spending. **Gucci** sales fell more than expected last quarter as other brands struggle in the key market. In Europe, recent unrest in France led to a slide in bookings for luxury hotels and on platforms like **Airbnb**.",
+              "zh": "**Gucci 母公司开云集团（Kering）警告**称本季度奢侈品需求正在走弱。CEO **Luca de Meo** 表示，在通胀与家庭消费疲软背景下，中国仍是主要痛点。上季度 **Gucci** 销售额跌幅超预期，其他品牌在该关键市场同样举步维艰。在欧洲，法国近期的动荡导致豪华酒店及 **Airbnb** 等平台的预订量下滑。"
+            },
+            {
+              "en": "**China tested a space-based weapon**, according to the **US Defense Department**. The race between the US, China and Russia to expand their military capabilities in space is ramping up. US allies warned that Russia may launch a satellite with a nuclear warhead as soon as this month. The US has space weapons to protect American military forces.",
+              "zh": "据**美国国防部**消息，**中国测试了一款天基武器**。美、中、俄三国扩大太空军事能力的竞赛正在提速。美国盟友警告称，俄罗斯最快可能于本月发射携带核弹头的卫星；美方亦拥有保护美国军队的太空武器。"
+            },
+            {
+              "en": "**November was the hottest month on record,** the first with temperatures 2C higher than before global warming began, according to data from the European Union’s Earth observation program, **Copernicus**. The crucial climate threshold comes as this year’s super El Niño drives planetary warming and fuels extreme weather, including torrential rain in Los Angeles and wildfires in Brazil’s Amazon.",
+              "zh": "**11 月创下有记录以来最热同期，**根据欧盟地球观测计划**哥白尼（Copernicus）**的数据，这是史上首次气温较全球变暖前高出 2 摄氏度。这一关键气候阈值的突破，正值今年超级厄尔尼诺现象推升全球变暖并引发极端天气，包括洛杉矶暴雨以及巴西亚马逊雨林野火。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Buffett for Thought",
+          "headingZh": "深度聚焦：缅怀巴菲特",
+          "pairs": [
+            {
+              "en": "**Many tried to emulate** **Warren Buffett**, but no one ever came close. The Oracle of Omaha embodied one of the greatest capitalist success stories, inspiring generations of investors around the world.",
+              "zh": "**无数人试图效仿****沃伦·巴菲特**，却从未有人真正接近其高度。这位“奥马哈先知”代表了资本主义史上最伟大的成功传奇之一，激励了全球一代又一代投资者。"
+            },
+            {
+              "en": "**The billionaire next door.** **Buffett** (1930–2026) built a $157 billion fortune and a more than 6,000,000% gain for shareholders on a simple playbook: Buy good companies and hold them for decades. His tastes were just as down-to-earth: He favored American junk food, drank at least five cans of **Coke** a day and once joked that a quarter of his calories came from the soda.",
+              "zh": "**邻家亿万富翁。****巴菲特**（1930–2026）凭借一套朴素的准则缔造了 1,570 亿美元个人财富及超过 6,000,000% 的股东回报：买入好公司并持有数十年。他的生活品味同样接地气：钟爱美式快餐，每天至少喝五罐**可口可乐**，还曾打趣说自己四分之一的热量来自可乐。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iVLfmQOl9vn8/v8/-1x-1.jpg",
+                "caption": "Buffett in Omaha in 1982. Photographer: Rich Janda/The Omaha World-Herald/Getty Images（1982 年巴菲特在奥马哈留影）"
+              }
+            },
+            {
+              "en": "**His influence reached India**, where he invested little but inspired a generation. One fan has spent nearly 600 hours listening to **Berkshire’s** annual meetings.",
+              "zh": "**他的影响力远及印度**——尽管他在当地鲜有投资，却启发了一整代人；一位追随者甚至累计花了近 600 小时聆听**伯克希尔**股东大会。"
+            },
+            {
+              "en": "**Don’t ask the barber whether you need a haircut.** Known for his sharp wit and memorable one-liners, the investing legend held court during marathon interviews and hourslong shareholder meetings.",
+              "zh": "**不要问理发师你是否需要理发。**这位投资传奇以机智犀利、金句频出著称，在马拉松式专访与长达数小时的股东大会上侃侃而谈。"
+            },
+            {
+              "en": "**The tributes keep coming.** Business and political leaders remembered **Buffett**, sharing everything from investing lessons to memories around the breakfast table.",
+              "zh": "**悼念之声络绎不绝。**全球商界与政界领袖纷纷缅怀**巴菲特**，分享从投资智慧到早餐桌畔点滴回忆的诸多故事。"
+            }
+          ]
+        },
+        {
+          "headingEn": "The Big Take",
+          "headingZh": "深度特写",
+          "pairs": [
+            {
+              "en": "**Global Arms Boom Threatens to Skip UK as Defense Spending Stalls** — Wars in Ukraine and Iran have pushed military budgets up worldwide as delayed British funding plans may set its defense industry back — potentially for years.",
+              "zh": "**英国国防开支停滞恐错失全球军备扩张潮**——乌克兰与伊朗战事推高了全球军费预算，而英国国防拨款计划的延误可能令其本国国防工业落后——甚至长达数年。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.5tHBSVD1OE/v1/-1x-1.jpg",
+                "caption": "Global Arms Boom Threatens to Skip UK as Defense Spending Stalls（英国军工与全球军备潮配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion & More Opinions",
+          "headingZh": "专栏评论",
+          "pairs": [
+            {
+              "en": "**Kim Jong Un’s visit** with Chinese President **Xi Jinping** is more than just pomp, writes **Ruth Pollard**. The timing matters: It follows the US-China-Russia trilateral and comes just before the **Trump-Xi** meeting at the **Group of 20** in Miami this month, giving Xi leverage to broker a potential US-North Korea dialogue and draw Kim closer into Beijing’s orbit.",
+              "zh": "**金正恩访华**会晤中国国家主席**习近平**绝非仅仅是礼节性排场，**Ruth Pollard** 撰文指出：关键在于时机——此访紧接美中俄三边互动之后，并恰好落在即将于本月迈阿密 **G20 峰会**举行的**特习会**之前，赋予习近平斡旋潜在美朝对话的外交筹码，并将金正恩更紧密地拉入北京轨道。"
+            },
+            {
+              "en": "**More Opinions (Allison Schrager):** **Gen Z Shows Why Money Doesn’t Buy Satisfaction**",
+              "zh": "**更多评论（Allison Schrager）：** **Z 世代揭示为何金钱买不到满足感**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXnyOr86pPU4/v2/-1x-1.jpg",
+                "caption": "Gen Z Shows Why Money Doesn’t Buy Satisfaction（Z 世代专栏配图）"
+              }
+            },
+            {
+              "en": "**More Opinions (Gautam Mukunda):** **If Jensen Huang Is Right, His Customers Are Wasting Their Money**",
+              "zh": "**更多评论（Gautam Mukunda）：** **如果黄仁勋是对的，那他的客户就是在浪费钱**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ih3069teXA9E/v1/-1x-1.jpg",
+                "caption": "If Jensen Huang Is Right, His Customers Are Wasting Their Money（黄仁勋与 AI 客户投入专栏配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go & A Few More",
+          "headingZh": "临别简讯与其他快讯",
+          "pairs": [
+            {
+              "en": "**Capsule toys are having a moment.** The brightly colored trinkets, called gacha capsules, are available from vending machines and hold surprises ranging from **Starbucks** plushies to cleaning product replicas — or even ID photos of strangers. **Tokyo Disney** aims to open a shop for the quirky collectibles in fall 2027.",
+              "zh": "**扭蛋玩具正迎来高光时刻。**这些色彩鲜艳的小玩意（称为扭蛋）通过自动售货机售卖，里面藏着从**星巴克**毛绒挂件、清洁用品微缩模型到甚至陌生人证件照等五花八门的惊喜；**东京迪士尼**计划在 2027 年秋季开设一家专门售卖这类新奇收藏品的门店。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i_9S_lwem8bU/v8/-1x-1.jpg",
+                "caption": "Toy capsules. Photographer: Noriko Hayashi/Bloomberg（东京扭蛋玩具配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **Cheap GLP-1s in Japan Lead to Crackdown After Koreans Rush In**",
+              "zh": "**其他快讯：** **韩国游客涌入抢购低价 GLP-1 减肥药，引发日本监管整顿**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0Sagnt9MPKw/v1/-1x-1.jpg",
+                "caption": "Cheap GLP-1s in Japan Lead to Crackdown After Koreans Rush In（日本低价 GLP-1 监管配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **OpenAI Rolls Out Its Always-On Agent, Dots, to More Users**",
+              "zh": "**其他快讯：** **OpenAI 向更多用户推送全天候常驻智能体 Dots**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipXXb4mqrijw/v1/-1x-1.jpg",
+                "caption": "OpenAI Rolls Out Its Always-On Agent, Dots, to More Users（OpenAI Dots 智能体配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **How Once-Humble Cabbage Got Chic**",
+              "zh": "**其他快讯：** **昔日平平无奇的卷心菜如何摇身一变成为时髦食材**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/izvMjf8soBDk/v0/-1x-1.jpg",
+                "caption": "How Once-Humble Cabbage Got Chic（卷心菜走红餐饮界配图）"
+              }
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与公关姿态）",
+          "text": ""
+        },
+        {
+          "label": "",
+          "text": "黄仁勋在英伟达年度 AI 博览会的惊喜现身与现场欢呼，本质是面向开发者与二级市场的信心安抚秀，对国会山立法与调查走向不具备制度约束力；"
+        },
+        {
+          "label": "",
+          "text": "美方关于“拥有太空武器保护美军”的常规威慑声明，属于既定军事姿态宣示，并非新增行动节点。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "黄仁勋向国会承认部分芯片被转口中国 + 总法务 Tim Teter 接受闭门质询",
+          "text": "在宣誓/笔录记录下承认流向事实，标志着英伟达已无法在事实层面完全切割，合规审计与追责已成不可逆程序；"
+        },
+        {
+          "label": "商务部长卢特尼克在传票威胁下妥协，敲定 12-17 参院银行委闭门宣誓面谈",
+          "text": "以“闭门宣誓”换取避开“12-10 公开听证羞辱”，既证实国会传票威慑真实有效，也确立了白宫与参院之间的现实博弈边界；"
+        },
+        {
+          "label": "Meta 推进向 Crux AI（Alphabet/黑石支持）租用数十亿美元 AI 芯片并筹建自有云",
+          "text": "真金白银的资本开支分流，是下游巨头对算力供应链集中度与定价权作出的硬约束表态；"
+        },
+        {
+          "label": "中国测试天基武器 + 俄罗斯被预警最快本月发射核弹头卫星 + 金正恩在 G20 前访华",
+          "text": "三项高成本硬军事/外交动作同步叠加，旨在 12-14～15 迈阿密 G20“特习会”前垫高战略博弈底牌；"
+        },
+        {
+          "label": "苹果 iPhone Duo 屏幕开裂致维修件短缺 + 开云预警中欧消费双弱",
+          "text": "来自一线供应链与终端消费的真实财务/经营负反馈，剥离了宏观叙事水分。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "华盛顿监管线",
+          "text": "国会与白宫正沿着“公开听证严厉质询企业高管（满足政治表态）+ 商务部长闭门宣誓交差（保全内阁颜面、避免宪政对抗）”的聚点收敛；"
+        },
+        {
+          "label": "迈阿密 G20 外交线",
+          "text": "中美在太空/军控/朝核议题上各自亮出硬底牌后，仍大概率在 12-14～15 G20 会晤中寻求“斗而不破、划定底线与维持元首沟通机制”的有限战术缓和。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 战略对抗硬着陆与监管追责失控 ｜ 50 = 安全护栏与外交妥协下的可控博弈 ｜ 100 = 管制实质松绑与供应链无摩擦扩张",
+        "rows": [
+          {
+            "actor": "美国国会两党鹰派与五角大楼（参院银行委 Tim Scott 等 / 众院质询方 / 美国防部）",
+            "stance": "16",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "以传票威胁迫使卢特尼克接受 12-17 闭门宣誓面谈，连日质询英伟达总法务并紧盯 12-03 公开听证；五角大楼公开点名中国天基武器测试与俄核卫星威胁，强化安全围堵"
+          },
+          {
+            "actor": "白宫核心与美国商务部（特朗普 / 卢特尼克）",
+            "stance": "50",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "筹备 12-14～15 迈阿密 G20“特习会”争取外交成果，同时以卢特尼克“12-17 闭门宣誓”换取避开公开听证冲突，在护盘科技与应对国会追责间走钢丝"
+          },
+          {
+            "actor": "北京高层与朝俄战略互动方（外交筹码与军事威慑双线）",
+            "stance": "30",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "在 G20“特习会”前接待金正恩访华手握半岛斡旋筹码，叠加太空硬实力展示对冲美方施压；但内需与高端消费疲软（Kering 印证）令经贸端仍具控险诉求"
+          },
+          {
+            "actor": "美系 AI 算力与科技巨头（英伟达 / Meta / Alphabet-Crux AI / OpenAI / 苹果）",
+            "stance": "58",
+            "influence": "3",
+            "salience": "5",
+            "weight": "15",
+            "notes": "英伟达面临承认转口后的合规承压（NVDA -2.3%）；Meta 借 Crux AI 与 Google Cloud 分散算力供给并自建云；苹果受 iPhone Duo 屏幕开裂与维修件短缺掣肘"
+          },
+          {
+            "actor": "全球军工、欧洲消费资本与美股市场定价者（S&P 500 +0.1% / NDX -0.6%）",
+            "stance": "48",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "乌伊战事推升军费但英国拨款延误分化防务链；法国动荡叠加中国疲软拖累奢侈品；科技权重股回落显示市场在 12-03 听证与 FOMC 前保持防御克制"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": "全球安全博弈正呈现“太空化 + 多战区联动 + 峰会前亮剑”特征。中方的天基武器测试与金正恩访华、俄方潜在核卫星发射预警，均发生在 12 月 14–15 日迈阿密 G20“特习会” 之前，本质上是典型的大国峰会前“筹码加压（pre-summit posturing）”，旨在迫使对手在谈判桌上承认各自核心关切。与此同时，乌克兰与伊朗战事令军费扩张成为刚性趋势，欧洲财政拮据（英国防务拨款延迟）与社会动荡（法国）进一步削弱其独立议价能力。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美国内部妥协的脆弱平衡",
+          "text": "参议院银行委主席 Tim Scott 借传票威胁迫使卢特尼克让步至 12-17 闭门宣誓，既满足了党内对华鹰派的问责需求，也给白宫留出了避免公开决裂的台阶；但在科技产业端，Meta 转向 Crux AI/谷歌云分散算力采购、苹果暴露新品硬件良率与维修件短缺，说明资本市场已开始对“高估值科技龙头单一叙事”进行重新定价（纳指 100 收跌 -0.6%、NVDA -2.3%）。"
+        },
+        {
+          "label": "消费端现实约束",
+          "text": "开云集团（Kering）财报与指引再次印证中欧两大消费引擎同时承压，限制了各国在贸易与财政端承受剧烈冲击的国内 Win-Set 宽度。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日标普微涨（+0.1%）而纳指走弱（-0.6%）表明市场正处于“重大事件密集落地前的观望缩量期”，远未进入实质性缓和窗口。未来两周将迎来四道连续闸门：12-03 黄仁勋参院公开听证 → 12-04 美国非农就业 → 12-09 美联储 FOMC → 12-14～15 迈阿密 G20“特习会” & 12-17 卢特尼克参院宣誓面谈；在此之前，任何单日情绪反弹均应视为脉冲而非趋势反转。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史上美内阁部长在国会传票威胁下改以“闭门宣誓笔录面谈”妥协的案例中，约 70%–75% 最终避免演变为弹劾或全面宪政对抗，但会催生更严格的行政执法细则与跨部门合规审查；大国元首在重大多边峰会（G20）前夕密集展示军事与盟友筹码后，约 65% 概率在峰会现场达成“维持高层对话与风险护栏”的战术稳态，而非全面破裂或实质性战略大妥协。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 60,
+            "headline": "12-03 听证有惊无险 + 12-14～15 迈阿密“特习会”斗而不破 + 12-17 卢特尼克闭门交差",
+            "detail": "黄仁勋顶住参院公开质询但英伟达面临更严合规审计与下游云厂算力分流（Meta/Crux AI）；美中俄太空博弈维持威慑平衡不越红线；迈阿密 G20“特习会”确立有限沟通护栏；市场节奏继续由 12-04 非农与 12-09 FOMC 主导。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 25,
+            "headline": "听证抛出重磅违规实锤 或 俄核卫星发射引爆地缘避险飙升",
+            "detail": "若 12-03 公开听证或 12-17 卢特尼克面谈曝出商务部与企业系统性渎职实锤导致出口管制加码，或俄罗斯本月实质性发射核弹头卫星冲击太空安全底线，叠加消费端疲软（Kering/AAPL 供应链），纳指与全球风险资产将面临地缘与估值双杀。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 15,
+            "headline": "听证风波快速钝化 + G20“特习会”释放超预期经贸/半岛缓和信号",
+            "detail": "12-03 公开听证无新增致命证据，12-14～15 迈阿密“特习会”就关税暂缓或半岛沟通机制达成意外共识，叠加 12-09 FOMC 落地后美债收益率回落，风险偏好迎来跨年修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-02-markets_daily",
       "date": "2026-12-02",
