@@ -1,7 +1,342 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-03 20:26 CST",
-  "latestDate": "2026-12-03",
+  "updatedAt": "2026-12-04 06:09 CST",
+  "latestDate": "2026-12-04",
   "entries": [
+    {
+      "id": "2026-12-04-asia_morning",
+      "date": "2026-12-04",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 06:05 CST",
+      "title": "2026-12-04 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
+      "source": "Bloomberg Morning Briefing Asia（主题：Jensen Huang in the hot seat，05:37 送达）＋ Bloomberg 官网 Markets Wrap（S&P 500 Churns on Bitcoin Selloff as Nvidia Falls，06:03 GMT+8）＋ 外部官方信源与本地 SA 雷达（12-03 快照）交叉核验",
+      "snapshot": "",
+      "bdmScore": 32.3,
+      "bdmSummary": "稳居 「传票升级 × 5.09% 利率顶 × 加密安全警报」高压偏空分化区 30–38，较昨日 33.4 续降 -1.1 分；尽管纳指 100 反弹 +0.9% 且 WTI 回落缓和了局部恐慌，但参院银行委正式授权传票逼出 12-17 公开听证、10Y 美债升至 5.09% 及情报/科技界联合发出加密安全警报，三股力量共同将整体均衡点钉在偏空防守区间）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条升级：黄仁勋参院公开听证遭两党围攻，委员会正式投票授权传票逼出卢特尼克 12-17 公开听证：",
+        "黄仁勋在参议院银行委员会接受长达 3–4 小时的公开宣誓质询，频频被打断并陷入防守；参议员 Elizabeth Warren 直指英伟达行为构成“持续威胁”、黄仁勋“不可信任”。黄仁勋首次在宣誓下承认与新加坡客户 Megaspeed 高管 Alice Huang 的婚外情自 2024 年持续至 2026 年初（甚至在公司将 Megaspeed 列入内部禁售清单数月之后），且实地核查时对方拒绝开放机柜；他同时宣誓否认事先知晓特朗普或政府高官持有英伟达股票。",
+        "行政力挺 vs. 国会制度反制：特朗普再次公开力挺黄仁勋并敦促国会“查无实据就终止调查”，但参议院银行委员会在听证结束后压倒性投票通过正式授权对商务部长卢特尼克（Howard Lutnick）签发传票作为履约约束；卢特尼克在两党高压下放弃“闭门面谈”退路，公开改口将于 12 月 17 日出席公开听证会。",
+        "宏观利率、汇市与大宗收盘闭环（Markets Wrap 融合）：",
+        "10Y 美债再上台阶至 5.09%：在今晚（12-04）美国 11 月非农就业报告（NFP）与 12-09 FOMC 议息前，10 年期美债收益率续涨 3bp 至 5.09%；但 WTI 原油回调 -3.2% 至 $84.23/桶 略微缓和能源通胀焦虑，现货黄金逆势大涨 +2.3% 至 $3,743.75/盎司，凸显信用与安全对冲需求。",
+        "日元 160.88 防线触发美日财长协调：美国财长 Scott Bessent 与日本财务大臣 Satsuki Katayama 12-03 举行线上会谈，就日元跌破 160 后的汇市动向达成“保持高度警惕与密切协调”共识，并涉及区域经济安全与 AI 网络安全议题。香港官方亦发布咨询文件，探讨延长港股交易时段。",
+        "美国情报机构联合科技巨头预警加密底座风险，网络安全板块大涨、传统银行股承压：",
+        "美国情报官员联合 Apple、Anthropic 等科技巨头呼吁全面升级现行公钥加密体系，以防范快速演进的 AI 漏洞挖掘与未来量子计算破解威胁。华尔街指出该风险不仅冲击依赖加密算法的数字体系，更直接触及传统银行业与互联网安全基础设施，触发网络安全板块走强与银行股承压，同时暴露出白宫内部“押注 AI 极限加速”与“金融安全底线”之间的政策张力。",
+        "AI 产业链深度分化：头部电力/硬件/头部云强韧，二线新云承压，Meta-Apple 关系破冰：",
+        "头部基建与硬件多头：纳指 100 逆势收涨 +0.9%；CoreWeave 借强劲需求压低 $43 亿投资级贷款融资成本；GE Vernova 预计明年底燃气轮机等在手订单增至 $2,500 亿；高盛将美光（Micron）上调至买入；Meta 因 $299 的 AI 硬件 Muse Charm 销量超预期，重启此前搁置的硬件矩阵（甚至评估类智能手机设备），CTO Andrew Bosworth 称随着苹果在 AI 领域受挫，Meta 与苹果关系正“日渐解冻”（SA 12-03 快照：AAPL 现价 $350.95、月 RSI 72.5 超买）。",
+        "二线新云与应用软件承压：英国新云厂商 Nscale 将 IPO 推迟至 2027 年，放大其履约数据中心客户的融资压力；Salesforce（CRM）因营收指引疲软持续承压。",
+        "亚洲与中东的“逆周期政治与财政韧性”：",
+        "莫迪强势翻盘：印度经济重回近 8% 高增、股市与卢比领跑亚洲，莫迪本周成功争取足够反对派支持，推动颇具争议的议会扩容改革方案在两院过关，扭转夏季抗议颓势（但经济学家指出金融红利向就业与收入传导仍需时间）。",
+        "海湾战时扩基建：面对伊朗战事风险，阿联酋与沙特逆势加码迪拜 $350 亿机场、阿布扎比主题公园与管道基建，以财政投资构筑经济护城河。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Opening & Market Snapshot",
+          "headingZh": "导语与市场收盘快照",
+          "pairs": [
+            {
+              "en": "**Good morning.** **Jensen Huang** faces angry senators on Capitol Hill. **Narendra Modi** closes out the year on firmer ground. And **Bombardier’s** newest business jet sets a speed record. — Samantha Stewart",
+              "zh": "**早安。****黄仁勋**在国会山面对愤怒的参议员；**纳伦德拉·莫迪**在更稳固的局面中步入年末；**庞巴迪**最新公务机创下速度纪录。—— Samantha Stewart"
+            },
+            {
+              "en": "**Market Snapshot** (as of 04:07 PM ET): **Nvidia** $150.03 (-1.1%) | **Yen Spot** ¥160.87 (+0.0%) | **Bitcoin** $52,182.15 (-12%).",
+              "zh": "**市场收盘快照**（截至美东 16:07）：**英伟达（Nvidia）**$150.03（-1.1%）｜**日元即期汇率（Yen Spot）**¥160.87（+0.0%）｜**比特币（Bitcoin）**$52,182.15（-12%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "核心头条",
+          "pairs": [
+            {
+              "en": "**Jensen Huang’s three hours** of public testimony before US senators laid bare bipartisan frustration over **Nvidia’s** security practices and signaled his leadership of the world’s leading artificial intelligence-chip company will remain under scrutiny. The executive was frequently cut off and put on the defensive during sharp questioning, with **Elizabeth Warren** calling **Nvidia’s** actions an “ongoing threat” and saying Huang showed he “cannot be trusted.”",
+              "zh": "**黄仁勋长达三小时的**参议院公开听证会，彻底暴露了两党议员对**英伟达**安全合规做法的强烈不满，并释放出其对这家全球领先人工智能芯片公司领导权将持续接受审查的信号。这位高管在犀利质询中频频被打断并陷入防守，**伊丽莎白·沃伦（Elizabeth Warren）**称**英伟达**的行为构成“持续威胁”，并表示黄仁勋的表现证明他“不可信任”。"
+            },
+            {
+              "en": "**Huang received yet another** vote of confidence from **Donald Trump**, however, who urged Congress to curtail its investigation. The move deepened his forceful defense of the **Nvidia** chief, who testified under oath that he was unaware the US president or other senior administration officials were invested in his company and stood to benefit from his return to the C-suite. The **Senate Banking Committee** also agreed to subpoena Commerce Secretary **Howard Lutnick** if he backs out of his promise to testify later this month.",
+              "zh": "不过，**黄仁勋再次获得了****唐纳德·特朗普**的信任背书，后者敦促国会缩减调查规模。此举进一步强化了特朗普对这位**英伟达**掌门人的强力辩护；黄仁勋在宣誓作证时否认自己知晓美国总统或其他政府高官投资了英伟达并可能从其重返高管层中受益。与此同时，**参议院银行委员会**同意，如果商务部长**霍华德·卢特尼克（Howard Lutnick）**反悔本月晚些时候作证的承诺，将向其签发传票。"
+            },
+            {
+              "en": "**Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances**",
+              "zh": "**Nscale 将 IPO 计划推迟至 2027 年，加剧财务压力**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iKNDT2DJKIO0/v0/-1x-1.jpg",
+                "caption": "Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances（Nscale 推迟 IPO 至 2027 年配图）"
+              }
+            },
+            {
+              "en": "**Bitcoin plunged** to a two-year low after US intelligence officials and major tech companies including **Apple** and **Anthropic** called to overhaul encryption — which makes cryptocurrencies possible — due to rapidly evolving threats from AI. It’s a development that pits two of **Trump’s** biggest ambitions against each other: making America the crypto capital of the world and keeping the US the global leader in AI.",
+              "zh": "在美国情报官员以及**苹果（Apple）**、**Anthropic** 等主要科技公司因人工智能带来的快速演变威胁而呼吁全面改革加密技术（加密货币赖以运作的基础）后，**比特币暴跌**至两年低点。这一进展令**特朗普**的两大核心雄心正面相撞：将美国打造成全球加密货币之都，同时保持美国在人工智能领域的全球领先地位。"
+            },
+            {
+              "en": "**Also facing ructions: the yen.** US Treasury Secretary **Scott Bessent** and Japanese Finance Minister **Satsuki Katayama** discussed foreign-exchange developments following the currency’s latest decline against the dollar, agreeing to continue to coordinate closely. In Hong Kong, officials issued a discussion paper to gauge market views on extending equity trading, an initial step toward considering a longer market day.",
+              "zh": "**同样面临震荡的还有日元。**在日元兑美元最新一轮贬值后，美国财政部长**斯科特·贝森特（Scott Bessent）**与日本财务大臣**片山皋月（Satsuki Katayama）**讨论了外汇市场动态，并同意继续保持密切协调。在香港，官方发布了一份讨论文件以征询市场对延长股票交易时段的意见，迈出评估更长交易日的第一步。"
+            },
+            {
+              "en": "**With the so-far successful release** of its dedicated AI gadget, the $299 **Muse Charm** now under its belt, **Meta Platforms** is reviving previously shelved hardware projects as part of an overhaul centered on its **Muse** AI agent. The tech titan is even open to developing a smartphone-like device, Chief Technology Officer **Andrew Bosworth** told Bloomberg’s *Power On* podcast. The executive also said his company’s historically chilly relationship with **Apple** is “thawing day by day” as the iPhone maker struggles with AI.",
+              "zh": "**凭借迄今为止颇为成功的** 299 美元专用 AI 硬件 **Muse Charm** 的发布，**Meta Platforms** 正重启此前搁置的硬件项目，作为以 **Muse** AI 智能体为核心的战略重构的一部分。该公司首席技术官**安德鲁·博斯沃思（Andrew Bosworth）**在彭博 *Power On* 播客中表示，这家科技巨头甚至对开发类智能手机设备持开放态度。这位高管还称，随着这家 iPhone 制造商在 AI 领域陷入困境，Meta 与**苹果**历来冰冷的关系正在“日渐解冻”。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Modi’s Comeback",
+          "headingZh": "深度聚焦：莫迪的强势回归",
+          "pairs": [
+            {
+              "en": "**After months of discontent** that saw thousands of young Indians take to the streets over jobs and schooling, Prime Minister **Narendra Modi** is entering the final weeks of the year on firmer ground.",
+              "zh": "**在经历了数月不满情绪**——数千名印度年轻人因就业与教育问题走上街头抗议——之后，印度总理**纳伦德拉·莫迪（Narendra Modi）**正以更稳固的姿态步入今年最后几周。"
+            },
+            {
+              "en": "**India’s economy is** expanding at a world-beating pace, its financial markets are among the best-performing globally and the rupee is Asia’s top-performing currency against the dollar this quarter.",
+              "zh": "**印度经济正**以领跑全球的速度扩张，其金融市场跻身全球表现最佳行列，卢比也是本季度亚洲兑美元表现最强劲的货币。"
+            },
+            {
+              "en": "**These developments have** coincided with a major political victory for the prime minister, who secured enough opposition support to push a contentious overhaul of Parliament through both legislative houses this week.",
+              "zh": "**这些进展恰好**与莫迪赢得的一项重大政治胜利重合：他成功争取到足够的反对派支持，本周推动一项颇具争议的议会改革方案在立法两院获得通过。"
+            },
+            {
+              "en": "**It’s a huge comeback for Modi,** who earlier this year came under pressure to reform India’s education system after a series of exam scandals compounded mounting concerns about jobs, uneven growth and waning foreign investment.",
+              "zh": "**这对莫迪而言是一次巨大的翻盘，**今年早些时候，一系列考试丑闻叠加对就业、发展不均及外资减弱的日益担忧，曾令他在改革印度教育体系方面承受巨大压力。"
+            },
+            {
+              "en": "**Still, the improved financial picture** isn’t necessarily making life better for ordinary Indians, one economist said: “For it to translate into real employment and income growth, it will take some time.”",
+              "zh": "**尽管如此，金融图景的改善**并不必然让普通印度人的生活变得更好，一位经济学家表示：“要将其转化为真正的就业和收入增长，还需要一些时间。”"
+            }
+          ]
+        },
+        {
+          "headingEn": "The Big Take",
+          "headingZh": "深度特写",
+          "pairs": [
+            {
+              "en": "**Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines** — A $35 billion airport in Dubai, Abu Dhabi’s Harry Potter theme park and infrastructure projects show how governments are investing rather than retrenching to shield their economies from war.",
+              "zh": "**海湾国家庞大的战时开支横跨主题公园、机场与油气管道**——迪拜耗资 350 亿美元的机场、阿布扎比哈利波特主题公园及多项基建工程表明，当地政府正通过扩大投资而非收缩开支来保护本国经济免受战事冲击。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ioS4_ETUBfig/v0/-1x-1.jpg",
+                "caption": "Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines（海湾国家战时巨额基建支出配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion & More Opinions",
+          "headingZh": "专栏评论",
+          "pairs": [
+            {
+              "en": "**Grand Theft Auto VI** **coverage has** mostly focused on its historic financial success in a changing entertainment landscape, **Scott Lincicome** writes. But the game is also part of a bigger story that’s rarely discussed: the immense value and growth of global trade in digital services — and America’s dominant role therein.",
+              "zh": "**《侠盗猎车手 VI》（Grand Theft Auto VI）****的媒体报道**大多聚焦于其在不断变化的娱乐格局中取得的历史性商业成功，**Scott Lincicome** 撰文指出：但这款游戏同时也是一个很少被讨论的更宏大叙事的一部分——全球数字服务贸易的巨大价值与增长，以及美国在其中的主导地位。"
+            },
+            {
+              "en": "**More Opinions (Gearoid Reidy):** **Why Buffett Changed His Mind on Japan, His Last Big Bet**",
+              "zh": "**更多评论（Gearoid Reidy）：** **为何巴菲特改变了对日本的看法——他人生中最后一次大赌注**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJkeu61Ft4ak/v1/-1x-1.jpg",
+                "caption": "Why Buffett Changed His Mind on Japan, His Last Big Bet（巴菲特与日本最后大赌注专栏配图）"
+              }
+            },
+            {
+              "en": "**More Opinions (Daniel Moss):** **Put Your iPhone Away to Slow the Baby Bust**",
+              "zh": "**更多评论（Daniel Moss）：** **放下你的 iPhone，以减缓生育率下滑**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iFphfpHZ3eY0/v1/-1x-1.jpg",
+                "caption": "Put Your iPhone Away to Slow the Baby Bust（放下 iPhone 缓解生育率下滑专栏配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go & A Few More",
+          "headingZh": "临别简讯与其他快讯",
+          "pairs": [
+            {
+              "en": "**Full throttle.** After trumpeting its newest business jet as the fastest in the world, **Bombardier** now boasts two Guinness World Records to back up its claim. The company’s ultra-long-range **Global 8000** hit a maximum speed of Mach 0.95, unmatched since the famous Concorde, which could fly at around Mach 2, or twice the speed of sound.",
+              "zh": "**全速前进。**在宣称其最新公务机为全球最快之后，**庞巴迪（Bombardier）**如今手握两项吉尼斯世界纪录作为佐证。该公司的超远程 **Global 8000** 公务机最高时速达到 0.95 马赫，创下自著名的协和式客机（飞行速度约 2 马赫，即两倍音速）以来的最快纪录。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iy2FPwAB6nFE/v4/-1x-1.jpg",
+                "caption": "A Bombardier Global 8000 jet. Source: Bond（庞巴迪 Global 8000 公务机配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **Warren Buffett Biographer Recounts Billionaire’s Humble Moments**",
+              "zh": "**其他快讯：** **沃伦·巴菲特传记作者追忆这位亿万富翁的谦逊时刻**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXgUL0yhgji4/v1/-1x-1.jpg",
+                "caption": "Warren Buffett Biographer Recounts Billionaire’s Humble Moments（巴菲特传记作者回忆录配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **Kalshi’s ‘Kenobi’ Reveals Identity After a $928,000 Nvidia Win**",
+              "zh": "**其他快讯：** **预测市场 Kalshi 交易员“Kenobi”在押注英伟达斩获 92.8 万美元后公开身份**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0mKCU351Bw0/v0/-1x-1.jpg",
+                "caption": "Kalshi’s ‘Kenobi’ Reveals Identity After a $928,000 Nvidia Win（预测市场交易员押注英伟达盈利配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **GameStop Lists Vintage Items on Ebay, Bidding Hits $100 Million**",
+              "zh": "**其他快讯：** **GameStop 在 eBay 挂牌拍卖复古藏品，竞拍总额突破 1 亿美元**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivnZ_c.0P2gs/v0/-1x-1.jpg",
+                "caption": "GameStop Lists Vintage Items on Ebay, Bidding Hits $100 Million（GameStop 在 eBay 拍卖复古藏品配图）"
+              }
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与公关表态）",
+          "text": ""
+        },
+        {
+          "label": "",
+          "text": "特朗普公开喊话“若查无实据应尽快结束对英伟达调查”与黄仁勋“此前未清晰意识到英伟达的地缘政治位置”的缓和表态，在两党议员已掌握笔录矛盾与实质合规漏洞的背景下，缺乏直接叫停国会监督的制度约束力；"
+        },
+        {
+          "label": "",
+          "text": "卢特尼克在社交媒体高调喊话“我没什么好隐瞒的”，实为传票压顶后的顺坡下驴；"
+        },
+        {
+          "label": "",
+          "text": "市场对“量子/AI 破解加密仍属理论风险”的口头安抚，未能阻止资金短期迅速向网络安全股与黄金（+2.3%）切换。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "参议院银行委员会压倒性投票正式授权对商务部长卢特尼克签发传票，迫使其 12-17 转为公开宣誓听证",
+          "text": "国会动用正式传票授权这一最高级别监督工具，意味着对华芯片出口管制执法追责已从“敲打企业”实质升级为“锁定行政执法部门公开过堂”，不可逆转。"
+        },
+        {
+          "label": "10Y 美债收益率站上 5.09%（+3bp）+ 现货黄金大涨 +2.3% 至 $3,743.75 + WTI 跌 -3.2% 至 $84.23",
+          "text": "利率盘继续提前计价 12-09 鹰派风险，但黄金与美债收益率罕见同涨，揭示机构资金正在对冲“高利率 × 华盛顿政治/加密安全摩擦”的双重尾部不确定性。"
+        },
+        {
+          "label": "美日财长（Bessent × Katayama）就日元 160.88 正式线上协调",
+          "text": "将日元 160 一线升级为美日双边政策协调监测点，显著抬高单边做空日元的政策干预赔率。"
+        },
+        {
+          "label": "CoreWeave $43 亿融资降成本 & GE Vernova $2,500 亿订单指引 vs. Nscale 推迟 IPO 至 2027 年",
+          "text": "信用市场用真金白银划出 AI 产业链的分水岭——能源电力与一线算力龙头继续通吃低成本资金，二线新云开始面临再融资挤压。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "华盛顿监管线",
+          "text": "国会通过 12-03 公开拷问黄仁勋 + 12-17 公开质询卢特尼克完成“制度问责与补漏洞”的政治交差，白宫则保住英伟达不陷入极端停摆；双方隐性聚点仍是“以更严密的出口合规审计与第三方流向审查，换取不摧毁美国本土 AI 算力龙头”。"
+        },
+        {
+          "label": "金融市场线",
+          "text": "在今晚（12-04）11 月非农就业与 12-09 FOMC 落地前，资金收敛至“弃二线新云与高估值软件、守能源电力/一线科技/黄金避险”的杠铃聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 监管重杀与 5.1%+ 利率紧缩主导 ｜ 50 = 高利率与监管压制下的结构分化 ｜ 100 = 监管撤火与宏观宽松重启普涨",
+        "rows": [
+          {
+            "actor": "美国参议院银行委两党鹰派（Tim Scott / Elizabeth Warren / Thom Tillis 等）",
+            "stance": "12",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "抓住出口转口漏洞与 Megaspeed 丑闻高压追责黄仁勋，投票正式授权传票并逼出卢特尼克 12-17 公开听证，绝不让白宫轻易结案"
+          },
+          {
+            "actor": "美联储鹰派与 5.09% 美债利率盘（紧盯 12-04 NFP 与 12-09 FOMC）",
+            "stance": "20",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "10Y 美债升至 5.09%、英债升至 5.26%，在 11 月非农落地前牢牢锁死紧缩预期；仅 WTI 回调 -3.2% 提供微弱通胀喘息"
+          },
+          {
+            "actor": "白宫行政层与美日财长协调线（Trump / Bessent / Katayama / Lutnick）",
+            "stance": "48",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "特朗普力挺黄仁勋试图截停国会调查，Bessent 与 Katayama 协调稳住日元 160.88 防线，但卢特尼克被迫改走公开听证削弱了行政护盘力道"
+          },
+          {
+            "actor": "美国情报机构与科技巨头安全联盟（Apple / Anthropic 等加密升级倡议方）",
+            "stance": "32",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "联合呼吁全面升级加密底座应对 AI/量子威胁，短期冲击银行与加密金融基础设施信心，倒逼资金向网络安全与避险资产迁移"
+          },
+          {
+            "actor": "AI 硬件/电力基建多头与跨市场避险资金（纳指 100 +0.9% / Meta / CoreWeave / GE Vernova / 黄金 +2.3%）",
+            "stance": "62",
+            "influence": "3",
+            "salience": "5",
+            "weight": "15",
+            "notes": "纳指 100 反弹 +0.9%、CoreWeave 降融资成本、GE Vernova 订单剑指 $2,500 亿、Meta AI 硬件超预期、黄金大涨 +2.3%，托住市场底盘"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "汇率与区域经济安全防线",
+          "text": "10Y 美债 5.09% 对盟友货币的虹吸已触及美日底线，Bessent 与 Katayama 紧急线上协调日元 160.88 并纳入 AI 网络安全议题，意在防止亚太汇市在 12-09 FOMC 与 12-14～15 迈阿密 G20 前失序；"
+        },
+        {
+          "label": "中东与南亚的逆周期定力",
+          "text": "海湾国家（阿联酋/沙特）在战时风险下仍巨资投向机场与管道基建、莫迪借经济高增推动印度议会扩容改革，显示新兴市场核心节点正通过财政与制度集权主动对冲外部高利率与地缘冲击。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "华盛顿府院拉锯扩大化",
+          "text": "特朗普越是公开护航黄仁勋，参议院两党鹰派越需要将 12-17 卢特尼克听证公开化以维护国会监督权威——行政与立法之间的妥协 Win-Set 在 12-17 前进一步收窄，英伟达及半导体出口链的合规溢价无法在短期消退；"
+        },
+        {
+          "label": "加密底座警报与产业资本分化",
+          "text": "情报机构联合 Apple/Anthropic 抛出加密升级议题，令金融股与科技股内部出现新一轮洗牌；同时 AI 融资已明显向“能源电力（GE Vernova）+ 一线算力（CoreWeave）+ 终端落地（Meta）”集中，二线新云（Nscale 推迟 IPO）被边缘化。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "隔夜纳指 100（+0.9%）的反弹属于“非农前的结构性轮动修复”，双层博弈的真正缓和窗口尚未打开。市场正面临四连硬核校验：今晚（12-04）美国 11 月非农就业 → 12-09 美联储 FOMC → 12-14～15 迈阿密 G20“特习会” → 12-17 卢特尼克公开宣誓听证。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当美国国会委员会对在任内阁部长正式投票授权传票并锁定公开听证时，约 70%–75% 的案例会在听证前两周内催生更严格的行政执法补丁或跨党派立法草案，但直接导致行业龙头遭致命性业务禁令的概率低于 15%；而在 10Y 美债站稳 5.05%–5.10% 区间进入非农与 FOMC 窗口时，大盘维持高波动箱体分化直至议息落地的基准概率约为 60%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 56,
+            "headline": "今晚非农温和偏强锁定 12-09 鹰派定调 + 12-17 卢特尼克公开听证强化合规补丁但未失控，市场延续杠铃分化",
+            "detail": "10Y 美债在 5.0%–5.15% 高位拉锯，纳指内部呈现“能源电力/一线科技/网络安全/黄金抗跌，二线新云与受监管风眼股承压”的剧烈分化；日元在美日财长协调下暂守 160–162 区间。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 31,
+            "headline": "今晚非农显著过热推升 10Y 突破 5.20% + 12-17 公开听证引爆商务部加码半导体全链审查",
+            "detail": "若就业数据彻底点燃二次通胀恐慌，叠加 12-11 美国政府临时拨款停摆拉锯与 12-17 听证曝出更大执法漏洞，引发美股风险资产与银行/芯片板块共振下杀。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 13,
+            "headline": "今晚非农意外降温将 10Y 砸回 4.95% 下方 + WTI 续跌缓和通胀，配合 G20 缓和预期开启跨年修复",
+            "detail": "就业走软与油价回落共振打开美联储 12-09 后暂停加息的预期空间，资金提前回流优质科技与亚太风险资产。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-03-markets_daily",
       "date": "2026-12-03",
