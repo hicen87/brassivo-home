@@ -123,8 +123,82 @@
     `;
   };
 
+  const formatDelta = (delta) => {
+    if (delta == null || !Number.isFinite(Number(delta))) return "";
+    const n = Number(delta);
+    if (n > 0) return `▲ +${n.toFixed(1)}`;
+    if (n < 0) return `▼ ${n.toFixed(1)}`;
+    return "→ 0.0";
+  };
+
+  const deltaClass = (delta) => {
+    if (delta == null || !Number.isFinite(Number(delta))) return "is-flat";
+    const n = Number(delta);
+    if (n > 0) return "is-up";
+    if (n < 0) return "is-down";
+    return "is-flat";
+  };
+
+  const getStockHistory = (ticker, weekIdx) => {
+    const tk = String(ticker || "").toUpperCase();
+    const raw = [];
+    for (let i = weekIdx; i < weeks.length; i++) {
+      const w = weeks[i];
+      const hit = (w.stocks || []).find((s) => String(s.ticker || "").toUpperCase() === tk);
+      if (hit) {
+        raw.push({
+          date: w.date,
+          fourDimScore: hit.fourDimScore ?? null,
+          bdmScore: hit.bdmScore ?? null,
+        });
+      }
+    }
+    const historyAsc = [...raw].reverse();
+    let fourDimDelta = null;
+    let bdmDelta = null;
+    let prevDate = "";
+    if (raw.length >= 2) {
+      const curr = raw[0];
+      const prev = raw[1];
+      prevDate = prev.date;
+      if (curr.fourDimScore != null && prev.fourDimScore != null) {
+        fourDimDelta = Number((curr.fourDimScore - prev.fourDimScore).toFixed(1));
+      }
+      if (curr.bdmScore != null && prev.bdmScore != null) {
+        bdmDelta = Number((curr.bdmScore - prev.bdmScore).toFixed(1));
+      }
+    }
+    return { historyAsc, fourDimDelta, bdmDelta, prevDate, isNew: raw.length <= 1 };
+  };
+
+  const renderStockLedgerStrip = (stock, weekIdx) => {
+    const histInfo = getStockHistory(stock.ticker, weekIdx);
+    const hist = histInfo.historyAsc;
+    if (!hist.length) return "";
+    return `
+      <div class="bdm-ledger-strip" style="margin-top:12px">
+        <div class="bdm-ledger-head">
+          <span>个股四维 &amp; BDM 周度历史台账（共 ${escapeHTML(hist.length)} 期）</span>
+          ${histInfo.isNew
+            ? `<span class="bdm-delta-pill is-flat">新入池基线 · 下周更新起呈现周环比</span>`
+            : `<span class="bdm-delta-pill ${deltaClass(histInfo.fourDimDelta)}">四维环比 ${escapeHTML(formatDelta(histInfo.fourDimDelta))} ｜ BDM 环比 ${escapeHTML(formatDelta(histInfo.bdmDelta))}（较 ${escapeHTML((histInfo.prevDate || "").slice(5))}）</span>`}
+        </div>
+        <div class="bdm-ledger-nodes">
+          ${hist.map((p, idx) => `
+            <div class="bdm-node${idx === hist.length - 1 ? " is-latest" : ""}">
+              <time>${escapeHTML(p.date)}</time>
+              <strong>四维 ${p.fourDimScore != null ? escapeHTML(Number(p.fourDimScore).toFixed(1)) : "—"}</strong>
+              <small class="bdm-delta-inline is-flat">BDM ${p.bdmScore != null ? escapeHTML(Number(p.bdmScore).toFixed(1)) : "—"}</small>
+            </div>
+          `).join('<span class="bdm-arrow" aria-hidden="true">→</span>')}
+        </div>
+      </div>
+    `;
+  };
+
   const renderDetail = (stock) => {
     if (!stock) return "";
+    const histInfo = getStockHistory(stock.ticker, state.weekIndex);
     return `
       <details class="detail-card detail-collapsible" id="stock-detail" aria-labelledby="detail-title"${state.detailOpen ? " open" : ""}>
         <summary class="detail-head detail-summary">
@@ -135,17 +209,18 @@
           <div class="detail-scores">
             <div class="detail-score-box">
               <span>四维加权得分</span>
-              <strong>${stock.fourDimScore != null ? escapeHTML(stock.fourDimScore.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(stock.fourDimVerdict)}">${escapeHTML(stock.fourDimVerdict || "—")}</small></strong>
+              <strong>${stock.fourDimScore != null ? escapeHTML(stock.fourDimScore.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(stock.fourDimVerdict)}">${escapeHTML(stock.fourDimVerdict || "—")}</small>${histInfo.fourDimDelta != null ? `<em class="bdm-delta-pill ${deltaClass(histInfo.fourDimDelta)}" style="margin-left:5px;font-style:normal">${escapeHTML(formatDelta(histInfo.fourDimDelta))}</em>` : ""}</strong>
             </div>
             <div class="detail-score-box">
               <span>BDM 博弈均衡</span>
-              <strong>${stock.bdmScore != null ? escapeHTML(stock.bdmScore.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(stock.bdmVerdict)}">${escapeHTML(stock.bdmVerdict || "—")}</small></strong>
+              <strong>${stock.bdmScore != null ? escapeHTML(stock.bdmScore.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(stock.bdmVerdict)}">${escapeHTML(stock.bdmVerdict || "—")}</small>${histInfo.bdmDelta != null ? `<em class="bdm-delta-pill ${deltaClass(histInfo.bdmDelta)}" style="margin-left:5px;font-style:normal">${escapeHTML(formatDelta(histInfo.bdmDelta))}</em>` : ""}</strong>
             </div>
             <span class="collapse-hint" aria-hidden="true"></span>
           </div>
         </summary>
         <div class="detail-collapse-body">
           ${stock.overboughtWarning ? `<div class="overbought-banner" role="alert">${escapeHTML(stock.overboughtWarning)}</div>` : ""}
+          ${renderStockLedgerStrip(stock, state.weekIndex)}
           ${renderEpsDetailStrip(stock.ticker)}
 
           ${stock.sections?.length ? `
@@ -216,6 +291,13 @@
                 const rankNum = idx + 1;
                 const isSel = active && s.ticker === active.ticker;
                 const sc = s.fourDimScore ?? 0;
+                const hInfo = getStockHistory(s.ticker, state.weekIndex);
+                const fourDimBadge = hInfo.isNew
+                  ? `<span class="bdm-delta-inline is-flat" style="margin-left:4px">新</span>`
+                  : (hInfo.fourDimDelta != null ? `<span class="bdm-delta-inline ${deltaClass(hInfo.fourDimDelta)}" style="margin-left:4px">${escapeHTML(formatDelta(hInfo.fourDimDelta))}</span>` : "");
+                const bdmBadge = hInfo.isNew
+                  ? `<br><span class="bdm-delta-inline is-flat">新入池</span>`
+                  : (hInfo.bdmDelta != null ? `<br><span class="bdm-delta-inline ${deltaClass(hInfo.bdmDelta)}">${escapeHTML(formatDelta(hInfo.bdmDelta))}</span>` : "");
                 return `
                   <tr class="${isSel ? "is-selected" : ""}" data-ticker="${escapeHTML(s.ticker)}">
                     <td class="rank-num">#${escapeHTML(rankNum)}</td>
@@ -225,10 +307,10 @@
                     <td class="num">${escapeHTML(s.pe)}</td>
                     <td class="num">${escapeHTML(s.roic)}</td>
                     <td>
-                      <div class="score-pill">${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"} <span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span></div>
+                      <div class="score-pill">${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"} <span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span>${fourDimBadge}</div>
                       <div class="score-bar${sc < 68 ? " is-mid" : ""}" aria-hidden="true"><span style="width:${Math.min(100, Math.max(0, sc))}%"></span></div>
                     </td>
-                    <td class="num"><strong>${s.bdmScore != null ? escapeHTML(s.bdmScore.toFixed(1)) : "—"}</strong> <small>${escapeHTML(s.bdmVerdict || "")}</small></td>
+                    <td class="num"><strong>${s.bdmScore != null ? escapeHTML(s.bdmScore.toFixed(1)) : "—"}</strong> <small>${escapeHTML(s.bdmVerdict || "")}</small>${bdmBadge}</td>
                     ${showEps ? `<td>${renderEpsCell(s.ticker)}</td>` : ""}
                     <td>
                       <span class="zone-tag ${zoneClass(s.currentZone)}">${escapeHTML(s.currentZone)}</span>
@@ -276,20 +358,6 @@
           tag: "COMMODITY MACRO · GLD / COMEX GC",
           ...dataset.goldMacro,
         }] : []);
-    const formatDelta = (delta) => {
-      if (delta == null || !Number.isFinite(Number(delta))) return "";
-      const n = Number(delta);
-      if (n > 0) return `▲ +${n.toFixed(1)}`;
-      if (n < 0) return `▼ ${n.toFixed(1)}`;
-      return "→ 0.0";
-    };
-    const deltaClass = (delta) => {
-      if (delta == null || !Number.isFinite(Number(delta))) return "is-flat";
-      const n = Number(delta);
-      if (n > 0) return "is-up";
-      if (n < 0) return "is-down";
-      return "is-flat";
-    };
     const renderBdmHistoryStrip = (item) => {
       const hist = Array.isArray(item.history) ? item.history : [];
       if (!hist.length) return "";
