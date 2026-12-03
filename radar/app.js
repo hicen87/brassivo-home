@@ -276,8 +276,74 @@
           tag: "COMMODITY MACRO · GLD / COMEX GC",
           ...dataset.goldMacro,
         }] : []);
+    const formatDelta = (delta) => {
+      if (delta == null || !Number.isFinite(Number(delta))) return "";
+      const n = Number(delta);
+      if (n > 0) return `▲ +${n.toFixed(1)}`;
+      if (n < 0) return `▼ ${n.toFixed(1)}`;
+      return "→ 0.0";
+    };
+    const deltaClass = (delta) => {
+      if (delta == null || !Number.isFinite(Number(delta))) return "is-flat";
+      const n = Number(delta);
+      if (n > 0) return "is-up";
+      if (n < 0) return "is-down";
+      return "is-flat";
+    };
+    const renderBdmHistoryStrip = (item) => {
+      const hist = Array.isArray(item.history) ? item.history : [];
+      if (!hist.length) return "";
+      let sparkSvg = "";
+      if (hist.length >= 2) {
+        const w = 140;
+        const h = 34;
+        const pad = 6;
+        const scores = hist.map((p) => Number(p.bdmScore) || 50);
+        const minV = Math.min(...scores, 35);
+        const maxV = Math.max(...scores, 65);
+        const span = Math.max(10, maxV - minV);
+        const pts = scores.map((v, i) => {
+          const x = pad + (i / (scores.length - 1)) * (w - pad * 2);
+          const y = h - pad - ((v - minV) / span) * (h - pad * 2);
+          return `${x.toFixed(1)},${y.toFixed(1)}`;
+        });
+        const last = pts[pts.length - 1].split(",");
+        const stroke = (item.bdmDelta ?? 0) > 0 ? "#166534" : ((item.bdmDelta ?? 0) < 0 ? "#991b1b" : "#475569");
+        sparkSvg = `
+          <svg class="bdm-spark" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-label="BDM 博弈均衡趋势折线">
+            <polyline fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${pts.join(" ")}" />
+            <circle cx="${last[0]}" cy="${last[1]}" r="3" fill="${stroke}" />
+          </svg>
+        `;
+      }
+      return `
+        <div class="bdm-ledger-strip">
+          <div class="bdm-ledger-head">
+            <span>BDM 博弈均衡历史台账（共 ${escapeHTML(hist.length)} 期）</span>
+            ${item.bdmDelta != null ? `<span class="bdm-delta-pill ${deltaClass(item.bdmDelta)}">环比 ${escapeHTML(formatDelta(item.bdmDelta))}（较 ${escapeHTML((item.prevDate || "").slice(5))} · ${escapeHTML(Number(item.prevBdmScore).toFixed(1))}）</span>` : `<span class="bdm-delta-pill is-flat">首期基线建档 · 下期更新起呈现环比变化</span>`}
+          </div>
+          <div class="bdm-ledger-body">
+            <div class="bdm-ledger-nodes">
+              ${hist.map((p, idx) => {
+                const prev = idx > 0 ? hist[idx - 1] : null;
+                const d = prev && p.bdmScore != null && prev.bdmScore != null ? Number((p.bdmScore - prev.bdmScore).toFixed(1)) : null;
+                return `
+                  <div class="bdm-node${idx === hist.length - 1 ? " is-latest" : ""}">
+                    <time>${escapeHTML(p.date)}</time>
+                    <strong>${p.bdmScore != null ? escapeHTML(Number(p.bdmScore).toFixed(1)) : "—"}</strong>
+                    ${d != null ? `<small class="bdm-delta-inline ${deltaClass(d)}">${escapeHTML(formatDelta(d))}</small>` : `<small class="bdm-delta-inline is-flat">基线</small>`}
+                  </div>
+                `;
+              }).join('<span class="bdm-arrow" aria-hidden="true">→</span>')}
+            </div>
+            ${sparkSvg}
+          </div>
+        </div>
+      `;
+    };
+
     const commodityMeta = commodities.length
-      ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} BDM ${c.bdmScore != null ? c.bdmScore.toFixed(1) : "—"}`).join(" / ")}`
+      ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} BDM ${c.bdmScore != null ? c.bdmScore.toFixed(1) : "—"}${c.bdmDelta != null ? ` (${formatDelta(c.bdmDelta)})` : ""}`).join(" / ")}`
       : "纯利益分析法 2.0（谢林 × BDM × 帕特南）";
 
     root.innerHTML = `
@@ -346,7 +412,7 @@
                 ${item.bdmScore != null ? `
                   <div class="detail-score-box">
                     <span>BDM 博弈均衡</span>
-                    <strong>${escapeHTML(item.bdmScore.toFixed(1))}<small>${escapeHTML(item.bdmVerdict || "")}</small></strong>
+                    <strong>${escapeHTML(item.bdmScore.toFixed(1))}<small>${escapeHTML(item.bdmVerdict || "")}</small>${item.bdmDelta != null ? `<em class="bdm-delta-pill ${deltaClass(item.bdmDelta)}" style="margin-left:6px;font-style:normal">${escapeHTML(formatDelta(item.bdmDelta))}</em>` : ""}</strong>
                   </div>
                 ` : ""}
                 <span class="collapse-hint" aria-hidden="true"></span>
@@ -354,6 +420,7 @@
             </summary>
             <div class="detail-collapse-body">
               ${item.summary ? `<div class="positioning-box"><strong>核心状态：</strong>${escapeHTML(item.summary)}</div>` : ""}
+              ${renderBdmHistoryStrip(item)}
 
               ${(item.schelling?.length || item.bdmPlayers?.length || item.putnam?.length || item.scenarios?.length) ? `
                 <div class="framework-band" style="margin-top:6px">

@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-03 21:33 CST",
+  "updatedAt": "2026-12-03 21:47 CST",
   "latestDate": "2026-12-01",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-03",
@@ -119,6 +119,21 @@ window.BRASSIVO_RADAR_DATA = {
           "prob": 25,
           "text": "空头情景：12-04 非农超预期强劲且 12-09 FOMC 释放 2027 年继续加息鹰派信号，10Y 重返 5.10%+、现货金回吐涨幅下探 $3,450–$3,550（25%）：紧缩主线重新接管定价，避险脉冲迅速消退。"
         }
+      ],
+      "prevDate": "2026-11-28",
+      "prevBdmScore": 46.7,
+      "bdmDelta": 5.0,
+      "history": [
+        {
+          "date": "2026-11-28",
+          "bdmScore": 46.7,
+          "bdmVerdict": "震荡"
+        },
+        {
+          "date": "2026-12-03",
+          "bdmScore": 51.7,
+          "bdmVerdict": "中性震荡"
+        }
       ]
     },
     {
@@ -218,6 +233,16 @@ window.BRASSIVO_RADAR_DATA = {
           "kind": "bear",
           "prob": 20,
           "text": "空头情景：中东航运缓和叠加 12-04 非农/12-09 FOMC 强化紧缩担忧，布油回落至 $85 下方、USO 回测 MA200 $131（20%）：风险溢价迅速回吐，市场重新交易高利率下的需求放缓与美国增产周期。"
+        }
+      ],
+      "prevDate": "",
+      "prevBdmScore": null,
+      "bdmDelta": null,
+      "history": [
+        {
+          "date": "2026-12-02",
+          "bdmScore": 56.3,
+          "bdmVerdict": "偏多震荡"
         }
       ]
     }
@@ -319,6 +344,21 @@ window.BRASSIVO_RADAR_DATA = {
         "kind": "bear",
         "prob": 25,
         "text": "空头情景：12-04 非农超预期强劲且 12-09 FOMC 释放 2027 年继续加息鹰派信号，10Y 重返 5.10%+、现货金回吐涨幅下探 $3,450–$3,550（25%）：紧缩主线重新接管定价，避险脉冲迅速消退。"
+      }
+    ],
+    "prevDate": "2026-11-28",
+    "prevBdmScore": 46.7,
+    "bdmDelta": 5.0,
+    "history": [
+      {
+        "date": "2026-11-28",
+        "bdmScore": 46.7,
+        "bdmVerdict": "震荡"
+      },
+      {
+        "date": "2026-12-03",
+        "bdmScore": 51.7,
+        "bdmVerdict": "中性震荡"
       }
     ]
   },
