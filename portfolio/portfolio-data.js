@@ -1,6 +1,6 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-03 20:14 CST",
-  "asOf": "2026-12-03",
+  "updatedAt": "2026-12-04 06:08 CST",
+  "asOf": "2026-12-04",
   "regime": {
     "key": "defensive",
     "label": "防守档",
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 40.0,
-      "radarStatus": "71.1 看多 · 合理分批配置区",
+      "radarStatus": "71.1 看多 · 高性价比击球区（隐含 13.0%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -84,7 +84,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 30.0,
-      "radarStatus": "67.0 看多 · 合理分批配置区",
+      "radarStatus": "67.0 看多 · 合理分批配置区（隐含 12.0%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 40.0,
-      "radarStatus": "66.8 看多 · 透支高估区 · ⚠️超买",
+      "radarStatus": "66.8 看多 · 合理分批配置区（隐含 11.0%）",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 30.0,
-      "radarStatus": "65.2 看多 · 合理分批配置区",
+      "radarStatus": "65.2 看多 · 高性价比击球区（隐含 12.8%）",
       "radarLink": "/radar/#GOOG"
     },
     {
@@ -120,7 +120,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 25.0,
-      "radarStatus": "63.0 中性 · 合理分批配置区",
+      "radarStatus": "63.0 中性 · 高性价比击球区（隐含 13.8%）",
       "radarLink": "/radar/#AMZN"
     },
     {
@@ -132,7 +132,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 40.0,
-      "radarStatus": "62.3 中性 · 透支高估区 · ⚠️超买",
+      "radarStatus": "62.3 中性 · 观察等待区（隐含 8.6%） · ⚠️超买",
       "radarLink": "/radar/#AAPL"
     },
     {
@@ -157,9 +157,9 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     },
     {
       "date": "2026-12-03（周四）",
-      "event": "黄仁勋参议院银行委员会公开宣誓听证",
+      "event": "黄仁勋参议院银行委员会公开宣誓听证（✅ 已落地）",
       "kind": "周中补录事件",
-      "plan": "评估听证是否升级对台积电/先进封装的 301/出口管制外溢风险（商务部长卢特尼克已在传票威胁下让步，改定 12-17 闭门宣誓面谈）；空仓期严守观望纪律，不提前博弈。"
+      "plan": "两党高压质询英伟达芯片转口与 Megaspeed 丑闻，特朗普公开护盘；但参院银行委已压倒性投票正式授权对商务部长卢特尼克签发传票，逼出 12-17 公开听证，空仓期继续严守观望纪律。"
     },
     {
       "date": "2026-12-04（周五）",
@@ -205,9 +205,9 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     },
     {
       "date": "2026-12-17（周四）",
-      "event": "美国商务部长卢特尼克参院银行委闭门宣誓面谈",
+      "event": "美国商务部长卢特尼克参院银行委公开宣誓听证（原闭门升级·已授权传票背书）",
       "kind": "周中补录事件",
-      "plan": "参院追查英伟达对华芯片出口管制执法的延续节点；重点观察是否外溢至台积电/先进封装的新一轮实体清单或硬件审查，建仓后严守硬件/关税敏感子因子 ≤35% 上限。"
+      "plan": "参院银行委 12-03 压倒性投票授权传票，卢特尼克被迫由闭门面谈改走公开听证；重点观察出口管制执法追责是否外溢至台积电/先进封装的新一轮实体清单或硬件审查，建仓后严守硬件/关税敏感子因子 ≤35% 上限。"
     },
     {
       "date": "任意交易日（突发）",
