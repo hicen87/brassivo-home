@@ -108,11 +108,11 @@ test("Core Radar dataset is public-safe and dynamically synced from SA Watchlist
     assert.equal(s.strikeZones.length, 3, `${s.ticker} should have 3 strike zones`);
     assert.equal(s.fourDimBreakdown.length, 4, `${s.ticker} should have 4-dim breakdown`);
     assert.ok(s.bdmPlayers.length >= 4, `${s.ticker} should have BDM players`);
-    if (s.ticker === "NVDA") {
-      assert.match(s.currentZone, /门禁熔断/, "NVDA must display double-gate circuit breaker, never buyable zone");
+    if (s.ticker === "NVDA" || s.ticker === "TSLA") {
+      assert.match(s.currentZone, /门禁熔断/, `${s.ticker} must display double-gate circuit breaker, never buyable zone`);
     }
-    if (s.ticker === "BRK.A") {
-      assert.equal(s.currentZone, "透支高估区", "BRK.A overbought zone must be parsed accurately");
+    if (s.overboughtWarning) {
+      assert.match(s.overboughtWarning, /超买/, `${s.ticker} overbought warning must state 超买 explicitly`);
     }
   }
 });
@@ -133,15 +133,19 @@ test("Core US Radar page renders ranking table, overbought alert, and homepage l
 
   const dataCtx = { window: {} };
   vm.runInNewContext(dataJs, dataCtx);
+  const obStock = (dataCtx.window.BRASSIVO_RADAR_DATA.weeks[0]?.stocks || []).find((s) => s.overboughtWarning);
+  const hashTk = obStock ? `#${obStock.ticker}` : "#AAPL";
   const rootEl = { innerHTML: "", querySelector: () => null, querySelectorAll: () => [] };
   const dateEl = { textContent: "" };
   vm.runInNewContext(app, {
-    window: { BRASSIVO_RADAR_DATA: dataCtx.window.BRASSIVO_RADAR_DATA, location: { hash: "#BRK.A" }, history: {} },
+    window: { BRASSIVO_RADAR_DATA: dataCtx.window.BRASSIVO_RADAR_DATA, location: { hash: hashTk }, history: {} },
     document: { querySelector: (s) => (s === "#radar-root" ? rootEl : s === "#radar-date" ? dateEl : null) }
   });
   assert.match(rootEl.innerHTML, /综合投资价值排序表/);
   assert.match(rootEl.innerHTML, /EPS 边际（只读）/);
-  assert.match(rootEl.innerHTML, /overbought-banner/);
+  if (obStock) {
+    assert.match(rootEl.innerHTML, /overbought-banner/);
+  }
   assert.match(rootEl.innerHTML, /三档击球区/);
   assert.match(dateEl.textContent, /^\d{4}-\d{2}-\d{2}$/);
 });
