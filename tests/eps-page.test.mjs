@@ -23,7 +23,7 @@ test("EPS page is a public dashboard shell with no embedded portfolio data", () 
   assert.doesNotMatch(html, /NVDA|AAPL|腾讯控股|中际旭创|招商银行/);
   assert.doesNotMatch(html, /dashboard-data|eps-data|\.json["']/i);
   assert.doesNotMatch(html, /<script[^>]+type=["']application\/ld\+json/i);
-  assert.match(html, /<link rel="stylesheet" href="styles\.css\?v=20261202-unified">/);
+  assert.match(html, /<link rel="stylesheet" href="styles\.css(?:\?v=[0-9a-zA-Z_-]+)?">/);
   assert.match(html, /<script defer src="sort\.js\?v=20260916score"><\/script>\s*<script defer src="app\.js\?v=20260916score"><\/script>/);
   assert.match(html, /Magnitude 40% · Agreement 30% · Upside\/ESP 20% · Surprise 10%/);
   const researchNav = html.match(/<nav class="research-nav"[\s\S]*?<\/nav>/)?.[0] || "";

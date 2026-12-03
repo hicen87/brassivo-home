@@ -62,11 +62,17 @@ select:focus-visible {
 }
 
 .site-header {
+  position: sticky;
+  top: 0;
+  z-index: 60;
   display: flex;
   align-items: center;
   gap: 26px;
   min-height: 72px;
   border-bottom: 1px solid var(--line);
+  background: rgba(246, 247, 249, .94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
 }
 
 .brand {
@@ -417,7 +423,7 @@ footer a { text-decoration: underline; text-underline-offset: 3px; }
 [hidden] { display: none !important; }
 
 @media (max-width: 1100px) {
-  .site-header { display: block; position: relative; padding: 17px 0 10px; }
+  .site-header { display: block; position: sticky; top: 0; padding: 17px 0 10px; }
   .research-nav { margin: 11px 0 0; }
   .research-nav a:first-child { padding-left: 0; }
 }
