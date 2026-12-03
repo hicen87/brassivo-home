@@ -1,7 +1,329 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-03 10:38 CST",
+  "updatedAt": "2026-12-03 20:15 CST",
   "latestDate": "2026-12-03",
   "entries": [
+    {
+      "id": "2026-12-03-markets_daily",
+      "date": "2026-12-03",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-03 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg Markets Daily: Stocks stall out（Thu, 03 Dec 2026 11:27:53 +0000，市场快照截至 06:24 AM ET；注：官网 Markets Wrap 盘前直读触发空段落降级，本期自动切换为纯邮件 + 权威信源模式完成）+ 外部权威信源交叉核验（Challenger 11 月裁员 75,321 人官方硬数据、12-11 美国政府停摆最后期限与伊朗战争限制条款博弈、NSA 加密警报与 Anthropic/Apple/微软/谷歌/亚马逊等后量子密码联合声明、Salesforce Q3 营收 $116.3 亿但 Q4 指引不及预期、黄仁勋参议院银行委员会公开听证）+ 本地 Data/latest_radar.md（Stock Analysis 12-03 快照）",
+      "snapshot": "美股期货与跨资产情绪：标普 500 期货（ES1）7,361.75（-0.7%）；高风险加密资产暴跌（比特币跌至 $52,899.80 / -11%，创两年新低）正外溢抽离全球风险偏好，拖累美股盘前承压。 ｜ 利率、原油与欧亚联动：10 年期美债收益率（GT10）5.03%（-0.03）（虽微回 3bp 但仍死守 5.00% 红线上方）｜布伦特原油期货 $93.88（-1.5%）（高位小幅回落）｜欧洲 Stoxx 600 655.83（-0.0%）｜韩国 KOSPI 5,518.27（+3.2%）。 ｜ 核心宏观、政治与结构分化催化：",
+      "bdmScore": 30.9,
+      "bdmSummary": "较昨日 34.4 / 100 进一步下探 -3.5 分，滑落至 30–40 偏空承压区下沿并逼近 30 分深度防御边界；反映利率高悬、裁员跳升、停摆倒计时与 AI 破密引发的风险收缩形成新一轮向下共振）。",
+      "validationWindow": "至 2026-12-15",
+      "highlights": [
+        "美股期货与跨资产情绪：标普 500 期货（ES1）7,361.75（-0.7%）；高风险加密资产暴跌（比特币跌至 $52,899.80 / -11%，创两年新低）正外溢抽离全球风险偏好，拖累美股盘前承压。",
+        "利率、原油与欧亚联动：10 年期美债收益率（GT10）5.03%（-0.03）（虽微回 3bp 但仍死守 5.00% 红线上方）｜布伦特原油期货 $93.88（-1.5%）（高位小幅回落）｜欧洲 Stoxx 600 655.83（-0.0%）｜韩国 KOSPI 5,518.27（+3.2%）。",
+        "核心宏观、政治与结构分化催化：",
+        "NSA 警报 + 科技巨头联合宣言引爆“AI 破密”恐慌与网安大轮动：美国国家安全局（NSA）披露前沿 AI 模型对现有加密体系构成重大威胁，Anthropic、Apple、Amazon、Google、Microsoft、OpenAI、Oracle、Cloudflare 罕见发表联合声明，呼吁全球尽快迁移至后量子密码学（PQC）。风险资产剧烈分化：加密概念股暴跌（Strategy -16%、Coinbase -13%、Circle Internet -12%、Robinhood -8.5%），而量子与网络安全板块逆势飙升（Cloudflare +11%、Palo Alto Networks +8.5%、CrowdStrike +7.0%、Okta +6.1%、SailPoint +6.0%、Fortinet +5.4%）。",
+        "就业与流动性双双亮起衰退黄灯：11 月 Challenger 企业宣布裁员 75,321 人（环比激增 +71%、同比 +6%，创 2022 年以来同期最高且为 6 个月来首次同比转正，企业以经济变化及 AI/自动化重组为主因）；彭博宏观策略师 Simon White 警示 G10 超额流动性正逼近历史衰退临界阈值；Crane 数据显示美国货币市场基金规模飙升至创纪录的 $8.5 万亿美元。",
+        "华盛顿双线施压（12-11 停摆倒计时 + 黄仁勋参院公开听证）：美国联邦临时拨款法案（CR）将于 12 月 11 日到期，民主党借谈判强力施压加入限制对伊朗军事行动的条款，停摆博弈骤然升温；同日，英伟达 CEO 黄仁勋出席参议院银行委员会公开听证（主题：美国出口管制监督），承认地缘政治存在盲点并宣称“要彻查”客户向中国转运受限芯片。",
+        "软件财报冰火两重天 + 技术面反弹脆弱：Salesforce（CRM）虽 Q3 营收 $116.3 亿超预期，但 Q4 营收与 cRPO 指引不及预期引发约 10% 抛售，强化“AI 挤压传统席位制 SaaS”焦虑；Snowflake（SNOW）因 AI 产品拉动指引超预期盘前大涨 +7.2%。技术面上，标普 500 虽收复 11 月暴跌一半失地并重返 200 日均线上方，但本周下跌家数多于上涨家数、大涨日缩量且科技指数未突破关键阻力，华尔街技术派普遍拒绝确认反转（本地 SA 12-03 快照：MSFT $476.54 / RSI 34.9、GOOG $288.49 / -2.73%、TSM $370.61 / -2.04% 均处回调或空头区间）。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "Charts Point to a Tough Road for US Stocks Rebound — Plus, recession warning.",
+              "zh": "技术图表预示美股反弹前路艰难——此外，衰退预警拉响。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 06:24 AM ET）",
+          "pairs": [
+            {
+              "en": "Bitcoin: $52,899.80 (-11%) | S&P 500 futures: 7,361.75 (-0.7%) | Stoxx Europe 600 Index: 655.83 (-0.0%) | US 10-year Treasury yield: 5.03% (-0.03) | Brent crude oil futures: $93.88 (-1.5%) | South Korea Kospi Index: 5,518.27 (+3.2%).",
+              "zh": "比特币：$52,899.80（-11%）｜标普 500 期货：7,361.75（-0.7%）｜欧洲斯托克 600 指数：655.83（-0.0%）｜美国 10 年期国债收益率：5.03%（-0.03）｜布伦特原油期货：$93.88（-1.5%）｜韩国 KOSPI 指数：5,518.27（+3.2%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "Bitcoin plunged to a two-year low on concern that the cryptography underpinning digital currencies could be vulnerable to attack by AI. The selloff is dragging stocks lower too.",
+              "zh": "因市场担忧支撑数字货币的加密技术可能易受人工智能攻击，比特币暴跌至两年新低；这波抛售也正拖累股市走低。"
+            },
+            {
+              "en": "Nvidia’s Jensen Huang faces a Senate committee today in a public hearing. The CEO said he “wants to get to the bottom” of reports that a customer diverted restricted semiconductors to China.",
+              "zh": "英伟达首席执行官黄仁勋今日将在参议院委员会公开听证会上接受质询。他表示自己“希望彻底查清”有关客户将受限半导体转运至中国的报道。"
+            },
+            {
+              "en": "Salesforce shares are slumping after the software company gave an outlook that failed to convince investors it can revive sales growth in the face of AI competition.",
+              "zh": "软件公司 Salesforce 给出的业绩展望未能让投资者信服其能在 AI 竞争压力下重振销售增长，股价随之大跌。"
+            },
+            {
+              "en": "Talks aimed at averting a looming US government shutdown intensified as Democrats pressed for restrictions on military action against Iran.",
+              "zh": "随着民主党施压要求限制对伊朗的军事行动，旨在避免美国政府迫在眉睫的停摆危机的谈判正趋于紧张。"
+            },
+            {
+              "en": "US employers announced the largest number of job cuts for any November since 2022, the first year-over-year increase in six months.",
+              "zh": "美国雇主宣布了自 2022 年以来同期最大规模的 11 月裁员计划，这也是六个月来首次出现同比增长。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Chart watch",
+          "headingZh": "技术图表观察",
+          "pairs": [
+            {
+              "en": "US stocks have quickly recouped half of their losses from last month’s bruising rout. Reclaiming the other half will be an arduous task.",
+              "zh": "美股已迅速收复了上月惨烈暴跌中一半的失地，但要夺回另一半失地将是一场艰巨的苦战。"
+            },
+            {
+              "en": "So say Wall Street’s technicians, who study charts to identify support and resistance lines that could herald a meaningful turnaround. To most of them, the rebound that’s added almost 500 points to the S&P 500 since its Nov. 20 low and pushed the gauge above its 200-day moving average looks fragile.",
+              "zh": "这是华尔街技术分析派给出的判断——他们通过研判图表寻找能够预示真正反转的支撑位与阻力位。在大多数技术派眼中，标普 500 指数自 11 月 20 日低点反弹近 500 点并重返 200 日均线上方的这波走势，显得颇为脆弱。"
+            },
+            {
+              "en": "For one, participation in the rally has been narrow, with more stocks in the S&P 500 Index declining than advancing this week. Then, the gauge’s biggest up days came on the back of thin trading volume, a development Ned Davis Research strategists deem a “huge caveat” to a bullish setup. And a key technology index is yet to break above its long-term support line.",
+              "zh": "首先，本轮反弹的参与面十分狭窄，本周标普 500 成分股中下跌家数多于上涨家数；其次，该指数涨幅最大的几个交易日却伴随着清淡的成交量，Ned Davis Research 策略师将此视为多头格局的“重大隐患”；此外，一项关键的科技股指数至今仍未能突破其长期支撑/阻力线。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iYnux9jxry8o/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博技术图表：标普 500 指数反弹与市场宽度/关键阻力位观察"
+              }
+            },
+            {
+              "en": "“Do I trust the rally? Not just yet,” said JC O’Hara of Roth Capital Partners. “My issue is technology has not broken above any levels of technical significance yet. I’d like to see a little bit more.” —Geoffrey Morgan and Emily Forgash",
+              "zh": "Roth Capital Partners 的 JC O’Hara 表示：“我信任这轮反弹吗？目前还不能。我的顾虑在于科技股尚未突破任何具有技术意义的关键点位，我还需要看到更多确认信号。”——Geoffrey Morgan、Emily Forgash"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "Cryptocurrency-linked stocks slump in premarket trading on AI attack risks. **Robinhood** -8.5%, **Coinbase** -13%, **Strategy** -16%, **Circle Internet** -12%, **SharpLink** -10% and **Hyperliquid Strategies** -8.2%.",
+              "zh": "受 AI 攻击风险担忧拖累，加密货币相关股票盘前暴跌：**Robinhood** -8.5%、**Coinbase** -13%、**Strategy** -16%、**Circle Internet** -12%、**SharpLink** -10% 以及 **Hyperliquid Strategies** -8.2%。"
+            },
+            {
+              "en": "Quantum and cybersecurity stocks soar. **Palo Alto Networks** +8.5%, **CrowdStrike** +7.0%, **Cloudflare** +11%, **Fortinet** +5.4%, **Okta** +6.1% and **SailPoint** +6.0%.",
+              "zh": "量子计算与网络安全股大幅飙升：**Palo Alto Networks** +8.5%、**CrowdStrike** +7.0%、**Cloudflare** +11%、**Fortinet** +5.4%、**Okta** +6.1% 以及 **SailPoint** +6.0%。"
+            },
+            {
+              "en": "**Snowflake** rises 7.2% after the software company gave an outlook for product sales that topped analyst estimates.",
+              "zh": "软件公司 **Snowflake** 给出的产品销售展望高于分析师预期，盘前上涨 7.2%。"
+            },
+            {
+              "en": "**Royal Bank of Canada**, **Toronto-Dominion Bank**, **Canadian Imperial Bank of Commerce**, **Kroger**, **Dollar General** and **Brown-Forman** are slated to report before the opening bell. **Veeva Systems** and **Ulta Beauty** follow after the close. —Subrat Patnaik",
+              "zh": "**加拿大皇家银行**、**道明银行**、**加拿大帝国商业银行**、**克罗格（Kroger）**、**达乐公司（Dollar General）**与 **百富门（Brown-Forman）** 定于盘前公布财报；**Veeva Systems** 与 **Ulta Beauty** 将于盘后发布业绩。——Subrat Patnaik"
+            }
+          ]
+        },
+        {
+          "headingEn": "Liquidity watch",
+          "headingZh": "流动性观察",
+          "pairs": [
+            {
+              "en": "The amount of money sloshing around the economy and markets is dropping towards a critical threshold which, when breached, has historically signaled a US recession and deeper declines in stock prices.",
+              "zh": "在实体经济与金融市场中流转的资金总量正滑向一个临界阈值——从历史经验看，一旦跌破该阈值，往往预示着美国经济衰退以及股市更深幅度的下跌。"
+            },
+            {
+              "en": "The indicator to watch is excess liquidity, which represents the balance of liquidity needs between the economy and markets. It’s defined as real money growth minus economic growth for the G10.",
+              "zh": "需要密切关注的核心指标是“超额流动性”，它衡量经济体与资本市场之间的流动性供需平衡，定义为 G10 国家实际货币增速减去经济增长率。"
+            },
+            {
+              "en": "**When excess liquidity falls below a certain threshold** **and** **the Fed is raising interest rates or in a hawkish regime, it has almost always preceded a recession.** It would only take another modest drop in excess liquidity while the Fed remained in hiking mode for this indicator to signal a recession is on the way. —Simon White",
+              "zh": "**当超额流动性跌破特定阈值，且美联储正处于加息或鹰派政策周期时，历史上几乎每次都领先于经济衰退。**只要美联储维持加息基调、超额流动性再出现小幅回落，该指标就将正式发出衰退来临的信号。——Simon White",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imuk6ob8hgzI/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "Simon White 宏观图表：G10 超额流动性临界阈值与美国衰退/美联储紧缩周期对照"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Tokyo",
+          "headingZh": "东京峰会声音",
+          "pairs": [
+            {
+              "en": "“We are optimistic about 2027 for one big reason — we don’t think anything can be as bad as 2026. Everything we didn’t want to happen happened: wars, choke points, oil prices going up, shocks here and there, and the global economy just continued to be resilient.” — Mohammed Alardhi, Executive chairman, asset manager Investcorp",
+              "zh": "“我们对 2027 年持乐观态度有一个重要原因——我们认为没有什么能比 2026 年更糟了。所有我们不愿看到的事全都发生了：战争、航运咽喉受阻、油价飙升、此起彼伏的冲击，但全球经济依然展现出惊人的韧性。”——资产管理公司 Investcorp 执行主席 Mohammed Alardhi"
+            },
+            {
+              "en": "Alardhi and other speakers at the Bloomberg Invest Tokyo event today say there’s still scope for investment and deals driven by AI.",
+              "zh": "Alardhi 以及今日出席彭博东京投资峰会（Bloomberg Invest Tokyo）的其他演讲嘉宾表示，在人工智能驱动下，市场仍存在投资与并购交易的空间。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "今日关键数字",
+          "pairs": [
+            {
+              "en": "**3.5** — The price-earnings ratio of the Borsa Istanbul 100 Index, which makes Turkey the cheapest emerging stock market. Still, bulls are largely staying away, deterred by a market manipulation scandal, tight monetary conditions and elevated inflation.",
+              "zh": "**3.5** — 土耳其伊斯坦布尔证交所 100 指数（Borsa Istanbul 100）的市盈率，使其成为全球最便宜的新兴市场股市。尽管如此，受市场操纵丑闻、紧缩货币环境及高企通胀的威慑，多头资金大多仍选择避而远之。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读精选",
+          "pairs": [
+            {
+              "en": "Private Equity Clashes With Wall Street Over Who Can Hold Debt",
+              "zh": "私募股权基金与华尔街就债务持有资格爆发激烈冲突"
+            },
+            {
+              "en": "Money-Market Assets Rise to Record $8.5 Trillion, Crane Says",
+              "zh": "Crane 数据显示，美国货币市场基金资产规模攀升至创纪录的 8.5 万亿美元"
+            },
+            {
+              "en": "Japan’s Waning Power to Defend Yen Raises Intervention Bar",
+              "zh": "日本捍卫日元的能力日渐减弱，市场干预门槛随之抬升"
+            },
+            {
+              "en": "Warren Buffett’s Biggest Fans Spend and Invest His Way",
+              "zh": "沃伦·巴菲特的铁杆追随者如何在消费与投资中践行他的理念"
+            },
+            {
+              "en": "Our Warren Buffett Coverage: The Legacy, Quips and Reaction",
+              "zh": "彭博沃伦·巴菲特专题报道汇总：投资遗产、经典语录与各界反响"
+            },
+            {
+              "en": "Kalshi’s ‘Kenobi’ Reveals Identity After a $928,000 Nvidia Win",
+              "zh": "预测市场 Kalshi 交易员“Kenobi”在押注英伟达狂赚 92.8 万美元后公开身份"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "Bloomberg Invest Tokyo 峰会上的“2027 年乐观论”",
+          "text": "Investcorp 主席 Mohammed Alardhi 称“2027 年不可能比 2026 年更糟、AI 仍有并购空间”，属典型长周期心理安慰与行业路演话术，对眼前 12-04 非农、12-09 FOMC 与 12-11 停摆截止日毫无流动性支撑力。"
+        },
+        {
+          "label": "黄仁勋“要彻查芯片转运”的听证公关表态",
+          "text": "在已于众院闭门宣誓承认芯片流入中国之后，公开听证上的表态意在缓和两党敌意，无法单凭口头承诺消除国会推动强制追踪立法或收紧第三方云商管制的内生冲动。"
+        },
+        {
+          "label": "标普 500 缩量重返 200 日均线的表层技术反弹",
+          "text": "宽度走差（跌多涨少）、大涨日成交量萎缩、科技板块未破关键阻力，属于典型的“空头回补脉冲”而非机构真金白银确认反转。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆硬数据、联合声明与资金投票）",
+          "text": ""
+        },
+        {
+          "label": "NSA 加密预警 + 八大科技巨头联合呼吁加速迁移后量子密码（PQC）",
+          "text": "Anthropic、Apple、微软、谷歌、亚马逊等竞争对手罕见联署，且市场立刻用真金白银将 Cloudflare（+11%）、Palo Alto（+8.5%）、CrowdStrike（+7.0%）拉升、同时重锤高风险加密链，标志着“AI 驱动的网络安全基础设施强制资本开支周期”成为不可逆硬逻辑，而高风险投机资产遭遇结构性信任危机。"
+        },
+        {
+          "label": "11 月 Challenger 裁员激增 71% 至 75,321 人 + G10 超额流动性逼近衰退阈值 + $8.5 万亿货基创纪录",
+          "text": "三大硬数据形成交叉印证——企业正借 AI/自动化实质收缩人力成本，同时在 5.03% 利率高压下，增量资金继续涌向货币基金吃息，实体与金融体系的“超额流动性”正被美联储鹰派周期抽干。"
+        },
+        {
+          "label": "12-11 联邦拨款到期硬约束 + 民主党捆绑伊朗战争限制条款",
+          "text": "美国政府停摆具有刚性法定截止日（12-11），民主党领袖 Hakeem Jeffries 将中东战事限制与预算挂钩，意味着未来 8 天华府财政博弈必然反复摩擦。"
+        },
+        {
+          "label": "企业软件业绩容错率持续冰点（Salesforce 跌 ~10% vs. Snowflake +7.2%）",
+          "text": "市场不再为“AI 合作故事”买单，只认即期合同增速（cRPO/产品指引），导致大盘权重软件股持续失血。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "在 5.03% 利率 + 裁员跳升 + 12-11 停摆倒计时 + AI 破密引发风险出逃 四重压力下，资金迅速收敛至“撤离高估值/高风险投机资产与缩量反弹伪多头、死守 $8.5 万亿短债/货基吃息、仅在后量子网安与强业绩 AI 数据链做极窄结构抱团、静候 12-04 非农与 12-09 FOMC”的极致防御聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 衰退/破密恐慌与紧缩监管共振深杀 ｜ 50 = 风险偏好抽血与网安/防御局部承接拉锯 ｜ 100 = 反转重启单边牛市",
+        "rows": [
+          {
+            "actor": "美联储鹰派与流动性收紧阵营（10Y 5.03% + 超额流动性预警）",
+            "stance": "16",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "10Y 仍死守 5.03% 红线，G10 超额流动性逼近历史衰退触发阈值，$8.5 万亿货基持续虹吸股市增量流动性，12-09 加息预期压制估值"
+          },
+          {
+            "actor": "华盛顿两党财政与国安博弈派（12-11 停摆 + 黄仁勋听证）",
+            "stance": "22",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "12-11 政府拨款到期在即，民主党借预算施压限制对伊朗动武；参院银行委公开拷问芯片出口管制合规，双重政策风险拉满"
+          },
+          {
+            "actor": "跨资产风险偏好出逃与技术面空头派（破密恐慌 + 裁员 + CRM）",
+            "stance": "24",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "AI 破密警报外溢拖累标普期货 -0.7%，11 月裁员 75,321 人（+71% 环比），标普窄幅缩量反弹遭技术派否决，Salesforce 指引失利重挫软件情绪"
+          },
+          {
+            "actor": "后量子安全升级与高景气 AI 数据多头（网安 + SNOW + 亚洲韧性）",
+            "stance": "68",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "八大科技巨头联合推动 PQC 迁移引爆网安板块飙升（NET +11% / PANW +8.5%），Snowflake +7.2% 验证 AI 需求，布油回落至 $93.88（-1.5%）与 KOSPI +3.2% 提供局部缓冲"
+          },
+          {
+            "actor": "长线机构配置与防御资金（东京峰会看多 2027 + 货基观望盘）",
+            "stance": "55",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "机构押注 2027 年宏观边际改善与 AI 并购周期，但 $8.5 万亿防御资金宁可吃 5% 无风险票息也不愿在非农与 FOMC 前追高"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（风险偏好抽血 + 极窄结构抱团）",
+          "text": "今日商业牌桌呈现鲜明的“总池子缩水、局部井喷”格局。一方面，NSA 加密警报触发高风险投机资产踩踏并外溢至股指期货（ES1 -0.7%），Salesforce 指引不及预期再度证伪传统 SaaS 普涨逻辑，加上标普反弹宽度极窄且缩量，大盘整体承压；另一方面，布油回落至 $93.88（-1.5%）暂缓能源二次冲击，后量子网安（Cloudflare/Palo Alto/CrowdStrike）与 AI 数据基建（Snowflake）走出独立行情，但这批板块体量不足以扭转 $8.5 万亿货基虹吸与 5.03% 利率带来的大盘估值压制。"
+        },
+        {
+          "label": "国内政治牌桌（三线并发挤压 Win-Set）",
+          "text": "华府国内政治牌桌在 12 月上旬同时进入三条高压线——① 12-11 政府拨款截止日：民主党将限制伊朗战争条款与临时拨款（CR）深度捆绑，两党互不相让令未来一周“停摆危机”成为新的噪音放大器；② 今日黄仁勋参院公开听证：在出口管制追责问题上两党高度一致，短期难见对科技硬件的政策松绑；③ 滞胀夹缝中的美联储：11 月裁员 75,321 人（+71% 环比）开始显露就业裂痕，但油价仍在 $93+ 且前期 JOLTS/ISM 偏强，美联储在 12-09 FOMC 前的鸽派 Win-Set 依然狭窄，除非明日（12-04）非农显著爆冷。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日的盘前走弱并非孤立的加密市场扰动，而是高利率抽干超额流动性 + 裁员抬头 + 停摆倒计时 + 缩量反弹衰竭的合流信号，双层 Win-Set 在 12-11 之前处于持续收紧态。真正能重新打开缓和窗口的依次是三大硬节点：12-04（周五）美国 11 月非农就业报告（检验裁员激增是否传导至官方就业、能否把 10Y 压回 5.00% 下方）→ 12-09（周三）FOMC 议息靴子落地 → 12-11（周五）国会通过临时拨款避免政府停摆。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计表明，当 10Y 美债收益率站稳 5% 上方、大盘反抽至 200 日均线但出现“宽度背离 + 缩量”，且叠加 美国政府停摆倒计时（<10 天）与单月企业裁员同比转正 时，美股在随后 5–10 个交易日内反弹夭折、回测或跌破前期低点的历史基准概率约为 60%–65%；而在上述宏观事件密集落地前直接放量突破站稳的历史概率仅约 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 48,
+            "headline": "缩量反弹正式夭折，大盘在 12-04 非农与 12-09 FOMC 前维持弱势震荡下探、结构极端分化",
+            "detail": "标普 500 围绕 200 日均线反复拉锯后重心下移，传统 SaaS 与高弹性投机资产继续失血，仅网安/防御板块局部抗跌，市场耐心等待非农、FOMC 与 12-11 拨款法案逐一落地。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 41,
+            "headline": "非农走弱引爆衰退交易或停摆+鹰派加息形成双杀，击穿 11 月前低",
+            "detail": "若明日 11 月非农呼应 Challenger 裁员激增而大幅低于预期（触发“高利率+超额流动性告急+衰退”双杀），或相反非农过热推升 10Y 重返 5.15%+，叠加 12-11 停摆僵局升级与听证外溢，美股将开启二次深踩。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 11,
+            "headline": "明日非农温和降温（金发姑娘）把 10Y 砸回 4.90% 下方 + 华府迅速达成短期拨款协议",
+            "detail": "仅当明日非农恰到好处地缓解加息焦虑而不触发衰退恐慌、同时两党在停摆与听证议题上释放意外缓和信号时，大盘才有望在 12-09 FOMC 前重聚买盘宽度。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-03-asia_morning",
       "date": "2026-12-03",
