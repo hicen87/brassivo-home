@@ -263,9 +263,10 @@
       return (b.bdmScore ?? -1) - (a.bdmScore ?? -1);
     });
     const showEps = true;
-    const bench = dataset.benchmarks?.[meta.code] || null;
-    const benchRow = bench ? `
-      <tr class="benchmark-row">
+    const rawBench = dataset.benchmarks?.[meta.code];
+    const benchList = Array.isArray(rawBench) ? rawBench : (rawBench ? [rawBench] : []);
+    const benchRow = benchList.map((bench, bIdx) => `
+      <tr class="benchmark-row${bIdx === benchList.length - 1 ? " is-bench-last" : ""}">
         <td class="rank-num"><span class="bench-pill">基准</span></td>
         <td><span class="tier-pill bench-tier">大盘锚</span></td>
         <td class="stock-cell"><strong>${escapeHTML(bench.ticker)}</strong><small>${escapeHTML(bench.name)}</small></td>
@@ -280,7 +281,7 @@
           ${bench.overboughtWarning ? `<br><span class="warn-badge">${escapeHTML(bench.overboughtWarning)}</span>` : ""}
         </td>
       </tr>
-    ` : "";
+    `).join("");
     return `
       <div class="market-board jump-target" id="board-${escapeHTML(meta.code.toLowerCase())}" data-market="${escapeHTML(meta.code)}">
         <div class="section-heading">

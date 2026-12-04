@@ -183,7 +183,8 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .bdm-spark{flex:0 0 auto;display:block}
 .ranking-table tbody tr.benchmark-row{background:#f3f6fb;cursor:default}
 .ranking-table tbody tr.benchmark-row:hover{background:#edf2f9}
-.ranking-table tbody tr.benchmark-row td{border-bottom:2px solid #cbd5e1}
+.ranking-table tbody tr.benchmark-row td{border-bottom:1px solid #dbe3ef}
+.ranking-table tbody tr.benchmark-row.is-bench-last td{border-bottom:2px solid #cbd5e1}
 .bench-pill{display:inline-block;padding:2px 7px;border-radius:6px;background:#1e3a5f;color:#fff;font:700 11px/1.3 var(--sans);letter-spacing:.04em}
 .bench-tier{background:#e2e8f0;color:#334155}
 .bench-chg{color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
