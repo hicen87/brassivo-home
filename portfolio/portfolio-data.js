@@ -1,5 +1,5 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-04 06:08 CST",
+  "updatedAt": "2026-12-04 20:14 CST",
   "asOf": "2026-12-04",
   "regime": {
     "key": "defensive",
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 40.0,
-      "radarStatus": "71.1 看多 · 高性价比击球区（隐含 13.0%）",
+      "radarStatus": "71.1 看多 · 高性价比击球区（隐含 13.1%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -84,7 +84,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 30.0,
-      "radarStatus": "67.0 看多 · 合理分批配置区（隐含 12.0%）",
+      "radarStatus": "67.0 看多 · 合理分批配置区（隐含 11.9%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 40.0,
-      "radarStatus": "66.8 看多 · 合理分批配置区（隐含 11.0%）",
+      "radarStatus": "66.8 看多 · 合理分批配置区（隐含 11.1%）",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -172,6 +172,12 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "event": "周度慢变量定锚窗口",
       "kind": "周六定锚",
       "plan": "刷新 SA 全池四维得分与击球区，复核 12-09 FOMC 前后条件执行价位。"
+    },
+    {
+      "date": "2026-12-06（周日）起",
+      "event": "美股交易所正式启动 23 小时隔夜交易（Overnight Operations）",
+      "kind": "周中补录事件",
+      "plan": "市场微观结构重大变革，亚洲时段隔夜流动性偏薄，突发宏观/财报/关税消息易放大跳空波动；严禁在隔夜薄流动时段追单或设过窄市价止损，统一以美股常规盘中确认信号为准。"
     },
     {
       "date": "2026-12-07～12-11（下周）",
