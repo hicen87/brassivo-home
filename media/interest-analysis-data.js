@@ -1,7 +1,357 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-04 08:58 CST",
+  "updatedAt": "2026-12-04 20:14 CST",
   "latestDate": "2026-12-04",
   "entries": [
+    {
+      "id": "2026-12-04-markets_daily",
+      "date": "2026-12-04",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-04 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg Markets Daily: Crypto collapse（Fri, 04 Dec 2026 11:16:34 +0000，06:15 AM ET）＋ Bloomberg 官网 Markets Wrap（Stocks Fall as OpenAI Report Revives Payoff Fears，06:39 AM ET，14 段正文 + 5 组跨资产快照）＋ WSJ / 外部官方信源核验 ＋ 本地 Data/latest_radar.md（Stock Analysis 12-04 19:00 快照）",
+      "snapshot": "美股期货与科技/防御剧烈分化：纳指 100 期货重挫 -1.8%（06:15 AM 一度跌 -2.0% 至 27,106.75）、标普 500 期货跌 -0.6%、道指期货基本持平（资金明显自高估值科技轮动至防御板块）。亚洲科技市场先遭血洗：韩国 KOSPI 暴跌 -5.0%（5,241.55，三星/SK 海力士领跌）、日经 225 跌约 -2.7%（软银跌近 10%）；欧股 Stoxx 600 微涨 +0.2%（657.22）。 ｜ 债市高位紧绷、美元六连阳、油金齐跌：10 年期美债收益率徘徊 5.07%（日内微降 2bp，但较昨日 5.01%–5.03% 再度抬升至 5.07%–5.08% 高位）、德债 10Y 下行 5bp 至 3.25%、英债 10Y 下行 5bp 至 5.21%；彭博美元指数 +0.2%（冲击连续第六周上涨），日元贬至 161.05；WTI 原油续跌 -2.1% 至 $82.60/桶（布伦特原油跌破 $91/桶）；现货黄金回落 -2.1% 至 $3,655.65/oz；加密资产总市值跌破 $2 万亿美元（比特币跌 -4.8% 至 $51,208 附近，期权市场对冲防线指向 $40,000）。 ｜ 核心基本面、宏观与结构性催化：",
+      "bdmScore": 30.5,
+      "bdmSummary": "较昨日 30.9 / 100 微幅下移 -0.4 分，继续贴紧 30 分深度防御边界运行；油价连续回落虽缓冲了部分滞胀尾部风险，但 OpenAI 营收失速直击 AI 核心估值锚、10Y 抬升至 5.07% 及台积电外资持股跌至 20 年低点，令科技权重端下行压力进一步加重）。",
+      "validationWindow": "至 2026-12-15",
+      "highlights": [
+        "美股期货与科技/防御剧烈分化：纳指 100 期货重挫 -1.8%（06:15 AM 一度跌 -2.0% 至 27,106.75）、标普 500 期货跌 -0.6%、道指期货基本持平（资金明显自高估值科技轮动至防御板块）。亚洲科技市场先遭血洗：韩国 KOSPI 暴跌 -5.0%（5,241.55，三星/SK 海力士领跌）、日经 225 跌约 -2.7%（软银跌近 10%）；欧股 Stoxx 600 微涨 +0.2%（657.22）。",
+        "债市高位紧绷、美元六连阳、油金齐跌：10 年期美债收益率徘徊 5.07%（日内微降 2bp，但较昨日 5.01%–5.03% 再度抬升至 5.07%–5.08% 高位）、德债 10Y 下行 5bp 至 3.25%、英债 10Y 下行 5bp 至 5.21%；彭博美元指数 +0.2%（冲击连续第六周上涨），日元贬至 161.05；WTI 原油续跌 -2.1% 至 $82.60/桶（布伦特原油跌破 $91/桶）；现货黄金回落 -2.1% 至 $3,655.65/oz；加密资产总市值跌破 $2 万亿美元（比特币跌 -4.8% 至 $51,208 附近，期权市场对冲防线指向 $40,000）。",
+        "核心基本面、宏观与结构性催化：",
+        "WSJ 曝 OpenAI Q4 营收较内部目标落后近 20%，引爆全球 AI 回报焦虑：华尔街日报披露 OpenAI 年化营收停滞在约 $500 亿美元（与两个月前持平），因 11 月中旬发布的 GPT-6.2 反响平淡及 Anthropic 竞争加剧，营收落后内部目标近 20%，且近期融资目标缩水至 $200 亿。消息重创全球 AI 硬件链：Nvidia 盘前 -4.0%（叠加黄仁勋参院 3 小时公开听证暴露两党持续追责不满）、Marvell -6.4%、AMD -5.7%、Intel -5.4%、Applied Materials -4.9%、Micron -4.0%、Broadcom -3.9%；Anthropic 盘前亦跌 -1.7%（尽管其将于 12 月常规调整纳入纳指 100 指数、预计带来数十亿美元被动买盘）。",
+        "台积电（TSM）外资持股跌至 20 年新低 68%：受美国芯片出口管制及全球 AI 交易退潮夹击，外资持续减持台积电（本地 SA 12-04 快照：TSM 昨收 $376.05 / +1.47%，仍处空头排列；MSFT $467.11 / -1.98%，RSI 31.8 中性偏超卖；GOOG $287.74 / -0.26% 空头排列）。",
+        "11 月非农前瞻与美联储 2027 路径博弈（今晚 21:30 CST 公布）：市场预期 11 月新增非农约 9.0 万人（前值 16.5 万）、失业率持平 4.1%。下周 12-09 FOMC 加息 25bp（至 4.00%–4.25%）已 100% 定价，焦点直指 2027 年点阵图——互换市场已定价 2027 年至少再加息两次（且倾向 1 月继续加息），而美联储 9 月点阵图中值为 2027 年按兵不动；与此同时，特朗普公开宣称美联储主席 Kevin Warsh 致电赞扬美国经济强劲，并反手喊话“经济强反而应该降息”，再度挑动央行独立性博弈。",
+        "局部亮点与交易制度剧变：网络安全股延续强势（SentinelOne Q3 业绩超预期并上调指引盘前飙升 +13%）；Ulta Beauty 上调全年展望涨 +1.2%；日本存储商 Kioxia 宣布高达 $137 亿美元（2.2 万亿日元） 回购以对冲赴美上市稀释。此外，美股交易所将于本周日（12-06）起正式开启 23 小时隔夜交易，华尔街普遍警示低流动性时段波动放大风险。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "Crypto Is Melting Down in the Face of an Existential Threat — Plus, a Fed roadmap.",
+              "zh": "面对生存级威胁，加密货币正在崩盘——此外，美联储政策路线图前瞻。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 06:15 AM ET）",
+          "pairs": [
+            {
+              "en": "Bitcoin: $51,208.47 (-4.6%) | Spot gold: $3,648.84 (-2.3%) | Nasdaq 100 futures: 27,106.75 (-2.0%) | Stoxx Europe 600 Index: 657.22 (+0.1%) | US 10-year Treasury yield: 5.08% (-0.01) | South Korea Kospi Index: 5,241.55 (-5.0%).",
+              "zh": "比特币：$51,208.47（-4.6%）｜现货黄金：$3,648.84（-2.3%）｜纳斯达克 100 期货：27,106.75（-2.0%）｜欧洲斯托克 600 指数：657.22（+0.1%）｜美国 10 年期国债收益率：5.08%（-0.01）｜韩国 KOSPI 指数：5,241.55（-5.0%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "Bitcoin plunged again on the threat posed by AI and quantum computing to digital asset security, intensifying a broader cryptocurrency rout.",
+              "zh": "受人工智能与量子计算对数字资产安全构成的威胁拖累，比特币再度暴跌，加剧了整个加密货币市场的抛售潮。"
+            },
+            {
+              "en": "OpenAI’s revenue is below the company’s target this quarter, the Wall Street Journal reported, sparking a global slump in AI stocks.",
+              "zh": "据《华尔街日报》报道，OpenAI 本季度营收低于公司内部目标，引发全球人工智能概念股普跌。"
+            },
+            {
+              "en": "Jensen Huang’s three hours of public testimony laid bare the bipartisan frustration over Nvidia’s security practices and signaled his leadership of the world’s leading AI-chip company will remain under scrutiny.",
+              "zh": "黄仁勋长达三小时的公开听证会彻底暴露了美国两党对英伟达安全合规做法的强烈不满，也预示着他作为全球头号 AI 芯片巨头掌门人的领导力将继续处于严格审视之下。"
+            },
+            {
+              "en": "Japanese memory-chip maker Kioxia will buy back up to $13.7 billion of stock to offset possible dilution from its planned US listing.",
+              "zh": "日本存储芯片制造商铠侠（Kioxia）将回购至多 137 亿美元股票，以对冲其计划赴美上市可能带来的股权稀释。"
+            },
+            {
+              "en": "Today’s US employment report could provide a roadmap to the Fed’s policy decisions in 2027. See below for more.",
+              "zh": "今日公布的美国就业报告或将为美联储 2027 年的政策决策提供路线图。详见下文。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Existential threat to crypto",
+          "headingZh": "加密货币面临的生存级威胁",
+          "pairs": [
+            {
+              "en": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that might have democratized finance has been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the defining technology trade of the era.",
+              "zh": "过去一年的大部分时间里，加密货币行业只能眼睁睁看着自己最宏大的承诺接连落空。比特币未能成为市场动荡中的避风港；这个本可能推动金融民主化的行业，却因拉高出货骗局与内部人牟利而声名狼藉；人工智能革命也已取代加密货币，成为这个时代最具代表性的科技交易主线。"
+            },
+            {
+              "en": "Now comes a more existential threat: that advances in AI could undermine the very mathematics on which the industry rests. For all the crashes and scandals that have periodically brought crypto to its knees, that math has held up. The fear now is that even that assurance may not endure.",
+              "zh": "如今，一场更具生存威胁的危机降临：人工智能的进步可能会动摇整个行业赖以立足的数学底层基础。尽管过去周期性的崩盘与丑闻屡次令加密行业重创，但那套密码学数学根基一直屹立不倒；而现在的恐惧在于，就连这道最后的保障也可能不再牢不可破。"
+            },
+            {
+              "en": "Bitcoin is down about 60% from its all-time high. The selloff has pushed the combined value of cryptocurrencies below $2 trillion for the first time since 2024.",
+              "zh": "比特币较历史最高点已下跌约 60%，这轮抛售推动加密货币总市值自 2024 年以来首次跌破 2 万亿美元大关。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iv.io8mepSdw/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博数据图表：比特币自历史高点回撤约 60%，加密货币总市值自 2024 年以来首次跌破 2 万亿美元"
+              }
+            },
+            {
+              "en": "More on the meltdown: An explainer on why even some Bitcoin diehards are bailing on crypto.",
+              "zh": "崩盘延伸阅读：深度解析为何连部分比特币死忠也开始撤离加密市场。"
+            },
+            {
+              "en": "A look at how Michael Saylor’s Strategy Inc., the corporate bellwether of the crypto boom, is buckling under the rout, deepening losses across a universe of investment products.",
+              "zh": "聚焦加密货币热潮的企业风向标——迈克尔·塞勒（Michael Saylor）旗下 Strategy Inc. 如何在暴跌中承压屈服，并加剧各类关联投资产品的亏损。"
+            },
+            {
+              "en": "While Bitcoin is holding above $50,000, demand for protection against further losses intensified in the derivatives market, with $40,000 emerging as a focal point in options positioning.",
+              "zh": "尽管比特币目前仍守在 50,000 美元上方，但衍生品市场对冲进一步下跌风险的需求急剧升温，40,000 美元正成为期权仓位布局的焦点关口。"
+            },
+            {
+              "en": "Not everyone’s bailing. Andrew Webley, who runs London-listed Bitcoin accumulator Smarter Web Co., bought more tokens for his own personal stash yesterday.",
+              "zh": "不过并非所有人都在逃离。掌管伦敦上市比特币囤积公司 Smarter Web Co. 的 Andrew Webley 昨日仍为个人账户增持了更多代币。"
+            },
+            {
+              "en": "“Everyone’s acting as if this afternoon, no Bitcoin wallet’s going to be safe,” he said. “And that’s what markets do, right? Markets overreact.” —Sidhartha Shukla and Justina Lee, with Phil Serafino, Ryan Weeks and Anna Irrera",
+              "zh": "他表示：“现在所有人的表现都好像今天下午起所有比特币钱包都不再安全了一样。但市场不就是这样吗？市场总是反应过度。”——Sidhartha Shukla、Justina Lee，Phil Serafino、Ryan Weeks 及 Anna Irrera 联合报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "AI stocks weaken in premarket trading on the OpenAI revenue report. **Nvidia** -3.9%, **Broadcom** -3.9%, **AMD** -5.7%, **Micron** -4.0%, **Intel** -5.4%, **Applied Materials** -4.9% and **Marvell** -6.4%.",
+              "zh": "受 OpenAI 营收未达标报道拖累，AI 概念股盘前集体走弱：**英伟达（Nvidia）** -3.9%、**博通（Broadcom）** -3.9%、**AMD** -5.7%、**美光（Micron）** -4.0%、**英特尔（Intel）** -5.4%、**应用材料（Applied Materials）** -4.9% 以及 **迈威尔科技（Marvell）** -6.4%。"
+            },
+            {
+              "en": "**SentinelOne** rises 13% after the security software company reported third-quarter results that beat expectations and raised its forecast.",
+              "zh": "网络安全软件公司 **SentinelOne** 公布超预期的第三季度业绩并上调业绩指引，盘前大涨 13%。"
+            },
+            {
+              "en": "**Ulta Beauty** rises 1.2% after the retailer’s improved full-year sales outlook exceeded the consensus estimate.",
+              "zh": "零售商 **Ulta Beauty** 上调后的全年销售展望高于市场一致预期，盘前上涨 1.2%。"
+            },
+            {
+              "en": "**National Bank of Canada** reports before the opening bell. —Subrat Patnaik",
+              "zh": "**加拿大国民银行（National Bank of Canada）** 定于盘前公布财报。——Subrat Patnaik"
+            }
+          ]
+        },
+        {
+          "headingEn": "Fed watch",
+          "headingZh": "美联储观察",
+          "pairs": [
+            {
+              "en": "As far as the bond market is concerned, a quarter-point interest rate increase from the Fed next week is a done deal. It’s what happens in 2027 that has traders on edge.",
+              "zh": "在债券市场看来，美联储下周加息 25 个基点已成定局；真正令交易员如坐针毡的是 2027 年的政策走向。"
+            },
+            {
+              "en": "Currently, swaps show at least two more quarter-point hikes in 2027, in contrast to Fed officials’ projections from September, which indicated a median expectation of steady policy for next year.",
+              "zh": "目前利率互换市场定价显示，2027 年还将至少再加息两次（每次 25 个基点），这与美联储官员在 9 月点阵图中给出的“明年政策维持稳定”的中值预测形成鲜明反差。"
+            },
+            {
+              "en": "At the same time, traders have been increasingly hedging for an eventual pivot by the central bank to rate cuts. (Wall Street’s biggest banks expect the US Treasury market to stage a recovery in 2027 after yields surged to multi-decade highs this year.)",
+              "zh": "与此同时，交易员也在不断加大对美联储最终转向降息的对冲押注。（在美债收益率今年飙升至数十年高位后，华尔街大型银行普遍预计美国国债市场将在 2027 年迎来反弹。）",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuI4qmUv7rDo/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博利率图表：互换市场对 2027 年美联储利率路径的定价与官员预测分化"
+              }
+            },
+            {
+              "en": "Given all that, evidence of a weaker-than-expected labor market in today’s jobs report has scope to bolster rate-cut sentiment. The $32 trillion Treasury market also will get an update on those Fed projections, which include the so-called dot plot of officials’ rate-path forecasts.",
+              "zh": "鉴于上述背景，若今日就业报告显示劳动力市场弱于预期，将有望提振降息预期。规模高达 32 万亿美元的美债市场下周也将迎来美联储最新经济预测，其中包括反映官员利率路径预期的所谓“点阵图”。"
+            },
+            {
+              "en": "Economists predict the US created about 90,000 jobs last month, down from a prior read of 165,000, with the unemployment rate steady at 4.1%.",
+              "zh": "经济学家预测美国上月新增就业约 90,000 人，低于前值 165,000 人，失业率则维持在 4.1% 不变。"
+            },
+            {
+              "en": "While a strong jobs report could easily push rate expectations higher for 2027, it’s “only one report and the Fed next week — and the dots — will be more instructive,” said John Briggs at Natixis North America. —Michael MacKenzie",
+              "zh": "法国外贸银行北美（Natixis North America）的 John Briggs 表示，尽管一份强劲的就业报告很容易推高 2027 年的加息预期，但这“终究只是一份报告，下周美联储的决议以及点阵图才更具指导意义”。——Michael MacKenzie"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Wall Street",
+          "headingZh": "华尔街声音",
+          "pairs": [
+            {
+              "en": "“This overnight session fills in a giant gap. It makes it easier for several billion people in Asia to trade US stocks.” — Steve Sosnick, Chief strategist, Interactive Brokers",
+              "zh": "“隔夜交易时段填补了一个巨大的空白，让亚洲数十亿人交易美股变得更加便捷。”——盈透证券（Interactive Brokers）首席策略师 Steve Sosnick"
+            },
+            {
+              "en": "The US stock market moves to overnight operations starting Sunday. The biggest beneficiaries of the 23-hour trading day will be Asian investors, even if there are serious questions about poor liquidity, staffing constraints and the potential for increased volatility.",
+              "zh": "美国股市将自本周日起正式启动隔夜交易运作。这一 23 小时交易日的最大受益者将是亚洲投资者，尽管市场仍对流动性不足、人员配置受限以及波动率可能加剧等问题存在严重担忧。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "每日一数",
+          "pairs": [
+            {
+              "en": "**68%** — Foreign ownership of Taiwan Semiconductor Manufacturing shares. It’s fallen to the lowest in two decades, as US chip restrictions and an unwinding of the global AI trade dampen the stock’s appeal.",
+              "zh": "**68%** —— 台积电（TSMC）股票的外资持股比例。受美国芯片出口限制及全球 AI 交易退潮削弱该股吸引力影响，这一比例已跌至二十年来最低水平。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读精选",
+          "pairs": [
+            {
+              "en": "Nvidia Investors Ignore Senate Drama With Earnings Booming",
+              "zh": "业绩高歌猛进，英伟达投资者淡看参议院听证风波"
+            },
+            {
+              "en": "Anthropic to Join Nasdaq 100, Paving Way for Passive Buying",
+              "zh": "Anthropic 将纳入纳斯达克 100 指数，为数十亿美元被动买盘铺路"
+            },
+            {
+              "en": "Tesla’s Pricey Stock Means SpaceX Risks Overpaying in Merger",
+              "zh": "特斯拉股价高企，SpaceX 在潜在合并中面临出价过高的风险"
+            },
+            {
+              "en": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
+              "zh": "炼油厂 IPO 后，大亨 Dangote 有望获得 12.4 亿美元派息回报"
+            },
+            {
+              "en": "Europe’s Autos Stocks Near Turning Point After €220 Billion Rout",
+              "zh": "经历 2,200 亿欧元市值蒸发后，欧洲汽车股接近拐点"
+            },
+            {
+              "en": "Trump Says Warsh Called Him to Praise Strong US Economy",
+              "zh": "特朗普称沃什致电赞扬美国经济强劲"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "OpenAI 管理层对 WSJ 的公关辩护",
+          "text": "宣称“仍处于商业化早期、广告与网安等新业务扩张迅速”，属于典型的危机公关话术，无法对冲年化营收停滞 $500 亿、较 Q4 目标差 20% 与融资目标下调至 $200 亿的硬现实。"
+        },
+        {
+          "label": "特朗普借沃什致电反手喊话“经济强就该降息”",
+          "text": "属于白宫惯常的口头政治施压，对已 100% 定价 12-09 加息 25bp、且以“迅速回归 2% 通胀目标”立威的沃什美联储缺乏即期制度约束力，反而容易激起央行维护独立性的鹰派反弹。"
+        },
+        {
+          "label": "加密圈抄底安抚与马斯克股东会愿景演讲",
+          "text": "Smarter Web Co. CEO 宣称“市场反应过度”并加仓个人持仓、以及马斯克在特斯拉股东大会上用一小时描绘电动车愿景却回避 SpaceX 合并估值争议，均为利益相关方的表层表态，无法阻挡跨资产去杠杆。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆硬数据、筹码投票与制度变革）",
+          "text": ""
+        },
+        {
+          "label": "OpenAI 营收失速 + 融资缩水（WSJ 披露）引发全球 AI 硬件真金白银抛售",
+          "text": "从韩国 KOSPI 暴跌 -5.0%、软银大跌近 10% 到美股盘前芯片股普跌 -4% 至 -6.4%，资本市场正实质性重估“高利率环境下 AI 巨额 CapEx 的商业化回报率”。"
+        },
+        {
+          "label": "台积电外资持股跌至 20 年新低 68% + 黄仁勋 3 小时参院听证暴露两党持续追责",
+          "text": "长线外资用脚投票撤离最核心的 AI 代工龙头，配合国会两党在出口管制安全问题上的高度一致，意味着半导体硬件端的估值与筹码压制绝非一日情绪波动。"
+        },
+        {
+          "label": "10Y 美债收益率站上 5.07% + 互换市场定价 12-09 加息 25bp 及 2027 年再加息两次",
+          "text": "利率成本高悬（Bank J Safra Sarasin 指出“融资变贵与 AI 营收滞后”形成双夹击），彻底封死了无业绩支撑的高估值成长股反弹空间。"
+        },
+        {
+          "label": "油价两日深跌（布油破 $91 / WTI $82.60）+ 网安硬景气（SentinelOne +13%）+ 23 小时隔夜交易本周日落地",
+          "text": "能源价格快速回落为 2027 年通胀见顶与美债修复留出实质缓冲；网安业绩连续兑现确立“AI 安全基建”独立景气；而 23 小时交易上线是不可逆的微观结构变革，短期将放大非美时段薄流动下的跳空波动。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "在 AI 变现证伪 + 10Y 5.07% 高利率 + 跨资产去杠杆 三重挤压下，华尔街资金迅速形成高度默契的防御聚点——“加速撤离高 CapEx 依赖的 AI 算力硬件与高杠杆投机资产，转向防御价值股（道指抗跌）、高景气网安赛道与高息短债/美元现金，静候今晚 11 月非农与下周 12-09 FOMC 2027 点阵图定音”。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = AI 估值证伪与美联储鹰派紧缩共振深杀 ｜ 50 = 科技硬件出清与防御/油价回落承接拉锯 ｜ 100 = 流动性宽松与 AI 商业化共振重启牛市",
+        "rows": [
+          {
+            "actor": "美联储鹰派与债市紧缩定价派（沃什 + 10Y 5.07% + 2027 互换定价）",
+            "stance": "18",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "12-09 加息 25bp 至 4.00%–4.25% 板上钉钉，互换市场定价 2027 年再加息两次（倾向 1 月续加），沃什维护抗通胀与独立性信誉压制长久期资产"
+          },
+          {
+            "actor": "AI 商业化证伪与硬件外资撤离派（OpenAI 失速 + TSM 外资 68%）",
+            "stance": "15",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "OpenAI 营收低于目标近 20% 动摇万亿级 CapEx 闭环信仰，KOSPI -5%、芯片盘前跌 -4% 至 -6.4%、TSM 外资持股创 20 年新低，加密暴跌加剧风险收缩"
+          },
+          {
+            "actor": "华盛顿两党国安审查与财政博弈派（参院听证余波 + 12-11 停摆）",
+            "stance": "26",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "黄仁勋 3 小时听证后两党仍深度质疑芯片安全与出口合规，12-11 政府拨款截止日与 12-17 卢特尼克听证悬顶；特朗普口头喊降息难改政策紧绷"
+          },
+          {
+            "actor": "油价回落与 2027 美债反转押注派（布油破 $91 + 大行看多美债）",
+            "stance": "62",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "WTI 跌至 $82.60 / 布油跌破 $91 缓解二次滞胀恐慌，大行押注 2027 年加息终结后美债反弹，期权端开始对冲 2027 年底转降息"
+          },
+          {
+            "actor": "防御轮动与局部结构多头（道指防御 + 网安 + Anthropic 入纳指 100）",
+            "stance": "66",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "道指期货抗跌承接科技流出资金，SentinelOne +13% 延续网安景气，Anthropic 纳入纳指 100 带来被动买盘，Kioxia $137 亿回购局部托底"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（AI 叙事松动 + 跨市场流动性重构）",
+          "text": "商业牌桌今日迎来标志性转折——过去两年支撑美股与亚太科技股的核心引擎（AI 基础设施 CapEx 扩张）首次遭遇“龙头应用层营收失速（OpenAI 停滞 $500 亿）+ 无风险利率破 5%（10Y 5.07%）+ 外资筹码松动（TSM 外资持股降至 68%）”的三重夹击，导致纳指期货（-1.8%）与道指期货（持平）撕裂加剧。与此同时，美股周日起启动 23 小时隔夜交易，在当前高不确定性周期内，薄流动的亚洲盘时段更易放大跳空与程序化踩踏。唯一实质性利好来自大宗端——布油跌破 $91、WTI 跌至 $82.60，正在拆解前期中东冲突引发的“能源二次通胀”定时炸弹。"
+        },
+        {
+          "label": "国内政治牌桌（独立性摩擦 + 国安追责双线收窄 Win-Set）",
+          "text": "华府国内政治牌桌的妥协空间依然极窄。一方面，特朗普公开转述沃什致电并施压降息，在 12-09 FOMC 前夕反而加大了沃什必须用“坚定加息 + 偏鹰措辞”来捍卫美联储独立性的政治成本；另一方面，黄仁勋 3 小时参院公开听证未能平息两党对芯片转运漏洞的愤怒，叠加 12-11 联邦拨款截止日与下周《联网汽车安全法案》表决，美国国内对科技硬件与财政妥协的 Win-Set 均处于紧缩态。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今晚（12-04 21:30 CST）的 11 月非农报告是 FOMC 前最后一块拼图，但正如 LBBW 策略师指出，单份就业报告难以阻止下周加息 25bp，其真正作用是左右 2027 年点阵图与 1 月加息预期。双层 Win-Set 真正迎来重估拐点，仍须依次跨过三大硬门槛：12-09 FOMC 决议与 2027 点阵图 → 12-10 台积电 11 月营收（检验 AI 晶圆订单是否真实受 OpenAI 放缓波及）→ 12-11 联邦政府拨款法案落地。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计表明，当领涨核心主线遭遇标杆客户商业化证伪（营收明显落后目标）、叠加 10Y 美债收益率站稳 5% 上方 且距离央行加息落地不足 5 个交易日时，科技权重指数（纳指 100）在随后 5–10 个交易日内维持弱势寻底、防御价值明显跑赢成长的历史基准概率约为 55%–60%；若叠加就业数据极端偏离或财政停摆升级，击穿前低开启二次深踩的概率约 30%–35%；在靴子落地前直接放量反转收复失地的历史概率仅约 10%–12%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 47,
+            "headline": "AI 硬件杀估值延续、防御与网安局部托底，大盘在非农与 12-09 FOMC 前弱势寻底",
+            "detail": "今晚非农接近 9.0 万预期（未极端偏离），10Y 维持在 4.95%–5.10% 高位拉锯，纳指受 OpenAI 叙事松动与 TSM 外资撤离压制持续跑输道指，市场谨慎等待 12-09 点阵图与 12-10 TSM 营收定音。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 43,
+            "headline": "非农极端偏离（过热推升 10Y 破 5.15% 或爆冷引爆衰退交易）叠加 AI 抛售与 23 小时隔夜薄流动踩踏，击穿 11 月前低",
+            "detail": "OpenAI 营收缺口触发华尔街集体下修 2027 年 AI 资本开支预期，叠加 12-11 停摆僵局与听证外溢，半导体领跌带崩大盘。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 10,
+            "headline": "今晚非农温和降温（6–8 万、失业率 4.1%–4.2%）配合布油跌破 $91 砸低 10Y 破 4.95%，市场提前定价 2027 年美联储止步加息",
+            "detail": "无风险利率骤降叠加 Anthropic 纳入纳指 100 等被动买盘催化，科技股止跌企稳并展开阶段性修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-04-asia_morning",
       "date": "2026-12-04",
