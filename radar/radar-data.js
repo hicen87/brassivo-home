@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-04 11:05 CST",
+  "updatedAt": "2026-12-04 11:08 CST",
   "latestDate": "2026-12-01",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-04",
@@ -44,6 +44,17 @@ window.BRASSIVO_RADAR_DATA = {
         "pe": "TTM 10.6x / Fwd 9.5x",
         "trend": "空头排列",
         "rsi": "日 RSI 38.0 中性",
+        "overboughtWarning": ""
+      },
+      {
+        "ticker": "ASHR",
+        "name": "沪深 300 基准 · 纯 A 股 ETF",
+        "date": "2026-12-04",
+        "price": "$30.63",
+        "changePct": "-0.49%",
+        "pe": "TTM 14.3x / Fwd 11.6x",
+        "trend": "空头排列",
+        "rsi": "日 RSI 51.2 中性",
         "overboughtWarning": ""
       }
     ]
@@ -1836,7 +1847,7 @@ window.BRASSIVO_RADAR_DATA = {
           "date": "2026-11-28",
           "title": "2026-11-28 美的集团（Midea / SHE:000333）全景研判",
           "benchmark10Y": "",
-          "price": "¥91.36",
+          "price": "¥91.48",
           "priceDetail": "¥92.99（市值 ¥748.10B · -1.61%）",
           "pe": "TTM 14.6x / Fwd 14.1x",
           "peDetail": "14.84x（Fwd 14.45x · 合理偏低）",
@@ -2040,7 +2051,7 @@ window.BRASSIVO_RADAR_DATA = {
           "benchmark10Y": "4.92%",
           "price": "HK$340.40",
           "priceDetail": "HK$352.00（市值 HK$3.17T · +3.23%）",
-          "pe": "TTM 11.4x / Fwd 10.5x",
+          "pe": "TTM 11.3x / Fwd 10.5x",
           "peDetail": "11.74x（Fwd 10.78x · 深度低估）",
           "roic": "16.45%",
           "roicDetail": "16.45%（毛利率 56.56% · 营业利润率 32.16%）",
@@ -2240,7 +2251,7 @@ window.BRASSIVO_RADAR_DATA = {
           "date": "2026-11-28",
           "title": "2026-11-28 招商银行（CMB / SHA:600036）全景研判",
           "benchmark10Y": "4.92%",
-          "price": "¥41.66",
+          "price": "¥41.69",
           "priceDetail": "¥42.58（市值 ¥1.08T · -1.84%）",
           "pe": "TTM 7.1x / Fwd 6.8x",
           "peDetail": "7.29x（Fwd 6.89x · PB 0.78x 破净）",
@@ -2442,7 +2453,7 @@ window.BRASSIVO_RADAR_DATA = {
           "date": "2026-11-28",
           "title": "2026-11-28 长江电力（CYPC / SHA:600900）全景研判",
           "benchmark10Y": "",
-          "price": "¥30.84",
+          "price": "¥30.87",
           "priceDetail": "¥31.22（市值 ¥763.90B · -1.82%）",
           "pe": "TTM 23.1x / Fwd 21.2x",
           "peDetail": "23.39x（Fwd 21.34x · 估值偏贵）",
