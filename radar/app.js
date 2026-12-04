@@ -263,6 +263,24 @@
       return (b.bdmScore ?? -1) - (a.bdmScore ?? -1);
     });
     const showEps = true;
+    const bench = dataset.benchmarks?.[meta.code] || null;
+    const benchRow = bench ? `
+      <tr class="benchmark-row">
+        <td class="rank-num"><span class="bench-pill">基准</span></td>
+        <td><span class="tier-pill bench-tier">大盘锚</span></td>
+        <td class="stock-cell"><strong>${escapeHTML(bench.ticker)}</strong><small>${escapeHTML(bench.name)}</small></td>
+        <td class="num"><strong>${escapeHTML(bench.price)}</strong>${bench.changePct ? `<br><small class="bench-chg">${escapeHTML(bench.changePct)}</small>` : ""}</td>
+        <td class="num"><strong>${escapeHTML(bench.pe)}</strong></td>
+        <td class="num"><span class="eps-none">—</span></td>
+        <td><span class="eps-none">市场基准（不计入排名）</span></td>
+        <td class="num"><span class="eps-none">大盘参照</span></td>
+        ${showEps ? `<td><span class="eps-none">ETF 不适用</span></td>` : ""}
+        <td>
+          <span class="zone-tag bench-zone">${escapeHTML(bench.trend)} · ${escapeHTML(bench.rsi)}</span>
+          ${bench.overboughtWarning ? `<br><span class="warn-badge">${escapeHTML(bench.overboughtWarning)}</span>` : ""}
+        </td>
+      </tr>
+    ` : "";
     return `
       <div class="market-board jump-target" id="board-${escapeHTML(meta.code.toLowerCase())}" data-market="${escapeHTML(meta.code)}">
         <div class="section-heading">
@@ -287,6 +305,7 @@
               </tr>
             </thead>
             <tbody>
+              ${benchRow}
               ${sorted.map((s, idx) => {
                 const rankNum = idx + 1;
                 const isSel = active && s.ticker === active.ticker;
