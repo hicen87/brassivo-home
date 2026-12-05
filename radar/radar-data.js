@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-05 11:19 CST",
+  "updatedAt": "2026-12-05 11:35 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-05",
@@ -183,7 +183,16 @@ window.BRASSIVO_RADAR_DATA = {
           "bdmScore": 57.5,
           "bdmVerdict": "偏多震荡"
         }
-      ]
+      ],
+      "actionSignal": {
+        "zone": "偏多试探区",
+        "kind": "fair",
+        "certainty": "中高 (55%–70%)",
+        "allocation": "30%–50%",
+        "warnings": [
+          "⏳ 靴子未落（不追满）"
+        ]
+      }
     },
     {
       "key": "USO",
@@ -298,7 +307,14 @@ window.BRASSIVO_RADAR_DATA = {
           "bdmScore": 49.3,
           "bdmVerdict": "中性偏弱震荡"
         }
-      ]
+      ],
+      "actionSignal": {
+        "zone": "中性观望区",
+        "kind": "neutral",
+        "certainty": "低 (~50%)",
+        "allocation": "0%–25%",
+        "warnings": []
+      }
     }
   ],
   "goldMacro": {
@@ -424,7 +440,16 @@ window.BRASSIVO_RADAR_DATA = {
         "bdmScore": 57.5,
         "bdmVerdict": "偏多震荡"
       }
-    ]
+    ],
+    "actionSignal": {
+      "zone": "偏多试探区",
+      "kind": "fair",
+      "certainty": "中高 (55%–70%)",
+      "allocation": "30%–50%",
+      "warnings": [
+        "⏳ 靴子未落（不追满）"
+      ]
+    }
   },
   "weeks": [
     {

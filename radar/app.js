@@ -506,6 +506,19 @@
                     <strong>${escapeHTML(item.bdmScore.toFixed(1))}<small>${escapeHTML(item.bdmVerdict || "")}</small>${item.bdmDelta != null ? `<em class="bdm-delta-pill ${deltaClass(item.bdmDelta)}" style="margin-left:6px;font-style:normal">${escapeHTML(formatDelta(item.bdmDelta))}</em>` : ""}</strong>
                   </div>
                 ` : ""}
+                ${item.actionSignal ? `
+                  <div class="detail-score-box signal-box">
+                    <span>行动信号 / 参考水位</span>
+                    <div class="signal-top">
+                      <span class="zone-tag is-${escapeHTML(item.actionSignal.kind || "neutral")}">${escapeHTML(item.actionSignal.zone || "—")}</span>
+                      <em class="signal-alloc">水位 ${escapeHTML(item.actionSignal.allocation || "—")}</em>
+                    </div>
+                    <div class="signal-sub">
+                      <small>确定性 ${escapeHTML(item.actionSignal.certainty || "—")}</small>
+                      ${(item.actionSignal.warnings || []).map((w) => `<span class="warn-badge">${escapeHTML(w)}</span>`).join("")}
+                    </div>
+                  </div>
+                ` : ""}
                 <span class="collapse-hint" aria-hidden="true"></span>
               </div>
             </summary>
