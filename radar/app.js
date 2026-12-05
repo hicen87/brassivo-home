@@ -313,11 +313,11 @@
                 const sc = s.fourDimScore ?? 0;
                 const hInfo = getStockHistory(s.ticker, state.weekIndex);
                 const fourDimBadge = hInfo.isNew
-                  ? `<span class="bdm-delta-inline is-flat" style="margin-left:4px">新</span>`
-                  : (hInfo.fourDimDelta != null ? `<span class="bdm-delta-inline ${deltaClass(hInfo.fourDimDelta)}" style="margin-left:4px">${escapeHTML(formatDelta(hInfo.fourDimDelta))}</span>` : "");
+                  ? `<span class="bdm-delta-inline is-flat">新入池</span>`
+                  : (hInfo.fourDimDelta != null ? `<span class="bdm-delta-inline ${deltaClass(hInfo.fourDimDelta)}">${escapeHTML(formatDelta(hInfo.fourDimDelta))}</span>` : "");
                 const bdmBadge = hInfo.isNew
-                  ? `<br><span class="bdm-delta-inline is-flat">新入池</span>`
-                  : (hInfo.bdmDelta != null ? `<br><span class="bdm-delta-inline ${deltaClass(hInfo.bdmDelta)}">${escapeHTML(formatDelta(hInfo.bdmDelta))}</span>` : "");
+                  ? `<span class="bdm-delta-inline is-flat">新入池</span>`
+                  : (hInfo.bdmDelta != null ? `<span class="bdm-delta-inline ${deltaClass(hInfo.bdmDelta)}">${escapeHTML(formatDelta(hInfo.bdmDelta))}</span>` : "");
                 return `
                   <tr class="${isSel ? "is-selected" : ""}" data-ticker="${escapeHTML(s.ticker)}">
                     <td class="rank-num">#${escapeHTML(rankNum)}</td>
@@ -326,11 +326,14 @@
                     <td class="num"><strong>${escapeHTML(s.price)}</strong></td>
                     <td class="num">${escapeHTML(s.pe)}</td>
                     <td class="num">${escapeHTML(s.roic)}</td>
-                    <td>
-                      <div class="score-pill">${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"} <span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span>${fourDimBadge}</div>
-                      <div class="score-bar${sc < 68 ? " is-mid" : ""}" aria-hidden="true"><span style="width:${Math.min(100, Math.max(0, sc))}%"></span></div>
+                    <td class="metric-cell">
+                      <div class="metric-top"><strong>${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"}</strong><span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span></div>
+                      <div class="metric-sub"><div class="score-bar${sc < 68 ? " is-mid" : ""}" aria-hidden="true"><span style="width:${Math.min(100, Math.max(0, sc))}%"></span></div>${fourDimBadge}</div>
                     </td>
-                    <td class="num"><strong>${s.bdmScore != null ? escapeHTML(s.bdmScore.toFixed(1)) : "—"}</strong> <small>${escapeHTML(s.bdmVerdict || "")}</small>${bdmBadge}</td>
+                    <td class="metric-cell num">
+                      <div class="metric-top"><strong>${s.bdmScore != null ? escapeHTML(s.bdmScore.toFixed(1)) : "—"}</strong><small class="bdm-verdict">${escapeHTML(s.bdmVerdict || "")}</small></div>
+                      ${bdmBadge ? `<div class="metric-sub">${bdmBadge}</div>` : ""}
+                    </td>
                     ${showEps ? `<td>${renderEpsCell(s.ticker)}</td>` : ""}
                     <td>
                       <span class="zone-tag ${zoneClass(s.currentZone)}">${escapeHTML(s.currentZone)}</span>
