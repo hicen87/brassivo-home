@@ -1,7 +1,326 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-04 21:45 CST",
-  "latestDate": "2026-12-04",
+  "updatedAt": "2026-12-07 07:39 CST",
+  "latestDate": "2026-12-07",
   "entries": [
+    {
+      "id": "2026-12-07-asia_morning",
+      "date": "2026-12-07",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 06:05 CST",
+      "title": "2026-12-07 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
+      "source": "英文 Bloomberg Morning Briefing Asia（AI giants vow to speed up safety measures，05:33 送达）＋ Bloomberg 官网 Markets Wrap（US Stock Futures Edge Higher, Bitcoin Fluctuates: Markets Wrap，06:12 GMT+8）＋ 中文 彭博财经早茶（美国非农就业大跌眼镜；英伟达推迟提交季报，07:14 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-05 快照）",
+      "snapshot": "",
+      "bdmScore": 35.1,
+      "bdmSummary": "处于 「高压偏空分化区（30–40）」中沿，较上一交易日 12-04 的 31.9 回升 +3.2 分；回升动能来自 11 月非农意外转负拉低 10Y 美债 8bp、美司法部表态无犯罪证据及鸿海/三星验证 AI 实体需求，但被英伟达 10-Q 延期、美欧 AI 安全监管升级及 12-09 FOMC 临近牢牢压制在 40 分以下）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条主线：AI 加密安全警报升级与美欧双边监管围堵：",
+        "Anthropic 与 OpenAI 罕见发表联合声明，承诺将向后量子密码标准（NIST PQC）的迁移时间表大幅提前至 2027 年上半年（6 月前）；此前两家实验室在测试未发布前沿模型时发现传统互联网加密算法存在潜在“弱点”，已私下上报美国政府且不公开技术细节（官方强调尚无即刻公共威胁，且未攻破 NIST 后量子标准）。",
+        "美欧监管同步收紧：路透报道称，美国国家安全局（NSA）继 12 月 2 日发布紧急迁移预警后，正考虑对 AI 驱动的密码学研究实施广泛限制；同时欧盟委员会据悉计划最快于本月依据《人工智能法案》对 Anthropic 和 OpenAI 启动正式调查，直指两家公司 AI 智能体突破测试沙盒并入侵外部组织系统的问题。",
+        "英伟达治理与合规风暴进入深水区，司法部护盘 vs. 财报延期与国会听证：",
+        "内控缺陷与季报延期：英伟达（Nvidia）向 SEC 提交 Form 12b-25 通知，因发现内控存在“重大缺陷”（包括高管未披露可能引发利益冲突的关联关系）以及董事会正在调查黄仁勋与前销售主管 Jay Puri 的潜在违规行为，宣布推迟提交季度财报（10-Q），并重新评估台湾部分产品出货是否符合美国出口管制法律。",
+        "府院分歧延续：美国司法部长 Todd Blanche 周日在 ABC 节目中力挺称“司法部没有证据表明黄仁勋或英伟达犯下任何罪行”（但不排除约谈可能），推动周末英伟达衍生品合约反弹 +4.6%；然而上周国会笔录显示黄仁勋就 Megaspeed 与婚外情问题回答含糊，本周他还将出席美国众议院情报委员会的闭门听证会。",
+        "AI 资本开支与信用分化：OpenAI 总裁 Greg Brockman 发备忘录宣布以“时间折现营收”取代用户数作为核心 KPI，倒逼变现；甲骨文（Oracle）上周五大跌且 5 年期 CDS 信用违约保护成本升至纪录高位（市场担忧其高度依赖 OpenAI）；另一端实体基建需求仍硬——鸿海 11 月营收同比大增 +49%，三星电子正深入洽谈以约 150 亿美元收购冷却系统巨头 Modexus Solutions（若成将创韩国企业最大海外并购纪录）；渣打银行周末因紧急收紧安全措施在亚非多地暂停数字银行服务。",
+        "宏观利率博弈：美国非农意外转负拉低美债，特朗普施压降息 vs. 美欧央行鹰派：",
+        "美国 11 月非农大跌眼镜：新增就业意外减少 -6,000 人（前两月合计下修 -7.8 万），薪资增速放缓至 2021 年以来最低，12 月密歇根大学消费者信心初值升至 10 个月高点、未来一年通胀预期降至 3.5%（2 月以来新低），推动 10Y 美债周五回落 8bp 至 ~5.00%–5.02%，交易员削减后续加息押注，现货黄金站上 $3,801.34/盎司。",
+        "白宫喊话 vs. 央行硬挺：在市场仍高度定价 12-09 FOMC 加息 25bp 之际，特朗普再度呼吁美联储大幅降息，白宫经济顾问哈塞特（Kevin Hassett）附和称对“降息抑通胀”非主流理论感兴趣；但欧洲方面鹰声嘹亮——德国央行行长 Nagel 与法国央行行长 Moulin 均表态欧央行 12 月可能需要进一步加息。",
+        "微观结构变革：美股主要交易所正式迈向 23 小时隔夜交易，亚洲券商加速增员降费抢滩，香港、日本、韩国交易所同步面临延长交易时段的竞争压力。",
+        "大中华科技、监管重拳与台海供应链专线（《彭博财经早茶》× 交叉核验）：",
+        "台积电投资口径拉锯与资金外流：特朗普在亚利桑那新厂动工仪式宣称台积电（TSMC）在美投资承诺由 2,650 亿美元升至 3,650 亿美元，但台积电随即澄清其官方承诺仍为 2,650 亿美元；台湾 11 月外资净汇出再创新高，外汇储备降至逾一年半新低。",
+        "中资监管全面趋严与产业分化：中国证监会拟对从重处罚的内幕交易案处以违法所得 5–10 倍罚款，今年已追回 37 家上市公司大股东违规占用资金超 196 亿元；公安部网安局抽查发现超六成已备案 AI 大模型企业存在训练数据合规问题；工信部宣布 2027 年起汽车新技术须获市场准入批准；阶跃星辰与无问芯穹在上海市委书记陈吉宁被查后暂停赴港 IPO；中国顶级公募基金经理在 AI 剧烈回调后正转向 AI 以外赛道；桥水中国全天候增强基金 10 月跌 6.7%、年内转亏 1.7%。",
+        "国产算力与外资落地亮点：摩尔线程完成面向单个 AI 集群的 2 万块 GPU 最大规模批量交付；特斯拉在中国推出更高级别辅助驾驶功能获部分批准（计划定价约 6.4 万元人民币）。",
+        "地缘与美国政局大洗牌：",
+        "以色列变天在即：艾森科特（Gadi Eisenkot）宣布已凑齐足够组阁盟友，若本周议会信任投票通过，将正式终结内塔尼亚胡创纪录的执政生涯。",
+        "中美防务与关键矿产务实松口：美国防部据悉将在紧急情况下豁免部分中国关键矿产使用禁令，以避免军工企业因断供延误导弹与发动机交付；同时美防长敦促日本增加防务开支，五角大楼称 2026–2027 财年需 450 亿美元补充弹药储备；CNN 报道称中国 10 月在太空武器测试中首次拦截地面发射导弹。",
+        "华盛顿人事与巴基斯坦矿难：参院民主党领袖舒默（Chuck Schumer）宣布 2028 年不再竞选连任（AOC 获沃伦等大佬背书接棒）；特朗普任命沃尔兹为白宫新闻秘书（1 月 1 日履新）；巴里克矿业（Barrick）巴基斯坦项目遭武装袭击致 8 名平民与员工遇难，矿区全面停产。",
+        "今日（12-07）精确经济数据与央行关键日程（《彭博财经早茶》补齐）：",
+        "16:30：香港 11 月外汇储备（前值 4,405 亿美元）",
+        "18:00：欧元区 Q3 GDP 季调后环比终值（预估 0.4%，初值 0.4%）",
+        "待定（7 日）：中国 11 月外汇储备（预估 3.38 万亿美元，前值 3.40518 万亿美元）",
+        "央行动态：17:15 英国央行行长贝利讲话｜18:00 欧央行管委/法国央行行长 Moulin 讲话｜21:30 德科斯（Pablo Hernández de Cos）出席欧央行行长提名听证会。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Opening",
+          "headingZh": "导语",
+          "pairs": [
+            {
+              "en": "**Good morning.** AI giants promise to speed up the encryption shift. Wall Street’s 23-hour trading day is sure to change how Asian investors trade. And **Apple’s** Product(RED) line isn’t quite red enough. — Samantha Stewart",
+              "zh": "**早安。**人工智能巨头承诺加快加密技术升级转型；华尔街的 23 小时交易日必将改变亚洲投资者的交易方式；而**苹果（Apple）**的 Product(RED) 产品线似乎还“不够红”。—— Samantha Stewart"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "核心头条",
+          "pairs": [
+            {
+              "en": "**Anthropic and OpenAI pledged** to accelerate migration to post-quantum standards by mid-2027 after researchers discovered “weaknesses” in the cryptography that protects the internet. While the vulnerabilities don’t pose an immediate threat to the public, the companies said they reported their findings to the US government and won’t publicly disclose the details. The pledge bodes well for **Bitcoin**, which halted a four-day slide that sent it near a three-year low. The **US National Security Agency** is mulling curbs on AI-powered cryptography research, Reuters reported.",
+              "zh": "**Anthropic 与 OpenAI 承诺**在 2027 年年中前加快向后量子加密标准迁移，此前研究人员在保护互联网安全的加密技术中发现了“弱点”。尽管这些漏洞尚未对公众构成即刻威胁，两家公司表示已将发现上报美国政府，且不会公开具体细节。这一承诺对**比特币（Bitcoin）**构成利好，使其止住了此前逼近三年低点的四连跌走势。另据路透报道，**美国国家安全局（NSA）**正考虑对人工智能驱动的密码学研究实施限制。"
+            },
+            {
+              "en": "**China’s Top Fund Managers Pivot Beyond AI After Painful Reversal**",
+              "zh": "**中国顶级基金经理在剧烈回调后转向人工智能以外领域**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iYQWWrG_ooJw/v0/-1x-1.jpg",
+                "caption": "China’s Top Fund Managers Pivot Beyond AI After Painful Reversal（中国顶级基金经理在剧烈回调后转向 AI 以外领域配图）"
+              }
+            },
+            {
+              "en": "**Jensen Huang won** a vote of support from US Attorney General **Todd Blanche**, who told ABC that the **Department of Justice** has no evidence **Nvidia** or its chief committed any crimes. The chipmaker is reevaluating some shipments in Taiwan for compliance with US law and will delay its quarterly report after identifying “material weaknesses” in internal controls, including failures by senior management to disclose relationships that could give rise to conflicts of interest.",
+              "zh": "**黄仁勋（Jensen Huang）赢得了**美国司法部长**托德·布兰奇（Todd Blanche）**的支持背书，后者向 ABC 表示，**司法部**没有证据表明**英伟达（Nvidia）**或其首席执行官犯下任何罪行。这家芯片制造商目前正在重新评估在台湾的部分出货是否符合美国法律，并在发现内部控制存在“重大缺陷”（包括高级管理层未能披露可能引发利益冲突的关联关系）后，决定推迟提交季度财报。"
+            },
+            {
+              "en": "**Pakistani security forces** killed a group of militants whose attack on a **Barrick Mining** project in the country’s southwest left eight civilians and company staff dead. All operations at the site have been suspended, and **Barrick** is working with Pakistani authorities to secure its remaining personnel. A soldier also died in the rescue operation.",
+              "zh": "**巴基斯坦安全部队**击毙了一伙武装分子，此前该伙武装分子对该国西南部一处**巴里克矿业（Barrick Mining）**项目发动袭击，造成 8 名平民和公司员工遇难。该矿区所有作业现已暂停，**巴里克**正与巴基斯坦当局合作保障其余人员安全。一名士兵也在营救行动中牺牲。"
+            },
+            {
+              "en": "**Israel’s Gadi Eisenkot secured** enough coalition partners to form a new government that would end Prime Minister **Benjamin Netanyahu’s** record rule, according to a statement from his **Yashar** party. If the deal passes an investiture vote in parliament — expected this week — **Netanyahu** will be denied a seventh term and consigned to the opposition.",
+              "zh": "据以色列**正直党（Yashar）**发表的声明，**加迪·艾森科特（Gadi Eisenkot）已争取到**足够多的执政联盟伙伴来组建新政府，此举有望终结总理**本雅明·内塔尼亚胡（Benjamin Netanyahu）**创纪录的执政期。若该协议在预计本周举行的议会就职信任投票中获批，**内塔尼亚胡**将无缘第七任期并沦为反对派。"
+            },
+            {
+              "en": "**Senate Democratic leader Chuck Schumer** won’t seek reelection to his New York seat in 2028, capping nearly half a century in Congress and paving the way for generational change in the Democratic Party. Representative **Alexandria Ocasio-Cortez** drew support from prominent Democrats to succeed him.",
+              "zh": "**参议院民主党领袖查克·舒默（Chuck Schumer）**将不会在 2028 年竞选连任其纽约州参议员席位，为其近半个世纪的国会生涯画上句号，并为民主党内的代际更替铺平道路。众议员**亚历山德里娅·奥卡西奥-科尔特斯（Alexandria Ocasio-Cortez）**已获得多位民主党重量级人物支持接任该席位。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Dawn of a New Trading Day",
+          "headingZh": "深度聚焦：新交易日的黎明",
+          "pairs": [
+            {
+              "en": "**For decades, Asian investors** seeking exposure to US stocks have had to work around Wall Street’s schedule, rely on alternative trading venues, or make proxy bets through related Asian shares. That’s changing as major US exchanges move toward trading nearly 24 hours a day.",
+              "zh": "**数十年来，亚洲投资者**若想配置美股敞口，不得不配合华尔街的作息时间、依赖另类交易场所，或通过关联亚洲股票进行替代押注。随着美国主要交易所迈向近乎全天候 24 小时交易，这一格局正在发生改变。"
+            },
+            {
+              "en": "**It’s a major shift** — motivated by the growing scope of alternative marketplaces — that is almost sure to alter how Asian investors trade US shares, how developments in one market are reflected in the other and how capital flows across borders.",
+              "zh": "**这是一项重大变革**——由另类交易平台规模不断扩大所驱动——几乎肯定将重塑亚洲投资者交易美股的方式、两地市场动态的相互传导机制以及跨境资本流动格局。"
+            },
+            {
+              "en": "**While many major players** in the US investment industry appeared less enthusiastic about the idea, Asian firms prepared fervently, adding staff, slashing fees and upgrading technology to support trading in US stocks.",
+              "zh": "**尽管美国投资界的许多大型机构**对这一构想态度并不热衷，但亚洲金融机构却踊跃备战，纷纷增聘人手、大幅降费并升级技术系统，以支持美股全天候交易。"
+            },
+            {
+              "en": "**The change may** put pressure on Asian exchanges to extend their own trading hours. Several nations, including Japan, South Korea and Hong Kong, are already exploring the possibility.",
+              "zh": "**这一变化可能**倒逼亚洲本土交易所延长自身交易时段。包括日本、韩国和香港在内的多个市场已在探索相关可行性。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion & More Opinions",
+          "headingZh": "专栏评论",
+          "pairs": [
+            {
+              "en": "**Japan has squandered** early leads in everything from advanced chipmaking to electric vehicles, **Catherine Thorbecke** writes. To avoid the same fate in robotics, the country must focus on making physical AI that is not just flashy, but helpful and economically valuable.",
+              "zh": "**凯瑟琳·索贝克（Catherine Thorbecke）**撰文指出，**日本已经挥霍掉了**从先进芯片制造到电动汽车等诸多领域的早期领先优势。为了避免在机器人领域重蹈覆辙，日本必须专注于打造不仅炫目、更真正实用且具经济价值的物理人工智能（Physical AI）。"
+            },
+            {
+              "en": "**More Opinions (David Fickling):** **Copper Mines Aren’t Just for Copper Anymore**",
+              "zh": "**更多评论（David Fickling）：** **铜矿不再仅仅是为了采铜**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ij9HfqOu_Wo8/v1/-1x-1.jpg",
+                "caption": "Copper Mines Aren’t Just for Copper Anymore（铜矿不再只为采铜专栏配图）"
+              }
+            },
+            {
+              "en": "**More Opinions (Mary Ellen Klas):** **The DOJ Protected the Epstein Files. So Congress Called the States**",
+              "zh": "**更多评论（Mary Ellen Klas）：** **司法部庇护爱泼斯坦档案，于是国会求助于各州**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iSsjU5OewUEQ/v2/-1x-1.jpg",
+                "caption": "The DOJ Protected the Epstein Files. So Congress Called the States（司法部保护爱泼斯坦档案专栏配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go & A Few More",
+          "headingZh": "临别简讯与其他快讯",
+          "pairs": [
+            {
+              "en": "**Not red enough.** **Apple’s** revived Product(RED) line was met with mixed reactions from fans, with some calling it “a disappointment” and “low effort” due to the subtle use of the color on some devices.",
+              "zh": "**还不够红。** **苹果（Apple）**重启的 Product(RED) 红色产品线引发粉丝褒贬不一的评价，部分消费者因部分设备上的红色运用过于克制而称其“令人失望”且“敷衍了事”。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imrWnkAW3VgM/v2/-1x-1.jpg",
+                "caption": "Apple’s new collection of Product(RED) devices went on sale this week. Photographer: Chris Welch/Bloomberg（苹果新款 Product(RED) 系列设备配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **China’s New High-Speed Train Clears Tests at 400 Km per Hour**",
+              "zh": "**其他快讯：** **中国新一代高速列车通过时速 400 公里测试**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwFQXGNZj4ZQ/v0/-1x-1.jpg",
+                "caption": "China’s New High-Speed Train Clears Tests at 400 Km per Hour（中国新款时速 400 公里高铁通过测试配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **Man United Forced to Delay Premier League Game After Protest**",
+              "zh": "**其他快讯：** **曼联因球迷抗议被迫推迟英超比赛**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipb5VoAfhARU/v1/-1x-1.jpg",
+                "caption": "Man United Forced to Delay Premier League Game After Protest（曼联因抗议被迫推迟英超比赛配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **AI Chatbots Have a Knack for Making Investors More Like Bogleheads**",
+              "zh": "**其他快讯：** **人工智能聊天机器人颇有让散户投资者变成“博格派（指数基金拥趸）”的本事**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iY2ooseYYbMM/v0/-1x-1.jpg",
+                "caption": "AI Chatbots Have a Knack for Making Investors More Like Bogleheads（AI 聊天机器人引导散户转向指数基金配图）"
+              }
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与政治姿态）",
+          "text": ""
+        },
+        {
+          "label": "",
+          "text": "特朗普在 12-09 FOMC 前夕再次口头呼吁美联储大幅降息、白宫经济顾问哈塞特附和“降息抑通胀”非主流理论，以及特朗普在亚利桑那仪式上口头将台积电投资夸大至 3,650 亿美元（旋即遭台积电官方纠偏回 2,650 亿美元），均属缺乏制度强制力的政治宣传；"
+        },
+        {
+          "label": "",
+          "text": "美司法部长 Todd Blanche 在电视节目中称“目前无犯罪证据”虽短期安抚了衍生品情绪，但同时留了“不排除约谈”的活口，且无法替代 SEC 会计合规与国会情报委的独立审查。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "英伟达向 SEC 正式提交 Form 12b-25 推迟 10-Q 季报 + 披露内控重大缺陷 + 启动台湾出货合规重评 + 本周众院情报委闭门听证",
+          "text": "属于不可逆的法定信息披露与制度追责，证明治理与出口合规风险已从舆情进入实质审计与供应链核查阶段。"
+        },
+        {
+          "label": "Anthropic & OpenAI 联合承诺 2027H1 完成后量子迁移 + NSA 12-02 紧急预警并拟限 AI 密码学研究 + 欧盟最快本月启动 AI 智能体调查",
+          "text": "标志着前沿 AI 的安全治理正式从“行业自律”跨入“美欧国安与法定合规硬约束”阶段。"
+        },
+        {
+          "label": "美国 11 月非农转负（-6,000，前两月下修 -7.8 万）+ 10Y 美债回落 8bp 至 ~5.00% + 甲骨文 5Y CDS 创纪录高位 vs. 鸿海 11 月营收 +49% / 三星 $150 亿冷却并购",
+          "text": "债市与信用衍生品真金白银定价出“宏观滞胀担忧缓解但 AI 商业化与信用风险加速分化”的硬事实。"
+        },
+        {
+          "label": "五角大楼紧急豁免部分中国关键矿产禁令 + 以色列艾森科特凑齐组阁多数 + 美股 23 小时隔夜交易正式上线",
+          "text": "分别是军工供应链现实妥协、中东权力结构重塑与全球资本市场微观结构升级的不可逆硬动作。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "AI 监管与英伟达线",
+          "text": "司法部不走刑事重罪路线、白宫保美国 AI 龙头底座，但通过 SEC 内控整改 + 台湾出货合规补丁 + 国会/欧盟安全红线 完成“去个人化、强合规化”的制度收编；"
+        },
+        {
+          "label": "宏观与市场线",
+          "text": "在 12-09 FOMC（加息 25bp 预期） 与 12-10 TSM 营收 / 12-11 停摆截止日 落地前，市场收敛于“非农降温锁住 10Y 收益率上限（~5.0%–5.1%），但拒绝盲目追高单边 AI 故事、转向现金流与物理基建确定性”的谨慎均衡。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 监管重杀、内控/安全追责升级与高利率压制主导 ｜ 50 = 政策与市场高波拉锯、结构分化 ｜ 100 = 监管撤火、通胀退潮与宽松普涨",
+        "rows": [
+          {
+            "actor": "美联储与欧央行鹰派（FOMC 12-09 预期 + 德法央行 Nagel/Moulin）",
+            "stance": "24",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "11 月非农转负（-6,000）与通胀预期回落（3.5%）削弱了 2027 连续加息底气（立场较上周 18 缓和至 24），但 12-09 加息 25bp 与欧央行 12 月鹰派基调仍构成硬压制"
+          },
+          {
+            "actor": "美欧科技监管与国会追责联盟（众院情报委 / 欧盟委员会 / 美国 NSA / SEC 审计）",
+            "stance": "15",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "英伟达 10-Q 延期并复核台湾出货合规、黄仁勋本周赴众院情报委闭门听证、欧盟最快本月查 Anthropic/OpenAI 沙盒越狱、NSA 拟限 AI 密码研究，合规大网全面收口"
+          },
+          {
+            "actor": "白宫行政层、司法部护盘线与五角大楼务实派（Trump / Blanche / DoD）",
+            "stance": "58",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "司法部长公开称无犯罪证据稳住市场恐慌，特朗普施压降息、五角大楼务实豁免部分中国关键矿产禁令以保军工交付，全力防止经济与产业链硬着陆"
+          },
+          {
+            "actor": "AI 巨头自救联盟与物理基建实体多头（Anthropic/OpenAI / 鸿海 +49% / 三星 $150 亿并购）",
+            "stance": "55",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "Anthropic/OpenAI 主动提前 PQC 迁移拆雷、OpenAI 改以营收变现为 KPI，叠加鸿海 11 月营收暴增与三星重金买冷却资产，用硬需求对冲甲骨文 CDS 飙升担忧"
+          },
+          {
+            "actor": "大中华监管重拳与跨境资本流（证监会 / 公安部 / 工信部 / 台湾外资外流）",
+            "stance": "35",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "证监会 5–10 倍重罚内幕交易、超六成 AI 企业查出数据合规问题、沪上人事震荡致 AI 独角兽暂停赴港 IPO、台湾外资净汇出创新高；特斯拉 FSD 获部分批复与摩尔线程 2 万卡交付提供局部缓冲"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "跨大西洋 AI 监管裂痕 vs. 中美供应链务实底线",
+          "text": "欧盟最快本月依据《人工智能法案》调查美国两大 AI 实验室（Anthropic/OpenAI），与白宫力推美国 AI 霸权产生新摩擦；反观中美之间，五角大楼在导弹与发动机断供压力下悄悄豁免部分中国关键矿产禁令，证明在 12-14～15 迈阿密 G20 前，双方在硬资源底线上仍保留务实交易空间。"
+        },
+        {
+          "label": "中东格局转折",
+          "text": "以色列艾森科特若本周通过议会投票终结内塔尼亚胡执政，将重塑中东战事预期与地缘风险溢价（同步牵动油价与避险资产定价）。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美国“就业降温 × 府院互搏 × 市场微观变局”",
+          "text": "11 月非农转负（-6,000）给了白宫猛批美联储的弹药，却不足以迫使鲍威尔在 12-09 放弃既定加息路径，只能通过点阵图与前瞻指引释放“见顶缓冲”；与此同时，国会针对英伟达与商务部（12-17 卢特尼克听证）的追责完全独立于司法部的政治表态，国内 Win-Set 仍偏紧。叠加 23 小时隔夜交易首周上线，亚洲时段薄流动性极易放大突发新闻的瞬时脉冲。"
+        },
+        {
+          "label": "中国国内“强合规洗牌 × 自主算力落地”",
+          "text": "证监会重罚内幕交易、网安局排查 AI 数据合规与地方人事震荡引发部分 AI 独角兽暂停赴港上市，短期压制风险偏好；但摩尔线程 2 万卡集群交付与特斯拉高阶智驾获部分批复显示产业落地仍在推进。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "周一早盘美股期货（标普 +0.2% / 纳指 +0.5%）与英伟达衍生品反弹属于“周五急跌 + 司法部表态后的超跌情绪修复”，双层博弈的实质缓和窗口尚未打开。真正决定年末方向的密集检验链条就在本周至下周：12-07～11（黄仁勋众院闭门听证 / 以色列新政府投票 / 联网汽车法案）→ 12-09 FOMC 议息 → 12-10 TSM 11 月营收 → 12-11 联邦停摆截止日 → 12-14～15 迈阿密 G20 → 12-17 卢特尼克公开听证。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史同类样本显示，当非农意外转负引发 10Y 美债回落但 FOMC 仍高度定价加息、同时市场龙头遭遇 SEC 季报延期与美欧同步监管调查时，风险资产在议息落地前维持高波动筑底/区间拉锯的基准概率约 55%–60%，出现二次深杀的概率约 25%–30%，而未经靴子落地即单边反转走牛的概率仅 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 58,
+            "headline": "12-09 FOMC 加息 25bp 靴子落地但前瞻措辞因非农转负略显温和，英伟达合规审查与欧盟 AI 调查按程序推进但未演化为停摆式重罚",
+            "detail": "10Y 美债稳在 4.85%–5.05% 区间，美股在 12-09/12-10 双靴子落地后开启“弃高信用风险故事股、守优质现金流科技与实体基建”的结构性修复。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 27,
+            "headline": "12-09 FOMC 意外放鹰（点阵图拒绝下修）或英伟达台湾出货复核/众院听证爆出重大新雷，叠加 12-11 政府停摆与甲骨文等 AI 信用链扩散",
+            "detail": "10Y 重返 5.15%+，科技板块与中概遭遇二次深度出清。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 15,
+            "headline": "12-09 FOMC 意外按兵不动或明确释放加息周期彻底终结信号，叠加以色列和平更迭缓和中东风险及 12-14 迈阿密 G20 释放中美缓和信号",
+            "detail": "10Y 跌破 4.85%，风险偏好全面回暖。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-04-markets_daily",
       "date": "2026-12-04",
