@@ -1,7 +1,354 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-07 20:15 CST",
-  "latestDate": "2026-12-07",
+  "updatedAt": "2026-12-08 07:39 CST",
+  "latestDate": "2026-12-08",
   "entries": [
+    {
+      "id": "2026-12-08-asia_morning",
+      "date": "2026-12-08",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 06:05 CST",
+      "title": "2026-12-08 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
+      "source": "英文 Bloomberg Morning Briefing Asia（Tesla, SpaceX call off mega-merger，05:35 送达）＋ Bloomberg 官网 Markets Wrap（Asian Stocks to Drop on Nvidia Woes, Oil Declines: Markets Wrap，06:06 GMT+8）＋ 中文 彭博财经早茶（特斯拉SpaceX合并告吹；中国出口料放缓，07:16 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-07 快照）",
+      "snapshot": "",
+      "bdmScore": 30.2,
+      "bdmSummary": "处于 「高压偏空分化区（30–40）」下沿，较昨日 12-07 的 35.1 显著回落 -4.9 分；下挫主因在于英伟达再跌 5.7% 叠加股东起诉、特斯拉/SpaceX 合并告吹引爆科技抛售、欧盟本周祭出 DiversifyEU 关税与免投票熔断开关，以及特朗普 12-11 停摆撤军威胁，四重利空压过了 10Y 跌破 5%（4.99%）与中国高层强稳市的局部对冲）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条主线：特斯拉与 SpaceX 世纪合并告吹，AI 资本叙事剧烈分化：",
+        "马斯克“超级合并”流产：特斯拉（Tesla）与 SpaceX 因未能就交易条款达成一致，正式终止本可能成为史上最大企业并购的合并谈判；消息引爆特斯拉暴跌 -10%（收 $368.08）、SpaceX 下挫 -2.9%（收 $128.20），同时 SpaceX 数据中心遭众议院民主党要员调查。",
+        "资本向确定性基建与高现金流医药分流：与故事溢价回吐形成鲜明对比，Jane Street 向新云公司 CoreWeave 追加投资 30 亿美元（覆盖其履行积压订单至明年底的资金需求）；礼来（Eli Lilly）公布新一代减重药 retatrutide 18 个月减重超 25%（优于 Zepbound 的 20%）并宣布高达 300 亿美元股票回购；同时 Anthropic CEO 表态“除非中国参与，否则美国不应单方面暂停 AI 开发”。",
+        "英伟达治理危机进入双期限高压周，科技股承压：",
+        "股东诉讼与出口合规余波：英伟达（Nvidia）收跌 -5.7%（$130.87），拖累纳指 100 下跌 1.6%。一名英伟达股东起诉董事会，指控其在调查未结束且涉及高管婚外情（含疑似中国间谍）背景下过早恢复黄仁勋 CEO 职务；美国副总统 JD Vance 公开为自己协助黄仁勋回归辩护；但上周闭门简报笔录显示，英伟达首席法务官在出口管制合规问题上向国会留下了更多未解疑问。",
+        "精确硬期限：本周三（12-09）为英伟达补交延期季度财报（10-Q）的法定截止日，本周四（12-10）黄仁勋将赴众议院情报委员会出席机密听证会；另据报道，渣打银行周末在亚非多地暂停零售网银系因遭遇网络攻击，引发内部对防火墙防护能力的担忧。",
+        "宏观利率与华盛顿停摆“核威慑”：12-09 沃什 FOMC × 12-11 拨款大限：",
+        "12-09 FOMC 加息几乎锁定，通胀边际缓和压低美债：市场普遍定价本周三美联储将加息 25bp（主席凯文·沃什 Kevin Warsh 自 5 月接任以来第二次加息），焦点转向沃什发布会、最新点阵图及周四 11 月 CPI；美国柴油零售价自 8 月以来首次跌破 $5.50/加仑，叠加美股科技抛售与 3 年期国债稳健拍卖，压低 10Y 美债回落 2bp 至 4.99%。摩根士丹利看好会议为年底反弹添力，但 Evercore ISI 警告若开启更激进加息周期将放大高估值美股波动。欧央行方面，候任行长德科斯誓言捍卫物价稳定，德国央行行长称欧央行下周加息不足为奇。",
+        "12-11 政府停摆边缘的极限施压：面对民主党试图在临时拨款法案（CR）中夹带限制对伊朗军事行动资金的条款，特朗普在周五午夜停摆大限前发出罕见威胁——若国会放任政府停摆，将撤离驻亚洲、欧洲（含北约）及非洲美军，并彻底冻结对乌克兰援助。",
+        "欧盟抛出「DiversifyEU」对华关税与出口管制重拳：",
+        "制度化去依赖与“熔断开关”：欧盟委员会本周将正式推出名为 “DiversifyEU” 的贸易与经济安全一揽子方案，锁定 835 种高外部依赖关键产品（占欧盟总进口约 16%，近半来自中国）。首批措施直指稀土永磁体与光伏/储能逆变器（实施定向关税、替代补贴并限制磁体废料出口），后续还将评估锂电池、成熟制程半导体、芯片设计软件、港口起重机等 8 大行业；最具杀伤力的是拟设 “ReadyEU”紧急反制机制，授权欧委会无需成员国事前投票即可快速祭出紧急关税与公共采购排除。",
+        "欧洲多线博弈：欧盟同步调整并购审查规则以培育抗衡美中的“全球冠军企业”；中国外长王毅会见德国外长呼吁对话解纷；英国商贸大臣暗示明年启动中英服务业贸易谈判。",
+        "大中华政策强托底、上海人事落定与外资回流（《彭博财经早茶》专线）：",
+        "高层稳市与长线活水：中共中央政治局会议重申支持股市；中国宣布明年起扩大全国社保基金境内直接投资范围（纳入银行存款、同业存单及一级市场国债等）。上周美国上市新兴市场 ETF 流入中国内地与香港股市资金猛增 63%，推动中概股反弹（FXI +0.8%、京东领涨）、周二早盘恒指期货升 0.5%。",
+        "人事稳定与金融开放：国务院副总理张国清接替正受查的陈吉宁兼任上海市委书记，迅速稳住华东核心经济引擎预期；港交所计划 2027 年下半年与上海黄金交易所合作推出人民币计价、实物交割黄金期货；澳大利亚铁矿巨头福德士河拟首次发行不超 30 亿元熊猫债；中国德国商会调查显示六成在华德企计划增加投资。",
+        "外贸与北美电车摩擦：今日将公布的中国 11 月贸易数据料显示出口增速较前值放缓；加拿大汽车经销商协会施压总理马克·卡尼，要求对最早明年 1 月入加零售的中国电车品牌施加更严格合同监管。",
+        "今日（12-08）精确经济数据与央行关键日程（《彭博财经早茶》补齐）：",
+        "07:50：日本 Q3 GDP 季调后环比折年率终值（预估 -0.1%，初值 -0.1%）",
+        "11:30：澳大利亚央行（RBA）利率决策（预估 4.85%，现值 4.85%）",
+        "16:00：台湾 11 月 CPI 同比（预估 2.5%，前值 2.33%）",
+        "21:30：美国 10 月贸易余额（预估逆差 1,195 亿美元，前值逆差 1,050 亿美元）",
+        "待定（8 日）：中国 11 月出口同比（美元，预估 31%，前值 35.2%）｜中国 11 月进口同比（美元，预估 41.9%，前值 41.6%）｜中国 11 月贸易余额（预估顺差 1,207 亿美元，前值顺差 1,052.8 亿美元）"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Opening",
+          "headingZh": "导语",
+          "pairs": [
+            {
+              "en": "**Good morning**. Tesla and SpaceX call off the wedding. Eli Lilly opens a new chapter in weight-loss drugs. And HBO conjures up another Harry Potter. — Michelle Amponsah",
+              "zh": "**早安。**特斯拉（Tesla）与 SpaceX 取消了“联姻”；礼来（Eli Lilly）开启减肥药新篇章；而 HBO 再度施展魔法推出全新《哈利·波特》剧集。—— Michelle Amponsah"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "核心头条",
+          "pairs": [
+            {
+              "en": "**Tesla and SpaceX** ended discussions on a tie-up after failing to agree on a deal that would have united Elon Musk’s two main companies in the biggest-ever corporate combination. The collapse is a big problem for **Tesla**, specifically, writes **Liam Denning**, because belief underpins its business model. The merger would have aided **Musk’s** ambitions to compete with companies at the forefront of artificial intelligence development, as both **Tesla** and **SpaceX** have ratcheted up spending on AI projects. The unexpected announcement sent **Tesla’s** shares tumbling.",
+              "zh": "**特斯拉与 SpaceX** 终止了合并谈判，双方未能就这项原本会将埃隆·马斯克（Elon Musk）旗下两大核心企业整合为史上最大企业并购案的交易达成一致。**利亚姆·丹宁（Liam Denning）**撰文指出，谈判破裂对**特斯拉**而言尤为棘手，因为“信仰”正是支撑其商业模式的基石。由于**特斯拉**与 **SpaceX** 均大幅增加了在人工智能项目上的投入，此次合并原本有助于**马斯克**与前沿人工智能领军企业展开竞争。这一意外公告导致**特斯拉**股价暴跌。"
+            },
+            {
+              "en": "**An Nvidia investor** sued the board for rehiring Chief Executive Officer **Jensen Huang** despite revelations of his extramarital affairs, including with a woman suspected of being a Chinese spy. US Vice President **JD Vance** defended his role in helping **Huang** return amid national security concerns. The company’s top lawyer left US lawmakers with more questions about its handling of export control compliance, according to a transcript of a private briefing last week.",
+              "zh": "**一名英伟达（Nvidia）投资者**起诉公司董事会，指控其在首席执行官**黄仁勋（Jensen Huang）**被曝出婚外情（包括与一名疑似中国间谍的女性有染）的情况下仍重新聘用他。面对国家安全方面的担忧，美国副总统 **JD·万斯（JD Vance）**为自己协助**黄仁勋**回归所扮演的角色进行了辩护。根据上周一次闭门简报会的笔录，该公司首席法务官就其处理出口管制合规问题的方式，给美国国会议员留下了更多疑问。"
+            },
+            {
+              "en": "**Bitcoin steadied** at around $48,000 but investors remained on edge after last week’s bruising selloff drove it below $41,000 to a nearly three-year low. Crypto executives sought to calm investors about the security risks posed by advances in AI and quantum computing, while **Strategy** co-founder **Michael Saylor** faced growing backlash for introducing leverage into the digital currency market.",
+              "zh": "**比特币（Bitcoin）企稳**在 48,000 美元附近，但在上周惨烈抛售将其砸穿 41,000 美元并创下近三年新低后，投资者依然神经紧绷。加密行业高管试图安抚投资者对人工智能和量子计算进步所带来安全风险的担忧，而 **Strategy** 联合创始人**迈克尔·塞勒（Michael Saylor）**因向数字货币市场引入杠杆而面临日益加剧的批评。"
+            },
+            {
+              "en": "**Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy**",
+              "zh": "**比特币暴跌只是华尔街新赌场经济的一场插曲**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWPZ1WjjS2Io/v5/-1x-1.jpg",
+                "caption": "Bitcoin Bust Is a Sideshow to Wall Street’s New Casino Economy（比特币暴跌只是华尔街新赌场经济的插曲配图）"
+              }
+            },
+            {
+              "en": "**Donald Trump threatened** to relocate US troops from Asia, Europe and Africa and curb aid for Ukraine if Congress lets government funding lapse. Lawmakers must approve a spending measure by the end of Friday to avert a partial government shutdown.",
+              "zh": "**唐纳德·特朗普（Donald Trump）威胁称**，如果国会任由联邦政府资金断供，他将把美军从亚洲、欧洲和非洲调离，并削减对乌克兰的援助。国会议员必须在周五结束前批准一项支出法案，以避免政府部分停摆。"
+            },
+            {
+              "en": "**Car dealerships are asking** Prime Minister **Mark Carney** to impose tougher conditions on Chinese auto companies preparing to sell electric vehicles in Canada as soon as next month. **Carney** struck a pact with **Xi Jinping** almost a year ago that allows as many as 49,000 Chinese-made EVs to be imported annually. But the **Canadian Automobile Dealers Association** said Chinese manufacturers are offering contracts that lack “guardrails” other carmakers follow.",
+              "zh": "**加拿大汽车经销商正要求**总理**马克·卡尼（Mark Carney）**对准备最早于下月在加拿大销售电动汽车的中国车企施加更严格的条件。**卡尼**在近一年前与**习近平**达成协议，允许每年进口至多 49,000 辆中国制造的电动汽车。但**加拿大汽车经销商协会**表示，中国制造商提供的合同缺乏其他车企所遵循的“保护性条款”。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Next Gen GLP-1s",
+          "headingZh": "深度聚焦：下一代 GLP-1 药物",
+          "pairs": [
+            {
+              "en": "**An experimental Eli Lilly drug** helped patients lose significantly more weight than its blockbuster **Zepbound** in a new study, raising the bar for the next generation of obesity treatments.",
+              "zh": "在一项最新研究中，**礼来（Eli Lilly）的一款实验性药物**帮助患者减掉了远超其重磅药物 **Zepbound** 的体重，为下一代肥胖症治疗抬高了门槛。"
+            },
+            {
+              "en": "**Bigger payoff.** Patients on the highest dose of **Lilly’s** retatrutide lost more than a quarter of their body weight over 18 months, versus a 20% drop on **Zepbound**, the most popular weight-loss drug on the market.",
+              "zh": "**更显著的减重效果。**服用最高剂量**礼来** retatrutide 的患者在 18 个月内减轻了超过四分之一的体重，而目前市场上最受欢迎的减肥药 **Zepbound** 的减重幅度为 20%。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i6DxONa_9a1E/v0/-1x-1.jpg",
+                "caption": "Zepbound injection. Photographer: Shelby Knowles/Bloomberg（Zepbound 注射剂配图）"
+              }
+            },
+            {
+              "en": "**But side effects** including nausea, diarrhea and vomiting were more common among retatrutide patients, who were twice as likely to quit the trial — 8%, compared with 4% on **Zepbound**.",
+              "zh": "**但副作用**（包括恶心、腹泻和呕吐）在 retatrutide 患者群体中更为常见，其退出临床试验的比例达到 8%，是 **Zepbound**（4%）的两倍。"
+            },
+            {
+              "en": "**Lilly plans** to seek US approval for the drug in the first quarter of 2027, with the goal of having six approved obesity drugs by 2030. The company unveiled plans for its next era of medicines at its investor event Monday.",
+              "zh": "**礼来计划**于 2027 年第一季度向美国监管机构申请该药上市批准，目标是在 2030 年前拥有六款获批的肥胖症药物。该公司在周一的投资者活动上公布了其下一代药物布局规划。"
+            },
+            {
+              "en": "**Beyond weight loss.** **Lilly**, the first healthcare company to reach $1 trillion in market value, is focused on “out-innovating” itself. It’s using its $100 billion in profits from blockbuster drugs **Mounjaro** and **Zepbound** to push into Alzheimer’s prevention, women’s health and cancer research.",
+              "zh": "**不止于减重。**作为首家市值突破 1 万亿美元的医疗保健公司，**礼来**正致力于实现“自我超越式创新”。该公司正利用重磅药物 **Mounjaro** 和 **Zepbound** 带来的 1,000 亿美元利润，大举进军阿尔茨海默病预防、女性健康以及癌症研究领域。"
+            }
+          ]
+        },
+        {
+          "headingEn": "The Big Take",
+          "headingZh": "深度特稿",
+          "pairs": [
+            {
+              "en": "**Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom** — Macro funds that normally offer investors returns that aren’t correlated with equity markets are increasingly exposed to tech stocks.",
+              "zh": "**宏观对冲基金终究没能抵挡住人工智能股票热潮**——通常向投资者提供与股市走势不相关回报的宏观对冲基金，如今在科技股上的风险敞口正日益攀升。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1uzAZnDMwQ4/v0/-1x-1.jpg",
+                "caption": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom（宏观对冲基金终究没能抵挡住 AI 科技股热潮配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion & More Opinions",
+          "headingZh": "专栏评论",
+          "pairs": [
+            {
+              "en": "**A Chinese e-commerce giant** is showing how AI can help smaller merchants compete, writes **Andy Mukherjee**. A recent study showed that offering a low-cost, shared AI infrastructure to online sellers unlocked productivity, especially for modest enterprises. The implications stretch well beyond China.",
+              "zh": "**安迪·慕克吉（Andy Mukherjee）**撰文指出，**一家中国电商巨头**正在展示人工智能如何助力中小商家参与竞争。近期一项研究表明，向线上卖家提供低成本的共享人工智能基础设施释放了生产力，对中小微企业尤为明显。其深远意义远不止于中国市场。"
+            },
+            {
+              "en": "**More Opinions (Hal Brands):** **Americans Are Forgetting the Lessons of WWII**",
+              "zh": "**更多评论（Hal Brands）：** **美国人正在遗忘第二次世界大战的教训**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivgXWpbCJNdM/v2/-1x-1.jpg",
+                "caption": "Americans Are Forgetting the Lessons of WWII（美国人正在遗忘二战的教训专栏配图）"
+              }
+            },
+            {
+              "en": "**More Opinions (Thomas Black):** **SpaceX’s Falcon 9 Rocket Is Too Valuable to Be Benched**",
+              "zh": "**更多评论（Thomas Black）：** **SpaceX 的猎鹰 9 号火箭价值太大，不容被迫停飞**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/idNEEV5ADewI/v1/-1x-1.jpg",
+                "caption": "SpaceX’s Falcon 9 Rocket Is Too Valuable to Be Benched（SpaceX 的猎鹰 9 号火箭太过珍贵不容停飞专栏配图）"
+              }
+            },
+            {
+              "en": "**More Opinions (Allison Schrager):** **AI Is Bringing Haggling Back to Holiday Shopping**",
+              "zh": "**更多评论（Allison Schrager）：** **人工智能正让“讨价还价”重返假日购物季**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i5YaK333QHWE/v1/-1x-1.jpg",
+                "caption": "AI Is Bringing Haggling Back to Holiday Shopping（人工智能正让讨价还价重回假日购物专栏配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go & A Few More",
+          "headingZh": "临别简讯与其他快讯",
+          "pairs": [
+            {
+              "en": "**The Boy Who Lived — Again.** On Christmas Day, **HBO** will release the first two episodes of **Harry Potter**, a TV series inspired by **J.K. Rowling’s** wizard novels. The company is spending as much as $200 million for the first season’s eight episodes and, when it wraps, **Harry Potter** may wind up as the most expensive TV show of all time.",
+              "zh": "**大难不死的男孩——再度归来。**圣诞节当天，**HBO** 将播出改编自 **J.K. 罗琳（J.K. Rowling）**魔法小说的电视剧版**《哈利·波特》（Harry Potter）**前两集。该公司为第一季八集投入了高达 2 亿美元的制作成本，待全剧收官时，**《哈利·波特》**或许将成为史上最昂贵的电视剧集。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8OX4mezQGqo/v0/-1x-1.jpg",
+                "caption": "Dominic McLaughlin as HBO’s Harry Potter. Photographer: Aidan Monaghan/HBO（多米尼克·麦克劳克林饰演 HBO 版哈利·波特剧照）"
+              }
+            },
+            {
+              "en": "**A Few More:** **New York Times to Buy Film Site Letterboxd for $330 Million**",
+              "zh": "**其他快讯：** **《纽约时报》将以 3.3 亿美元收购影评社区网站 Letterboxd**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ioHiuY4Zs1TE/v1/-1x-1.jpg",
+                "caption": "New York Times to Buy Film Site Letterboxd for $330 Million（纽约时报将以 3.3 亿美元收购影评网站 Letterboxd 配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **Wealthy Borrow Against Gold Bars for Cash as Cyber Concerns Grow**",
+              "zh": "**其他快讯：** **网络安全担忧升温之际，富豪们开始抵押金条借取现金**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i3H3LYHxnyxA/v1/-1x-1.jpg",
+                "caption": "Wealthy Borrow Against Gold Bars for Cash as Cyber Concerns Grow（网络安全担忧加剧之际富豪抵押金条换取现金配图）"
+              }
+            },
+            {
+              "en": "**A Few More:** **UK Football Regulator Begins Assessments of Man City Directors**",
+              "zh": "**其他快讯：** **英国足球监管机构正式启动对曼城俱乐部董事的资质评估**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i2MV_ttWv4PE/v0/-1x-1.jpg",
+                "caption": "UK Football Regulator Begins Assessments of Man City Directors（英国足球监管机构启动对曼城董事的评估配图）"
+              }
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与政治姿态）",
+          "text": ""
+        },
+        {
+          "label": "",
+          "text": "特朗普在 Truth Social 上威胁若政府停摆就“从亚洲、欧洲和非洲撤军并停援乌克兰”，本质是 12-11 拨款大限前针对民主党“伊朗条款”的极限胆小鬼博弈（Brinkmanship）威慑，并非既定战略撤退蓝图；"
+        },
+        {
+          "label": "",
+          "text": "副总统 JD Vance 为协助黄仁勋回归辩护的政治表态，以及 Anthropic CEO 呼吁“美国不应单方面暂停 AI”的公关喊话，均无法抵消股东诉讼与国会实质调查的刚性约束。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "特斯拉与 SpaceX 正式终止合并谈判（TSLA 暴跌 -10%）+ 众院民主党调查 SpaceX 数据中心 + 股东起诉英伟达董事会 + 英伟达 12-09 补交 10-Q 与 12-10 众院机密听证双硬期限",
+          "text": "证明美股核心 AI/科技叙事正经历从“信仰估值”向“治理与合规刚性出清”的不可逆重定价。"
+        },
+        {
+          "label": "欧盟本周抛出「DiversifyEU」一揽子方案（835 种关键产品 + ReadyEU 免投票熔断开关）",
+          "text": "将欧洲对华贸易防卫从逐案反补贴升级为绕过成员国否决权的常态化制度武器，是不可逆的结构性政策拐点。"
+        },
+        {
+          "label": "中共中央政治局会议重申支持股市 + 全国社保基金扩围 + 副总理张国清兼任上海市委书记 + 美上市新兴市场 ETF 流入中港股市猛增 63%",
+          "text": "中国在地方人事震荡后火速落定高规格接任并同步释放稳市与长线资金制度红利，获跨境真金白银正向定价。"
+        },
+        {
+          "label": "Jane Street 30 亿美元加注 CoreWeave + 礼来 300 亿美元回购 + 10Y 美债跌破 5%（4.99%）与柴油跌破 $5.50/加仑",
+          "text": "资金并未撤离所有风险资产，而是精准回撤至“有订单/现金流硬支撑 + 利率见顶受益”的确定性标的。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "华盛顿财政与货币线",
+          "text": "12-09 沃什美联储兑现 25bp 加息但以“非农转负 + 能源回落”为由释放观察期中性指引；12-11 前两党通过剥离或折中伊朗条款的短期 CR 险避圣诞停摆；"
+        },
+        {
+          "label": "中欧贸易线",
+          "text": "欧盟如期亮出 DiversifyEU 法律框架确立谈判筹码，但对除稀土永磁/逆变器外的 8 大行业留出评估缓冲期，与中德/中英双边务实经贸对话并行，形成“框架硬脱钩、执行留窗口”的博弈聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 监管重杀、科技治理崩塌、欧对华脱钩与高利率紧缩共振 ｜ 50 = 政策与市场高波拉锯、美股承压而中资托底分化 ｜ 100 = 监管撤火、通胀退潮与宽松普涨",
+        "rows": [
+          {
+            "actor": "美联储沃什鹰派与欧央行紧缩阵营（Warsh FOMC 12-09 加息 / 德科斯 / 德央行）",
+            "stance": "22",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "12-09 加息 25bp（沃什任内第二次）几乎锁定，德科斯誓言捍卫物价稳定、德央行称欧央行下周加息不足为奇，全球无风险利率硬约束未解除"
+          },
+          {
+            "actor": "美国国会追责联盟与科技治理诉讼压力（众院情报委 12-10 听证 / 英伟达股东诉讼 / SpaceX 调查）",
+            "stance": "14",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "英伟达 12-09 补交 10-Q 与 12-10 黄仁勋机密听证双期限临近，股东诉讼升级叠加特斯拉/SpaceX 合并告吹，持续杀伤美股高估值 AI 叙事"
+          },
+          {
+            "actor": "欧盟经济安全与贸易防卫阵营（欧委会「DiversifyEU」/ ReadyEU 熔断开关 / 加拿大经销商施压）",
+            "stance": "20",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "锁定 835 种高依赖产品（近半涉华）并引入免投票紧急反制机制，叠加加拿大经销商施压限制中国电车，欧美对华供应链壁垒同步制度化"
+          },
+          {
+            "actor": "白宫行政层与国会两党停摆博弈（Trump 撤军/停援威慑 vs. 民主党伊朗条款）",
+            "stance": "42",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "JD Vance 为黄仁勋护盘、特朗普极限施压逼民主党让步保拨款，主观欲稳经济，但 12-11 停摆边缘的撤军/停援威慑客观推升地缘与财政风险溢价"
+          },
+          {
+            "actor": "中国高层稳市托底与产业资本精选多头（政治局稳市 / 社保扩围 / 张国清稳上海 / Jane Street $30 亿投 CoreWeave / 礼来 $300 亿回购）",
+            "stance": "66",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "政治局重申支持股市、张国清火速兼任上海稳预期、外资 ETF 流入中港猛增 63%；美股产业资金重金押注 CoreWeave 实单与礼来现金流回购，形成结构性承接底"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "中欧贸易防卫全面升级 vs. 双边务实回旋",
+          "text": "欧盟借 DiversifyEU（永磁体、逆变器首当其冲）与并购松绑试图重构战略自主，试图在 12-14 迈阿密 G20 前抢占对华谈判高地；但德国在华企业六成仍计划增资、英国释放明年中英服务业谈判信号，显示欧洲商界与布鲁塞尔官僚体系在“脱钩成本”上存在明显温差，外交 Win-Set 仍留有阶段性豁免与谈判空间。"
+        },
+        {
+          "label": "美国内政外溢同盟信用",
+          "text": "特朗普将国内停摆僵局直接与“撤离亚欧非美军、停援乌克兰”捆绑，倒逼盟友加速防务自保，进一步抬高地缘尾部波动。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美国“跛脚鸭国会最后冲刺 × 货币紧缩换帅磨合 × 科技治理出清”",
+          "text": "民主党借中期选举胜势在 12-11 CR 中死咬伊朗战争授权，与共和党及白宫形成零和拉锯；与此同时，凯文·沃什执掌美联储后的加息决心正接受“就业转负（-6,000）+ 能源回落”的检验，美股科技巨头又逢英伟达双期限与马斯克合并流产，美国国内金融与政治 Win-Set 在 12-11 前处于年内最窄窗口。"
+        },
+        {
+          "label": "中国“政治定盘 × 股市托底”对冲外部贸易压力",
+          "text": "副总理张国清迅速接掌上海消除了地方人事悬念，政治局稳市表态叠加社保扩围精准托住港股与中概情绪，使中资资产在美股科技大跌日走出独立韧性（FXI +0.8%）。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "周二早盘纳指期货微弹、恒指期货走高仍属跨市场结构分化与技术性喘息，全局双层博弈的实质缓和窗口尚未打开。本周将迎来密集“四连闯关”：12-08 中国 11 月贸易数据 & 欧盟 DiversifyEU 公布 → 12-09 沃什 FOMC 议息 & 英伟达 10-Q 补交截止日 → 12-10 美国 11 月 CPI、TSM 11 月营收 & 黄仁勋众院机密听证 → 12-11 美国政府停摆最后期限。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史同类样本显示，当新任偏鹰美联储主席即将落地连续加息、国会停摆谈判拖至最后 72 小时、且核心权重科技龙头面临法定财报截止日与国会听证双重考验时，市场在事件密集周内维持高波动防御与结构分化的基准概率约 50%–55%，因某一关键节点失守引发二次深杀的概率约 30%–35%，而全线超预期缓和反转的概率约 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "12-09 沃什加息 25bp 但释放数据依赖中性指引、英伟达按期补交 10-Q 且周四听证未爆刑事新雷、12-11 前险过短期 CR 避停摆、欧盟 DiversifyEU 进入立法磋商期",
+            "detail": "10Y 美债稳于 4.85%–5.05%，美股在科技治理风险阶段性出清后转向高现金流科技/医药/实体基建分化修复，港股与中概借政策托底维持相对韧性。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 32,
+            "headline": "12-09 沃什放鹰且周四 CPI 粘性超预期，或英伟达错过 10-Q 截止日/听证爆出重大出口违规，叠加 12-11 联邦停摆成真及中欧围绕 DiversifyEU 爆发针锋相对反制",
+            "detail": "10Y 重返 5.15%+，全球科技链与出口链遭遇二次深度出清。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 13,
+            "headline": "12-09 沃什明确暗示本轮加息接近尾声、周四 CPI 显著低于预期、12-11 拨款顺利通关且 12-14 迈阿密 G20 释放中美缓和信号",
+            "detail": "10Y 有效跌破 4.85%，风险偏好全面回暖。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-07-markets_daily",
       "date": "2026-12-07",
