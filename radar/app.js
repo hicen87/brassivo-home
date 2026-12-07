@@ -196,6 +196,40 @@
     `;
   };
 
+  const extractBdmWeight = (text) => {
+    const m = String(text || "").match(/(?:有效)?权重\s*[：:=]?\s*([0-9]+(?:\.[0-9]+)?)/);
+    return m ? Number(m[1]) : null;
+  };
+
+  const sortBdmPlayers = (players = []) =>
+    players
+      .map((p, idx) => ({ p, idx, w: extractBdmWeight(p?.detail || "") }))
+      .sort((a, b) => {
+        if (a.w == null && b.w == null) return a.idx - b.idx;
+        if (a.w == null) return 1;
+        if (b.w == null) return -1;
+        return b.w !== a.w ? b.w - a.w : a.idx - b.idx;
+      })
+      .map((x) => x.p);
+
+  const sortSectionBlocks = (sec) => {
+    const blocks = sec?.blocks || [];
+    if (!String(sec?.heading || "").includes("BDM")) return blocks;
+    const weighted = [];
+    const others = [];
+    blocks.forEach((b, idx) => {
+      const w = extractBdmWeight(b);
+      if (w != null && !String(b).includes("加权博弈均衡点") && !String(b).includes("精确计算")) {
+        weighted.push({ b, idx, w });
+      } else {
+        others.push(b);
+      }
+    });
+    if (!weighted.length) return blocks;
+    weighted.sort((a, b) => (b.w !== a.w ? b.w - a.w : a.idx - b.idx));
+    return [...weighted.map((x) => x.b), ...others];
+  };
+
   const renderDetail = (stock) => {
     if (!stock) return "";
     const histInfo = getStockHistory(stock.ticker, state.weekIndex);
@@ -230,7 +264,7 @@
                 <details${idx < 2 ? " open" : ""}>
                   <summary>${escapeHTML(sec.heading)}</summary>
                   <div class="sec-body">
-                    ${(sec.blocks || []).map((b) => `<p>${escapeHTML(b)}</p>`).join("")}
+                    ${sortSectionBlocks(sec).map((b) => `<p>${escapeHTML(b)}</p>`).join("")}
                   </div>
                 </details>
               `).join("")}
@@ -548,7 +582,7 @@
                       <div class="panel-box">
                         <h4>2. BDM 权力加权矩阵${item.bdmScore != null ? `（均衡点 ${escapeHTML(item.bdmScore.toFixed(1))} ${escapeHTML(item.bdmVerdict || "")}）` : ""}</h4>
                         <ul class="dim-list">
-                          ${item.bdmPlayers.map((p) => `
+                          ${sortBdmPlayers(item.bdmPlayers).map((p) => `
                             <li><strong>${escapeHTML(p.actor)}：</strong><span>${escapeHTML(p.detail)}</span></li>
                           `).join("")}
                         </ul>
