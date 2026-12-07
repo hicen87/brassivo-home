@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-07 22:53 CST",
+  "updatedAt": "2026-12-07 23:08 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-07",
@@ -482,7 +482,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "高性价比击球区（隐含 13.3%）",
           "fourDimScore": 70.8,
           "fourDimVerdict": "看多",
-          "bdmScore": 57.2,
+          "bdmScore": 56.6,
           "bdmVerdict": "偏多",
           "positioning": "微软（70.8 看多 / BDM 57.2）位居美股第一梯队榜首——现价 $450.00 已正式落入高性价比击球区（日 RSI 27.1 超卖、贴近 MA200），12-09 FOMC 靴子落地后为头号优先评估标的。",
           "metrics": [
@@ -647,7 +647,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 57.2 / 100 — 跌入击球区 + 免疫关税 + 正 FCF 占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 56.6 / 100 — 跌入击球区 + 免疫关税 + 正 FCF 占优（55–65 偏多区））",
               "blocks": [
                 "• 企业级刚性客户（M365/Azure）：立场 80 × 权重 22 — 数字化与 AI 工作流深度锁死，续约率与提价接受度极高",
                 "• 微软管理层（Nadella / Hood）：立场 75 × 权重 20 — 严守正 FCF 底线 + 推进自愿买断控费，稳住 AAA 信用",
@@ -690,7 +690,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "透支高估区（隐含 11.0%）",
           "fourDimScore": 66.6,
           "fourDimVerdict": "看多（等回踩）",
-          "bdmScore": 60.8,
+          "bdmScore": 61.0,
           "bdmVerdict": "偏多",
           "positioning": "伯克希尔（66.6 看多 / BDM 60.8）已平稳跨过巴菲特辞世的世纪治理考验，是对抗“高利率 + 科技波动 + 关税冲击”的最强低相关压舱石；但眼下周 RSI 70.19 超买、PB 1.61x 偏贵，严守不追高纪律，等回踩 BRK.B $505–$545 再分批配置。",
           "metrics": [
@@ -855,7 +855,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 60.8 / 100 — 平稳交接 + 去 AI 轮动 + 高息顺风（防御偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 61.0 / 100 — 平稳交接 + 去 AI 轮动 + 高息顺风（防御偏多区））",
               "blocks": [
                 "• 去 AI 化避险机构与养老金：立场 80 × 权重 25 — 从高波动科技股轮动至低 Beta 终极防御堡垒",
                 "• 高利率环境（10Y 5.02%）：立场 76 × 权重 20 — 巨额美债现金直接享受高息红利，反成顺风",
@@ -898,7 +898,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区（隐含 12.1%）",
           "fourDimScore": 65.7,
           "fourDimVerdict": "看多",
-          "bdmScore": 52.2,
+          "bdmScore": 56.1,
           "bdmVerdict": "震荡偏多",
           "positioning": "台积电（65.7 看多 / BDM 52.2）仍是全球 AI 算力唯一不可替代的先进制程收费站，严守双门禁纪律（单股上限 ≤30%、硬件/301 关税敏感子因子合计 ≤35%），静待 12-09 FOMC + 12-10 11 月营收双靴子落地并确认价格面企稳后再择机评估。",
           "metrics": [
@@ -1063,7 +1063,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 52.2 / 100 — 订单无敌 vs 地缘与监管折价（50–55 震荡偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 56.1 / 100 — 订单无敌 vs 地缘与监管折价（50–55 震荡偏多区））",
               "blocks": [
                 "• 北美四大云厂与芯片客户：立场 85 × 权重 25 — GPU + TPU + Trainium 齐扩产，先进制程零替代",
                 "• 美联储高利率与美股大盘：立场 28 × 权重 20 — 10Y 5.02% + 12-09 加息压制科技板块整体估值",
@@ -1106,7 +1106,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区（隐含 12.9%）",
           "fourDimScore": 64.9,
           "fourDimVerdict": "中性（临界看多）",
-          "bdmScore": 49.8,
+          "bdmScore": 48.8,
           "bdmVerdict": "震荡",
           "positioning": "谷歌（64.9 中性 / 临界看多 / BDM 49.8）是“长坡极佳但 2027 烧钱路况颠簸”的错杀候选——现价 $281.75 位于合理观察区中下沿、正常化回本 16.0 年，静候 12-09 FOMC 落地或回踩 $230–$265 高性价比击球区再分批动手。",
           "metrics": [
@@ -1271,7 +1271,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 49.8 / 100 — 基本面爆发 vs 负 FCF 焦虑对撞（45–55 震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 48.8 / 100 — 基本面爆发 vs 负 FCF 焦虑对撞（45–55 震荡区））",
               "blocks": [
                 "• 华尔街现金流与信用资金：立场 30 × 权重 25 — 严苛审视 $2,000–$3,000 亿 CapEx 与连续负 FCF",
                 "• 企业级 AI 与 TPU 云客户：立场 85 × 权重 22 — 推动 Cloud 翻倍（+103%）与 $5,608 亿多年期积压",
@@ -1314,7 +1314,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区（隐含 13.9%）",
           "fourDimScore": 62.5,
           "fourDimVerdict": "中性",
-          "bdmScore": 49.6,
+          "bdmScore": 49.7,
           "bdmVerdict": "震荡",
           "positioning": "亚马逊（62.5 中性 / BDM 49.6）是“10 年长坡极硬、但眼前雪薄债重且正常化回本 15.9 年未被错杀”的代表——绝不在 $254（核心 PE 31.9x）硬追，耐心等砸进 $205–$230 再动手。",
           "metrics": [
@@ -1479,7 +1479,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 49.6 / 100 — AWS 加速 vs 高负债与关税对撞（45–55 震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 49.7 / 100 — AWS 加速 vs 高负债与关税对撞（45–55 震荡区））",
               "blocks": [
                 "• 企业级云与 AI 实验室客户：立场 85 × 权重 25 — 锁定 $5,780 亿 AWS 积压与 Trainium 产能，推升增速至 40%",
                 "• 华尔街信用与现金流资金：立场 30 × 权重 25 — 严查 -$424 亿 FCF 与近 $3,000 亿总债的资本回报周期",
@@ -1522,7 +1522,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "透支高估区（隐含 8.6%）",
           "fourDimScore": 61.8,
           "fourDimVerdict": "中性",
-          "bdmScore": 46.5,
+          "bdmScore": 46.0,
           "bdmVerdict": "震荡",
           "positioning": "苹果（61.8 中性 / BDM 46.5）是“绝佳公司、透支价格”的教科书样本——现价 $345.87（FCF 回本 18.7 年 / 隐含回报 8.6% / 月 RSI 70.50 超买），严守纪律绝不追高。",
           "metrics": [
@@ -1687,7 +1687,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 46.5 / 100 — 避风港买盘 vs 透支估值与 301 关税拉锯（震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 46.0 / 100 — 避风港买盘 vs 透支估值与 301 关税拉锯（震荡区））",
               "blocks": [
                 "• 22 亿果粉与“AI 避风港”机构买盘：立场 75 × 权重 25 — 躲避负 FCF 科技股，拥抱 93% ROIC 与 $1,361 亿真现金流",
                 "• 苹果管理层（库克游说 + 巨额回购）：立场 65 × 权重 20 — 单季 $280 亿回购托盘，借 2027-01 听证窗口争取关税豁免",
@@ -1730,7 +1730,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区（隐含 12.6%）",
           "fourDimScore": 71.8,
           "fourDimVerdict": "看多",
-          "bdmScore": 61.2,
+          "bdmScore": 60.0,
           "bdmVerdict": "偏多",
           "positioning": "美的集团（71.8 看多 / BDM 61.2）稳居中国市场分榜榜首——兼具“顶级职业化治理 + 19.1% ROIC + 4.60% 股息率 + 12.7% 隐含回报 + FCF 回本 ~11.4 年 + 多头排列中性 RSI”的核心压舱石。",
           "metrics": [
@@ -1895,7 +1895,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 61.2 / 100 — 治理与红利资金占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 60.0 / 100 — 治理与红利资金占优（55–65 偏多区））",
               "blocks": [
                 "• 国内险资与长线红利资金：立场 76 × 权重 24 — 低利率环境下高度偏好 ROIC 近 20%、股息率 4.6% 的现金牛龙头",
                 "• 美的管理层（职业经理人梯队）：立场 75 × 权重 22 — 严守现金流、高分红与全球 OBM 产能分散，抗压执行力极强",
@@ -1938,7 +1938,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "高性价比击球区（隐含 16.8%）",
           "fourDimScore": 65.9,
           "fourDimVerdict": "看多",
-          "bdmScore": 55.6,
+          "bdmScore": 53.4,
           "bdmVerdict": "偏多",
           "positioning": "腾讯控股（65.9 看多 / BDM 55.6）位居港股分榜榜首——11.16x TTM PE + 17.0% 隐含回报 + FCF 回本 ~8.7 年（≤10 年强共振），唯技术面尚在空头排列中，静待 12-09 落地与右侧卖压衰竭确认。",
           "metrics": [
@@ -2103,7 +2103,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 55.6 / 100 — 深度低估与回购托底略占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 53.4 / 100 — 深度低估与回购托底略占优（55–65 偏多区））",
               "blocks": [
                 "• 腾讯回购注销与南向资金：立场 80 × 权重 24 — 持续真金白银托底买盘，在 11x PE 区间承接力极强",
                 "• 美联储高利率与外资流出线：立场 28 × 权重 22 — 10Y 美债 5.02% 抬高离岸贴现率，压制外资风险偏好",
@@ -2146,7 +2146,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区（隐含 17.8%）",
           "fourDimScore": 65.3,
           "fourDimVerdict": "看多",
-          "bdmScore": 56.5,
+          "bdmScore": 57.5,
           "bdmVerdict": "偏多",
           "positioning": "招商银行（65.3 看多 / BDM 56.5）位居 A 股分榜第二梯队——破净（0.77x PB）叠加 4.76% 股息率与 ~7.8 年可分配盈利回本，是经典的“类债红利 + 宏观复苏期权”底仓标的。",
           "metrics": [
@@ -2311,7 +2311,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 56.5 / 100 — 红利长钱与政策托底略占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 57.5 / 100 — 红利长钱与政策托底略占优（55–65 偏多区））",
               "blocks": [
                 "• 国家队与险资长线资金：立场 75 × 权重 26 — 资产荒下持续增配高股息、低波动头部银行，稳住指数压舱石",
                 "• 监管与稳市场政策线：立场 65 × 权重 20 — 呵护银行净息差底线并推动长钱入市，避免系统性金融风险",
@@ -2354,7 +2354,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区（隐含 9.3%）",
           "fourDimScore": 64.0,
           "fourDimVerdict": "中性",
-          "bdmScore": 58.5,
+          "bdmScore": 58.2,
           "bdmVerdict": "筑底偏多震荡",
           "positioning": "贵州茅台（64.0 中性 / BDM 58.5）是 A 股消费品顶配文化收税型长坡，现价 ¥1,513（隐含回报 9.3% / FCF 回本 ~13.5–14.0 年 / 日 RSI 67.63 偏热）处于合理观察区上沿，严守纪律只看不追，耐心等待回踩 ¥1,320 以下高性价比击球区。",
           "metrics": [
@@ -2519,7 +2519,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 58.5 / 100 — 温和筑底偏多震荡（55–62 区间））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 58.2 / 100 — 温和筑底偏多震荡（55–62 区间））",
               "blocks": [
                 "• 贵州国资与公司管理层：立场 72 × 权重 24 — 维持市值稳定、高分红与渠道健康度",
                 "• 国内险资与红利价值资金：立场 66 × 权重 22 — 低利率下视为核心底仓，但偏好回踩低吸不追高",
@@ -2562,7 +2562,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "透支高估区（隐含 7.3%）",
           "fourDimScore": 61.8,
           "fourDimVerdict": "中性",
-          "bdmScore": 52.2,
+          "bdmScore": 53.0,
           "bdmVerdict": "震荡",
           "positioning": "长江电力（61.8 中性 / BDM 52.2）是极品终极水电厂但价格明显过贵——隐含回报仅 7.3%（<8% 估值否决）且 EV FCF 回本 ~18.4 年，在 A 股分榜暂居观察梯队，严守纪律只看不追。",
           "metrics": [
@@ -2727,7 +2727,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 52.2 / 100 — 防御底盘与高估值拥挤度对冲（45–55 震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 53.0 / 100 — 防御底盘与高估值拥挤度对冲（45–55 震荡区））",
               "blocks": [
                 "• 国内险资与固收+类债资金：立场 68 × 权重 24 — 低利率下仍视其为稀缺类债压舱石，但高价位追买意愿减弱",
                 "• 市场高低切换与获利盘：立场 31 × 权重 22 — 23.3x PE + 周 RSI 69.5 偏热引发获利了结与换仓高赔率资产",
@@ -2780,7 +2780,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区",
           "fourDimScore": 64.0,
           "fourDimVerdict": "中性",
-          "bdmScore": 58.5,
+          "bdmScore": 58.2,
           "bdmVerdict": "筑底偏多震荡",
           "positioning": "贵州茅台（64.0 中性 / BDM 58.5）是 A 股消费品顶配「文化收税型长坡」，2026Q3 已现业绩与批价双重筑底信号，但现价 ¥1,513（TTM PE 23.04x / 隐含回报 9.3% / FCF 回本 ~14.0 年 / 日 RSI 67.63 偏热）处于合理观察区上沿，严守纪律只看不追，耐心等待回踩 ¥1,320 以下高性价比击球区。",
           "metrics": [
@@ -2953,7 +2953,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 58.5 / 100 — 温和筑底偏多震荡（55–62 区间））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 58.2 / 100 — 温和筑底偏多震荡（55–62 区间））",
               "blocks": [
                 "• 贵州国资与公司管理层：立场 72 × 权重 24 — 强诉求维持市值稳定、高分红现金流与市场化渠道健康度，拒绝杀鸡取卵式压货",
                 "• 国内险资与红利价值资金：立场 66 × 权重 22 — 低利率环境下将 3.4%+ 股息率+零负债现金奶牛视为核心底仓，但偏好回踩低吸不追高",
@@ -3006,7 +3006,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "⛔ 门禁熔断（仅观察）",
           "fourDimScore": 43.7,
           "fourDimVerdict": "中性",
-          "bdmScore": 51.2,
+          "bdmScore": 52.1,
           "bdmVerdict": "震荡",
           "positioning": "特斯拉（43.7 中性 / BDM 51.2）是全球最具想象力的物理 AI 期权标的，但受制于连续盈利不足 10 年、低 ROIC（4.82%）、极度单人依赖及 455x TTM PE 的极度透支估值，双门禁未通过，严格留在观察席（可买上限 0%），评级封顶不高于中性。",
           "metrics": [
@@ -3165,7 +3165,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 51.2 / 100 — 期权催化与基本面估值重力拉锯（45–58 震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 52.1 / 100 — 期权催化与基本面估值重力拉锯（45–58 震荡区））",
               "blocks": [
                 "• Elon Musk 与核心 AI 团队：立场 85 × 权重 24 — 全力押注 Cybercab 跨城扩张（达拉斯等）、400 MW 算力与 Optimus，持续强化 AI 科技股估值锚",
                 "• 美国联邦/州自动驾驶监管机构（NHTSA 等）：立场 45 × 权重 22 — 逐步放行试点但坚守安全事故零容忍红线，直接决定 Robotaxi 规模化速度",
@@ -3623,7 +3623,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区",
           "fourDimScore": 67.0,
           "fourDimVerdict": "看多",
-          "bdmScore": 52.8,
+          "bdmScore": 56.2,
           "bdmVerdict": "偏多",
           "positioning": "",
           "metrics": [
@@ -3782,7 +3782,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 52.8 / 100 — 订单无敌 vs 地缘折价（50–60 稳健偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 56.2 / 100 — 订单无敌 vs 地缘折价（50–60 稳健偏多区））",
               "blocks": [
                 "• 北美四大云厂与芯片客户：立场 85 × 权重 25 — GPU + TPU + Trainium 齐扩产，先进制程零替代",
                 "• 美联储高利率与美股大盘：立场 30 × 权重 20 — 10Y 4.92% + 12-09 加息压制科技板块整体估值",
@@ -3826,7 +3826,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "透支高估区",
           "fourDimScore": 66.8,
           "fourDimVerdict": "看多",
-          "bdmScore": 61.2,
+          "bdmScore": 61.3,
           "bdmVerdict": "偏多",
           "positioning": "伯克希尔（66.8 看多 / BDM 61.2）是你对抗“2027 衰退 + 高利率 + 关税冲击”的最强底盘拼图；但眼下周 RSI 70.13 超买、PB 1.62x 偏贵，严守不追高纪律，等回踩 BRK.B $505–$545 再分批配置。",
           "metrics": [
@@ -3985,7 +3985,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 61.2 / 100 — 去 AI 轮动 + 高息顺风（全池最高防御均衡 60+））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 61.3 / 100 — 去 AI 轮动 + 高息顺风（全池最高防御均衡 60+））",
               "blocks": [
                 "• 去 AI 化避险机构与养老金：立场 80 × 权重 25 — 从高波动科技股轮动至低 Beta（0.36）终极防御堡垒",
                 "• 高利率环境（10Y 4.92%）：立场 75 × 权重 20 — 巨额美债现金直接享受高息红利，反成顺风",
@@ -4432,7 +4432,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "透支高估区",
           "fourDimScore": 62.3,
           "fourDimVerdict": "中性",
-          "bdmScore": 46.3,
+          "bdmScore": 46.2,
           "bdmVerdict": "震荡",
           "positioning": "绝佳公司、透支价格，严守不追高",
           "metrics": [
@@ -4647,7 +4647,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "⛔ 门禁熔断（仅观察）",
           "fourDimScore": 49.9,
           "fourDimVerdict": "中性",
-          "bdmScore": 45.5,
+          "bdmScore": 44.1,
           "bdmVerdict": "震荡",
           "positioning": "英伟达（49.9 中性 / BDM 45.5）基本面印钞能力顶级，但受制于强周期属性与未结案的 SEC/DOJ 治理红线，双门禁未过关前严格停留在观察席，评级封顶不高于中性。",
           "metrics": [
@@ -4806,7 +4806,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 45.5 / 100 — 政治放行与执法审查拉锯（40–55 震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 44.1 / 100 — 政治放行与执法审查拉锯（40–55 震荡区））",
               "blocks": [
                 "• SEC / DOJ / 加州总检执法线：立场 22 × 权重 24 — 独立推进会计审查与出口违规取证，拥有一票否决权",
                 "• 白宫与美国财政部：立场 62 × 权重 22 — 稳住美国 AI 底座与美股流动性，但坚守合规与营收真实性底线",
@@ -4849,7 +4849,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区",
           "fourDimScore": 71.8,
           "fourDimVerdict": "看多",
-          "bdmScore": 61.0,
+          "bdmScore": 59.8,
           "bdmVerdict": "偏多",
           "positioning": "美的集团（71.8 看多 / BDM 61.0）位居当前 A 股分榜第一梯队榜首——兼具“顶级职业化治理 + 19.1% ROIC + 4.62% 股息率 + 12.7% 隐含回报 + 全周期中性多头排列”的核心压舱石。",
           "metrics": [
@@ -5008,7 +5008,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 61.0 / 100 — 治理与红利资金占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 59.8 / 100 — 治理与红利资金占优（55–65 偏多区））",
               "blocks": [
                 "• 国内险资与长线红利资金：立场 75 × 权重 24 — 低利率环境下高度偏好 ROIC 近 20%、股息率 >4.5% 的现金牛龙头",
                 "• 美的管理层（职业经理人梯队）：立场 75 × 权重 22 — 严守现金流、高分红与全球 OBM 产能分散，抗压执行力极强",
@@ -5051,7 +5051,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "高性价比击球区",
           "fourDimScore": 65.8,
           "fourDimVerdict": "看多",
-          "bdmScore": 56.0,
+          "bdmScore": 53.4,
           "bdmVerdict": "偏多",
           "positioning": "腾讯控股（65.8 看多 / BDM 56.0）位居当前港股分榜榜首——11.74x TTM PE + 56.6% 毛利率 + 16.5% 隐含回报 + 千亿回购注销，基本面与赔率均属极优，唯技术面尚在空头排列中，适合依托左侧深度价值区耐心分批等待右侧确认。",
           "metrics": [
@@ -5210,7 +5210,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 56.0 / 100 — 深度低估与回购托底略占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 53.4 / 100 — 深度低估与回购托底略占优（55–65 偏多区））",
               "blocks": [
                 "• 腾讯回购注销与南向资金：立场 78 × 权重 24 — 持续真金白银托底买盘，在 11x–12x PE 区间承接力极强",
                 "• 美联储高利率与外资流出线：立场 30 × 权重 22 — 10Y 美债 4.92% 抬高离岸贴现率，压制外资风险偏好",
@@ -5253,7 +5253,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区",
           "fourDimScore": 65.5,
           "fourDimVerdict": "看多",
-          "bdmScore": 56.5,
+          "bdmScore": 57.5,
           "bdmVerdict": "偏多",
           "positioning": "招商银行（65.5 看多 / BDM 56.5）位居当前 A 股分榜第二梯队——破净（0.78x PB）叠加 4.71% 股息率与全周期中性多头排列，是经典的“类债红利 + 宏观复苏期权”底仓标的。",
           "metrics": [
@@ -5412,7 +5412,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 56.5 / 100 — 红利长钱与政策托底略占优（55–65 偏多区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 57.5 / 100 — 红利长钱与政策托底略占优（55–65 偏多区））",
               "blocks": [
                 "• 国家队与险资长线资金：立场 75 × 权重 26 — 资产荒下持续增配高股息、低波动头部银行，稳住指数压舱石",
                 "• 监管与稳市场政策线：立场 65 × 权重 20 — 呵护银行净息差底线并推动长钱入市，避免系统性金融风险",
@@ -5455,7 +5455,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "透支高估区",
           "fourDimScore": 61.0,
           "fourDimVerdict": "中性",
-          "bdmScore": 52.0,
+          "bdmScore": 52.8,
           "bdmVerdict": "震荡",
           "positioning": "长江电力（61.0 中性 / BDM 52.0）是极品“终极水电厂”但当前价格过贵——隐含回报仅 7.3%（<8% 否决）且周 RSI 70.33 超买，在 A 股分榜中暂居观察梯队，严守纪律只看不追。",
           "metrics": [
@@ -5614,7 +5614,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（均衡点 52.0 / 100 — 防御底盘与高估值拥挤度对冲（45–55 震荡区））",
+              "heading": "2. BDM 权力加权矩阵（均衡点 52.8 / 100 — 防御底盘与高估值拥挤度对冲（45–55 震荡区））",
               "blocks": [
                 "• 国内险资与固收+类债资金：立场 68 × 权重 24 — 低利率下仍视其为稀缺类债压舱石，但高价位追买意愿边际减弱",
                 "• 市场高低切换与获利盘：立场 30 × 权重 22 — 周线 RSI 超买（70.33）+ 23.4x PE 引发获利了结与换仓高赔率资产",
@@ -6095,7 +6095,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区",
           "fourDimScore": 65.2,
           "fourDimVerdict": "看多",
-          "bdmScore": 49.4,
+          "bdmScore": 48.8,
           "bdmVerdict": "震荡",
           "positioning": "临界看多，等待 12-09 后右侧确认",
           "metrics": [
@@ -6335,7 +6335,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "观察区间",
           "fourDimScore": 75.5,
           "fourDimVerdict": "看多**",
-          "bdmScore": 68.3,
+          "bdmScore": 67.1,
           "bdmVerdict": "偏多",
           "positioning": "",
           "metrics": [],
@@ -6506,7 +6506,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "合理分批配置区",
           "fourDimScore": 71.1,
           "fourDimVerdict": "看多**",
-          "bdmScore": 57.6,
+          "bdmScore": 55.5,
           "bdmVerdict": "偏多",
           "positioning": "",
           "metrics": [],
@@ -6737,7 +6737,7 @@ window.BRASSIVO_RADAR_DATA = {
           "currentZone": "观察区间",
           "fourDimScore": 66.0,
           "fourDimVerdict": "看多**",
-          "bdmScore": 47.6,
+          "bdmScore": 47.1,
           "bdmVerdict": "震荡",
           "positioning": "",
           "metrics": [
