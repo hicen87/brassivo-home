@@ -1,5 +1,5 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-08 23:05 CST",
+  "updatedAt": "2026-12-08 23:11 CST",
   "asOf": "2026-12-08",
   "regime": {
     "key": "defensive",
@@ -21,14 +21,14 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     "note": "10Y 美债基准 · 下个焦点：12-09 美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报"
   },
   "summary": {
-    "equityPct": 0,
-    "cashPct": 100.0
+    "equityPct": 33.51,
+    "cashPct": 66.49
   },
   "factorCaps": [
     {
       "label": "权益总水位 & 单股集中上限",
       "kind": "max",
-      "currentPct": 0,
+      "currentPct": 33.51,
       "limitPct": 45.0,
       "members": "单股上限 = 当前宏观总水位上限（防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）",
       "note": "取消机械单股 40% 限制，允许集中押注最看得懂的双门禁龙头"
@@ -44,7 +44,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     {
       "label": "SGOV / 现金安全垫下限",
       "kind": "min",
-      "currentPct": 100.0,
+      "currentPct": 66.49,
       "limitPct": 55.0,
       "members": "SGOV 短期美债蓄水池 + 纯美元活钱",
       "note": "防守档 ≥55% / 均衡档 ≥25% / 进攻档 ≥10% · 永不加杠杆"
@@ -58,7 +58,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "role": "零久期生息现金蓄水池（低相关压舱石）",
       "gateCode": "CASH",
       "gateLabel": "生息现金底盘",
-      "weightPct": 100.0,
+      "weightPct": 66.49,
       "maxWeightPct": null,
       "radarStatus": "随时划拨击球区 · 吃无风险短端利息",
       "radarLink": ""
@@ -70,7 +70,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "role": "企业级软件与云水电煤（AI/大科技 · 免疫 301 关税）",
       "gateCode": "PASS",
       "gateLabel": "干净通过",
-      "weightPct": 0.0,
+      "weightPct": 33.51,
       "maxWeightPct": 45.0,
       "radarStatus": "70.8 看多 · 高性价比击球区（隐含 13.3%）",
       "radarLink": "/radar/#MSFT"
