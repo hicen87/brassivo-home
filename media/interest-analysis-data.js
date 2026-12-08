@@ -1,7 +1,350 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-08 07:39 CST",
+  "updatedAt": "2026-12-08 20:14 CST",
   "latestDate": "2026-12-08",
   "entries": [
+    {
+      "id": "2026-12-08-markets_daily",
+      "date": "2026-12-08",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-08 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Markets Daily: Cybersecurity stocks take off（06:07 AM ET）＋ Bloomberg 官网 Markets Wrap（06:42 AM ET 盘前跨资产实测）＋ 外部国会听证/白宫预算/财报排期核验 ＋ 本地 Data/latest_radar.md",
+      "snapshot": "【美股盘前 · 英伟达超卖反抽带动科技股修复，成交偏淡】：在连续四个交易日暴跌并蒸发逾 6,200 亿美元市值后，英伟达（Nvidia）盘前反弹 +2.4%（早盘涨超 2%），带动芯片 ETF 上涨 +2.0%。截至美东 06:42 AM，标普 500 期货涨 +0.4%（06:07 AM 报 7,247.75 / +0.2%），纳指 100 期货涨 +0.7%，道指期货基本持平；但整体交投清淡，花旗策略师指出尽管空头回补改善了三大指数仓位，标普 500、纳指 100 与罗素 2000 的整体持仓结构仍偏空。 ｜ 【亚欧股市与跨资产联动】：韩国 KOSPI 大涨 +2.0%（5,328.41）领跑亚太；欧股 Stoxx 600 在科技股带动下涨 +0.3%（早盘报 656.31 / +0.2%）；MSCI 全球指数基本持平。避险需求回落令美债承压，迈向三日来首次下跌，10 年期美债收益率上行 2bp 重返 5.01%（德债 10Y 下行 1bp 至 3.21%，英债 10Y 持平 5.15%）；彭博美元现货指数涨 +0.2%（欧元跌 0.2% 至 1.0845，日元跌 0.2% 至 160.60）；WTI 原油涨 +1.1% 至 $82.51/桶，布伦特原油涨 +0.8% 至 $90.58/桶；现货黄金基本持平；比特币小幅震荡于 $47,661.72（-0.1%）。 ｜ 【今日核心增量催化】：",
+      "bdmScore": 41.6,
+      "bdmSummary": "较 12-07 40.8 微幅上修 +0.8 分，仍处于 40–45 弱震荡偏防御区间——英伟达四连跌后的空头回补与网安板块强势带来局部喘息，但 10Y 重返 5.01%、Teter 证词激化国会追责、Toll Brothers 暴跌与清淡量能决定了今日反弹尚不具备趋势反转基础）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "【美股盘前 · 英伟达超卖反抽带动科技股修复，成交偏淡】：在连续四个交易日暴跌并蒸发逾 6,200 亿美元市值后，英伟达（Nvidia）盘前反弹 +2.4%（早盘涨超 2%），带动芯片 ETF 上涨 +2.0%。截至美东 06:42 AM，标普 500 期货涨 +0.4%（06:07 AM 报 7,247.75 / +0.2%），纳指 100 期货涨 +0.7%，道指期货基本持平；但整体交投清淡，花旗策略师指出尽管空头回补改善了三大指数仓位，标普 500、纳指 100 与罗素 2000 的整体持仓结构仍偏空。",
+        "【亚欧股市与跨资产联动】：韩国 KOSPI 大涨 +2.0%（5,328.41）领跑亚太；欧股 Stoxx 600 在科技股带动下涨 +0.3%（早盘报 656.31 / +0.2%）；MSCI 全球指数基本持平。避险需求回落令美债承压，迈向三日来首次下跌，10 年期美债收益率上行 2bp 重返 5.01%（德债 10Y 下行 1bp 至 3.21%，英债 10Y 持平 5.15%）；彭博美元现货指数涨 +0.2%（欧元跌 0.2% 至 1.0845，日元跌 0.2% 至 160.60）；WTI 原油涨 +1.1% 至 $82.51/桶，布伦特原油涨 +0.8% 至 $90.58/桶；现货黄金基本持平；比特币小幅震荡于 $47,661.72（-0.1%）。",
+        "【今日核心增量催化】：",
+        "英伟达国会证词出现内部裂痕 + 48 小时决战窗口临近：众议院外交与对华特设委员会 12-07 公开英伟达总法律顾问 Tim Teter（12-02 宣誓闭门问询）笔录——Teter 证实黄仁勋对公司信息拥有“惊人掌控力”，与黄仁勋前一日在国会面对质询时累计说出 260 次“不知道/不记得” 形成正面矛盾；此外，特斯拉与 SpaceX 合并计划因收购溢价谈崩而流产。市场正迎来决定年末方向的关键 48 小时：明日（12-09 周三）将同步迎来美联储 FOMC 议息决议、英伟达延期 10-Q 最终截止日，以及盘后博通（AVGO）与 Adobe（ADBE）重磅财报（分别检验定制 AI 算力需求与软件 AI 变现）；周四（12-10）紧接美国 11 月 CPI。",
+        "特朗普就联邦停摆极限施压 + 纽约市加税风暴：面对 12-11（周五）联邦政府临时拨款（CR）到期，民主党试图借预算案限制对伊朗军事行动与海上封锁拨款，特朗普公开威胁：若国会放任政府停摆，白宫将被迫从亚洲、欧洲（含乌克兰与北约）及非洲撤回/重新部署美军并削减援乌。地方财政端，Zohran Mamdani 呼吁对纽约市最高收入者及最盈利企业每年新增逾 80 亿美元税收（前一日纽约州长 Kathy Hochul 刚提议征税资助全民托育）。",
+        "结构性主线与财报警讯：网络安全板块成为科技股抛售潮中罕见避风港——Global X 网安 ETF（BUG）上周暴涨 18%、年内累涨 82%，Palo Alto Networks、CrowdStrike、Fortinet 跻身 2026 年纳指 100 涨幅前六；Anthropic 最新研究揭示 AI 智能体可破解部分现有数字加密数学难题，正在催生多年度抗量子加密升级周期。另一方面，高利率对实体经济与高杠杆投机的挤压同步显现：豪宅商 Toll Brothers 因 2027 财年交付指引不及预期盘前大跌 -9.8%，AT&T 跌 -2.6%（无线与光纤净增双双不及预期），英美烟草在伦敦跌 -4%；而华尔街正密集推出个股永续期货、KPI 二元期权与抗量子/太空杠杆 ETF，凸显资金短线博弈化与尾部脆弱性。"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff — Plus, building a new casino.",
+              "zh": "网络安全股成为科技股抛售潮中的罕见避风港——此外，华尔街正在打造一座新赌场。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 06:07 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 7,247.75 (+0.2%) | Stoxx Europe 600 Index: 656.31 (+0.2%) | Bitcoin: $47,661.72 (-0.1%) | US 10-year Treasury yield: 5.01% (+0.02) | Brent crude oil futures: $90.58 (+0.8%) | South Korea Kospi Index: 5,328.41 (+2.0%).",
+              "zh": "标普 500 期货：7,247.75（+0.2%）｜欧洲斯托克 600 指数：656.31（+0.2%）｜比特币：$47,661.72（-0.1%）｜美国 10 年期国债收益率：5.01%（+0.02）｜布伦特原油期货：$90.58（+0.8%）｜韩国 KOSPI 指数：5,328.41（+2.0%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "Stocks rose as a rebound in Nvidia offered a reprieve for the AI trade. Treasuries declined.",
+              "zh": "随着英伟达反弹为人工智能交易带来喘息，股市走高；美国国债下跌。"
+            },
+            {
+              "en": "Elon Musk’s plan to merge Tesla and SpaceX foundered after the companies couldn’t agree on a takeover premium.",
+              "zh": "埃隆·马斯克合并特斯拉（Tesla）与 SpaceX 的计划因双方未能就收购溢价达成一致而搁浅。"
+            },
+            {
+              "en": "Nvidia’s top lawyer told lawmakers Jensen Huang has command over an “amazing” range of information, a day after the billionaire CEO said “I don’t know” or “I don’t recall” 260 times in response to questions.",
+              "zh": "英伟达首席法务官向国会议员表示，黄仁勋掌控着“惊人”范围的公司信息；而就在一天前，这位亿万富翁首席执行官在回答质询时累计说了 260 次“我不知道”或“我不记得”。"
+            },
+            {
+              "en": "Zohran Mamdani is calling for more than $8 billion a year in new taxes on New York City’s highest earners and most profitable companies, a day after Governor Kathy Hochul proposed levies to fund universal childcare.",
+              "zh": "Zohran Mamdani 呼吁对纽约市最高收入群体及最盈利企业每年征收逾 80 亿美元的新税；就在前一天，纽约州州长凯西·霍楚尔（Kathy Hochul）刚提议征税以资助全民托育计划。"
+            },
+            {
+              "en": "Donald Trump threatened to relocate US troops from Asia, Europe and Africa and curb aid for Ukraine if lawmakers let government funding lapse.",
+              "zh": "唐纳德·特朗普威胁称，如果国会议员放任联邦政府拨款到期停摆，他将把美军从亚洲、欧洲和非洲撤离重新部署，并削减对乌克兰的援助。"
+            }
+          ]
+        },
+        {
+          "headingEn": "New momentum favorites",
+          "headingZh": "市场新动量宠儿",
+          "pairs": [
+            {
+              "en": "With tech stocks broadly getting thumped over the past couple of months, one haven has emerged: cybersecurity companies.",
+              "zh": "在过去几个月科技股普遍遭受重创之际，一个避风港脱颖而出：网络安全公司。"
+            },
+            {
+              "en": "The Global X Cybersecurity ETF, ticker BUG, is up 82% this year including last week’s 18% gain. Among its top performers are shares of Palo Alto Networks, CrowdStrike and Fortinet, which are also among the top six gainers in the technology-heavy Nasdaq 100 Index for 2026.",
+              "zh": "Global X 网络安全 ETF（代码 BUG）今年迄今已大涨 82%，其中包括上周 18% 的涨幅。其领涨成分股包括派拓网络（Palo Alto Networks）、CrowdStrike 与飞塔（Fortinet），这三家公司同时跻身 2026 年以科技股为主的纳斯达克 100 指数涨幅前六名。"
+            },
+            {
+              "en": "“They’re kind of momentum stocks here,” said John Belton at Gabelli Funds.",
+              "zh": "Gabelli Funds 的 John Belton 表示：“它们在这里已经有点像动量股了。”"
+            },
+            {
+              "en": "A series of computer system hacks by AI agents and tools is raising concerns about the safety of the emerging technology, and the cybersecurity group stands out as a potential beneficiary from the chaos.",
+              "zh": "一系列由人工智能智能体及工具发动的计算机系统黑客攻击，正引发市场对这项新兴技术安全性的担忧，而网络安全板块则作为这场混乱中的潜在受益者脱颖而出。"
+            },
+            {
+              "en": "They’ve been on a tear since May, when key risks around AI agents were exposed. The latest leg of gains are coming as recent research from Anthropic raises the possibility that sensitive data is at risk because the math problems underpinning some digital encryption can be solved by AI agents.",
+              "zh": "自 5 月围绕人工智能智能体的关键风险暴露以来，网安股便一路高歌猛进。最新一轮上涨的催化剂是 Anthropic 近期发布的一项研究——该研究指出，由于支撑部分数字加密的数学难题可能被人工智能智能体破解，敏感数据正面临泄露风险。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqJnq5677H9k/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：网络安全板块成为科技股抛售潮中的罕见避风港"
+              }
+            },
+            {
+              "en": "“The push toward quantum-resistant encryption is set to drive a multiyear cybersecurity upgrade cycle,” Bloomberg Intelligence analyst Rahul Chopra wrote in a research note. —Carmen Reinicke",
+              "zh": "彭博行业研究（Bloomberg Intelligence）分析师 Rahul Chopra 在研报中写道：“向抗量子加密迈进的趋势，势必将推动一场持续多年的网络安全升级周期。”——Carmen Reinicke 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "**Nvidia** gains 2.4% in premarket trading, rebounding after four days of losses that erased more than $620 billion in market value.",
+              "zh": "**英伟达（Nvidia）**盘前上涨 2.4%，在连续四个交易日下跌并蒸发逾 6,200 亿美元市值后迎来反弹。"
+            },
+            {
+              "en": "**AT&T** slips 2.6% after a key metric on new wireless subscribers came in below estimates and fiber additions also disappointed.",
+              "zh": "**AT&T** 下跌 2.6%，此前该公司一项新增无线用户的关键指标低于预期，且光纤用户净增同样令人失望。"
+            },
+            {
+              "en": "**Toll Brothers** falls 9.8% after the homebuilder forecast fewer deliveries in fiscal 2027 than analysts expected.",
+              "zh": "住宅建筑商 **托尔兄弟（Toll Brothers）**大跌 9.8%，此前该公司对 2027 财年的房屋交付量指引低于分析师预期。"
+            },
+            {
+              "en": "**BKV** surges 20% after the oil driller withdrew a proposed $475 million stock offering. The deal, to help finance an acquisition, helped trigger a 36% plunge in the shares Monday.",
+              "zh": "石油钻探商 **BKV** 飙升 20%，此前该公司撤回了一项拟议中的 4.75 亿美元股票增发计划；该增发原拟用于收购融资，并在周一引发了该股 36% 的暴跌。"
+            },
+            {
+              "en": "**British American Tobacco** drops 4% in London after the company said profit growth will remain at the low end of its target range.",
+              "zh": "**英美烟草（British American Tobacco）**在伦敦市场下跌 4%，此前该公司表示其利润增速将维持在目标区间的下限。"
+            },
+            {
+              "en": "**AutoZone** reports before the opening bell. **Synopsys** and **Lululemon Athletica** follow after the close. —Subrat Patnaik",
+              "zh": "**AutoZone** 将于盘前公布财报；**新思科技（Synopsys）**与 **Lululemon Athletica** 将于盘后紧随其后发布业绩。——Subrat Patnaik 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "‘Legalized gambling’",
+          "headingZh": "“合法化的赌博”",
+          "pairs": [
+            {
+              "en": "Wall Street is building an increasingly elaborate market for short-term bets on some of the most volatile assets in finance.",
+              "zh": "华尔街正在围绕金融领域部分波动最剧烈的资产，打造一个愈发精密的短线押注市场。"
+            },
+            {
+              "en": "A few examples:",
+              "zh": "以下为几个典型案例："
+            },
+            {
+              "en": "Fund issuer Tradr ETFs last week rolled out **fresh leveraged ETFs**, including products designed to amplify the daily price swings of stocks in quantum computing and space exploration.",
+              "zh": "基金发行商 Tradr ETFs 上周推出了**全新杠杆 ETF**，其中包括旨在放大量子计算与太空探索概念股单日价格波动的产品。"
+            },
+            {
+              "en": "Days earlier, Cboe Global Markets launched so-called **KPI binary options** tied to corporate performance measures such as earnings or sales at individual business units, rather than stock prices.",
+              "zh": "就在几天前，芝加哥期权交易所全球市场（Cboe Global Markets）推出了所谓的**关键绩效指标（KPI）二元期权**，其挂钩标的并非股价，而是企业盈利或单一业务部门销售额等经营指标。"
+            },
+            {
+              "en": "Meanwhile, traditional and upstart exchanges are looking to launch a fresh suite of **perpetual futures**, a type of derivative popularized by crypto traders, tied to individual stocks.",
+              "zh": "与此同时，传统交易所与新兴交易平台均在筹划推出一批挂钩个股的**永续期货**——这是一种最初由加密货币交易员带火的衍生品。"
+            },
+            {
+              "en": "At least three ETF issuers are capitalizing on the crypto scare to launch **funds focused on post-quantum cryptography**.",
+              "zh": "至少有三家 ETF 发行商正借加密货币恐慌潮之机，推出**聚焦后量子密码学的主题基金**。"
+            },
+            {
+              "en": "As upstart prediction market and crypto firms rush to get a share of stock and commodity trading, traditional financial firms are defending their positions with new products. Exchanges have rolled out event contracts while ETF issuers such as Volatility Shares are lining up to offer funds on sports betting.",
+              "zh": "随着新兴预测市场和加密货币公司争相抢夺股票与大宗商品交易份额，传统金融机构正通过推出新产品捍卫自身阵地。各大交易所纷纷上线事件合约，而 Volatility Shares 等 ETF 发行商则排队申报与体育博彩挂钩的基金产品。"
+            },
+            {
+              "en": "Some of the assets generate little or no income today, with their valuations resting on expectations of technological breakthroughs or future riches. The vulnerability of such trades has been on display in recent days, from Bitcoin’s plunge to the renewed selloff in tech shares.",
+              "zh": "其中部分资产目前几乎不产生或完全不产生现金流，其估值完全建立在对技术突破或未来暴富的预期之上。此类交易的脆弱性近几日暴露无遗——从比特币暴跌到科技股再度遭遇抛售皆是明证。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iZK2O_dbGyjg/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：华尔街密集推出高杠杆衍生品与短线投机工具"
+              }
+            },
+            {
+              "en": "“Legalized gambling is very appealing to the crowd so long as people believe they can make money in the casino,” said Peter Atwater of advisory firm Financial Insyghts. “The question is, at what point do they realize that the house always wins?” —Lu Wang",
+              "zh": "咨询机构 Financial Insyghts 的 Peter Atwater 表示：“只要人们相信自己能在赌场里赚到钱，合法化的赌博对大众就极具吸引力。问题在于，他们究竟会在何时意识到庄家永远是赢家？”——Lu Wang 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "今日开盘核心数字",
+          "pairs": [
+            {
+              "en": "**$24 billion** — The unrealized losses that Michael Saylor’s Strategy is sitting on from its Bitcoin investments. The company paid an average of $75,409 per Bitcoin, which is trading below $48,000.",
+              "zh": "**240 亿美元**——迈克尔·塞勒（Michael Saylor）旗下 Strategy 公司在比特币投资上背负的账面浮亏。该公司购入比特币的平均成本为每枚 75,409 美元，而目前比特币交易价格已跌破 48,000 美元。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "AI Shakes the Technology That Protects the World’s Secrets",
+              "zh": "人工智能撼动守护全球机密的加密技术"
+            },
+            {
+              "en": "Japan’s Repatriation Trade Was Taking Off. Then Came the Fed",
+              "zh": "日本资金回流交易原本蓄势待发，直到美联储出手打乱节奏"
+            },
+            {
+              "en": "Anthropic Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
+              "zh": "Anthropic 合作协议助推实验室设备商 Tecan 成为 AI 制药押注领涨股"
+            },
+            {
+              "en": "Wall Street’s Longer Trading Hours Show Early Promise in Asia",
+              "zh": "华尔街延长交易时段在亚洲市场展现早期潜力"
+            },
+            {
+              "en": "French Debt Has Lost More Than Any Other Major Bond Market",
+              "zh": "法国国债跌幅居全球主要债券市场之首"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "特朗普“若政府停摆就从亚欧非撤军并断供乌克兰”的社交媒体极限施压",
+          "text": "属于典型的边缘博弈（Brinkmanship）筹码抬价，旨在逼迫国会民主党在 12-11 临时拨款案（CR）中放弃“限制伊朗战事拨款”的附加条款，而非实际国防部署指令；历史上此类撤军威慑极难在停摆瞬间落地，但会阶段性扰动地缘与防务风险溢价。"
+        },
+        {
+          "label": "纽约市长 Zohran Mamdani 提出每年逾 80 亿美元富人与企业加税呼吁",
+          "text": "属于地方选举与议会博弈的政治表态，距纽约州立法通过尚有漫长议会与商界博弈流程，短期对标普 500 整体盈利影响有限。"
+        },
+        {
+          "label": "英伟达四连跌后的盘前 +2.4% 反抽与华尔街新型“合法赌博”衍生品热潮",
+          "text": "花旗持仓数据与清淡成交量表明，今日科技股反弹主要来自空头回补而非长线机构重新加仓；交易所与 ETF 发行商竞相上线 KPI 二元期权、个股永续期货与双倍杠杆量子/太空 ETF，本质是争夺散户赌性流量，无法替代真实盈利支撑。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆监管/法律证据与实体景气硬指标）",
+          "text": ""
+        },
+        {
+          "label": "英伟达总法务 Tim Teter 7 小时宣誓证词笔录公开，正面反驳黄仁勋 260 次“不记得”",
+          "text": "宣誓笔录具有伪证罪法律约束力，已为国会两党升级出口合规追责（涉及 H200 对华谈判与新加坡云商 Megaspeed 黑名单时间线）提供硬弹药；明日（12-09）10-Q 最终死线与周四（12-10）黄仁勋机密听证的风险并未因今日盘前反弹而解除。"
+        },
+        {
+          "label": "网安 ETF（BUG）年内 +82%（单周 +18%）+ Anthropic 加密破解风险研究落地",
+          "text": "不同于纯题材炒作，AI 智能体引发的系统入侵与加密破解威胁已迫使企业 IT 预算刚性向网络安全与后量子加密倾斜，形成真金白银的多年度资本开支转移。"
+        },
+        {
+          "label": "Toll Brothers 2027 交付指引不及预期暴跌 -9.8% + AT&T 无线/光纤双失手（-2.6%）+ 10Y 重回 5.01%",
+          "text": "利率维持 5% 高位对美国地产交付与消费通信需求的滞后反噬正在财报指引端坐实，这正是明天 FOMC 与周四 CPI 之间最核心的宏观矛盾。"
+        },
+        {
+          "label": "特斯拉与 SpaceX 合并计划因收购溢价谈崩正式搁浅",
+          "text": "证明在融资成本高企与估值分歧扩大的环境下，即便马斯克系核心资产也无法靠叙事强行撮合高溢价资本运作。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "在未来 48 小时（12-09 FOMC + NVDA 10-Q + AVGO/ADBE 财报 → 12-10 CPI → 12-11 CR 截止日）连环靴子落地前，市场收敛于“低量超卖技术修复 + 抱团网安刚需确定性，但拒绝在 5.01% 美债收益率与合规迷雾下大举追高”的脆弱观望均衡。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 美联储鹰派加息 + 英伟达合规/财报与停摆冲击引爆二次深杀 ｜ 50 = 超卖技术反弹与宏观/治理硬约束拉锯震荡 ｜ 100 = 沃什鸽派转向 + AI 业绩证伪担忧出清带动全面反转",
+        "rows": [
+          {
+            "actor": "美联储与美债利率定价阵营（12-09 FOMC + 10Y 5.01% + 12-10 CPI）",
+            "stance": "34",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "明日加息 25bp 几成定局，10Y 重返 5.01%（+2bp）、美元涨 0.2% 压制估值；但 12-04 非农转负与地产指引走弱限制沃什 2027 无限鹰派空间"
+          },
+          {
+            "actor": "华盛顿国会芯片追责与白宫停摆博弈阵营（Teter 证词 + 特朗普撤军施压 CR）",
+            "stance": "22",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "Tim Teter 宣誓证词打脸黄仁勋 260 次“不记得”，强化国会出口合规追责；特朗普以撤军威慑反制民主党 CR 伊朗条款，抬升 12-11 停摆博弈温度"
+          },
+          {
+            "actor": "机构观望与空头回补阵营（花旗净偏空 + 成交清淡 + Toll/AT&T 承压）",
+            "stance": "44",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "花旗证实三大指数仓位虽现回补但仍偏空、新资金拒在 48 小时决战前入场；Toll Brothers 跌 9.8%、AT&T 跌 2.6% 验证 5% 利率对实体盈利的侵蚀"
+          },
+          {
+            "actor": "AI 算力超卖反抽与亚欧科技联动阵营（NVDA +2.4% + KOSPI +2.0% + AVGO/ADBE）",
+            "stance": "64",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "英伟达四日蒸发 $6,200 亿后技术修复 +2.4%，带动纳指期货 +0.7%、芯片 ETF +2% 与韩国 KOSPI +2.0%；但持续性完全系于明日 10-Q 与 AVGO/ADBE 财报"
+          },
+          {
+            "actor": "网安/后量子避险动量与短线衍生品阵营（BUG +82% + 永续期货/二元期权）",
+            "stance": "72",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "AI 破解加密风险驱动多年度网安升级周期（BUG 上周 +18%，PANW/CRWD/FTNT 领涨纳指）；新型高杠杆衍生品吸引短线资金，但也放大后续反转波动"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（48 小时基本面压力测试 vs. AI 内部资金再分配）",
+          "text": "商业牌桌正站在 2026 年底最密集的真伪检验路口。过去四天英伟达市值蒸发逾 6,200 亿美元后，亚欧科技股（KOSPI +2.0%、欧股科技领涨）与芯片 ETF 出现自然的超卖修复，但正如 Janus Henderson 基金经理所指出的，核心问题在于“盈利增速与需求在 5% 利率下是否可持续”——明天盘后博通（AVGO）的定制 AI 芯片订单与 Adobe（ADBE）的 AI 软件变现，将直接裁决市场资金是重回核心 AI 算力/软件，还是继续单边拥抱网络安全（BUG）这一“从 AI 混乱中确定性受益”的避风港。同时，美债 10Y 重返 5.01% 已开始在豪宅商（Toll Brothers -9.8%）和电信运营商（AT&T -2.6%）的指引中显露杀伤力。"
+        },
+        {
+          "label": "国内政治牌桌（CR 停摆倒计时 72 小时 + 国会芯片调查升级）",
+          "text": "华盛顿国内政治牌桌的 Win-Set 今日进一步收紧。财政拨款端，距离 12-11 政府停摆仅剩 3 天，民主党坚持借 CR 限制对伊朗军事行动与海上封锁授权，特朗普则祭出“停摆即从亚欧非撤军并削减援乌”的极限施压；尽管大概率仍会在最后一刻以短期 CR 拖延至 2027 年初（3–4 月）收场，但僵局本身足以在周五前压制机构加仓意愿。芯片监管端，Tim Teter 宣誓笔录曝光令黄仁勋的国会辩护防线出现重大缺口，两党在“严查出口合规与高层问责”上的政治共识高度一致，短线难以释放豁免信号。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日盘前纳指期货 +0.7% 与英伟达 +2.4% 属于“四日急跌后的低量空头回补”，绝非利空出尽。真正的方向性 Win-Set 开启必须等待 12-09（FOMC 决议 + NVDA 10-Q + AVGO/ADBE 财报）→ 12-10（美国 11 月 CPI + TSM 11 月营收 + 黄仁勋机密听证）→ 12-11（美国联邦政府 CR 最终表决） 三日连环靴子全部落地。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计表明，当领涨科技龙头在连续四日急跌后于重大央行决议前 24 小时出现低量空头回补、同时伴随国会监管证词升级与联邦政府停摆倒计时，美股在随后 1–2 周内呈现“事件落地后宽幅分化拉锯（防御与结构性主线跑赢大盘）”的历史基准概率约为 50%–55%；因财报/通胀/合规任一环节爆雷引发二次破位下杀的概率约 30%–35%；央行鸽派定调叠加重磅科技财报全面超预期触发空头回补大反转的概率约 15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 52,
+            "headline": "48 小时决战喜忧参半，大盘维持宽幅结构分化震荡",
+            "detail": "12-09 沃什加息 25bp 但释放审慎分歧信号，12-10 CPI 贴近 ~3.7% 预期，12-11 国会压线通过短期 CR 延至 2027 年初；英伟达 10-Q 按期落地但国会追责持续，AVGO/ADBE 业绩分化，10Y 维持 4.90%–5.10% 区间，网络安全与高质量现金流标的继续跑赢高杠杆题材。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 34,
+            "headline": "治理/通胀/停摆三重共振砸盘，高杠杆衍生品放大踩踏",
+            "detail": "若英伟达 10-Q 延期/出现重述或 Teter 证词触发司法升级，或 12-09 AVGO/ADBE 指引失手、12-10 CPI ≥3.9%、12-11 联邦停摆兑现，10Y 将冲破 5.15%，引发当前净偏空仓位与散户高杠杆衍生品（永续期货/杠杆 ETF）的连锁去杠杆下杀。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 14,
+            "headline": "FOMC 确认加息周期见顶 + 财报与 CPI 双重惊喜，触发大规模空头回补",
+            "detail": "若沃什明确暗示本轮加息见顶、11 月 CPI 回落至 ≤3.5%、博通定制芯片与台积电 11 月营收强势证伪需求降温，配合 12-11 CR 顺利通关，10Y 回落至 4.90% 下方，花旗监测的偏空机构仓位将转为年末轧空反弹燃料。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-08-asia_morning",
       "date": "2026-12-08",
