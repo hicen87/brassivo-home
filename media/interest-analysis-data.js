@@ -1,7 +1,351 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-08 20:14 CST",
-  "latestDate": "2026-12-08",
+  "updatedAt": "2026-12-09 07:39 CST",
+  "latestDate": "2026-12-09",
   "entries": [
+    {
+      "id": "2026-12-09-asia_morning",
+      "date": "2026-12-09",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 06:05 CST",
+      "title": "2026-12-09 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
+      "source": "英文 Bloomberg Morning Briefing Asia（Nvidia chip diversion plot，05:30 送达）＋ Bloomberg 官网 Markets Wrap（Asian Stocks Set to Drop in Runup to Fed Decision: Markets Wrap，06:08 GMT+8）＋ 中文 彭博财经早茶（美指控串谋转运英伟达芯片；中国通胀料降，07:21 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-09 06:15 快照）",
+      "snapshot": "",
+      "bdmScore": 29.6,
+      "bdmSummary": "处于 「高压偏空分化区（25–35）」，较昨日 12-08 的 30.2 微降 -0.6 分；尽管美国 Q3 生产率创新高与微软大涨 4% 带动标普与纳指 100 昨夜小幅反弹，但 DOJ 刑事起诉芯片转运、1 月再加息概率升破七成、法国 49.3 面临倒阁、欧盟今日公布“紧急开关”以及众院 CR 剔除伊朗条款令停摆风险升温，五线压力共同将全局博弈重心压在 30 分警戒线下方）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条主线：美司法部刑事起诉串谋向华转运英伟达芯片，AI 安全监管全面提速：",
+        "Megaspeed 芯片走私案落地刑事起诉：美国司法部（DOJ）正式起诉一家中国电子企业 CEO（Shuwei “Sam” Shao）与超微电脑（Supermicro）联合创始人廖益贤（Wally Liaw）等三人，指控其代表新加坡云公司 Megaspeed International 将搭载英伟达高性能芯片的服务器违规转运至中国（超微电脑称公司未被指控任何不当行为，Megaspeed 本身亦未被起诉）。《纽约时报》披露 Megaspeed 多名高管与中国国安部有联系，部分人员可能为情报机构效力。英伟达（Nvidia）收跌 -0.7%（$129.99）录得五连跌，半导体指数连跌三日，市场屏息等待今日（12-09）英伟达补交延期 10-Q 财报法定截止日与明日（12-10）黄仁勋众院情报委机密听证。",
+        "前沿 AI 密码学护栏与立法呼吁：Anthropic 宣布实施新网络安全防护，禁止 Claude 等模型用于破解加密技术，以应对前沿模型急剧提升的数学能力；微软（Microsoft，+4.0%）公开呼吁各国政府对尖端 AI 模型开发建立法律限制，禁止私人机构将 AI 用于破解加密等“最危险用途”。",
+        "全球央行大考日：美联储沃什 FOMC × 发达国家同步加息 × 美国硬数据：",
+        "今晚（北京时间 12-10 03:00）FOMC 议息与点阵图：市场普遍预期美联储加息 25bp，且利率互换定价显示 2027 年 1 月再次加息概率超七成，全球焦点直指 03:30 主席凯文·沃什（Kevin Warsh）记者会与最新点阵图。同日，新西兰央行（09:00，预估 2.75%→3.00%）与加拿大央行（22:45，预估 2.50%→2.75%）亦料同步加息 25bp。",
+        "美国生产率红利与债市博弈：美国 Q3 劳动生产率增速创 2020 年以来新高、单位劳动力成本下降，但 10 月贸易逆差扩大且资本品进口持续激增；美债周二短端领跌、曲线趋平，但 10 年期国债标售需求强劲（投标倍数高于近期均值）。此外，美国劳工部为 401(k) 退休计划投资私募市场降低法律障碍，华尔街另类资管迎来重大政策利好。",
+        "华盛顿停摆倒计时：众议院共和党人公布旨在避免本周末（12-11）政府停摆的临时拨款法案（CR），但未纳入民主党要求的伊朗战争限制条款，两党博弈逼近最后 48 小时。",
+        "中东海上封锁挤压伊朗能源，欧洲政局震荡与对华防御并行：",
+        "美伊封锁升级与中美幕后协作：伊朗宣布全国放假以节约燃料（官方同时援引流感暴发），印证美国海上封锁正实质收紧其国内供应。美国财长贝森特（Scott Bessent）警告制裁收紧与封锁可能招致伊朗报复，扬言若德黑兰强力反击将遭“毁灭性回应”，同时披露下一阶段制裁将主要在幕后推进，且目前中国在对伊问题上与美国合作良好。",
+        "法德政治地震与欧盟“紧急开关”：法国总理勒科尔尼（Sébastien Lecornu）计划动用宪法第 49.3 条绕过国民议会强推 2027 年社会保障法案，未来几天将面临不信任投票、政府恐垮台；德国极右翼势力打破战后政治防火墙，自二战以来首次在州一级政府掌权；欧洲股市连跌三日（蒂森克虏伯重挫），欧债上涨、交易员下调欧央行加息押注。同时，中国 11 月对欧盟贸易顺差再创新高（出口飙升近 25%），欧盟今日（周三）将公布贸易防御新提案（拟推免投票“紧急开关”），但波兰总理会晤习近平后对中欧避免最坏贸易争端表示乐观，称北京表态“非常令人鼓舞”。",
+        "澳洲滞胀警报：澳大利亚陷入通胀加速与失业率上升的罕见组合，引发“1970 年代滞胀”类比，彭博调查经济学家预计澳洲未来 12 个月衰退概率约 1/3。",
+        "大中华政策、科技与资本市场专线（《彭博财经早茶》独家增量）：",
+        "高层内容规范与消费/汽车国标升级：中国国家主席习近平表示，要引导规范网络游戏、网络文学、网络视听等健康发展；中国计划 2026–2028 年加快推进消费品国家标准升级（智能家居、可穿戴设备、新材料、核心零部件、锂电等）以提振消费，并拟自 2028 年起提高电动汽车与混动车碰撞安全要求（乘联分会预测今年国内乘用车零售销量暴跌约 22%，2027 年有望反弹约 2%）。",
+        "房企折价供股、字节 AI 变阵与主权外资加仓：华润置地拟通过供股筹资最多 233.4 亿港元（供股价较周二收盘折让逾 25%），用于地产开发及购物中心投资；字节跳动 CEO 梁汝波据报将亲自执掌人工智能部门 Seed，直接监督大模型开发；阿布扎比投资局（ADIA）、加拿大养老基金（CPPIB）等全球主权/养老资金加大对中国量化资管机构配置；央行副行长邹澜表示将强化票据业务风控；中概股金龙中国指数上涨（看准、好未来领涨）；英媒称中国总理李强拟于明年 1 月 13–15 日访问英国；台湾 11 月通胀率加速至 2.53%（持续高于央行警戒线）。",
+        "跨国企业资本与治理动态：",
+        "苹果据悉力争 2027 年推出智能家居设备 HomeView 机器人版本以展示 AI 硬件进展；力拓（Rio Tinto）拟斥资 29 亿美元扩建美国犹他州 Kennecott 铜矿；Gold Fields 撤回对澳洲最大金矿商 Northern Star 的第二次收购要约；Lululemon 新掌门 Heidi O'Neill 首次调整战略，宣布退出鞋类业务并裁撤相关全部员工；美国 SEC 起诉多名美/中/港个人及实体涉“拉高出货”操纵市场。",
+        "今日（12-09 至 12-10 凌晨）精确经济数据与央行关键日程（《彭博财经早茶》补齐）：",
+        "09:00：新西兰央行（RBNZ）利率决策（预估 3.00%，现值 2.75%）",
+        "09:30：中国 11 月 PPI 同比（预估 5.2%，前值 5.7%）｜中国 11 月 CPI 同比（预估 0.6%，前值 0.7%）",
+        "16:00：台湾 11 月出口同比（预估 55.0%，前值 58.9%）｜进口同比（预估 46.2%，前值 75.1%）｜贸易余额（预估顺差 279 亿美元，前值顺差 278.7 亿美元）",
+        "17:10：欧洲央行行长拉加德讲话",
+        "20:55：欧洲央行首席经济学家 Lane 讲话",
+        "22:45：加拿大央行（BoC）利率决策（预估 2.75%，现值 2.50%）",
+        "23:00：美国 11 月二手房销量季调后折年率（预估 365 万，前值 375 万）",
+        "10 日 02:00：欧洲央行管委、德国央行行长 Nagel 讲话",
+        "10 日 03:00：美国联邦公开市场委员会（FOMC）利率决策与点阵图（普遍预期加息 25bp）",
+        "10 日 03:30：美联储主席凯文·沃什（Kevin Warsh）记者会"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Opening",
+          "headingZh": "导语",
+          "pairs": [
+            {
+              "en": "**Good morning**. A Chinese executive is accused of diverting Nvidia chips. Australian kids keep scrolling despite a social media ban. And chardonnay is back on the wine list. — Andrew Dunn",
+              "zh": "**早安。**一名中国企业高管被指控违规转运英伟达（Nvidia）芯片；尽管实施了社交媒体禁令，澳大利亚青少年仍在继续刷屏；霞多丽（Chardonnay）白葡萄酒重回酒单热门。—— Andrew Dunn"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "核心头条",
+          "pairs": [
+            {
+              "en": "**The US Justice Department accused** a Chinese executive of working with **Megaspeed International** to divert high-powered **Nvidia** chips to China. Multiple executives from **Megaspeed** were in contact with China’s top spy agency, the **New York Times** reported, and some may have been working on behalf of Beijing’s intelligence services. **Megaspeed** wasn’t charged.",
+              "zh": "**美国司法部指控**一名中国企业高管与 **Megaspeed International** 合作，将高性能**英伟达（Nvidia）**芯片违规转运至中国。据**《纽约时报》**报道，**Megaspeed** 多名高管曾与中国最高情报机构保持联系，其中部分人员可能代表北京情报部门行事。**Megaspeed** 本身并未遭到起诉。"
+            },
+            {
+              "en": "**Anthropic is banning** its **Claude** artificial intelligence model from work on breaking cryptography and updating its usage policy “to address the accelerating mathematical capabilities of advanced models.” **Microsoft** called for legal limits on the development and use of the “most dangerous” AI capabilities.",
+              "zh": "**Anthropic 正禁止**其 **Claude** 人工智能模型被用于破解加密技术，并更新了使用政策，“以应对先进模型日益加速的数学能力”。**微软（Microsoft）**呼吁通过法律限制“最危险”人工智能能力的开发与使用。"
+            },
+            {
+              "en": "**Iran declared a national holiday** to conserve fuel as a US blockade squeezes supplies. The government also cited an influenza outbreak as a reason for the shutdown. Treasury Secretary **Scott Bessent** suggested tightening US sanctions and the blockade may provoke Iran, but warned of a “devastating response” if Tehran retaliated forcefully.",
+              "zh": "随着美国海上封锁挤压能源供应，**伊朗宣布全国放假**以节约燃料。伊朗政府同时将流感暴发列为停工原因之一。美国财政部长**斯科特·贝森特（Scott Bessent）**表示，美国收紧制裁与实施封锁可能会激怒伊朗，但他警告称，若德黑兰采取强力报复，将遭到“毁灭性回应”。"
+            },
+            {
+              "en": "**Trump’s Oil Man Is Striving to Shed Villain Image in Venezuela**",
+              "zh": "**特朗普的石油掌舵者正力图摆脱在委内瑞拉的“反派”形象**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iTgOksSDaQTQ/v1/-1x-1.jpg",
+                "caption": "Trump’s Oil Man Is Striving to Shed Villain Image in Venezuela（特朗普的石油掌舵者正力图摆脱在委内瑞拉的反派形象配图）"
+              }
+            },
+            {
+              "en": "**Australia is in the grip** of a rare combination of accelerating inflation and rising unemployment, drawing comparisons with the stagflation that ravaged economies in the 1970s and highlighting the **Reserve Bank’s** policy challenge heading into 2027. Economists in a Bloomberg survey put the odds of a recession in the next 12 months at about one-in-three.",
+              "zh": "**澳大利亚正陷入**通胀加速与失业率上升并存的罕见局面，引发外界将其与 1970 年代重创经济的滞胀相提并论，并凸显**澳洲联储（Reserve Bank）**迈向 2027 年所面临的政策难题。彭博调查的经济学家预计，澳大利亚未来 12 个月陷入衰退的概率约为三分之一。"
+            },
+            {
+              "en": "**Following the fatal beating** of a Chinese restaurant worker, the **New York City Police Department** has added 100 officers a day to subway patrols and will expand the **National Guard’s** presence. A 17-year-old has been charged with **Liang Jie Cai’s** murder, which sparked outrage in Beijing.",
+              "zh": "在一名华裔餐馆员工**遭殴打致死后**，**纽约市警察局（NYPD）**已每日向地铁巡逻增派 100 名警员，并将扩大**国民警卫队（National Guard）**的部署规模。一名 17 岁嫌犯已被控谋杀 **Liang Jie Cai**，该案在北京引发强烈愤慨。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Kids Keep Scrolling",
+          "headingZh": "深度聚焦：青少年仍在刷屏",
+          "pairs": [
+            {
+              "en": "**Australia barred 10** social media platforms from allowing children under 16 to open or maintain accounts last year. The idea was to let kids be kids again. It didn’t happen.",
+              "zh": "去年，**澳大利亚禁止 10 家**社交媒体平台允许 16 岁以下儿童开设或保留账号。初衷是让孩子重拾童年，但现实并未如愿。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iL7KoFafSR44/v0/-1x-1.jpg",
+                "caption": "A phone displays an Instagram age-verification message after an account was locked in December 2025. Source: AFP via Getty Images（2025年12月悉尼一账号因年龄验证被锁后手机显示Instagram提示配图）"
+              }
+            },
+            {
+              "en": "**It’s a cautionary tale** for other governments. The UK announced plans to implement a social media ban for under-16s from May. The European Union is working to bar children under 13, while French lawmakers passed a 15-year minimum age. Malaysia requires age checks and New Zealand has been pursuing its own under-16 ban.",
+              "zh": "这对其他国家政府而言**是一个警示案例**。英国宣布计划自 5 月起实施 16 岁以下社交媒体禁令；欧盟正推进禁止 13 岁以下儿童使用；法国议员则通过了 15 岁的最低年龄门槛；马来西亚要求进行年龄核查，新西兰也在推进本国的 16 岁以下禁令。"
+            },
+            {
+              "en": "**But studies show little reduction** in social media use by children since Australia’s law took effect. Regulators say 81.5% of 10- to 15-year-olds reported using a platform in March, versus 85.9% before the ban. Many who quit soon returned, partly because their friends never left.",
+              "zh": "**但研究显示**，自澳大利亚法律生效以来，儿童使用社交媒体的比例几乎没有下降。监管机构称，3 月份仍有 81.5% 的 10 至 15 岁青少年表示在使用社交平台，而禁令前为 85.9%。许多一度退出的孩子很快又回来了，部分原因是他们的朋友从未离开。"
+            },
+            {
+              "en": "**The blame may fall on ineffective age checks.** One 15-year-old in Sydney said she bypassed **Snapchat’s** check by scanning an older schoolmate’s face. To stay on **TikTok**, she only had to click a button confirming she’s at least 16. **Instagram** let her open an account without any age verification.",
+              "zh": "**症结可能在于无效的年龄核查机制。**悉尼一名 15 岁少女称，她通过扫描高年级同学的人脸绕过了 **Snapchat** 的核验；为了继续留在 **TikTok**，她只需点击按钮确认自己年满 16 岁；而 **Instagram** 甚至未做任何年龄验证就允许她开设了账号。"
+            },
+            {
+              "en": "**Australia’s parliament** has since approved legislation pushing digital service providers to make user safety a primary consideration. According to Communications Minister **Anika Wells**, the aim is to neutralize harmful content, products and services before they ever reach a phone.",
+              "zh": "**澳大利亚议会**随后批准了新立法，推动数字服务提供商将用户安全作为首要考量。据通信部长**阿妮卡·韦尔斯（Anika Wells）**称，其目标是在有害内容、产品和服务触达手机之前便将其彻底消除。"
+            }
+          ]
+        },
+        {
+          "headingEn": "The Big Take",
+          "headingZh": "深度特稿",
+          "pairs": [
+            {
+              "en": "**AI Shakes the Technology That Protects the World’s Secrets** — From spies to bankers, everyone is rushing to shore up their encryptions as AI models, quantum computing and cybersecurity events have drastically sped up timelines to ensure security.",
+              "zh": "**人工智能动摇守护全球机密的加密技术**——从情报人员到银行家，随着人工智能模型、量子计算以及网络安全事件大幅压缩安全升级时间表，所有人都在争分夺秒加固自身的加密防线。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iZ5muGYXdUWI/v0/-1x-1.jpg",
+                "caption": "AI Shakes the Technology That Protects the World’s Secrets（人工智能动摇守护全球机密的加密技术配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion",
+          "headingZh": "专栏评论",
+          "pairs": [
+            {
+              "en": "**Why have India’s stock markets** so consistently beaten China’s? **Srinivasan Sivabalan** asks. The answer has less to do with economics than government attitudes: New Delhi largely lets investors decide what companies are worth, while Beijing repeatedly intervenes to influence that judgment.",
+              "zh": "**为何印度股市**如此持续地跑赢中国股市？**斯里尼瓦桑·西瓦巴兰（Srinivasan Sivabalan）**问道。答案与其说在于经济基本面，不如说在于政府态度：新德里在很大程度上放手让投资者决定企业价值，而北京则屡次介入以影响这一判断。"
+            },
+            {
+              "en": "**Lisa Jarvis** — **‘Toxic’ Is the Most Profitable Word in Wellness**",
+              "zh": "**丽莎·贾维斯（Lisa Jarvis）**——**“有毒”是健康产业最赚钱的词**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ig95aHBWjJDg/v1/-1x-1.jpg",
+                "caption": "‘Toxic’ Is the Most Profitable Word in Wellness（“有毒”是健康产业最赚钱的词配图）"
+              }
+            },
+            {
+              "en": "**Ruth Pollard** — **Scam Centers Are Making Cambodia Border Feud Worse**",
+              "zh": "**露丝·波拉德（Ruth Pollard）**——**电诈园区正令柬埔寨边境争端进一步恶化**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/id2tDoWn5O8o/v1/-1x-1.jpg",
+                "caption": "Scam Centers Are Making Cambodia Border Feud Worse（电诈园区正令柬埔寨边境争端恶化配图）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go",
+          "headingZh": "临别一瞥",
+          "pairs": [
+            {
+              "en": "**Chardonnay is cool again in the US.** The Anything But Chardonnay movement of the 1990s sent drinkers fleeing its heavy, buttery style for sauvignon blanc and pinot grigio. Now lighter, fresher versions are winning back fans.",
+              "zh": "**霞多丽（Chardonnay）在美国重新流行起来。**1990 年代的“只要不是霞多丽（Anything But Chardonnay）”风潮曾让饮酒者逃离其厚重、奶油味浓郁的风格，转投长相思和灰皮诺的怀抱。如今，更轻盈、清新的版本正重新赢回拥趸。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ieMrhFrEZ59Y/v2/-1x-1.jpg",
+                "caption": "Frank Family Vineyards chardonnay. Photographer: Tubay Yabut/Frank Family Vineyards（Frank Family Vineyards 霞多丽白葡萄酒配图）"
+              }
+            },
+            {
+              "en": "**Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027**",
+              "zh": "**苹果（Apple）力争在 2027 年推出 HomeView 智能音箱的机器人版本**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/icB3cvL1DCAI/v0/-1x-1.jpg",
+                "caption": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027（苹果力争在2027年推出HomeView音箱机器人版本配图）"
+              }
+            },
+            {
+              "en": "**Delhi Sees Rare Winter Blue Skies as Strong Winds Disperse Smog**",
+              "zh": "**强风吹散雾霾，新德里迎来罕见的冬季蓝天**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iza1kfvhBm0U/v1/-1x-1.jpg",
+                "caption": "Delhi Sees Rare Winter Blue Skies as Strong Winds Disperse Smog（强风吹散雾霾，新德里迎来罕见冬季蓝天配图）"
+              }
+            },
+            {
+              "en": "**Movie Theaters Test Dynamic Pricing to Fuel $500 Million Weekend**",
+              "zh": "**美国电影院测试动态票价机制，力图引爆 5 亿美元周末票房**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iOQyaQaggtO8/v1/-1x-1.jpg",
+                "caption": "Movie Theaters Test Dynamic Pricing to Fuel $500 Million Weekend（电影院测试动态定价以冲刺5亿美元周末票房配图）"
+              }
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与政治姿态）",
+          "text": ""
+        },
+        {
+          "label": "",
+          "text": "超微电脑（Supermicro）迅速声明“公司未被指控任何不当行为”、以及伊朗官方将全国停工放假部分归因于“流感暴发”，均属典型的危机公关降噪措辞，无法改变供应链合规审查收紧与封锁导致燃料短缺的硬现实；"
+        },
+        {
+          "label": "",
+          "text": "波兰总理访华后称“对中欧避免最坏贸易争端表示乐观”，在欧盟委员会今日正式抛出免投票“紧急开关”提案的背景下，更多属于双边外交温情表态，对布鲁塞尔硬立法进程约束力有限。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "美司法部（DOJ）正式刑事起诉中国企业 CEO 与超微联合创始人廖益贤向华转运英伟达芯片 + 英伟达五连跌",
+          "text": "芯片出口管制执法从行政罚款与国会问询升级为直指核心服务器供应链高管的联邦刑事公诉，且精准落在英伟达 12-09 补交 10-Q 与 12-10 众院机密听证前夜，形成不可逆的合规折价约束。"
+        },
+        {
+          "label": "Anthropic 封禁 Claude 破解加密 + 微软公开呼吁立法封禁危险 AI 用途",
+          "text": "头部 AI 实验室与云巨头主动自我设限并呼唤法定护栏，实质是在用合规先手换取监管主导权，同时印证前沿 AI 安全审查已从口号进入法律强制阶段。"
+        },
+        {
+          "label": "利率互换定价 1 月美联储再加息概率超 70% + 众院共和党 CR 直接剔除民主党伊朗限制条款 + 法国总理动用第 49.3 条强推社保法案迎不信任投票",
+          "text": "美欧同步进入货币紧缩与财政/政治摊牌的硬约束区，任何一方的退让都将付出高昂国内政治代价。"
+        },
+        {
+          "label": "美国 Q3 劳动生产率增速创 2020 年以来新高（单位劳动力成本下降）+ 10Y 美债标售需求强劲 + 华润置地折价逾 25% 供股筹资 233.4 亿港元 + 字节 CEO 梁汝波亲自接管 Seed",
+          "text": "跨市场资金与产业巨头正用真金白银与组织重组投票——美股资金从受困合规的算力硬件向高确定性软件与生产率红利切换（微软 +4.0%），而中资龙头则在加速缩表补血与 AI 核心战线集权。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "华盛顿货币与财政线",
+          "text": "12-10 03:00 沃什美联储兑现 25bp 加息，但借“Q3 生产率新高 + 单位劳动力成本下行 + 11 月非农转负”为 1 月会议保留数据依赖弹性；12-11 前国会两党在停摆边缘剥离伊朗争议条款，以短期 CR 换取年后重议；"
+        },
+        {
+          "label": "中美与中东暗线",
+          "text": "美财长贝森特罕见公开肯定“中国在对伊问题上与美国合作良好”，显示中美在 12-14 迈阿密 G20 前已围绕中东能源与地缘底线形成“明面科技封锁、暗线地缘控局”的隐性交换聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 全球紧缩失控、AI 出口/监管重杀、欧美政经动荡与停摆共振 ｜ 50 = 紧缩靴子临近、科技分化与高波拉锯 ｜ 100 = 紧缩见顶、监管缓和与风险偏好全面回暖",
+        "rows": [
+          {
+            "actor": "美联储沃什与发达国家央行加息阵营（12-09 FOMC 料加 25bp / 1 月再加息定价 >70% / RBNZ & BoC 同步加息）",
+            "stance": "20",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "美联储今晚料落地沃什任内第二次加息，市场对 1 月再加息定价超七成，叠加新西兰与加拿大央行同日加息预期，全球无风险利率硬压制未解除"
+          },
+          {
+            "actor": "美国司法/监管追责与 AI 安全立法联盟（DOJ 起诉 Megaspeed/超微联合创始人 / 英伟达 10-Q 与听证双大限 / Anthropic 禁加密破解 / 微软呼吁立法）",
+            "stance": "18",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "DOJ 刑事公诉叠加《纽约时报》情报关联报道重创算力硬件合规预期，英伟达五连跌；微软与 Anthropic 同步推进 AI 危险能力法定护栏"
+          },
+          {
+            "actor": "华盛顿停摆博弈与中东封锁线（众院共和党 CR 剔除伊朗限制 / 美伊海上封锁 / 贝森特警告报复）",
+            "stance": "30",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "共和党 CR 方案拒绝妥协伊朗战争限制条款，12-11 停摆进入 48 小时倒计时；美伊海上封锁逼迫伊朗全国放假节油，地缘尾部风险悬顶"
+          },
+          {
+            "actor": "欧洲政治动荡与贸易防卫阵营（法国 49.3 强推社保迎不信任投票 / 德国极右翼首次州掌权 / 欧盟今日公布对华“紧急开关”）",
+            "stance": "24",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "法国政府直面倒台风险、德国打破战后政治防火墙，欧股三连跌；欧盟借对华顺差新高在今日正式亮出免投票贸易防卫提案"
+          },
+          {
+            "actor": "美国生产率红利与大中华稳市/外资回流承接力量（美 Q3 生产率创 2020 年新高 / 10Y 标售强劲 / 401(k) 放开私募 / MSFT +4% / 主权外资加仓中国量化 / 中美对伊合作）",
+            "stance": "68",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "美国生产率跃升与 10Y 强劲标售为高现金流软件股提供估值锚（微软大涨 4%）；中东与北美主权基金加仓中国量化、中美在伊朗问题合作良好，形成结构性底仓承接"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "中美“硬脱钩”与“暗协作”并存",
+          "text": "一边是 DOJ 刑事起诉 Megaspeed/超微联合创始人走私英伟达芯片，将半导体出口管制推向司法刑责深水区；另一边是美国财长贝森特公开赞许中国在伊朗问题上与美方“合作良好”，说明在 12-14 迈阿密 G20“特习会”前夕，中美双方仍刻意维持战略控局通道，未让科技战失控外溢至全面地缘对抗。"
+        },
+        {
+          "label": "中欧经贸博弈进入制度摊牌期",
+          "text": "中国 11 月对欧出口飙升近 25% 刷新顺差纪录，成为欧盟今日抛出“紧急开关”提案的最强政治催化；与此同时，法国政府濒临倒台、德国极右翼首次州级掌权令欧洲核心大国的内政脆弱性暴露，客观上削弱了欧央行激进加息的空间（交易员已下调欧央行加息押注），却反而倒逼布鲁塞尔在对外贸易立场上展现强硬以对冲内部焦虑。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美国“生产率红利 × 沃什鹰派信任测试 × 停摆倒计时”",
+          "text": "Q3 劳动生产率创六年新高且单位劳动力成本下降，本为软着陆与高估值提供最佳基本面缓冲；但沃什领导的美联储为捍卫反通胀信誉仍在定价 12 月与 1 月背靠背加息，叠加 12-11 联邦停摆大限与英伟达 10-Q/听证双关，美股内部正剧烈分化——远离合规漩涡、受益生产率与企业级 AI 落地的软件龙头（如微软 +4.0%）获资金回补，而算力硬件链持续承压。"
+        },
+        {
+          "label": "中国“内需国标升级 × 龙头自救 × 长线外资量化入场”",
+          "text": "在乘联分会预警全年乘用车零售大跌 22%、华润置地折价 25% 供股补血的现实基本面下，政策端加速 2026–2028 消费品国标升级并规范文娱健康发展，而阿布扎比投资局与加拿大养老基金增配中国量化资管则表明，海外长线资金正以低相关性策略重返中国资产，今日 09:30 的 11 月 CPI/PPI 数据将直接检验通缩/再通胀节奏。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "周三早盘美股期货（-0.3%）与亚太股指期货普遍回落，显示昨夜反弹仅属 FOMC 前的仓位再平衡，全局 Win-Set 仍极度狭窄。未来 36 小时是决定年内定调的核心决战窗：今日 09:30 中国通胀 & 欧盟“紧急开关”提案 → 今晚至明晨 12-10 03:00 沃什 FOMC 决议与记者会 & 英伟达 10-Q 截止日 → 12-10 美国 11 月 CPI、TSM 11 月营收 & 黄仁勋众院机密听证 → 12-11 美国政府停摆大限。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当美联储处于新任主席加息周期且市场对下月连续加息定价超 70%、同时叠加核心权重股司法/财报双风险、欧洲核心国政府面临不信任投票以及美国国会停摆倒计时 48 小时时，市场在决议周维持高波动防御与内部结构切换的基准概率约 50%–55%，因鹰派超预期或政治/合规黑天鹅触发二次深杀的概率约 30%–35%，全面鸽派反转的概率约 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 54,
+            "headline": "今晚沃什加息 25bp 但保留 1 月数据依赖弹性、英伟达按期补交 10-Q 且明日听证未扩至公司本体刑事指控、12-11 前险过短期 CR 避停摆、法国政府动荡未演变为系统性欧债危机",
+            "detail": "10Y 美债稳于 4.90%–5.10%，美股延续“规避硬件合规折价、切换至高现金流软件与生产率受益龙头”的结构性修复，港股与中概维持震荡韧性。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 34,
+            "headline": "沃什记者会与点阵图明显偏鹰（强锚定 1 月再加息）叠加周四 CPI 超预期，或英伟达错过 10-Q 截止日/DOJ 走私案向核心供应链纵深蔓延，叠加法国政府倒台与 12-11 美国政府停摆共振",
+            "detail": "10Y 突破 5.15%+，全球科技硬件链与欧股遭遇二次深度出清。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 12,
+            "headline": "沃什援引 Q3 生产率新高与 11 月非农转负释放本轮加息接近尾声信号、周四 CPI 显著低于预期、12-11 拨款顺利通关且 12-14 迈阿密 G20 释放中美缓和信号",
+            "detail": "10Y 有效回落至 4.85% 下方，跨资产风险偏好全面回暖。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-08-markets_daily",
       "date": "2026-12-08",
