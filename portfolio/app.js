@@ -114,7 +114,7 @@
     <div class="section-heading">
       <span>01 / FACTOR RISK CAPS</span>
       <h2>组合同因子集中度硬上限</h2>
-      <small>防止多只科技股“看似分散、实则同涨同跌”</small>
+      <small>集中价值投资原则：取消机械单股 40% 限制，单股上限 = 当前宏观总水位上限</small>
     </div>
 
     <div class="factor-grid">
@@ -157,32 +157,36 @@
             <th>组合角色 / 因子</th>
             <th>双门禁状态</th>
             <th>当前权重</th>
-            <th>单股上限</th>
-            <th>剩余空间</th>
+            <th>单股上限（随总水位）</th>
+            <th>可用剩余空间</th>
             <th>四维得分 / 击球区</th>
           </tr>
         </thead>
         <tbody>
-          ${data.allocations
-            .map((a) => {
-              const cur = Number(a.weightPct) || 0;
-              const cap = a.maxWeightPct != null ? Number(a.maxWeightPct) : null;
-              const room = cap != null ? Math.max(0, cap - cur) : null;
-              const tickerCell = a.radarLink
-                ? `<a class="ticker-link" href="${escapeHTML(a.radarLink)}">${escapeHTML(a.ticker)} ↗</a>`
-                : `<strong>${escapeHTML(a.ticker)}</strong>`;
-              return `
-              <tr>
-                <td>${tickerCell}<span class="stock-sub">${escapeHTML(a.name)}</span></td>
-                <td>${escapeHTML(a.role || "—")}</td>
-                <td><span class="pill ${gateClass(a.gateCode)}">${escapeHTML(a.gateLabel || "—")}</span></td>
-                <td class="num"><strong>${escapeHTML(fmtPct(cur))}</strong></td>
-                <td class="num">${cap != null ? escapeHTML(fmtPct(cap)) : "动态蓄水池"}</td>
-                <td class="num">${room != null ? `${room.toFixed(1)}pp` : "—"}</td>
-                <td>${escapeHTML(a.radarStatus || "—")}</td>
-              </tr>`;
-            })
-            .join("")}
+          ${(() => {
+            const totalEquityCap = recKey === "offensive" ? 90 : recKey === "balanced" ? 75 : 45;
+            const totalEquityRoom = Math.max(0, totalEquityCap - equityPct);
+            return data.allocations
+              .map((a) => {
+                const cur = Number(a.weightPct) || 0;
+                const cap = a.maxWeightPct != null ? Number(a.maxWeightPct) : null;
+                const room = cap != null ? (cap <= 0 ? 0 : Math.max(0, Math.min(cap - cur, totalEquityRoom))) : null;
+                const tickerCell = a.radarLink
+                  ? `<a class="ticker-link" href="${escapeHTML(a.radarLink)}">${escapeHTML(a.ticker)} ↗</a>`
+                  : `<strong>${escapeHTML(a.ticker)}</strong>`;
+                return `
+                <tr>
+                  <td>${tickerCell}<span class="stock-sub">${escapeHTML(a.name)}</span></td>
+                  <td>${escapeHTML(a.role || "—")}</td>
+                  <td><span class="pill ${gateClass(a.gateCode)}">${escapeHTML(a.gateLabel || "—")}</span></td>
+                  <td class="num"><strong>${escapeHTML(fmtPct(cur))}</strong></td>
+                  <td class="num">${cap != null ? escapeHTML(fmtPct(cap)) : "动态蓄水池"}</td>
+                  <td class="num">${room != null ? `${room.toFixed(1)}pp` : "—"}</td>
+                  <td>${escapeHTML(a.radarStatus || "—")}</td>
+                </tr>`;
+              })
+              .join("");
+          })()}
         </tbody>
       </table>
     </div>
@@ -226,7 +230,7 @@
           <li><strong>门禁过了吗？</strong> 双门禁未过标的（如治理/SEC 风险未出清）可买上限严格为 0%，价格绝不拯救门禁失败标的。</li>
           <li><strong>进击球区了吗？</strong> 10% 私人折现率反向 DCF 隐含回报 ≥10%，且严禁在任一周期 RSI ≥70 超买时追高。</li>
           <li><strong>是事件落地后吗？</strong> 绝不赌 FOMC 或财报前，只在事件落地、确认利率与盘面方向后分 2–3 批执行。</li>
-          <li><strong>三道上限全合规吗？</strong> 成交后总股票水位、单股上限与同因子上限（AI/大科技 ≤60%、硬件/关税 ≤35%）全部合规。</li>
+          <li><strong>三道红线全合规吗？</strong> 成交后权益总水位（即单股集中上限：防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）、硬件/关税子因子（≤35%）与 SGOV 现金安全垫下限全部合规，且绝不加杠杆。</li>
         </ul>
       </article>
       <article class="panel-box">

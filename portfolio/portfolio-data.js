@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-08 20:14 CST",
+  "updatedAt": "2026-12-08 23:05 CST",
   "asOf": "2026-12-08",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 3.22% 处 ≥4.80% 高压区且临近 12-09 美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报，大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 5.02% 处 ≥4.80% 高压区且临近 12-09 美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报，大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -17,7 +17,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     "label": "实际仓位与大环境匹配 ✓"
   },
   "macroAnchor": {
-    "us10y": "3.22%",
+    "us10y": "5.02%",
     "note": "10Y 美债基准 · 下个焦点：12-09 美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报"
   },
   "summary": {
@@ -26,28 +26,28 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   },
   "factorCaps": [
     {
-      "label": "AI 算力 / 大科技同因子",
+      "label": "权益总水位 & 单股集中上限",
       "kind": "max",
       "currentPct": 0,
-      "limitPct": 60.0,
-      "members": "覆盖 MSFT / META / TSM / GOOG / AMZN / AAPL / NVDA",
-      "note": "防止多只科技成长股在利率或 CapEx 周期中同涨同跌"
+      "limitPct": 45.0,
+      "members": "单股上限 = 当前宏观总水位上限（防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）",
+      "note": "取消机械单股 40% 限制，允许集中押注最看得懂的双门禁龙头"
     },
     {
       "label": "硬件 / 301 关税高敏感子因子",
       "kind": "max",
       "currentPct": 0,
       "limitPct": 35.0,
-      "members": "覆盖 TSM / AAPL / NVDA 等半导体与实体硬件供应链",
+      "members": "覆盖 TSM / AAPL 等半导体与实体硬件供应链",
       "note": "控制单一地缘或关税冲击的组合最大回撤敞口"
     },
     {
-      "label": "低相关防御压舱石",
+      "label": "SGOV / 现金安全垫下限",
       "kind": "min",
       "currentPct": 100.0,
-      "limitPct": 40.0,
-      "members": "SGOV 短期美债蓄水池 + BRK.A 实体保险基建",
-      "note": "防守/均衡档 ≥40%，极端进攻档常备 ≥10% SGOV"
+      "limitPct": 55.0,
+      "members": "SGOV 短期美债蓄水池 + 纯美元活钱",
+      "note": "防守档 ≥55% / 均衡档 ≥25% / 进攻档 ≥10% · 永不加杠杆"
     }
   ],
   "allocations": [
@@ -71,7 +71,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateCode": "PASS",
       "gateLabel": "干净通过",
       "weightPct": 0.0,
-      "maxWeightPct": 40.0,
+      "maxWeightPct": 45.0,
       "radarStatus": "70.8 看多 · 高性价比击球区（隐含 13.3%）",
       "radarLink": "/radar/#MSFT"
     },
@@ -83,7 +83,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateCode": "PASS",
       "gateLabel": "干净通过",
       "weightPct": 0.0,
-      "maxWeightPct": 40.0,
+      "maxWeightPct": 45.0,
       "radarStatus": "66.6 看多（等回踩） · 透支高估区（隐含 11.0%） · ⚠️超买",
       "radarLink": "/radar/#BRK.A"
     },
@@ -95,7 +95,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateCode": "PASS_WITH_RESERVE",
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
-      "maxWeightPct": 30.0,
+      "maxWeightPct": 45.0,
       "radarStatus": "65.7 看多 · 合理分批配置区（隐含 12.1%）",
       "radarLink": "/radar/#TSM"
     },
@@ -107,7 +107,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateCode": "PASS_WITH_RESERVE",
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
-      "maxWeightPct": 30.0,
+      "maxWeightPct": 45.0,
       "radarStatus": "64.9 中性（临界看多） · 合理分批配置区（隐含 12.9%）",
       "radarLink": "/radar/#GOOG"
     },
@@ -119,7 +119,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateCode": "PASS_WITH_RESERVE",
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
-      "maxWeightPct": 25.0,
+      "maxWeightPct": 45.0,
       "radarStatus": "62.5 中性 · 合理分批配置区（隐含 13.9%）",
       "radarLink": "/radar/#AMZN"
     },
@@ -131,7 +131,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateCode": "PASS",
       "gateLabel": "干净通过",
       "weightPct": 0.0,
-      "maxWeightPct": 40.0,
+      "maxWeightPct": 45.0,
       "radarStatus": "61.8 中性 · 透支高估区（隐含 8.6%） · ⚠️超买",
       "radarLink": "/radar/#AAPL"
     }
