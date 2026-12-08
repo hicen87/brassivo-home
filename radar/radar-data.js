@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-08 09:52 CST",
+  "updatedAt": "2026-12-08 18:23 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-07",
@@ -666,6 +666,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 30%–50%（左侧底仓）",
           "rank": 1,
           "tier": "第一梯队"
         },
@@ -874,6 +875,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "只减不加（RSI 超买）",
           "rank": 2,
           "tier": "第二梯队"
         },
@@ -1082,6 +1084,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 30%–50%（逢跌分批）",
           "rank": 3,
           "tier": "第二梯队"
         },
@@ -1290,6 +1293,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 15%–30%（轻仓观察）",
           "rank": 4,
           "tier": "观察梯队"
         },
@@ -1498,6 +1502,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 15%–30%（轻仓观察）",
           "rank": 5,
           "tier": "观察梯队"
         },
@@ -1706,6 +1711,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "只减不加（RSI 超买）",
           "rank": 6,
           "tier": "观察梯队"
         },
@@ -1914,6 +1920,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 30%–50%（逢跌分批）",
           "rank": 1,
           "tier": "第一梯队"
         },
@@ -2122,6 +2129,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 30%–50%（左侧底仓）",
           "rank": 2,
           "tier": "第二梯队"
         },
@@ -2330,6 +2338,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "参考水位 30%–50%（逢跌分批）",
           "rank": 3,
           "tier": "第二梯队"
         },
@@ -2538,6 +2547,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "只减不加（RSI 超买）",
           "rank": 4,
           "tier": "观察梯队"
         },
@@ -2746,6 +2756,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "positionHint": "建议水位 0%（不追高）",
           "rank": 5,
           "tier": "观察梯队"
         }

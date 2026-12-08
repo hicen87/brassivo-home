@@ -336,7 +336,7 @@
                 <th>四维得分</th>
                 <th>BDM 均衡</th>
                 ${showEps ? "<th>EPS 边际（只读）</th>" : ""}
-                <th>当前击球区 / 警示</th>
+                <th>当前击球区 / 仓位建议</th>
               </tr>
             </thead>
             <tbody>
@@ -371,6 +371,7 @@
                     ${showEps ? `<td>${renderEpsCell(s.ticker)}</td>` : ""}
                     <td>
                       <span class="zone-tag ${zoneClass(s.currentZone)}">${escapeHTML(s.currentZone)}</span>
+                      ${s.positionHint ? `<br><span class="pos-hint">${escapeHTML(s.positionHint)}</span>` : ""}
                       ${s.overboughtWarning ? `<br><span class="warn-badge">⚠️ RSI 超买警示</span>` : ""}
                     </td>
                   </tr>
@@ -471,6 +472,26 @@
       ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} BDM ${c.bdmScore != null ? c.bdmScore.toFixed(1) : "—"}${c.bdmDelta != null ? ` (${formatDelta(c.bdmDelta)})` : ""}`).join(" / ")}`
       : "纯利益分析法 2.0（谢林 × BDM × 帕特南）";
 
+    const parse10Y = (s) => {
+      const m = String(s || "").match(/([0-9]+(?:\.[0-9]+)?)/);
+      return m ? Number(m[1]) : null;
+    };
+    const tenYVal = parse10Y(week.benchmark10Y);
+    const usStocks = grouped.get("US") || [];
+    const cnStocks = grouped.get("CN") || [];
+    const usHitCnt = usStocks.filter((s) => String(s.currentZone || "").includes("高性价比击球区") && !s.overboughtWarning).length;
+    const cnHitCnt = cnStocks.filter((s) => String(s.currentZone || "").includes("高性价比击球区") && !s.overboughtWarning).length;
+    const usRegimePos = tenYVal != null && tenYVal >= 4.8
+      ? "建议总水位 20%–45%（防守分批）"
+      : (tenYVal != null && tenYVal < 4.2 ? "建议总水位 75%–90%（进攻配置）" : "建议总水位 50%–75%（均衡配置）");
+    const cnFairCnt = cnStocks.filter((s) => String(s.currentZone || "").includes("合理分批") && !s.overboughtWarning).length;
+    const cnRegimePos = cnHitCnt >= 2
+      ? "建议总水位 50%–70%（击球分批）"
+      : ((cnHitCnt + cnFairCnt) >= 2 ? "建议总水位 30%–50%（逢跌分批）" : "建议总水位 15%–30%（谨慎观察）");
+    const derivPosText = commodities.length
+      ? `建议水位：${commodities.map((c) => `${c.name || c.symbol} ${c.actionSignal?.allocation || "—"}`).join(" / ")}`
+      : "";
+
     root.innerHTML = `
       <div class="radar-toolbar">
         <label class="radar-week-picker">
@@ -492,11 +513,13 @@
           <span class="jump-kicker">01 / US EQUITIES <i>↓</i></span>
           <strong>美股价值排序</strong>
           <small>${escapeHTML(usCount)} 只${usTop ? ` · 榜首 ${escapeHTML(usTop.ticker)} (${escapeHTML(usTop.fourDimScore)})` : ""}</small>
+          <em class="kpi-pos-pill">${escapeHTML(usRegimePos)} · ${escapeHTML(usHitCnt)} 只击球区</em>
         </button>
         <button type="button" class="kpi-card kpi-jump" data-jump="#board-cn">
           <span class="jump-kicker">02 / CHINA MARKET <i>↓</i></span>
           <strong>中国价值排序</strong>
           <small>${escapeHTML(cnCount)} 只${cnTop ? ` · 榜首 ${escapeHTML(cnTop.ticker)} (${escapeHTML(cnTop.fourDimScore)})` : ""}</small>
+          <em class="kpi-pos-pill">${escapeHTML(cnRegimePos)} · ${escapeHTML(cnHitCnt)} 只击球区</em>
         </button>
         <button type="button" class="kpi-card kpi-jump" data-jump="#stock-detail-section">
           <span class="jump-kicker">03 / PANORAMIC DOSSIER <i>↓</i></span>
@@ -507,6 +530,7 @@
           <span class="jump-kicker">04 / DERIVATIVES FRAMEWORK <i>↓</i></span>
           <strong>衍生品框架</strong>
           <small>${escapeHTML(commodityMeta)}</small>
+          ${derivPosText ? `<em class="kpi-pos-pill">${escapeHTML(derivPosText)}</em>` : ""}
         </button>
       </nav>
 
