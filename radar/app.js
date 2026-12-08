@@ -331,7 +331,7 @@
                 <th>梯队</th>
                 <th>标的</th>
                 <th>SA 现价</th>
-                <th>核心 PE / PB</th>
+                <th>核心估值锚</th>
                 <th>ROIC / ROE</th>
                 <th>四维得分</th>
                 <th>BDM 均衡</th>
