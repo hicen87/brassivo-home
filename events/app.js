@@ -366,13 +366,6 @@
     const visible = filteredEntries();
 
     root.innerHTML = `
-      <div class="summary-grid" aria-label="台账统计">
-        <article class="summary-card"><span>累计入账</span><strong>${entries.length}</strong><small>全部专项记录</small></article>
-        <article class="summary-card"><span>利益分析</span><strong>${interestCount}</strong><small>新闻与博弈推演</small></article>
-        <article class="summary-card"><span>商业模式</span><strong>${businessCount}</strong><small>创业与模式拆解</small></article>
-        <article class="summary-card"><span>追踪 / 已复盘</span><strong>${trackingCount} / ${reviewedCount}</strong><small>持续验证闭环</small></article>
-      </div>
-
       ${
         entries.length
           ? `
