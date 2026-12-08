@@ -495,7 +495,7 @@
         </button>
         <button type="button" class="kpi-card kpi-jump" data-jump="#board-cn">
           <span class="jump-kicker">02 / CHINA MARKET <i>↓</i></span>
-          <strong>中国市场排序</strong>
+          <strong>中国价值排序</strong>
           <small>${escapeHTML(cnCount)} 只${cnTop ? ` · 榜首 ${escapeHTML(cnTop.ticker)} (${escapeHTML(cnTop.fourDimScore)})` : ""}</small>
         </button>
         <button type="button" class="kpi-card kpi-jump" data-jump="#stock-detail-section">
