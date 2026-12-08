@@ -249,6 +249,16 @@
               <span>BDM 博弈均衡</span>
               <strong>${stock.bdmScore != null ? escapeHTML(stock.bdmScore.toFixed(1)) : "—"}<small class="verdict-tag ${verdictClass(stock.bdmVerdict)}">${escapeHTML(stock.bdmVerdict || "—")}</small>${histInfo.bdmDelta != null ? `<em class="bdm-delta-pill ${deltaClass(histInfo.bdmDelta)}" style="margin-left:5px;font-style:normal">${escapeHTML(formatDelta(histInfo.bdmDelta))}</em>` : ""}</strong>
             </div>
+            <div class="detail-score-box signal-box">
+              <span>当前击球区 / 仓位建议</span>
+              <div class="signal-top">
+                <span class="zone-tag ${zoneClass(stock.currentZone)}">${escapeHTML(stock.currentZone || "—")}</span>
+              </div>
+              <div class="signal-sub">
+                ${stock.positionHint ? `<em class="signal-alloc">${escapeHTML(stock.positionHint)}</em>` : ""}
+                ${stock.overboughtWarning ? `<span class="warn-badge">⚠️ RSI 超买警示</span>` : ""}
+              </div>
+            </div>
             <span class="collapse-hint" aria-hidden="true"></span>
           </div>
         </summary>
