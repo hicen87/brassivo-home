@@ -58,8 +58,10 @@ test("Portfolio front-end renders allocation bar, factor caps, triggers, and esc
 
   assert.match(rootEl.innerHTML, /★ 当前大环境适配/);
   assert.match(rootEl.innerHTML, /● 当前实际仓位/);
-  assert.match(rootEl.innerHTML, /组合同因子集中度硬上限/);
+  assert.doesNotMatch(rootEl.innerHTML, /组合同因子集中度硬上限/);
+  assert.match(rootEl.innerHTML, /01 \/ UNIFIED ASSET POOL/);
   assert.match(rootEl.innerHTML, /SA 自选美股池与 SGOV 配置权重表/);
+  assert.match(rootEl.innerHTML, /02 \/ EVENT-DRIVEN TRIGGERS/);
   assert.match(rootEl.innerHTML, /双轨调仓事件触发清单/);
   assert.match(rootEl.innerHTML, /4 问熔断检查/);
   assert.match(rootEl.innerHTML, /href="\/radar\/#TSM"/);

@@ -112,41 +112,9 @@
     </div>
 
     <div class="section-heading">
-      <span>01 / FACTOR RISK CAPS</span>
-      <h2>组合同因子集中度硬上限</h2>
-      <small>集中价值投资原则：取消机械单股 40% 限制，单股上限 = 当前宏观总水位上限</small>
-    </div>
-
-    <div class="factor-grid">
-      ${(data.factorCaps || [])
-        .map((f) => {
-          const cur = Number(f.currentPct) || 0;
-          const cap = Number(f.limitPct) || 100;
-          const isMin = f.kind === "min";
-          const ok = isMin ? cur >= cap : cur <= cap;
-          const ratio = isMin ? Math.min(100, (cur / Math.max(1, cap)) * 100) : Math.min(100, (cur / Math.max(1, cap)) * 100);
-          const badgeText = ok ? (isMin ? "达标合规" : `合规 · 余量 ${(cap - cur).toFixed(1)}pp`) : "触发上限警报";
-          return `
-          <article class="factor-card">
-            <div class="factor-top">
-              <strong>${escapeHTML(f.label)}</strong>
-              <span class="factor-badge ${ok ? "is-ok" : "is-warn"}">${escapeHTML(badgeText)}</span>
-            </div>
-            <div class="factor-nums">
-              <b>${escapeHTML(fmtPct(cur))}</b>
-              <span>${isMin ? `下限 ≥ ${escapeHTML(fmtPct(cap))}` : `硬上限 ≤ ${escapeHTML(fmtPct(cap))}`}</span>
-            </div>
-            <div class="meter${ok ? "" : " is-warn"}" aria-hidden="true"><span style="width:${ratio}%"></span></div>
-            <p class="factor-note">${escapeHTML(f.members || "")}${f.note ? ` · ${escapeHTML(f.note)}` : ""}</p>
-          </article>`;
-        })
-        .join("")}
-    </div>
-
-    <div class="section-heading">
-      <span>02 / UNIFIED ASSET POOL</span>
+      <span>01 / UNIFIED ASSET POOL</span>
       <h2>SA 自选美股池与 SGOV 配置权重表</h2>
-      <small>点击标的直达 /radar/ 全景研判 · 仅显示模型权重（%）</small>
+      <small>集中价值原则：单股上限 = 当前宏观总水位上限 · 点击标的直达 /radar/ 全景研判 · 仅显示模型权重（%）</small>
     </div>
 
     <div class="table-wrap">
@@ -192,7 +160,7 @@
     </div>
 
     <div class="section-heading">
-      <span>03 / EVENT-DRIVEN TRIGGERS</span>
+      <span>02 / EVENT-DRIVEN TRIGGERS</span>
       <h2>双轨调仓事件触发清单（周六定锚 + 事件驱动）</h2>
       <small>不赌消息前，只在事件落地或极端击球区触线后分批执行</small>
     </div>
@@ -230,7 +198,7 @@
           <li><strong>门禁过了吗？</strong> 双门禁未过标的（如治理/SEC 风险未出清）可买上限严格为 0%，价格绝不拯救门禁失败标的。</li>
           <li><strong>进击球区了吗？</strong> 10% 私人折现率反向 DCF 隐含回报 ≥10%，且严禁在任一周期 RSI ≥70 超买时追高。</li>
           <li><strong>是事件落地后吗？</strong> 绝不赌 FOMC 或财报前，只在事件落地、确认利率与盘面方向后分 2–3 批执行。</li>
-          <li><strong>三道红线全合规吗？</strong> 成交后权益总水位（即单股集中上限：防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）、硬件/关税子因子（≤35%）与 SGOV 现金安全垫下限全部合规，且绝不加杠杆。</li>
+          <li><strong>总水位与底盘合规吗？</strong> 成交后权益总水位（即单股集中上限：防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）与 SGOV 现金安全垫下限（防守 ≥55% / 均衡 ≥25% / 进攻 ≥10%）全部合规，且绝不加杠杆。</li>
         </ul>
       </article>
       <article class="panel-box">
