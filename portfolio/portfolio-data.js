@@ -1,6 +1,6 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-08 23:20 CST",
-  "asOf": "2026-12-08",
+  "updatedAt": "2026-12-09 07:39 CST",
+  "asOf": "2026-12-09",
   "regime": {
     "key": "defensive",
     "label": "防守档",
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 33.51,
       "maxWeightPct": 45.0,
-      "radarStatus": "70.8 看多 · 高性价比击球区（隐含 13.3%）",
+      "radarStatus": "70.8 看多 · 合理分批配置区（隐含 13.0%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -84,7 +84,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "66.6 看多（等回踩） · 透支高估区（隐含 11.0%） · ⚠️超买",
+      "radarStatus": "66.6 看多（等回踩） · 合理分批配置区（隐含 11.0%）",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "65.7 看多 · 合理分批配置区（隐含 12.1%）",
+      "radarStatus": "65.7 看多 · 合理分批配置区（隐含 12.4%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -120,7 +120,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "62.5 中性 · 合理分批配置区（隐含 13.9%）",
+      "radarStatus": "62.5 中性 · 合理分批配置区（隐含 13.8%）",
       "radarLink": "/radar/#AMZN"
     },
     {
@@ -132,7 +132,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "61.8 中性 · 透支高估区（隐含 8.6%） · ⚠️超买",
+      "radarStatus": "61.8 中性 · 透支高估区（隐含 8.5%） · ⚠️超买",
       "radarLink": "/radar/#AAPL"
     }
   ],
@@ -184,6 +184,12 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "event": "美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报",
       "kind": "重大宏观窗口",
       "plan": "基准/温和点阵图情景（加息 25bp 靴子落地 + 10Y 回落至 <4.95%）：总股票水位由 0% 分批启动至 25%–40%，优先动用活钱首仓建仓 MSFT（现价 $450 已在高性价比区 $430–$465 + 日 RSI 27.1 超卖），次选 GOOG（$230–$265 高性价比区 / $266–$285 轻仓试探）；鹰派砸盘情景：若砸出更深黄金坑且现卖压衰竭，分 2–3 批左侧吸纳。同步紧盯盘后 AVGO（定制 AI 芯片需求）与 ADBE（AI 软件变现）财报，检验科技链真实景气度。"
+    },
+    {
+      "date": "2026-12-09～12-12（未来数日 · 12-09 补录）",
+      "event": "法国国民议会对勒科尔尼（Lecornu）政府不信任投票",
+      "kind": "周中补录事件",
+      "plan": "法国总理动用宪法第 49.3 条绕过议会强推 2027 年社保预算案，左翼等党派发起不信任动议、政府面临倒台风险（叠加德国极右翼首次州级掌权）；若引发欧债利差飙升或倒逼 12-17 欧央行下调加息押注，将直接扰动欧元、美元指数及全球无风险利率定价，保持防守水位观察跨资产溢出效应。"
     },
     {
       "date": "2026-12-10（周四 · 12-07 补录 CPI）",
