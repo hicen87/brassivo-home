@@ -111,10 +111,14 @@
       </div>
     </div>
 
+    ${(() => {
+      const totalEquityCap = recKey === "offensive" ? 90 : recKey === "balanced" ? 75 : 45;
+      const totalEquityRoom = Math.max(0, totalEquityCap - equityPct);
+      return `
     <div class="section-heading">
       <span>01 / UNIFIED ASSET POOL</span>
       <h2>SA 自选美股池与 SGOV 配置权重表</h2>
-      <small>集中价值原则：单股上限 = 当前宏观总水位上限 · 点击标的直达 /radar/ 全景研判 · 仅显示模型权重（%）</small>
+      <small>集中价值原则：单股上限 = 当前${escapeHTML(data.regime?.label || "防守档")}总水位上限 ${escapeHTML(totalEquityCap.toFixed(1))}%（剩余可用空间 ${escapeHTML(totalEquityRoom.toFixed(1))}pp）· 点击标的直达 /radar/ 全景研判</small>
     </div>
 
     <div class="table-wrap">
@@ -122,42 +126,33 @@
         <thead>
           <tr>
             <th>标的</th>
-            <th>组合角色 / 因子</th>
+            <th>组合定位</th>
             <th>双门禁状态</th>
             <th>当前权重</th>
-            <th>单股上限（随总水位）</th>
-            <th>可用剩余空间</th>
             <th>四维得分 / 击球区</th>
           </tr>
         </thead>
         <tbody>
-          ${(() => {
-            const totalEquityCap = recKey === "offensive" ? 90 : recKey === "balanced" ? 75 : 45;
-            const totalEquityRoom = Math.max(0, totalEquityCap - equityPct);
-            return data.allocations
-              .map((a) => {
-                const cur = Number(a.weightPct) || 0;
-                const cap = a.maxWeightPct != null ? Number(a.maxWeightPct) : null;
-                const room = cap != null ? (cap <= 0 ? 0 : Math.max(0, Math.min(cap - cur, totalEquityRoom))) : null;
-                const tickerCell = a.radarLink
-                  ? `<a class="ticker-link" href="${escapeHTML(a.radarLink)}">${escapeHTML(a.ticker)} ↗</a>`
-                  : `<strong>${escapeHTML(a.ticker)}</strong>`;
-                return `
-                <tr>
-                  <td>${tickerCell}<span class="stock-sub">${escapeHTML(a.name)}</span></td>
-                  <td>${escapeHTML(a.role || "—")}</td>
-                  <td><span class="pill ${gateClass(a.gateCode)}">${escapeHTML(a.gateLabel || "—")}</span></td>
-                  <td class="num"><strong>${escapeHTML(fmtPct(cur))}</strong></td>
-                  <td class="num">${cap != null ? escapeHTML(fmtPct(cap)) : "动态蓄水池"}</td>
-                  <td class="num">${room != null ? `${room.toFixed(1)}pp` : "—"}</td>
-                  <td>${escapeHTML(a.radarStatus || "—")}</td>
-                </tr>`;
-              })
-              .join("");
-          })()}
+          ${data.allocations
+            .map((a) => {
+              const cur = Number(a.weightPct) || 0;
+              const tickerCell = a.radarLink
+                ? `<a class="ticker-link" href="${escapeHTML(a.radarLink)}">${escapeHTML(a.ticker)} ↗</a>`
+                : `<strong>${escapeHTML(a.ticker)}</strong>`;
+              return `
+              <tr>
+                <td>${tickerCell}<span class="stock-sub">${escapeHTML(a.name)}</span></td>
+                <td>${escapeHTML(a.role || "—")}</td>
+                <td><span class="pill ${gateClass(a.gateCode)}">${escapeHTML(a.gateLabel || "—")}</span></td>
+                <td class="num"><strong>${escapeHTML(fmtPct(cur))}</strong></td>
+                <td>${escapeHTML(a.radarStatus || "—")}</td>
+              </tr>`;
+            })
+            .join("")}
         </tbody>
       </table>
-    </div>
+    </div>`;
+    })()}
 
     <div class="section-heading">
       <span>02 / EVENT-DRIVEN TRIGGERS</span>
@@ -191,31 +186,14 @@
       </table>
     </div>
 
-    <div class="two-col">
-      <article class="panel-box">
-        <h3>下单前 30 秒「4 问熔断检查」</h3>
-        <ul class="check-list">
-          <li><strong>门禁过了吗？</strong> 双门禁未过标的（如治理/SEC 风险未出清）可买上限严格为 0%，价格绝不拯救门禁失败标的。</li>
-          <li><strong>进击球区了吗？</strong> 10% 私人折现率反向 DCF 隐含回报 ≥10%，且严禁在任一周期 RSI ≥70 超买时追高。</li>
-          <li><strong>是事件落地后吗？</strong> 绝不赌 FOMC 或财报前，只在事件落地、确认利率与盘面方向后分 2–3 批执行。</li>
-          <li><strong>总水位与底盘合规吗？</strong> 成交后权益总水位（即单股集中上限：防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）与 SGOV 现金安全垫下限（防守 ≥55% / 均衡 ≥25% / 进攻 ≥10%）全部合规，且绝不加杠杆。</li>
-        </ul>
-      </article>
-      <article class="panel-box">
-        <h3>全站投研框架闭环关联</h3>
-        <ul class="check-list">
-          <li><strong>宏观定水位：</strong> 由「市场焦点」利益分析 2.0 与 10Y 美债决定防守 / 均衡 / 进攻总水位。</li>
-          <li><strong>选股定击球区：</strong> 由「自选股研究」SA Watchlist 五步慢变量与 10% 反向 DCF 锁定买点。</li>
-          <li><strong>边际交叉验证：</strong> 由「EPS 修正」与「独立事件分析」追踪盈利预期与突发博弈催化。</li>
-          <li><strong>不为清单铁律：</strong> 不加杠杆、不做空、不碰能力圈外、不买门禁未过标的、不追高。</li>
-        </ul>
-        <div class="flow-links">
-          <a href="/media/">市场焦点 ↗</a>
-          <a href="/radar/">自选股研究 ↗</a>
-          <a href="/events/">独立事件分析 ↗</a>
-          <a href="/eps/">EPS 修正 ↗</a>
-        </div>
-      </article>
-    </div>
+    <article class="panel-box" style="margin-top:20px">
+      <h3>下单前 30 秒「4 问熔断检查」</h3>
+      <ul class="check-list">
+        <li><strong>门禁过了吗？</strong> 双门禁未过标的（如治理/SEC 风险未出清）可买上限严格为 0%，价格绝不拯救门禁失败标的。</li>
+        <li><strong>进击球区了吗？</strong> 10% 私人折现率反向 DCF 隐含回报 ≥10%，且严禁在任一周期 RSI ≥70 超买时追高。</li>
+        <li><strong>是事件落地后吗？</strong> 绝不赌 FOMC 或财报前，只在事件落地、确认利率与盘面方向后分 2–3 批执行。</li>
+        <li><strong>总水位与底盘合规吗？</strong> 成交后权益总水位（即单股集中上限：防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）与 SGOV 现金安全垫下限（防守 ≥55% / 均衡 ≥25% / 进攻 ≥10%）全部合规，且绝不加杠杆、不做空、不碰能力圈外。</li>
+      </ul>
+    </article>
   `;
 })();
