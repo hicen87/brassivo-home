@@ -45,29 +45,6 @@
   const alignStatus = data.alignment?.status || "aligned";
 
   root.innerHTML = `
-    <div class="kpi-strip">
-      <div class="kpi-card ${regimeClass(recKey)}">
-        <span>★ 大环境适配档位</span>
-        <strong>★ ${escapeHTML(data.regime?.label || "防守档")}</strong>
-        <small>${escapeHTML(alignLabel || data.regime?.targetBand || "")}</small>
-      </div>
-      <div class="kpi-card">
-        <span>当前权益权重（${escapeHTML(data.actualRegime?.label || "防守档")}）</span>
-        <strong>${escapeHTML(fmtPct(equityPct))}</strong>
-        <small>活跃权益标的 ${escapeHTML(activeHoldings.filter((a) => a.assetClass === "equity").length)} 只</small>
-      </div>
-      <div class="kpi-card">
-        <span>SGOV / 现金蓄水池</span>
-        <strong>${escapeHTML(fmtPct(cashPct))}</strong>
-        <small>零久期生息底盘，随时划拨击球区</small>
-      </div>
-      <div class="kpi-card">
-        <span>宏观利率基准</span>
-        <strong>${escapeHTML(data.macroAnchor?.us10y || "—")}</strong>
-        <small>${escapeHTML(data.macroAnchor?.note || "10Y 美债基准")}</small>
-      </div>
-    </div>
-
     <div class="alloc-hero">
       <div class="alloc-bar" role="img" aria-label="当前资产配置比例条">
         ${activeHoldings
