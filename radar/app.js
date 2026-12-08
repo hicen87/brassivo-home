@@ -486,18 +486,42 @@
       const m = String(s || "").match(/([0-9]+(?:\.[0-9]+)?)/);
       return m ? Number(m[1]) : null;
     };
+    const parseFwdPe = (s) => {
+      const m = String(s || "").match(/Fwd\s*([0-9]+(?:\.[0-9]+)?)x/i);
+      return m ? Number(m[1]) : null;
+    };
     const tenYVal = parse10Y(week.benchmark10Y);
     const usStocks = grouped.get("US") || [];
-    const cnStocks = grouped.get("CN") || [];
     const usHitCnt = usStocks.filter((s) => String(s.currentZone || "").includes("高性价比击球区") && !s.overboughtWarning).length;
-    const cnHitCnt = cnStocks.filter((s) => String(s.currentZone || "").includes("高性价比击球区") && !s.overboughtWarning).length;
-    const usRegimePos = tenYVal != null && tenYVal >= 4.8
-      ? "建议总水位 20%–45%（防守分批）"
-      : (tenYVal != null && tenYVal < 4.2 ? "建议总水位 75%–90%（进攻配置）" : "建议总水位 50%–75%（均衡配置）");
-    const cnFairCnt = cnStocks.filter((s) => String(s.currentZone || "").includes("合理分批") && !s.overboughtWarning).length;
-    const cnRegimePos = cnHitCnt >= 2
-      ? "建议总水位 50%–70%（击球分批）"
-      : ((cnHitCnt + cnFairCnt) >= 2 ? "建议总水位 30%–50%（逢跌分批）" : "建议总水位 15%–30%（谨慎观察）");
+    let usRegimePos = "建议总水位 50%–75%（均衡配置）";
+    if (tenYVal != null && tenYVal >= 4.8) {
+      usRegimePos = "建议总水位 20%–45%（防守分批）";
+    } else if (tenYVal != null && tenYVal < 4.2) {
+      usRegimePos = usHitCnt === 0 ? "建议总水位 50%–75%（低利无坑防追高）" : "建议总水位 75%–90%（进攻配置）";
+    } else if (usHitCnt === 0) {
+      usRegimePos = "建议总水位 25%–45%（无击球区控仓）";
+    }
+
+    // 02 China Market Total Water Level: anchored strictly to MCHI/ASHR Fwd PE × China M1 YoY (no RSI!)
+    const cnBenchList = Array.isArray(dataset.benchmarks?.CN) ? dataset.benchmarks.CN : [];
+    const cnFwdPes = cnBenchList.map((b) => parseFwdPe(b.pe)).filter((v) => v != null);
+    const cnAvgFwdPe = cnFwdPes.length ? Number((cnFwdPes.reduce((a, b) => a + b, 0) / cnFwdPes.length).toFixed(1)) : null;
+    const cnM1Val = dataset.chinaM1?.value ?? null;
+    let cnRegimePos = "建议总水位 40%–65%（均衡分批）";
+    if ((cnAvgFwdPe != null && cnAvgFwdPe > 14.5) || (cnM1Val != null && cnM1Val < 0)) {
+      cnRegimePos = "建议总水位 15%–35%（防守观察）";
+    } else if (cnAvgFwdPe != null && cnAvgFwdPe <= 11.5 && cnM1Val != null && cnM1Val >= 6.0) {
+      cnRegimePos = "建议总水位 70%–85%（进攻配置）";
+    } else if (cnAvgFwdPe != null && cnAvgFwdPe <= 12.5 && (cnM1Val == null || cnM1Val >= 0)) {
+      cnRegimePos = "建议总水位 40%–65%（均衡分批）";
+    } else {
+      cnRegimePos = "建议总水位 30%–50%（结构逢跌）";
+    }
+    const cnAnchorSuffix = [
+      cnAvgFwdPe != null ? `MCHI/ASHR ${cnAvgFwdPe.toFixed(1)}x` : "",
+      cnM1Val != null ? `M1 ${cnM1Val > 0 ? "+" : ""}${cnM1Val.toFixed(1)}%` : ""
+    ].filter(Boolean).join(" × ");
+
     const derivPosText = commodities.length
       ? `建议水位：${commodities.map((c) => `${c.name || c.symbol} ${c.actionSignal?.allocation || "—"}`).join(" / ")}`
       : "";
@@ -512,6 +536,7 @@
         </label>
         <div class="radar-meta-pills">
           ${week.benchmark10Y ? `<span>10Y 美债基准：${escapeHTML(week.benchmark10Y)}</span>` : ""}
+          ${dataset.chinaM1?.label ? `<span>中国 M1 基准：${escapeHTML(dataset.chinaM1.label)}</span>` : ""}
           ${state.epsAsOf ? `<span>EPS 边际截至：${escapeHTML(state.epsAsOf)}</span>` : ""}
           <span>分市场独立排行：${escapeHTML(marketSummary || "—")}</span>
           <span>自动同步：${escapeHTML(dataset.updatedAt || week.date)}</span>
@@ -529,7 +554,7 @@
           <span class="jump-kicker">02 / CHINA MARKET <i>↓</i></span>
           <strong>中国价值排序</strong>
           <small>${escapeHTML(cnCount)} 只${cnTop ? ` · 榜首 ${escapeHTML(cnTop.ticker)} (${escapeHTML(cnTop.fourDimScore)})` : ""}</small>
-          <em class="kpi-pos-pill">${escapeHTML(cnRegimePos)} · ${escapeHTML(cnHitCnt)} 只击球区</em>
+          <em class="kpi-pos-pill">${escapeHTML(cnRegimePos)}${cnAnchorSuffix ? ` · ${escapeHTML(cnAnchorSuffix)}` : ""}</em>
         </button>
         <button type="button" class="kpi-card kpi-jump" data-jump="#stock-detail-section">
           <span class="jump-kicker">03 / PANORAMIC DOSSIER <i>↓</i></span>
