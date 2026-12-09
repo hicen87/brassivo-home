@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-09 07:39 CST",
+  "updatedAt": "2026-12-09 09:35 CST",
   "latestDate": "2026-12-09",
   "entries": [
     {
@@ -7,7 +7,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-09",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-09 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
       "source": "英文 Bloomberg Morning Briefing Asia（Nvidia chip diversion plot，05:30 送达）＋ Bloomberg 官网 Markets Wrap（Asian Stocks Set to Drop in Runup to Fed Decision: Markets Wrap，06:08 GMT+8）＋ 中文 彭博财经早茶（美指控串谋转运英伟达芯片；中国通胀料降，07:21 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-09 06:15 快照）",
       "snapshot": "",
@@ -45,72 +45,72 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       ],
       "bilingualEmail": [
         {
-          "headingEn": "Opening",
-          "headingZh": "导语",
+          "headingEn": "Source 1 · Morning Briefing Asia — Opening",
+          "headingZh": "源一：英文《亚洲早报》· 导语",
           "pairs": [
             {
-              "en": "**Good morning**. A Chinese executive is accused of diverting Nvidia chips. Australian kids keep scrolling despite a social media ban. And chardonnay is back on the wine list. — Andrew Dunn",
-              "zh": "**早安。**一名中国企业高管被指控违规转运英伟达（Nvidia）芯片；尽管实施了社交媒体禁令，澳大利亚青少年仍在继续刷屏；霞多丽（Chardonnay）白葡萄酒重回酒单热门。—— Andrew Dunn"
+              "en": "**Good morning**. A Chinese executive is accused of diverting Nvidia chips. Australian kids keep scrolling despite a social media ban. And chardonnay is back on the wine list. — Andrew Dunn ([Read web edition](https://www.bloomberg.com/news/newsletters/2026-12-08/nvidia-chips-diverted-by-chinese-executive-us-says))",
+              "zh": "**早安。**一名中国企业高管被指控违规转运英伟达（Nvidia）芯片；尽管实施了社交媒体禁令，澳大利亚青少年仍在继续刷屏；霞多丽（Chardonnay）白葡萄酒重回酒单热门。—— Andrew Dunn（[阅读网页原版](https://www.bloomberg.com/news/newsletters/2026-12-08/nvidia-chips-diverted-by-chinese-executive-us-says)）"
             }
           ]
         },
         {
-          "headingEn": "Top Stories",
-          "headingZh": "核心头条",
+          "headingEn": "Source 1 · Top Stories",
+          "headingZh": "源一：核心头条",
           "pairs": [
             {
-              "en": "**The US Justice Department accused** a Chinese executive of working with **Megaspeed International** to divert high-powered **Nvidia** chips to China. Multiple executives from **Megaspeed** were in contact with China’s top spy agency, the **New York Times** reported, and some may have been working on behalf of Beijing’s intelligence services. **Megaspeed** wasn’t charged.",
-              "zh": "**美国司法部指控**一名中国企业高管与 **Megaspeed International** 合作，将高性能**英伟达（Nvidia）**芯片违规转运至中国。据**《纽约时报》**报道，**Megaspeed** 多名高管曾与中国最高情报机构保持联系，其中部分人员可能代表北京情报部门行事。**Megaspeed** 本身并未遭到起诉。"
+              "en": "**[The US Justice Department accused](https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips)** a Chinese executive of working with **Megaspeed International** to divert high-powered **Nvidia** chips to China. [Multiple executives from **Megaspeed** were in contact](https://www.bloomberg.com/news/articles/2026-12-08/megaspeed-executives-in-touch-with-chinese-spy-agency-nyt-says) with China’s top spy agency, the **New York Times** reported, and some may have been working on behalf of Beijing’s intelligence services. **Megaspeed** wasn’t charged.",
+              "zh": "**[美国司法部指控](https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips)**一名中国企业高管与 **Megaspeed International** 合作，将高性能**英伟达（Nvidia）**芯片违规转运至中国。据**《纽约时报》**报道，[**Megaspeed** 多名高管曾与中国最高情报机构保持联系](https://www.bloomberg.com/news/articles/2026-12-08/megaspeed-executives-in-touch-with-chinese-spy-agency-nyt-says)，其中部分人员可能代表北京情报部门行事。**Megaspeed** 本身并未遭到起诉。"
             },
             {
-              "en": "**Anthropic is banning** its **Claude** artificial intelligence model from work on breaking cryptography and updating its usage policy “to address the accelerating mathematical capabilities of advanced models.” **Microsoft** called for legal limits on the development and use of the “most dangerous” AI capabilities.",
-              "zh": "**Anthropic 正禁止**其 **Claude** 人工智能模型被用于破解加密技术，并更新了使用政策，“以应对先进模型日益加速的数学能力”。**微软（Microsoft）**呼吁通过法律限制“最危险”人工智能能力的开发与使用。"
+              "en": "**[Anthropic is banning](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography)** its **Claude** artificial intelligence model from work on breaking cryptography and updating its usage policy “to address the accelerating mathematical capabilities of advanced models.” [**Microsoft** called for legal limits](https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities) on the development and use of the “most dangerous” AI capabilities.",
+              "zh": "**[Anthropic 正禁止](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography)**其 **Claude** 人工智能模型被用于破解加密技术，并更新了使用政策，“以应对先进模型日益加速的数学能力”。[**微软（Microsoft）**呼吁通过法律限制](https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities)“最危险”人工智能能力的开发与使用。"
             },
             {
-              "en": "**Iran declared a national holiday** to conserve fuel as a US blockade squeezes supplies. The government also cited an influenza outbreak as a reason for the shutdown. Treasury Secretary **Scott Bessent** suggested tightening US sanctions and the blockade may provoke Iran, but warned of a “devastating response” if Tehran retaliated forcefully.",
-              "zh": "随着美国海上封锁挤压能源供应，**伊朗宣布全国放假**以节约燃料。伊朗政府同时将流感暴发列为停工原因之一。美国财政部长**斯科特·贝森特（Scott Bessent）**表示，美国收紧制裁与实施封锁可能会激怒伊朗，但他警告称，若德黑兰采取强力报复，将遭到“毁灭性回应”。"
+              "en": "**[Iran declared a national holiday](https://www.bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade)** to conserve fuel as a US blockade squeezes supplies. The government also cited an influenza outbreak as a reason for the shutdown. Treasury Secretary **Scott Bessent** [suggested tightening US sanctions and the blockade may provoke Iran](https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning), but warned of a “devastating response” if Tehran retaliated forcefully.",
+              "zh": "随着美国海上封锁挤压能源供应，[**伊朗宣布全国放假**](https://www.bloomberg.com/news/articles/2026-12-08/iran-declares-national-holiday-to-save-fuel-under-us-blockade)以节约燃料。伊朗政府同时将流感暴发列为停工原因之一。美国财政部长**斯科特·贝森特（Scott Bessent）**[表示收紧制裁与封锁可能会激怒伊朗](https://www.bloomberg.com/news/articles/2026-12-08/bessent-hints-us-moves-spur-iran-retaliation-risk-gives-warning)，但他警告称，若德黑兰采取强力报复，将遭到“毁灭性回应”。"
             },
             {
-              "en": "**Trump’s Oil Man Is Striving to Shed Villain Image in Venezuela**",
-              "zh": "**特朗普的石油掌舵者正力图摆脱在委内瑞拉的“反派”形象**",
+              "en": "**[Trump’s Oil Man Is Striving to Shed Villain Image in Venezuela](https://www.bloomberg.com/news/features/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man)**",
+              "zh": "**[特朗普的石油掌舵者正力图摆脱在委内瑞拉的“反派”形象](https://www.bloomberg.com/news/features/2026-12-08/a-venezuelan-outcast-is-chasing-redemption-as-trump-s-oil-man)**",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iTgOksSDaQTQ/v1/-1x-1.jpg",
                 "caption": "Trump’s Oil Man Is Striving to Shed Villain Image in Venezuela（特朗普的石油掌舵者正力图摆脱在委内瑞拉的反派形象配图）"
               }
             },
             {
-              "en": "**Australia is in the grip** of a rare combination of accelerating inflation and rising unemployment, drawing comparisons with the stagflation that ravaged economies in the 1970s and highlighting the **Reserve Bank’s** policy challenge heading into 2027. Economists in a Bloomberg survey put the odds of a recession in the next 12 months at about one-in-three.",
-              "zh": "**澳大利亚正陷入**通胀加速与失业率上升并存的罕见局面，引发外界将其与 1970 年代重创经济的滞胀相提并论，并凸显**澳洲联储（Reserve Bank）**迈向 2027 年所面临的政策难题。彭博调查的经济学家预计，澳大利亚未来 12 个月陷入衰退的概率约为三分之一。"
+              "en": "**[Australia is in the grip](https://www.bloomberg.com/news/articles/2026-12-08/australia-in-grip-of-stagflation-like-forces-testing-rba-policy)** of a rare combination of accelerating inflation and rising unemployment, drawing comparisons with the stagflation that ravaged economies in the 1970s and highlighting the **Reserve Bank’s** policy challenge heading into 2027. Economists in a Bloomberg survey put the odds of a recession in the next 12 months at about one-in-three.",
+              "zh": "**[澳大利亚正陷入](https://www.bloomberg.com/news/articles/2026-12-08/australia-in-grip-of-stagflation-like-forces-testing-rba-policy)**通胀加速与失业率上升并存的罕见局面，引发外界将其与 1970 年代重创经济的滞胀相提并论，并凸显**澳洲联储（Reserve Bank）**迈向 2027 年所面临的政策难题。彭博调查的经济学家预计，澳大利亚未来 12 个月陷入衰退的概率约为三分之一。"
             },
             {
-              "en": "**Following the fatal beating** of a Chinese restaurant worker, the **New York City Police Department** has added 100 officers a day to subway patrols and will expand the **National Guard’s** presence. A 17-year-old has been charged with **Liang Jie Cai’s** murder, which sparked outrage in Beijing.",
-              "zh": "在一名华裔餐馆员工**遭殴打致死后**，**纽约市警察局（NYPD）**已每日向地铁巡逻增派 100 名警员，并将扩大**国民警卫队（National Guard）**的部署规模。一名 17 岁嫌犯已被控谋杀 **Liang Jie Cai**，该案在北京引发强烈愤慨。"
+              "en": "**[Following the fatal beating](https://www.bloomberg.com/news/articles/2026-12-08/nypd-adds-100-officers-to-subway-after-deadly-brooklyn-attack)** of a Chinese restaurant worker, the **New York City Police Department** has added 100 officers a day to subway patrols and will expand the **National Guard’s** presence. A 17-year-old has been charged with **Liang Jie Cai’s** murder, which sparked outrage in Beijing.",
+              "zh": "在一名华裔餐馆员工[**遭殴打致死后**](https://www.bloomberg.com/news/articles/2026-12-08/nypd-adds-100-officers-to-subway-after-deadly-brooklyn-attack)，**纽约市警察局（NYPD）**已每日向地铁巡逻增派 100 名警员，并将扩大**国民警卫队（National Guard）**的部署规模。一名 17 岁嫌犯已被控谋杀 **Liang Jie Cai**，该案在北京引发强烈愤慨。"
             }
           ]
         },
         {
-          "headingEn": "Deep Dive: Kids Keep Scrolling",
-          "headingZh": "深度聚焦：青少年仍在刷屏",
+          "headingEn": "Source 1 · Deep Dive: Kids Keep Scrolling",
+          "headingZh": "源一：深度聚焦：青少年仍在刷屏",
           "pairs": [
             {
-              "en": "**Australia barred 10** social media platforms from allowing children under 16 to open or maintain accounts last year. The idea was to let kids be kids again. It didn’t happen.",
-              "zh": "去年，**澳大利亚禁止 10 家**社交媒体平台允许 16 岁以下儿童开设或保留账号。初衷是让孩子重拾童年，但现实并未如愿。",
+              "en": "**[Australia barred 10](https://www.bloomberg.com/news/articles/2026-12-08/australia-s-failed-ban-on-kids-using-instagram-snapchat-and-tiktok)** social media platforms from allowing children under 16 to open or maintain accounts last year. The idea was to let kids be kids again. It didn’t happen.",
+              "zh": "去年，[**澳大利亚禁止 10 家**](https://www.bloomberg.com/news/articles/2026-12-08/australia-s-failed-ban-on-kids-using-instagram-snapchat-and-tiktok)社交媒体平台允许 16 岁以下儿童开设或保留账号。初衷是让孩子重拾童年，但现实并未如愿。",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iL7KoFafSR44/v0/-1x-1.jpg",
                 "caption": "A phone displays an Instagram age-verification message after an account was locked in December 2025. Source: AFP via Getty Images（2025年12月悉尼一账号因年龄验证被锁后手机显示Instagram提示配图）"
               }
             },
             {
-              "en": "**It’s a cautionary tale** for other governments. The UK announced plans to implement a social media ban for under-16s from May. The European Union is working to bar children under 13, while French lawmakers passed a 15-year minimum age. Malaysia requires age checks and New Zealand has been pursuing its own under-16 ban.",
-              "zh": "这对其他国家政府而言**是一个警示案例**。英国宣布计划自 5 月起实施 16 岁以下社交媒体禁令；欧盟正推进禁止 13 岁以下儿童使用；法国议员则通过了 15 岁的最低年龄门槛；马来西亚要求进行年龄核查，新西兰也在推进本国的 16 岁以下禁令。"
+              "en": "**It’s a cautionary tale** for other governments. [The UK announced plans](https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may) to implement a social media ban for under-16s from May. [The European Union is working to bar children under 13](https://www.bloomberg.com/news/articles/2026-09-16/eu-unveils-social-media-curbs-for-kids-and-ban-on-users-under-13), while [French lawmakers passed a 15-year minimum age](https://www.bloomberg.com/news/articles/2026-08-06/social-media-ban-how-do-limits-for-children-and-teens-work). Malaysia requires age checks and [New Zealand has been pursuing its own under-16 ban](https://www.bloomberg.com/news/articles/2026-08-24/new-zealand-plans-social-media-ban-for-under-16s).",
+              "zh": "这对其他国家政府而言**是一个警示案例**。[英国宣布计划自 5 月起实施 16 岁以下社交媒体禁令](https://www.bloomberg.com/news/articles/2026-12-07/uk-to-kick-off-one-of-world-s-strictest-social-media-bans-in-may)；[欧盟正推进禁止 13 岁以下儿童使用](https://www.bloomberg.com/news/articles/2026-09-16/eu-unveils-social-media-curbs-for-kids-and-ban-on-users-under-13)；[法国议员则通过了 15 岁的最低年龄门槛](https://www.bloomberg.com/news/articles/2026-08-06/social-media-ban-how-do-limits-for-children-and-teens-work)；马来西亚要求进行年龄核查，[新西兰也在推进本国的 16 岁以下禁令](https://www.bloomberg.com/news/articles/2026-08-24/new-zealand-plans-social-media-ban-for-under-16s)。"
             },
             {
-              "en": "**But studies show little reduction** in social media use by children since Australia’s law took effect. Regulators say 81.5% of 10- to 15-year-olds reported using a platform in March, versus 85.9% before the ban. Many who quit soon returned, partly because their friends never left.",
-              "zh": "**但研究显示**，自澳大利亚法律生效以来，儿童使用社交媒体的比例几乎没有下降。监管机构称，3 月份仍有 81.5% 的 10 至 15 岁青少年表示在使用社交平台，而禁令前为 85.9%。许多一度退出的孩子很快又回来了，部分原因是他们的朋友从未离开。"
+              "en": "**[But studies show little reduction](https://www.bloomberg.com/news/articles/2026-07-31/australia-s-social-media-ban-sees-only-small-dip-in-teen-users)** in social media use by children since Australia’s law took effect. Regulators say 81.5% of 10- to 15-year-olds reported using a platform in March, versus 85.9% before the ban. Many who quit soon returned, partly because their friends never left.",
+              "zh": "**[但研究显示](https://www.bloomberg.com/news/articles/2026-07-31/australia-s-social-media-ban-sees-only-small-dip-in-teen-users)**，自澳大利亚法律生效以来，儿童使用社交媒体的比例几乎没有下降。监管机构称，3 月份仍有 81.5% 的 10 至 15 岁青少年表示在使用社交平台，而禁令前为 85.9%。许多一度退出的孩子很快又回来了，部分原因是他们的朋友从未离开。"
             },
             {
-              "en": "**The blame may fall on ineffective age checks.** One 15-year-old in Sydney said she bypassed **Snapchat’s** check by scanning an older schoolmate’s face. To stay on **TikTok**, she only had to click a button confirming she’s at least 16. **Instagram** let her open an account without any age verification.",
-              "zh": "**症结可能在于无效的年龄核查机制。**悉尼一名 15 岁少女称，她通过扫描高年级同学的人脸绕过了 **Snapchat** 的核验；为了继续留在 **TikTok**，她只需点击按钮确认自己年满 16 岁；而 **Instagram** 甚至未做任何年龄验证就允许她开设了账号。"
+              "en": "**[The blame may fall on ineffective age checks.](https://www.bloomberg.com/news/articles/2026-03-27/instagram-and-tiktok-ban-for-australian-kids-is-put-to-the-test)** One 15-year-old in Sydney said she bypassed **Snapchat’s** check by scanning an older schoolmate’s face. To stay on **TikTok**, she only had to click a button confirming she’s at least 16. **Instagram** let her open an account without any age verification.",
+              "zh": "**[症结可能在于无效的年龄核查机制。](https://www.bloomberg.com/news/articles/2026-03-27/instagram-and-tiktok-ban-for-australian-kids-is-put-to-the-test)**悉尼一名 15 岁少女称，她通过扫描高年级同学的人脸绕过了 **Snapchat** 的核验；为了继续留在 **TikTok**，她只需点击按钮确认自己年满 16 岁；而 **Instagram** 甚至未做任何年龄验证就允许她开设了账号。"
             },
             {
               "en": "**Australia’s parliament** has since approved legislation pushing digital service providers to make user safety a primary consideration. According to Communications Minister **Anika Wells**, the aim is to neutralize harmful content, products and services before they ever reach a phone.",
@@ -119,12 +119,12 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "The Big Take",
-          "headingZh": "深度特稿",
+          "headingEn": "Source 1 · The Big Take",
+          "headingZh": "源一：深度特稿",
           "pairs": [
             {
-              "en": "**AI Shakes the Technology That Protects the World’s Secrets** — From spies to bankers, everyone is rushing to shore up their encryptions as AI models, quantum computing and cybersecurity events have drastically sped up timelines to ensure security.",
-              "zh": "**人工智能动摇守护全球机密的加密技术**——从情报人员到银行家，随着人工智能模型、量子计算以及网络安全事件大幅压缩安全升级时间表，所有人都在争分夺秒加固自身的加密防线。",
+              "en": "**[AI Shakes the Technology That Protects the World’s Secrets](https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets)** — From spies to bankers, everyone is rushing to shore up their encryptions as AI models, quantum computing and cybersecurity events have drastically sped up timelines to ensure security.",
+              "zh": "**[人工智能动摇守护全球机密的加密技术](https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets)**——从情报人员到银行家，随着人工智能模型、量子计算以及网络安全事件大幅压缩安全升级时间表，所有人都在争分夺秒加固自身的加密防线。",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iZ5muGYXdUWI/v0/-1x-1.jpg",
                 "caption": "AI Shakes the Technology That Protects the World’s Secrets（人工智能动摇守护全球机密的加密技术配图）"
@@ -133,24 +133,24 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "Opinion",
-          "headingZh": "专栏评论",
+          "headingEn": "Source 1 · Opinion",
+          "headingZh": "源一：专栏评论",
           "pairs": [
             {
-              "en": "**Why have India’s stock markets** so consistently beaten China’s? **Srinivasan Sivabalan** asks. The answer has less to do with economics than government attitudes: New Delhi largely lets investors decide what companies are worth, while Beijing repeatedly intervenes to influence that judgment.",
-              "zh": "**为何印度股市**如此持续地跑赢中国股市？**斯里尼瓦桑·西瓦巴兰（Srinivasan Sivabalan）**问道。答案与其说在于经济基本面，不如说在于政府态度：新德里在很大程度上放手让投资者决定企业价值，而北京则屡次介入以影响这一判断。"
+              "en": "**[Why have India’s stock markets](https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks)** so consistently beaten China’s? **Srinivasan Sivabalan** asks. The answer has less to do with economics than government attitudes: New Delhi largely lets investors decide what companies are worth, while Beijing repeatedly intervenes to influence that judgment.",
+              "zh": "**[为何印度股市](https://www.bloomberg.com/opinion/articles/2026-12-08/why-india-keeps-beating-china-in-stocks)**如此持续地跑赢中国股市？**斯里尼瓦桑·西瓦巴兰（Srinivasan Sivabalan）**问道。答案与其说在于经济基本面，不如说在于政府态度：新德里在很大程度上放手让投资者决定企业价值，而北京则屡次介入以影响这一判断。"
             },
             {
-              "en": "**Lisa Jarvis** — **‘Toxic’ Is the Most Profitable Word in Wellness**",
-              "zh": "**丽莎·贾维斯（Lisa Jarvis）**——**“有毒”是健康产业最赚钱的词**",
+              "en": "**Lisa Jarvis** — **[‘Toxic’ Is the Most Profitable Word in Wellness](https://www.bloomberg.com/opinion/articles/2026-12-08/your-instagram-nutritionist-is-probably-selling-you-junk-science)**",
+              "zh": "**丽莎·贾维斯（Lisa Jarvis）**——**[“有毒”是健康产业最赚钱的词](https://www.bloomberg.com/opinion/articles/2026-12-08/your-instagram-nutritionist-is-probably-selling-you-junk-science)**",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ig95aHBWjJDg/v1/-1x-1.jpg",
                 "caption": "‘Toxic’ Is the Most Profitable Word in Wellness（“有毒”是健康产业最赚钱的词配图）"
               }
             },
             {
-              "en": "**Ruth Pollard** — **Scam Centers Are Making Cambodia Border Feud Worse**",
-              "zh": "**露丝·波拉德（Ruth Pollard）**——**电诈园区正令柬埔寨边境争端进一步恶化**",
+              "en": "**Ruth Pollard** — **[Scam Centers Are Making Cambodia Border Feud Worse](https://www.bloomberg.com/opinion/articles/2026-12-08/scam-centers-are-making-cambodia-border-feud-worse)**",
+              "zh": "**露丝·波拉德（Ruth Pollard）**——**[电诈园区正令柬埔寨边境争端进一步恶化](https://www.bloomberg.com/opinion/articles/2026-12-08/scam-centers-are-making-cambodia-border-feud-worse)**",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/id2tDoWn5O8o/v1/-1x-1.jpg",
                 "caption": "Scam Centers Are Making Cambodia Border Feud Worse（电诈园区正令柬埔寨边境争端恶化配图）"
@@ -159,40 +159,92 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "Before You Go",
-          "headingZh": "临别一瞥",
+          "headingEn": "Source 1 · Before You Go",
+          "headingZh": "源一：临别一瞥",
           "pairs": [
             {
-              "en": "**Chardonnay is cool again in the US.** The Anything But Chardonnay movement of the 1990s sent drinkers fleeing its heavy, buttery style for sauvignon blanc and pinot grigio. Now lighter, fresher versions are winning back fans.",
-              "zh": "**霞多丽（Chardonnay）在美国重新流行起来。**1990 年代的“只要不是霞多丽（Anything But Chardonnay）”风潮曾让饮酒者逃离其厚重、奶油味浓郁的风格，转投长相思和灰皮诺的怀抱。如今，更轻盈、清新的版本正重新赢回拥趸。",
+              "en": "**[Chardonnay is cool again in the US.](https://www.bloomberg.com/news/articles/2026-12-08/chardonnay-the-wine-everyone-loves-to-hate-is-cool-again)** The Anything But Chardonnay movement of the 1990s sent drinkers fleeing its heavy, buttery style for sauvignon blanc and pinot grigio. Now lighter, fresher versions are winning back fans.",
+              "zh": "**[霞多丽（Chardonnay）在美国重新流行起来。](https://www.bloomberg.com/news/articles/2026-12-08/chardonnay-the-wine-everyone-loves-to-hate-is-cool-again)**1990 年代的“只要不是霞多丽（Anything But Chardonnay）”风潮曾让饮酒者逃离其厚重、奶油味浓郁的风格，转投长相思和灰皮诺的怀抱。如今，更轻盈、清新的版本正重新赢回拥趸。",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ieMrhFrEZ59Y/v2/-1x-1.jpg",
                 "caption": "Frank Family Vineyards chardonnay. Photographer: Tubay Yabut/Frank Family Vineyards（Frank Family Vineyards 霞多丽白葡萄酒配图）"
               }
             },
             {
-              "en": "**Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027**",
-              "zh": "**苹果（Apple）力争在 2027 年推出 HomeView 智能音箱的机器人版本**",
+              "en": "**[Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen)**",
+              "zh": "**[苹果（Apple）力争在 2027 年推出 HomeView 智能音箱的机器人版本](https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen)**",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/icB3cvL1DCAI/v0/-1x-1.jpg",
                 "caption": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027（苹果力争在2027年推出HomeView音箱机器人版本配图）"
               }
             },
             {
-              "en": "**Delhi Sees Rare Winter Blue Skies as Strong Winds Disperse Smog**",
-              "zh": "**强风吹散雾霾，新德里迎来罕见的冬季蓝天**",
+              "en": "**[Delhi Sees Rare Winter Blue Skies as Strong Winds Disperse Smog](https://www.bloomberg.com/news/articles/2026-12-08/delhi-sees-rare-winter-blue-skies-as-strong-winds-disperse-smog)**",
+              "zh": "**[强风吹散雾霾，新德里迎来罕见的冬季蓝天](https://www.bloomberg.com/news/articles/2026-12-08/delhi-sees-rare-winter-blue-skies-as-strong-winds-disperse-smog)**",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iza1kfvhBm0U/v1/-1x-1.jpg",
                 "caption": "Delhi Sees Rare Winter Blue Skies as Strong Winds Disperse Smog（强风吹散雾霾，新德里迎来罕见冬季蓝天配图）"
               }
             },
             {
-              "en": "**Movie Theaters Test Dynamic Pricing to Fuel $500 Million Weekend**",
-              "zh": "**美国电影院测试动态票价机制，力图引爆 5 亿美元周末票房**",
+              "en": "**[Movie Theaters Test Dynamic Pricing to Fuel $500 Million Weekend](https://www.bloomberg.com/news/articles/2026-12-08/movie-theaters-test-dynamic-pricing-to-fuel-500-million-weekend)**",
+              "zh": "**[美国电影院测试动态票价机制，力图引爆 5 亿美元周末票房](https://www.bloomberg.com/news/articles/2026-12-08/movie-theaters-test-dynamic-pricing-to-fuel-500-million-weekend)**",
               "img": {
                 "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iOQyaQaggtO8/v1/-1x-1.jpg",
                 "caption": "Movie Theaters Test Dynamic Pricing to Fuel $500 Million Weekend（电影院测试动态定价以冲刺5亿美元周末票房配图）"
               }
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 2 · Bloomberg Markets Wrap (US Close)",
+          "headingZh": "源二：官网《Markets Wrap》美股收盘复盘",
+          "pairs": [
+            {
+              "en": "**[Asian Stocks Set to Drop in Runup to Fed Decision: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap)** (Updated Dec 9, 2026, 06:08 AM GMT+8) — Asian stocks were poised to fall, pointing to renewed volatility in technology shares ahead of the Federal Reserve’s interest-rate decision and Nvidia Corp.’s delayed quarterly financial filing.",
+              "zh": "**[美联储决议前亚股料回落：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-07/asian-stocks-to-drop-as-nvidia-woes-roil-ai-trade-markets-wrap)**（2026-12-09 06:08 CST 更新）—— 在美联储利率决议及英伟达延迟提交季报（10-Q）截止日前夕，亚太股市料走弱，科技股波动再度升温。"
+            },
+            {
+              "en": "**US Equities & Semiconductors**: In the US, the **Nasdaq 100** rose 0.9% and the **S&P 500** gained 0.5%. A key US semiconductor gauge fell 0.7%, extending its losing streak to a third day. **Nvidia** shares dropped 0.7%, marking their fifth straight day of declines, after the US accused a Chinese executive that worked with Megaspeed International of diverting the chipmaker’s products. Contracts for Wall Street gauges slipped more than 0.3% in early Asian trading.",
+              "zh": "**美股与半导体**：美股纳斯达克 100 收涨 0.9%，标普 500 收涨 0.5%；美国关键半导体指数跌 0.7%（三连跌）；受美司法部指控中国高管勾结 Megaspeed 转运芯片拖累，英伟达跌 0.7%（五连跌）。亚洲早盘美股股指期货回调逾 0.3%。"
+            },
+            {
+              "en": "**Cross-Asset & Rates**: Treasury yields advanced across the curve on Tuesday, supporting the dollar. Oil edged higher, with **Brent crude** settling 0.9% higher near $91 a barrel (**WTI** $82.15). **Spot gold** fluctuated near $3,753.34/oz as investors weighed the outlook for US rate hikes. Early attention in Asia Pacific is on **New Zealand**, where the central bank is poised to resume raising interest rates (10Y NZGB +1bp to 4.70%).",
+              "zh": "**跨资产与利率**：周二美债收益率全线走高并支撑美元；布伦特原油收涨 0.9% 至近 91 美元/桶（WTI 82.15 美元）；现货黄金在 3,753.34 美元/盎司附近震荡，市场权衡美联储加息前景。亚太早盘聚焦新西兰央行料重启加息（10 年期国债收益率升 1bp 至 4.70%）。"
+            },
+            {
+              "en": "**Fed Decision, Warsh Press Conference & Nvidia Scrutiny**: Traders are pricing in a **25bp rate hike** on Wednesday, with attention turning to **Kevin Warsh’s** press conference and updated dot plot for clues on 2027 tightening (RBC’s Lori Calvasina warned going from ~3 hikes to 6–8 would damage markets short-term). Most economists surveyed by Bloomberg expect neither the statement nor Warsh to offer explicit forward guidance. **Jensen Huang** returns to Congress for further testimony as Nvidia faces its Wednesday 10-Q filing deadline.",
+              "zh": "**美联储决议、沃什记者会与英伟达审查**：交易员定价周三加息 25bp，焦点转向沃什记者会及最新点阵图对 2027 年紧缩节奏的线索（RBC 警告若市场从约 3 次加息重定价为 6–8 次将对短期股市构成冲击）。彭博调查的多数经济学家预计声明和沃什均不会给出明确前瞻指引；黄仁勋将再赴国会作证，英伟达同时面临周三补交 10-Q 的最后期限。"
+            },
+            {
+              "en": "**Corporate Highlights**: **Microsoft** called on governments to control cutting-edge AI models and ban encryption-breaking tech; **Rio Tinto** plans to spend $2.9B expanding Utah’s Kennecott copper mine; **Gold Fields** withdrew its second takeover offer for Northern Star Resources; **China Resources Land** seeks up to HK$23.34B ($2.98B) via a rights issue; **Lululemon** is exiting footwear under new CEO Heidi O’Neill.",
+              "zh": "**公司要闻**：微软呼吁各国政府监管尖端 AI 模型并禁止可破解加密的技术；力拓拟斥资 29 亿美元扩建犹他州 Kennecott 铜矿；Gold Fields 撤回对 Northern Star Resources 的第二次收购要约；华润置地拟供股筹资最多 233.4 亿港元；Lululemon 在新任 CEO 带领下退出鞋类业务。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 3 · Bloomberg Morning Tea (CN)",
+          "headingZh": "源三：中文《彭博财经早茶》原文",
+          "pairs": [
+            {
+              "en": "",
+              "zh": "**核心导语**：[美国司法部指控三人](https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips)代表 Megaspeed 向中国转运英伟达高性能芯片。美联储周三料加息 25 基点，关注点阵图及沃什记者会。[法国总理拟强推社保法案，政府恐面临垮台风险](https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster)。[Anthropic 禁止](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography)利用 Claude 破解加密技术。华润置地拟通过供股筹资逾 230 亿港元。中国将公布通胀数据，PPI 和 CPI 涨幅料双双放缓。"
+            },
+            {
+              "en": "",
+              "zh": "**国际要闻**：① 美联储周三将公布利率决定及点阵图，普遍预测加息 25bp，利率互换显示 1 月再次加息概率超七成；② [美司法部指控](https://www.bloomberg.com/news/articles/2026-12-08/us-says-chinese-ceo-worked-with-megaspeed-to-divert-nvidia-chips)中国电子企业 CEO 与超微电脑联合创始人廖益贤等串谋代表 Megaspeed 向中国转运英伟达芯片服务器（超微电脑称未被指控不当行为），《纽约时报》称 Megaspeed 多名高管与中国国安部有联系；③ 贝森特警告伊朗可能因制裁与封锁报复，并称目前中国在对伊问题上与美合作良好；④ [法国总理勒科尔尼拟绕过国民议会表决强推社保法案](https://www.bloomberg.com/news/articles/2026-12-08/french-premier-bypasses-social-security-bill-vote-risks-ouster)，未来几天将面临不信任投票；⑤ [Anthropic 禁止 Claude 破解加密](https://www.bloomberg.com/news/articles/2026-12-08/anthropic-bans-its-claude-ai-from-attempts-to-break-cryptography)，微软呼吁加强尖端 AI 监管；⑥ 美众议院共和党人公布避免周末停摆的临时拨款法案（未纳入民主党伊朗战争限制）；⑦ 美 Q3 劳动生产率增速创 2020 年以来新高、单位劳动力成本下降，10 月贸易逆差扩大；⑧ 美劳工部为 401(k) 投资私募市场降低法律障碍；⑨ 德国极右翼二战后首次在州一级政府掌权；⑩ 苹果力争明年推出智能家居 HomeView 机器人版本；Lululemon 退出鞋类业务；纽约加强地铁安保。"
+            },
+            {
+              "en": "",
+              "zh": "**大中华新闻**：① 中国国家主席习近平表示要引导规范网络游戏、网络文学、网络视听等健康发展；② 中国 11 月对欧盟贸易顺差再创新高（出口飙升近 25%），欧盟周三将公布贸易防御新提案，拟推出“紧急开关”工具；③ 波兰总理会晤习近平，对中欧避免最坏贸易争端表示乐观；④ 中国拟从 2028 年起提高电动/混动车碰撞安全要求，乘联分会预计今年乘用车零售销量同比降约 22%、2027 年反弹约 2%；⑤ 中国计划 2026–2028 年加快推进消费品国家标准升级（智能家居、可穿戴、新材料、核心零部件、锂电等）；⑥ 华润置地拟供股筹资最多 233.4 亿港元（折让逾 25%）；⑦ 央行副行长邹澜表示强化票据业务风险防范；⑧ 阿布扎比投资局、加拿大养老基金等外资加大对中国量化资管机构的资金配置；⑨ 台湾 11 月通胀率加速至 2.53%（高于央行警戒线）；⑩ 字节跳动 CEO 梁汝波将亲自执掌 AI 部门 Seed；《金融时报》称李强总理拟于明年 1 月 13–15 日访英；美 SEC 指控多名中美港个人及实体涉嫌“拉高出货”操纵市场。"
+            },
+            {
+              "en": "",
+              "zh": "**市场一览**：标普 500 指数 7,257.08（+0.5%）、安硕中国大盘股 ETF（FXI）$31.37（+0.2%）、彭博美元指数 1,253.77（+0.1%）；中概金龙指数上涨（看准、好未来领涨）；美债短端领跌、曲线趋平，10Y 标售需求强劲；欧债上涨、欧股三连跌（蒂森克虏伯重挫）；油价小幅收高；铜价反弹、金价受美元与美债收益率压制。"
+            },
+            {
+              "en": "",
+              "zh": "**今日经济数据与央行日程（北京时间）**：09:00 新西兰央行利率决策（预估 3.00% vs 前值 2.75%）｜09:30 中国 11 月 PPI 同比（预估 5.2% vs 前值 5.7%）& CPI 同比（预估 0.6% vs 前值 0.7%）｜16:00 台湾 11 月进出口与贸易余额｜17:10 欧央行行长拉加德讲话｜20:55 欧央行首席经济学家 Lane 讲话｜22:45 加拿大央行利率决策（预估 2.75% vs 前值 2.50%）｜23:00 美国 11 月二手房销量｜次日 02:00 德国央行行长 Nagel 讲话｜**次日 03:00 美联储 FOMC 利率决策**｜**次日 03:30 美联储主席沃什记者会**。"
             }
           ]
         }
@@ -694,7 +746,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-08",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-08 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
       "source": "英文 Bloomberg Morning Briefing Asia（Tesla, SpaceX call off mega-merger，05:35 送达）＋ Bloomberg 官网 Markets Wrap（Asian Stocks to Drop on Nvidia Woes, Oil Declines: Markets Wrap，06:06 GMT+8）＋ 中文 彭博财经早茶（特斯拉SpaceX合并告吹；中国出口料放缓，07:16 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-07 快照）",
       "snapshot": "",
@@ -1396,7 +1448,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-07",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-07 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
       "source": "英文 Bloomberg Morning Briefing Asia（AI giants vow to speed up safety measures，05:33 送达）＋ Bloomberg 官网 Markets Wrap（US Stock Futures Edge Higher, Bitcoin Fluctuates: Markets Wrap，06:12 GMT+8）＋ 中文 彭博财经早茶（美国非农就业大跌眼镜；英伟达推迟提交季报，07:14 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-05 快照）",
       "snapshot": "",
@@ -2066,7 +2118,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-04",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-04 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
       "source": "英文 Bloomberg Morning Briefing Asia（Jensen Huang in the hot seat，05:37 送达）＋ Bloomberg 官网 Markets Wrap（S&P 500 Churns on Bitcoin Selloff as Nvidia Falls，06:03 GMT+8）＋ 中文 彭博财经早茶（黄仁勋听证会；DeepSeek 或限开源模型发布，07:22 送达）＋ 本地 SA 雷达（12-04 快照）",
       "snapshot": "",
@@ -2723,7 +2775,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-03",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-03 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
       "source": "Bloomberg Morning Briefing Asia（主题：Nvidia’s cheers and grilling，05:39 送达）＋ Bloomberg 官网 Markets Wrap（Asian Stocks Rise as Korea Leads, Oil Advances，06:03 GMT+8）＋ 外部官方信源与本地 SA 雷达（12-03 快照）交叉核验",
       "snapshot": "",
@@ -3381,7 +3433,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-02",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-02 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
       "source": "Bloomberg Morning Briefing Asia（主题：Huang denies spilling secrets，UTC 12-01 21:39 / 北京时间 05:39 送达）＋ 外部官方信源与本地 SA 雷达交叉核验",
       "snapshot": "",
@@ -3867,7 +3919,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-12-01",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-12-01 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
       "source": "Bloomberg Morning Briefing Asia（主题：Nvidia said to weigh board reshuffle，UTC 11-30 21:34 / 北京时间 05:34 送达）＋ 外部官方信源交叉核验",
       "snapshot": "",
@@ -4179,7 +4231,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-11-30",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-11-30 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
       "source": "Bloomberg Morning Briefing Asia（主题：White House weighs stricter chip curbs，UTC 11-29 21:36 / 北京时间 05:36 送达）",
       "snapshot": "",
@@ -4478,7 +4530,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-11-27",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-11-27 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
       "source": "Bloomberg Morning Briefing Asia（主题：The waft of a deal，UTC 11-26 21:34 / 北京时间 05:34 送达）",
       "snapshot": "美股 11-26 感恩节休市（今日复市成色大考）｜欧股 STOXX 600 收 636.98（+1.75%，延续 AI 交易反弹）｜布伦特原油 $95.8–$96.6（沙特炼厂遇袭推升）｜10 年期美债收益率 4.87%（11-25 收，守稳 5% 下方）",
@@ -4757,7 +4809,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "date": "2026-11-26",
       "edition": "asia_morning",
       "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 06:05 CST",
+      "scheduleLabel": "工作日 07:35 CST",
       "title": "2026-11-26 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
       "source": "Bloomberg Morning Briefing Asia（主题：China Braces for Tariff Hike After US Announcement，05:45 CST 送达）",
       "snapshot": "",

@@ -40,20 +40,37 @@
     `;
   };
 
-  const renderInlineBold = (text) =>
-    escapeHTML(text || "").replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+  const renderInlineRich = (text) => {
+    const raw = String(text || "");
+    const parts = [];
+    const linkRe = /\*\*\[([^\]]+)\]\((https:\/\/[^\s)]+)\)\*\*|\[([^\]]+)\]\((https:\/\/[^\s)]+)\)/g;
+    let last = 0;
+    let m;
+    const fmtBold = (s) => escapeHTML(s).replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>");
+    while ((m = linkRe.exec(raw)) !== null) {
+      if (m.index > last) parts.push(fmtBold(raw.slice(last, m.index)));
+      const isBoldWrap = m[1] !== undefined;
+      const label = fmtBold(isBoldWrap ? m[1] : m[3]);
+      const url = isBoldWrap ? m[2] : m[4];
+      const anchor = `<a class="ia-inline-link" href="${escapeHTML(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+      parts.push(isBoldWrap ? `<strong>${anchor}</strong>` : anchor);
+      last = m.index + m[0].length;
+    }
+    if (last < raw.length) parts.push(fmtBold(raw.slice(last)));
+    return parts.join("");
+  };
 
   const renderStructured = (entry) => `
     ${entry.bilingualEmail?.length ? `
       <details class="ia-highlights">
         <summary>
-          <span>邮件原文与双语对照（左英右中 · ${entry.bilingualEmail.reduce((n, sec) => n + (sec.pairs?.length || 0), 0)} 段）</span>
-          <small>点击展开逐段双语对照</small>
+          <span>原文与双语对照（三源合辑 · 保留原文超链接 · ${entry.bilingualEmail.reduce((n, sec) => n + (sec.pairs?.length || 0), 0)} 段）</span>
+          <small>点击展开逐段原文与译文</small>
         </summary>
         <div class="ia-bilingual-wrap">
           <div class="ia-bilingual-colhead">
-            <span>Original Email (English)</span>
-            <span>中文逐段精译</span>
+            <span>Original Source (English)</span>
+            <span>中文逐段精译 / 中文原文</span>
           </div>
           ${entry.bilingualEmail.map((sec) => `
             <div class="ia-bilingual-sec">
@@ -61,7 +78,9 @@
                 <strong>${escapeHTML(sec.headingEn || "")}</strong>
                 <span>${escapeHTML(sec.headingZh || "")}</span>
               </div>
-              ${(sec.pairs || []).map((pair) => `
+              ${(sec.pairs || []).map((pair) => {
+                const zhOnly = !pair.en && pair.zh;
+                return `
                 <div class="ia-bilingual-item${pair.img ? " has-img" : ""}">
                   ${pair.img?.url ? `
                     <figure class="ia-bilingual-fig">
@@ -69,12 +88,15 @@
                       ${pair.img.caption ? `<figcaption>${escapeHTML(pair.img.caption)}</figcaption>` : ""}
                     </figure>
                   ` : ""}
-                  <div class="ia-bilingual-row">
-                    <div class="ia-bilingual-en">${renderInlineBold(pair.en)}</div>
-                    <div class="ia-bilingual-zh">${renderInlineBold(pair.zh)}</div>
+                  <div class="ia-bilingual-row${zhOnly ? " is-zh-only" : ""}">
+                    ${zhOnly ? `<div class="ia-bilingual-zh">${renderInlineRich(pair.zh)}</div>` : `
+                    <div class="ia-bilingual-en">${renderInlineRich(pair.en)}</div>
+                    <div class="ia-bilingual-zh">${renderInlineRich(pair.zh)}</div>
+                    `}
                   </div>
                 </div>
-              `).join("")}
+              `;
+              }).join("")}
             </div>
           `).join("")}
         </div>
@@ -198,7 +220,7 @@
 
       <div class="ia-controls" role="region" aria-label="利益分析筛选控制">
         <div class="ia-tabs" role="tablist">
-          ${hasAsia ? `<button type="button" role="tab" class="ia-tab${state.edition === "asia_morning" ? " is-active" : ""}" data-edition="asia_morning" aria-selected="${state.edition === "asia_morning"}">亚洲早报 · 06:05</button>` : ""}
+          ${hasAsia ? `<button type="button" role="tab" class="ia-tab${state.edition === "asia_morning" ? " is-active" : ""}" data-edition="asia_morning" aria-selected="${state.edition === "asia_morning"}">亚洲早报 · 07:35</button>` : ""}
           ${hasMarkets ? `<button type="button" role="tab" class="ia-tab${state.edition === "markets_daily" ? " is-active" : ""}" data-edition="markets_daily" aria-selected="${state.edition === "markets_daily"}">Markets Daily · 20:10</button>` : ""}
         </div>
 
