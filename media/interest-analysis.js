@@ -60,46 +60,145 @@
     return parts.join("");
   };
 
-  const renderStructured = (entry) => `
-    ${entry.bilingualEmail?.length ? `
-      <details class="ia-highlights">
-        <summary>
-          <span>原文与双语对照（三源合辑 · 保留原文超链接 · ${entry.bilingualEmail.reduce((n, sec) => n + (sec.pairs?.length || 0), 0)} 段）</span>
-          <small>点击展开逐段原文与译文</small>
-        </summary>
+  const groupBilingualSources = (sections) => {
+    const groups = [];
+    const byKey = new Map();
+    const parseSource = (sec) => {
+      const en = String(sec.headingEn || "");
+      const zh = String(sec.headingZh || "");
+      const mEn = en.match(/^Source\s*(\d+)\s*[·:\-—]\s*(.+)$/i);
+      if (mEn) {
+        const num = mEn[1];
+        const restEn = mEn[2].trim();
+        const zhClean = zh.replace(/^源[一二三四五六七八九十\d]+[：:·\s-]*/, "").trim();
+        return { key: `source-${num}`, num, restEn, restZh: zhClean, rawEn: en, rawZh: zh };
+      }
+      if (/markets\s*wrap/i.test(en) || /markets\s*wrap/i.test(zh)) {
+        return { key: "source-2", num: "2", restEn: en, restZh: zh, rawEn: en, rawZh: zh };
+      }
+      if (/morning\s*tea|彭博财经早茶/i.test(en + " " + zh)) {
+        return { key: "source-3", num: "3", restEn: en, restZh: zh, rawEn: en, rawZh: zh };
+      }
+      return null;
+    };
+    const hasMulti = sections.some((sec) => parseSource(sec) !== null);
+    if (!hasMulti) return null;
+
+    const cnNum = { "1": "一", "2": "二", "3": "三", "4": "四" };
+    for (const sec of sections) {
+      const info = parseSource(sec) || { key: "source-1", num: "1", restEn: sec.headingEn || "", restZh: sec.headingZh || "", rawEn: sec.headingEn || "", rawZh: sec.headingZh || "" };
+      let grp = byKey.get(info.key);
+      if (!grp) {
+        const splitTitleEn = info.restEn.split(/\s+[—–-]\s+/)[0].trim();
+        const splitTitleZh = info.restZh.split(/[·—–]/)[0].trim();
+        grp = {
+          key: info.key,
+          badge: `SOURCE ${info.num}`,
+          titleZh: `源${cnNum[info.num] || info.num} · ${splitTitleZh || splitTitleEn}`,
+          titleEn: splitTitleEn,
+          sections: [],
+        };
+        byKey.set(info.key, grp);
+        groups.push(grp);
+      }
+      const subEn = info.restEn.includes("—") ? info.restEn.split(/\s*—\s*/).slice(1).join(" — ").trim() : info.restEn;
+      const subZh = info.restZh.includes("·") ? info.restZh.split(/\s*·\s*/).slice(1).join(" · ").trim() : info.restZh;
+      grp.sections.push({
+        ...sec,
+        subHeadingEn: subEn,
+        subHeadingZh: subZh,
+      });
+    }
+    return groups.length > 1 ? groups : null;
+  };
+
+  const renderBilingualSection = (sec, useSubHeading = false, hideHead = false) => {
+    const hEn = hideHead ? "" : (useSubHeading ? (sec.subHeadingEn || sec.headingEn || "") : (sec.headingEn || ""));
+    const hZh = hideHead ? "" : (useSubHeading ? (sec.subHeadingZh || sec.headingZh || "") : (sec.headingZh || ""));
+    return `
+      <div class="ia-bilingual-sec">
+        ${(hEn || hZh) ? `
+          <div class="ia-bilingual-sec-head">
+            <strong>${escapeHTML(hEn)}</strong>
+            <span>${escapeHTML(hZh)}</span>
+          </div>
+        ` : ""}
+        ${(sec.pairs || []).map((pair) => {
+          const zhOnly = !pair.en && pair.zh;
+          return `
+          <div class="ia-bilingual-item${pair.img ? " has-img" : ""}">
+            ${pair.img?.url ? `
+              <figure class="ia-bilingual-fig">
+                <img src="${escapeHTML(pair.img.url)}" alt="${escapeHTML(pair.img.caption || hEn || "")}" loading="lazy" referrerpolicy="no-referrer">
+                ${pair.img.caption ? `<figcaption>${escapeHTML(pair.img.caption)}</figcaption>` : ""}
+              </figure>
+            ` : ""}
+            <div class="ia-bilingual-row${zhOnly ? " is-zh-only" : ""}">
+              ${zhOnly ? `<div class="ia-bilingual-zh">${renderInlineRich(pair.zh)}</div>` : `
+              <div class="ia-bilingual-en">${renderInlineRich(pair.en)}</div>
+              <div class="ia-bilingual-zh">${renderInlineRich(pair.zh)}</div>
+              `}
+            </div>
+          </div>
+        `;
+        }).join("")}
+      </div>
+    `;
+  };
+
+  const renderBilingualBody = (sections) => {
+    const groups = groupBilingualSources(sections);
+    if (!groups) {
+      return `
         <div class="ia-bilingual-wrap">
           <div class="ia-bilingual-colhead">
             <span>Original Source (English)</span>
             <span>中文逐段精译 / 中文原文</span>
           </div>
-          ${entry.bilingualEmail.map((sec) => `
-            <div class="ia-bilingual-sec">
-              <div class="ia-bilingual-sec-head">
-                <strong>${escapeHTML(sec.headingEn || "")}</strong>
-                <span>${escapeHTML(sec.headingZh || "")}</span>
-              </div>
-              ${(sec.pairs || []).map((pair) => {
-                const zhOnly = !pair.en && pair.zh;
-                return `
-                <div class="ia-bilingual-item${pair.img ? " has-img" : ""}">
-                  ${pair.img?.url ? `
-                    <figure class="ia-bilingual-fig">
-                      <img src="${escapeHTML(pair.img.url)}" alt="${escapeHTML(pair.img.caption || sec.headingEn || "")}" loading="lazy" referrerpolicy="no-referrer">
-                      ${pair.img.caption ? `<figcaption>${escapeHTML(pair.img.caption)}</figcaption>` : ""}
-                    </figure>
-                  ` : ""}
-                  <div class="ia-bilingual-row${zhOnly ? " is-zh-only" : ""}">
-                    ${zhOnly ? `<div class="ia-bilingual-zh">${renderInlineRich(pair.zh)}</div>` : `
-                    <div class="ia-bilingual-en">${renderInlineRich(pair.en)}</div>
-                    <div class="ia-bilingual-zh">${renderInlineRich(pair.zh)}</div>
-                    `}
-                  </div>
-                </div>
-              `;
-              }).join("")}
-            </div>
-          `).join("")}
+          ${sections.map((sec) => renderBilingualSection(sec, false)).join("")}
         </div>
+      `;
+    }
+    return `
+      <div class="ia-source-groups">
+        ${groups.map((grp) => {
+          const pairCount = grp.sections.reduce((n, s) => n + (s.pairs?.length || 0), 0);
+          const hasEn = grp.sections.some((s) => (s.pairs || []).some((p) => p.en));
+          const hideSingleSubHead = grp.sections.length === 1;
+          return `
+            <details class="ia-source-group">
+              <summary class="ia-source-summary">
+                <div class="ia-source-title">
+                  <span class="ia-source-badge">${escapeHTML(grp.badge)}</span>
+                  <strong>${escapeHTML(grp.titleZh)}</strong>
+                  <span class="ia-source-count">${pairCount} 段</span>
+                </div>
+                <span class="ia-source-toggle" aria-hidden="true"></span>
+              </summary>
+              <div class="ia-bilingual-wrap is-nested">
+                ${hasEn ? `
+                  <div class="ia-bilingual-colhead">
+                    <span>Original Source (English)</span>
+                    <span>中文逐段精译</span>
+                  </div>
+                ` : ""}
+                ${grp.sections.map((sec) => renderBilingualSection(sec, true, hideSingleSubHead)).join("")}
+              </div>
+            </details>
+          `;
+        }).join("")}
+      </div>
+    `;
+  };
+
+  const renderStructured = (entry) => `
+    ${entry.bilingualEmail?.length ? `
+      <details class="ia-highlights">
+        <summary>
+          <span>原文与双语对照（三源合辑 · 保留原文超链接 · ${entry.bilingualEmail.reduce((n, sec) => n + (sec.pairs?.length || 0), 0)} 段）</span>
+          <small>点击展开分源切换</small>
+        </summary>
+        ${renderBilingualBody(entry.bilingualEmail)}
       </details>
     ` : (entry.highlights?.length ? `
       <details class="ia-highlights">

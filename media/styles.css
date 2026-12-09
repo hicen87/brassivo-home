@@ -138,4 +138,17 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;border
 .ia-inline-link{color:var(--gold);text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px;font-weight:600}
 .ia-inline-link:hover{color:#7c3f12;text-decoration-thickness:2px}
 .ia-bilingual-row.is-zh-only{grid-template-columns:1fr}
-@media(max-width:700px){.ia-hero-card,.ia-module{padding:16px}.ia-entry-title{font-size:20px}.ia-bilingual-colhead{display:none}.ia-bilingual-sec-head,.ia-bilingual-row{grid-template-columns:1fr;gap:6px}}
+.ia-source-groups{display:grid;gap:10px;padding:12px 16px 16px;border-top:1px solid var(--line);background:#fafbfc}
+.ia-source-group{background:var(--paper);border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.ia-source-summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;cursor:pointer;list-style:none;user-select:none;background:#fff;transition:background .15s ease}
+.ia-source-summary::-webkit-details-marker{display:none}
+.ia-source-summary:hover{background:#fdfaf5}
+.ia-source-group[open]>.ia-source-summary{border-bottom:1px solid var(--line);background:#fdfaf5}
+.ia-source-title{display:flex;align-items:center;flex-wrap:wrap;gap:8px;font-size:13.5px;color:var(--ink)}
+.ia-source-badge{display:inline-flex;align-items:center;padding:2px 7px;border-radius:4px;background:#f4ece2;color:var(--gold);font-size:11px;font-weight:700;letter-spacing:.05em}
+.ia-source-count{font-size:12px;color:var(--muted);font-weight:500}
+.ia-source-toggle{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:600;color:var(--gold);white-space:nowrap}
+.ia-source-toggle::before{content:"展开 ▾"}
+.ia-source-group[open] .ia-source-toggle::before{content:"收起 ▴"}
+.ia-bilingual-wrap.is-nested{border-top:0}
+@media(max-width:700px){.ia-hero-card,.ia-module{padding:16px}.ia-entry-title{font-size:20px}.ia-bilingual-colhead{display:none}.ia-bilingual-sec-head,.ia-bilingual-row{grid-template-columns:1fr;gap:6px}.ia-source-groups{padding:10px 10px 12px}}
