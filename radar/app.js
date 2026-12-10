@@ -426,6 +426,64 @@
           tag: "COMMODITY MACRO · GLD / COMEX GC",
           ...dataset.goldMacro,
         }] : []);
+    const renderGldFlowsStrip = (item) => {
+      const gf = item?.gldFlows;
+      if (!gf || !gf.latestDate) return "";
+      const fmtFlow = (m) => {
+        if (m == null || Number.isNaN(Number(m))) return "—";
+        const v = Number(m);
+        if (Math.abs(v) < 0.05) return "$0.0M";
+        const sign = v > 0 ? "+" : "-";
+        const absV = Math.abs(v);
+        return absV >= 1000 ? `${sign}$${(absV / 1000).toFixed(2)}B` : `${sign}$${absV.toFixed(1)}M`;
+      };
+      const clsFlow = (m) => {
+        const v = Number(m || 0);
+        if (v > 0.05) return "is-up";
+        if (v < -0.05) return "is-down";
+        return "is-flat";
+      };
+      const recent = Array.isArray(gf.recent20) ? gf.recent20 : [];
+      const maxAbs = Math.max(1, ...recent.map((r) => Math.abs(Number(r.flowM || 0))));
+      const sigKind = gf.signalKind || "neutral";
+      return `
+        <div class="gld-flow-strip">
+          <div class="gld-flow-head">
+            <div>
+              <strong>SPDR GLD 机构资金流向</strong>
+              <small>SSGA 官方日频（截至 ${escapeHTML(gf.latestDate)}）· ${escapeHTML(gf.streakText || "")}</small>
+            </div>
+            <span class="gld-flow-sig is-${escapeHTML(sigKind)}">${escapeHTML(gf.signal || "—")}</span>
+          </div>
+          <div class="gld-flow-kpis">
+            <div class="gld-flow-kpi"><span>最新单日净流</span><strong class="${clsFlow(gf.flow1dM)}">${escapeHTML(fmtFlow(gf.flow1dM))}</strong></div>
+            <div class="gld-flow-kpi"><span>5 日滚动净流</span><strong class="${clsFlow(gf.flow5dM)}">${escapeHTML(fmtFlow(gf.flow5dM))}</strong></div>
+            <div class="gld-flow-kpi"><span>20 日滚动净流</span><strong class="${clsFlow(gf.flow20dM)}">${escapeHTML(fmtFlow(gf.flow20dM))}</strong></div>
+            <div class="gld-flow-kpi"><span>60 日滚动净流</span><strong class="${clsFlow(gf.flow60dM)}">${escapeHTML(fmtFlow(gf.flow60dM))}</strong></div>
+            <div class="gld-flow-kpi"><span>GLD 总规模 AUM</span><strong>$${escapeHTML(Number(gf.aumB || 0).toFixed(2))}B</strong></div>
+          </div>
+          ${recent.length ? `
+            <div class="gld-flow-bars-wrap">
+              <div class="gld-flow-bars" role="img" aria-label="SPDR GLD 近 20 个交易日每日资金净流入柱状图">
+                ${recent.map((r) => {
+                  const v = Number(r.flowM || 0);
+                  const h = v === 0 ? 2 : Math.max(4, Math.round((Math.abs(v) / maxAbs) * 28));
+                  const dir = v > 0.05 ? "is-pos" : (v < -0.05 ? "is-neg" : "is-zero");
+                  const tip = `${r.date}：${fmtFlow(v)}（AUM $${Number(r.aumB || 0).toFixed(2)}B）`;
+                  return `<span class="gld-flow-col" title="${escapeHTML(tip)}"><i class="gld-flow-bar ${dir}" style="height:${h}px"></i></span>`;
+                }).join("")}
+              </div>
+              <div class="gld-flow-axis">
+                <span>${escapeHTML(recent[0].date.slice(5))}</span>
+                <span>近 20 交易日：净流入 ${escapeHTML(gf.inflowDays20d ?? 0)} 天 · 净流出 ${escapeHTML(gf.outflowDays20d ?? 0)} 天 · 持平 ${escapeHTML(gf.flatDays20d ?? 0)} 天（口径：Δ份额 × NAV，用于右侧突破与背离确认）</span>
+                <span>${escapeHTML(recent[recent.length - 1].date.slice(5))}</span>
+              </div>
+            </div>
+          ` : ""}
+        </div>
+      `;
+    };
+
     const renderBdmHistoryStrip = (item) => {
       const hist = Array.isArray(item.history) ? item.history : [];
       if (!hist.length) return "";
@@ -618,6 +676,7 @@
             <div class="detail-collapse-body">
               ${item.summary ? `<div class="positioning-box"><strong>核心状态：</strong>${escapeHTML(item.summary)}</div>` : ""}
               ${renderBdmHistoryStrip(item)}
+              ${renderGldFlowsStrip(item)}
 
               ${(item.schelling?.length || item.bdmPlayers?.length || item.putnam?.length || item.scenarios?.length) ? `
                 <div class="framework-band" style="margin-top:6px">

@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-10 08:27 CST",
+  "updatedAt": "2026-12-10 08:47 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-10",
@@ -200,6 +200,166 @@ window.BRASSIVO_RADAR_DATA = {
         "allocation": "30%–50%",
         "warnings": [
           "⏳ 靴子未落（不追满）"
+        ]
+      },
+      "gldFlows": {
+        "source": "SSGA SPDR Gold Shares (GLD) 官方日频申赎数据",
+        "updatedAt": "2026-12-10 08:45 CST",
+        "latestDate": "2026-12-09",
+        "nav": 347.31,
+        "sharesM": 362.9,
+        "aumB": 126.04,
+        "flow1dM": 173.7,
+        "flow5dM": 549.9,
+        "flow20dM": -828.6,
+        "flow60dM": -1748.9,
+        "inflowDays20d": 8,
+        "outflowDays20d": 9,
+        "flatDays20d": 3,
+        "streakText": "最新单日净流入",
+        "signal": "🟡 短线回流修复（20日仍负）",
+        "signalKind": "neutral",
+        "recent20": [
+          {
+            "date": "2026-11-11",
+            "flowM": -147.1,
+            "deltaSharesK": -400.0,
+            "aumB": 134.29,
+            "nav": 367.82
+          },
+          {
+            "date": "2026-11-12",
+            "flowM": 0.0,
+            "deltaSharesK": 0.0,
+            "aumB": 129.48,
+            "nav": 354.64
+          },
+          {
+            "date": "2026-11-13",
+            "flowM": 463.5,
+            "deltaSharesK": 1300.0,
+            "aumB": 130.63,
+            "nav": 356.53
+          },
+          {
+            "date": "2026-11-16",
+            "flowM": 213.2,
+            "deltaSharesK": 600.0,
+            "aumB": 130.42,
+            "nav": 355.36
+          },
+          {
+            "date": "2026-11-17",
+            "flowM": 318.2,
+            "deltaSharesK": 900.0,
+            "aumB": 130.06,
+            "nav": 353.51
+          },
+          {
+            "date": "2026-11-18",
+            "flowM": -551.1,
+            "deltaSharesK": -1600.0,
+            "aumB": 126.17,
+            "nav": 344.45
+          },
+          {
+            "date": "2026-11-19",
+            "flowM": -713.8,
+            "deltaSharesK": -2100.0,
+            "aumB": 123.79,
+            "nav": 339.88
+          },
+          {
+            "date": "2026-11-20",
+            "flowM": -425.2,
+            "deltaSharesK": -1300.0,
+            "aumB": 118.7,
+            "nav": 327.08
+          },
+          {
+            "date": "2026-11-23",
+            "flowM": -369.6,
+            "deltaSharesK": -1100.0,
+            "aumB": 121.57,
+            "nav": 336.02
+          },
+          {
+            "date": "2026-11-24",
+            "flowM": -464.8,
+            "deltaSharesK": -1400.0,
+            "aumB": 119.65,
+            "nav": 331.98
+          },
+          {
+            "date": "2026-11-25",
+            "flowM": 63.5,
+            "deltaSharesK": 200.0,
+            "aumB": 114.52,
+            "nav": 317.58
+          },
+          {
+            "date": "2026-11-27",
+            "flowM": 0.0,
+            "deltaSharesK": 0.0,
+            "aumB": 120.07,
+            "nav": 332.98
+          },
+          {
+            "date": "2026-11-30",
+            "flowM": 535.5,
+            "deltaSharesK": 1600.0,
+            "aumB": 121.22,
+            "nav": 334.68
+          },
+          {
+            "date": "2026-12-01",
+            "flowM": -99.8,
+            "deltaSharesK": -300.0,
+            "aumB": 120.41,
+            "nav": 332.71
+          },
+          {
+            "date": "2026-12-02",
+            "flowM": -201.0,
+            "deltaSharesK": -600.0,
+            "aumB": 121.02,
+            "nav": 334.96
+          },
+          {
+            "date": "2026-12-03",
+            "flowM": 344.9,
+            "deltaSharesK": 1000.0,
+            "aumB": 124.97,
+            "nav": 344.92
+          },
+          {
+            "date": "2026-12-04",
+            "flowM": 204.8,
+            "deltaSharesK": 600.0,
+            "aumB": 123.86,
+            "nav": 341.3
+          },
+          {
+            "date": "2026-12-07",
+            "flowM": 0.0,
+            "deltaSharesK": 0.0,
+            "aumB": 125.76,
+            "nav": 346.55
+          },
+          {
+            "date": "2026-12-08",
+            "flowM": -173.5,
+            "deltaSharesK": -500.0,
+            "aumB": 125.73,
+            "nav": 346.95
+          },
+          {
+            "date": "2026-12-09",
+            "flowM": 173.7,
+            "deltaSharesK": 500.0,
+            "aumB": 126.04,
+            "nav": 347.31
+          }
         ]
       }
     },
@@ -462,6 +622,166 @@ window.BRASSIVO_RADAR_DATA = {
       "allocation": "30%–50%",
       "warnings": [
         "⏳ 靴子未落（不追满）"
+      ]
+    },
+    "gldFlows": {
+      "source": "SSGA SPDR Gold Shares (GLD) 官方日频申赎数据",
+      "updatedAt": "2026-12-10 08:45 CST",
+      "latestDate": "2026-12-09",
+      "nav": 347.31,
+      "sharesM": 362.9,
+      "aumB": 126.04,
+      "flow1dM": 173.7,
+      "flow5dM": 549.9,
+      "flow20dM": -828.6,
+      "flow60dM": -1748.9,
+      "inflowDays20d": 8,
+      "outflowDays20d": 9,
+      "flatDays20d": 3,
+      "streakText": "最新单日净流入",
+      "signal": "🟡 短线回流修复（20日仍负）",
+      "signalKind": "neutral",
+      "recent20": [
+        {
+          "date": "2026-11-11",
+          "flowM": -147.1,
+          "deltaSharesK": -400.0,
+          "aumB": 134.29,
+          "nav": 367.82
+        },
+        {
+          "date": "2026-11-12",
+          "flowM": 0.0,
+          "deltaSharesK": 0.0,
+          "aumB": 129.48,
+          "nav": 354.64
+        },
+        {
+          "date": "2026-11-13",
+          "flowM": 463.5,
+          "deltaSharesK": 1300.0,
+          "aumB": 130.63,
+          "nav": 356.53
+        },
+        {
+          "date": "2026-11-16",
+          "flowM": 213.2,
+          "deltaSharesK": 600.0,
+          "aumB": 130.42,
+          "nav": 355.36
+        },
+        {
+          "date": "2026-11-17",
+          "flowM": 318.2,
+          "deltaSharesK": 900.0,
+          "aumB": 130.06,
+          "nav": 353.51
+        },
+        {
+          "date": "2026-11-18",
+          "flowM": -551.1,
+          "deltaSharesK": -1600.0,
+          "aumB": 126.17,
+          "nav": 344.45
+        },
+        {
+          "date": "2026-11-19",
+          "flowM": -713.8,
+          "deltaSharesK": -2100.0,
+          "aumB": 123.79,
+          "nav": 339.88
+        },
+        {
+          "date": "2026-11-20",
+          "flowM": -425.2,
+          "deltaSharesK": -1300.0,
+          "aumB": 118.7,
+          "nav": 327.08
+        },
+        {
+          "date": "2026-11-23",
+          "flowM": -369.6,
+          "deltaSharesK": -1100.0,
+          "aumB": 121.57,
+          "nav": 336.02
+        },
+        {
+          "date": "2026-11-24",
+          "flowM": -464.8,
+          "deltaSharesK": -1400.0,
+          "aumB": 119.65,
+          "nav": 331.98
+        },
+        {
+          "date": "2026-11-25",
+          "flowM": 63.5,
+          "deltaSharesK": 200.0,
+          "aumB": 114.52,
+          "nav": 317.58
+        },
+        {
+          "date": "2026-11-27",
+          "flowM": 0.0,
+          "deltaSharesK": 0.0,
+          "aumB": 120.07,
+          "nav": 332.98
+        },
+        {
+          "date": "2026-11-30",
+          "flowM": 535.5,
+          "deltaSharesK": 1600.0,
+          "aumB": 121.22,
+          "nav": 334.68
+        },
+        {
+          "date": "2026-12-01",
+          "flowM": -99.8,
+          "deltaSharesK": -300.0,
+          "aumB": 120.41,
+          "nav": 332.71
+        },
+        {
+          "date": "2026-12-02",
+          "flowM": -201.0,
+          "deltaSharesK": -600.0,
+          "aumB": 121.02,
+          "nav": 334.96
+        },
+        {
+          "date": "2026-12-03",
+          "flowM": 344.9,
+          "deltaSharesK": 1000.0,
+          "aumB": 124.97,
+          "nav": 344.92
+        },
+        {
+          "date": "2026-12-04",
+          "flowM": 204.8,
+          "deltaSharesK": 600.0,
+          "aumB": 123.86,
+          "nav": 341.3
+        },
+        {
+          "date": "2026-12-07",
+          "flowM": 0.0,
+          "deltaSharesK": 0.0,
+          "aumB": 125.76,
+          "nav": 346.55
+        },
+        {
+          "date": "2026-12-08",
+          "flowM": -173.5,
+          "deltaSharesK": -500.0,
+          "aumB": 125.73,
+          "nav": 346.95
+        },
+        {
+          "date": "2026-12-09",
+          "flowM": 173.7,
+          "deltaSharesK": 500.0,
+          "aumB": 126.04,
+          "nav": 347.31
+        }
       ]
     }
   },
