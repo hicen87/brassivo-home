@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-10 20:14 CST",
+  "updatedAt": "2026-12-10 22:07 CST",
   "latestDate": "2026-12-10",
   "entries": [
     {
@@ -8,24 +8,13 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "edition": "markets_daily",
       "editionLabel": "Markets Daily",
       "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-12-10 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Markets Daily: Warsh warning（05:54 AM ET）＋ Bloomberg 官网盘前 Markets Wrap（11:24 AM 伦敦 / 06:24 AM ET 实时更新）＋ 12-09 FOMC 决议 / 11 月 CPI 预期 / Nscale & Nvidia 10-Q & Broadcom 财报外部硬数据核验 ＋ 本地 Data/latest_radar.md",
-      "snapshot": "【美股盘前 · 科技领跌后跌幅小幅收敛，AI 融资警报压制风险偏好】：美东 05:54 AM 时，标普 500 期货报 7,219.50（-0.6%），纳指 100 期货报 26,627.25（-1.0%）；至美东 06:24 AM（伦敦 11:24 AM Markets Wrap 最新盘前）跌幅略有收窄，标普 500 期货 -0.4%、纳指 100 期货 -0.6%、道指期货 -0.6%。此前美股期货一度翻红，但在新云算力商 Nscale 宣布暂停 Anthropic 旗舰数据中心建设后全面转跌，AI 基础设施股 CoreWeave、Nebius 与芯片 ETF 同步承压。 ｜ 【跨资产与亚欧联动 · 债市暂停反弹、美元走强、金与比特币承压】： ｜ 债市：10 年期美债收益率在昨晚 FOMC 鹰派点阵图后停滞于 4.95%–4.96%（变动近乎持平，静待美东 08:30 AM 11 月 CPI）；德债 10Y 持平于 3.17%，英债 10Y 持平于 5.11%。",
-      "bdmScore": 39.4,
-      "bdmSummary": "较 12-09 41.0 下修 -1.6 分，跌破 40 分线切入 35–40 偏空承压区间——博通超预期业绩与 10Y 企稳 4.96% 虽阻止了流动性踩踏，但沃什“2027 再加两次 + 不救股市”的制度宣言与 Nscale/Blue Owl 暴露的 AI 融资瓶颈共振，使美股短期仍处于估值重锚与去伪存真的下行压力中）。",
-      "validationWindow": "至 2026-12-18",
-      "highlights": [
-        "【美股盘前 · 科技领跌后跌幅小幅收敛，AI 融资警报压制风险偏好】：美东 05:54 AM 时，标普 500 期货报 7,219.50（-0.6%），纳指 100 期货报 26,627.25（-1.0%）；至美东 06:24 AM（伦敦 11:24 AM Markets Wrap 最新盘前）跌幅略有收窄，标普 500 期货 -0.4%、纳指 100 期货 -0.6%、道指期货 -0.6%。此前美股期货一度翻红，但在新云算力商 Nscale 宣布暂停 Anthropic 旗舰数据中心建设后全面转跌，AI 基础设施股 CoreWeave、Nebius 与芯片 ETF 同步承压。",
-        "【跨资产与亚欧联动 · 债市暂停反弹、美元走强、金与比特币承压】：",
-        "债市：10 年期美债收益率在昨晚 FOMC 鹰派点阵图后停滞于 4.95%–4.96%（变动近乎持平，静待美东 08:30 AM 11 月 CPI）；德债 10Y 持平于 3.17%，英债 10Y 持平于 5.11%。",
-        "外汇：彭博美元现货指数上涨 +0.2%；欧元跌 -0.2% 至 $1.0870，英镑跌 -0.2% 至 $1.3027，日元持平于 161.19，离岸人民币持平于 6.6734。",
-        "大宗与加密：布伦特原油涨 +0.3% 至 $90/桶；现货黄金受美元走强与美联储鹰派路径压制跌 -1.2% 至 $3,786.96/盎司；比特币冲击 $50,000 受挫，下跌 -4.4% 至 $47,802.08。",
-        "亚欧股市：欧洲斯托克 600 指数下跌 -0.5% 至 -0.7%（651.68，科技股领跌）；亚太市场相对独立走强，日经 225 收涨 +0.8%（59,814.04），MSCI 亚太指数 +0.4%（韩国 Kospi 领涨），MSCI 新兴市场 +0.3%。",
-        "【今日核心增量催化】：",
-        "沃什鹰派加息 + 亲手削弱“美联储看跌期权（Fed Put）”：昨日（12-09）FOMC 以 12–0 全票加息 25bp 至 4.00%–4.25%，且最新点阵图中值上调至 2027 年再加息两次至 4.625%（18 名官员中 17 人预计至少再加两次，近半数倾向更激进）。美联储主席 凯文·沃什（Kevin Warsh）无视特朗普公开施压，形容美国经济“强劲且具持续性”，并直言“我不会把自己描述为非常关注股市本身”，迫使华尔街重新定价“无 Fed Put”环境。今晚美东 08:30 AM（北京时间 21:30）将迎来首次硬检验——美国 11 月 CPI（市场预期总体约 3.73% YoY 略有降温、核心约 2.87% YoY 创四个月最小增幅）。",
-        "AI 产业链从“证伪需求”转向“审视买单能力与融资链”：英国新云算力商 Nscale 因与英伟达信用背书谈判延误、IPO 推迟至 2027 年且刚砍掉 Anyscale 收购陷入现金流危机，宣布暂停西弗吉尼亚州 2,250 英亩旗舰数据中心施工（核心支撑其与 Anthropic 的 450 亿美元算力协议）；同日 Blue Owl 据称搁置 250 亿美元 Stack Data Centers 出售案，Citadel Securities 警告 AI 产品价格暴跌（杰文斯悖论衰退），Adobe 因 AI 竞争给出逊于预期的销售指引盘前跌 -5%。但另一端，博通（Broadcom） Q4 营收飙升 97% 至 354 亿美元（其中 AI 芯片营收暴涨 245% 至 223 亿美元）并将 FY27 AI 营收指引上调至 1,250 亿美元，盘前逆势上涨 +2.4%；英伟达（Nvidia） 赶在 SEC 最终死线前提交延期 10-Q 解除即时融资工具失效风险（盘前翻红），但文件明确警告涉台湾不明客户出货可能招致“重大（material）”出口管制罚款，并披露 2025 年 12 月涉新加坡客户 Megaspeed 的联邦大陪审团传票（黄仁勋同意至 FY28 年薪降至 1 美元）。",
-        "跨区资金轮动与实体信用暗涌：管理 5 万亿美元的 UBS 全球财富管理 CIO Mark Haefele 公开表态“被冷落的欧洲股市在 2027 年是比美股更好的押注”；腾讯追加投资 4.48 亿欧元入股亏损游戏商 Ubisoft，刺激后者巴黎大涨 +17%；UPS 遭摩根大通下调评级至低配（盘前 -1.6%）；摩根大通资产管理策略师 Michael Cembalest 发布报告警告美国线上体育博彩合法化正推高个人破产、信用卡拖欠与车贷违约，孕育监管反噬风险。"
-      ],
+      "title": "2026-12-10 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily · 22:00 CPI 落地加更）",
+      "source": "美国劳工统计局（BLS）11 月 CPI 官方实值 ＋ Bloomberg 官网 CPI 后最新版 Markets Wrap（08:50 AM ET）＋ Yahoo Finance 实时跨资产盘面（22:05 CST）＋ 早先 Markets Daily: Warsh warning（05:54 AM ET）",
+      "snapshot": "",
+      "bdmScore": 36.1,
+      "bdmSummary": "较 20:10 盘前 39.4 进一步下修 -3.3 分，较 12-09 41.0 下修 -4.9 分，逼近 35 分强避险边界——11 月 CPI 虽贴近预期且环比转负，但未能打消 1 月再加息预期，三大期指跌幅扩大至 1.0%–1.4%，盘前期待的“利空出尽反抽”已被市场证伪）。",
+      "validationWindow": "",
+      "highlights": [],
       "bilingualEmail": [
         {
           "headingEn": "Headline & Preheader",
@@ -188,28 +177,28 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "Markets Wrap (Pre-Market)",
-          "headingZh": "官网美股盘前复盘",
+          "headingEn": "Markets Wrap (Post-CPI 08:50 AM ET)",
+          "headingZh": "官网美股 CPI 落地后最新复盘",
           "pairs": [
             {
-              "en": "[Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates) (Updated: December 10, 2026 at 7:05 AM GMT+8 / 11:24 AM London) — Stocks: Stoxx Europe 600 -0.5%, S&P 500 futures -0.4%, Nasdaq 100 futures -0.6%, Dow futures -0.6%, MSCI Asia Pacific +0.4%, MSCI EM +0.3% | Currencies: Bloomberg Dollar Spot +0.2%, EUR $1.0870 (-0.2%), JPY 161.19 (unch), CNH 6.6734 (unch), GBP $1.3027 (-0.2%) | Bonds: US 10Y 4.96% (unch), Germany 10Y 3.17% (unch), UK 10Y 5.11% (unch) | Commodities: Brent crude $90 (+0.3%), Spot gold $3,786.96 (-1.2%).",
-              "zh": "[Nscale 凸显 AI 融资紧张，股市下挫：美股盘前 Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates)（伦敦时间 11:24 AM 跨资产快照）——股市：欧股 Stoxx 600 -0.5%，标普 500 期货 -0.4%，纳指 100 期货 -0.6%，道指期货 -0.6%，MSCI 亚太 +0.4%，MSCI 新兴市场 +0.3%｜外汇：彭博美元指数 +0.2%，欧元 $1.0870（-0.2%），日元 161.19（持平），离岸人民币 6.6734（持平），英镑 $1.3027（-0.2%）｜债市：10 年期美债 4.96%（持平），德债 10Y 3.17%（持平），英债 10Y 5.11%（持平）｜大宗商品：布伦特原油 $90（+0.3%），现货黄金 $3,786.96（-1.2%）。"
+              "en": "[Stocks Fall as CPI Does Little to Ease Fed Wagers: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates) (As of 8:50 a.m. New York time / 21:50 CST) — Stocks: S&P 500 futures -1%, Nasdaq 100 futures -1.4%, Dow futures -1.3%, Stoxx Europe 600 -0.7%, MSCI World -0.2% | Currencies: Bloomberg Dollar Spot +0.2%, EUR $1.0850 (-0.4%), GBP $1.3007 (-0.3%), JPY 161.16 (unch) | Bonds: US 10Y 4.94% (-2 bps), US 2Y 4.80% (unch), US 30Y 5.30% (-2 bps), Germany 10Y 3.15% (-3 bps), UK 10Y 5.09% (-2 bps) | Commodities: WTI crude $82.44 (+0.5%), Spot gold $3,776.13 (-1.5%).",
+              "zh": "[CPI 未能缓解美联储加息押注，股市跌幅扩大：CPI 后最新 Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates)（美东 08:50 AM / 北京 21:50 跨资产快照）——股市：标普 500 期货 -1.0%，纳指 100 期货 -1.4%，道指期货 -1.3%，欧股 Stoxx 600 -0.7%，MSCI 全球 -0.2%｜外汇：彭博美元指数 +0.2%，欧元 $1.0850（-0.4%），英镑 $1.3007（-0.3%），日元 161.16（持平）｜债市：10 年期美债 4.94%（-2bp），2 年期美债 4.80%（持平），30 年期美债 5.30%（-2bp），德债 10Y 3.15%（-3bp），英债 10Y 5.09%（-2bp）｜大宗商品：WTI 原油 $82.44（+0.5%），现货黄金 $3,776.13（-1.5%）。"
             },
             {
-              "en": "US stock futures fell, with technology shares leading losses after a pause in a key data center project brought strains in artificial intelligence financing to the fore. Nasdaq futures dropped 0.6%, while those for the S&P 500 were 0.4% lower. Both contracts gave up earlier gains after Nscale Plc, a neocloud that rents computing power, said it halted construction at a site that’s intended to support Anthropic PBC. The firm is facing a cash crunch after delays in securing a credit backstop with Nvidia Corp. and a scrapped initial public offering.",
-              "zh": "美股期货下跌，科技股领跌，此前一项关键数据中心项目暂停施工将人工智能融资紧张推至台前。纳指期货跌 0.6%，标普 500 期货跌 0.4%。在算力租赁新云公司 Nscale Plc 宣布暂停旨在支持 Anthropic PBC 的园区施工后，两大期指均回吐早盘涨幅。由于与英伟达达成信用背书延误以及 IPO 取消，该公司正面临现金流危机。"
+              "en": "Stocks extended losses after the latest inflation data did little to alter bets the Federal Reserve will keep raising rates. Just a day after the Fed deployed its second hike this year, the consumer price index saw a modest decline. S&P 500 futures dropped 1%. Short-dated Treasuries underperformed. The November consumer price figures snapped a streak of outsize monthly advances that have pressured American households and driven deep frustration with the economy. Still, the overall CPI rose 3.7%, while the core measure was up 2.9%.",
+              "zh": "最新通胀数据几乎未能改变市场对美联储继续加息的押注，美股跌幅扩大。就在美联储实施今年第二次加息的次日，消费者物价指数（CPI）仅录得小幅回落。标普 500 期货下跌 1%，短期美债跑输长端。11 月 CPI 终结了此前连续数月令美国家庭承压、引发广泛经济不满的大幅环比上涨，但总体 CPI 同比仍上涨 3.7%，核心 CPI 同比上涨 2.9%。"
             },
             {
-              "en": "The impact rippled through artificial intelligence infrastructure shares. An exchange-traded fund tracking major chip stocks fell in early trading. Nscale peers such as CoreWeave Inc. and Nebius Group NV were also lower. Broadcom Inc. bucked the trend, climbing 2.4% on a forecast-topping sales outlook. Nvidia rose after filing its quarterly financial statements.",
-              "zh": "这一冲击波及整个人工智能基础设施板块。追踪主要芯片股的 ETF 早盘走低，CoreWeave Inc. 与 Nebius Group NV 等 Nscale 同业亦同步下跌。博通（Broadcom Inc.）逆势上涨 2.4%，受益于超预期的销售指引；英伟达在提交季度财报后走高。"
+              "en": "“Thursday’s CPI was in-line with expectations and suggests that inflation is starting to show signs of cooling, but it’s still too high and additional rate hikes from the Federal Reserve are warranted,” said Skyler Weinand at Regan Capital. “Continued inflation strength puts a January hike by the Fed firmly on the table,” said Lindsay Rosner at Goldman Sachs Asset Management. “We still anticipate the Fed to tighten in the new year, with a move in January likely if the next CPI report also comes in hot.”",
+              "zh": "Regan Capital 的 Skyler Weinand 表示：“周四的 CPI 符合预期，显示通胀开始显现降温迹象，但绝对水平依然过高，美联储进一步加息是合理的。”高盛资产管理（Goldman Sachs Asset Management）的 Lindsay Rosner 指出：“持续的通胀韧性使美联储 1 月加息稳稳摆在桌面上。我们仍预计美联储将在新年继续收紧，若下一份 CPI 报告依然偏热，1 月就可能采取行动。”"
             },
             {
-              "en": "“Negative AI headline gets sold first and questioned later, and a construction pause at Nscale’s flagship campus is exactly that kind of headline,” said Dave Mazza at Roundhill Investments. “Nvidia was supposed to be the clearing event, but the market has moved on from whether the demand is real to who is actually writing the checks.”",
-              "zh": "Roundhill Investments 的 Dave Mazza 表示：“市场对负面 AI 头条向来是先抛售、后求证，Nscale 旗舰园区停工正是这类消息。英伟达本应成为风险出清事件，但市场的关注点已经从‘需求是否真实’转移到了‘究竟是谁在真金白银地买单’。”"
+              "en": "The best case for the Fed – and for the markets – is for the headline number to continue to go lower while the Fed raises rates at a measured pace, according to Chris Zaccarelli at Northlight Asset Management. “If the Fed can raise rates every other meeting, or ideally once per quarter, then it’s possible that the economy will keep expanding and inflation can naturally continue to come down,” he said.",
+              "zh": "Northlight Asset Management 的 Chris Zaccarelli 认为，对美联储和市场而言的最佳情景是总体通胀继续走低、同时美联储以温和节奏加息：“如果美联储能够每隔一次会议加息一次，或者理想情况下每季度加息一次，那么经济仍有可能保持扩张，而通胀也能自然回落。”"
             },
             {
-              "en": "“Warsh has given investors little reason to expect falling share prices to interrupt the Fed’s inflation fight,” said Sam North at Etoro UK. “The risk is that inflation requires more restraint than those relatively benign economic forecasts can comfortably accommodate.” Economists project a modest decline in the overall consumer price index, reflecting cheaper fuel costs. Excluding energy and food, core CPI probably posted its smallest increase in four months, according to a survey median. “A softer or even in-line print could be a clearing event for markets,” said Mohit Kumar at Jefferies. “Then we go back to focusing on the AI theme and its implications.”",
-              "zh": "Etoro UK 的 Sam North 表示：“沃什几乎没有给投资者任何理由去期待股市下跌会打断美联储的抗通胀行动。风险在于，通胀可能需要比当前相对温和的经济预测所能承受的更大力度紧缩。”经济学家预计，受燃油价格回落影响，总体 CPI 将小幅回落；调查中值显示剔除能源和食品的核心 CPI 可能录得四个月来最小增幅。Jefferies 的 Mohit Kumar 称：“温和甚至符合预期的数据都可能成为市场的出清事件，随后焦点将重新回到 AI 主题及其影响上。”"
+              "en": "Aside from the economic picture, traders continued to monitor the latest developments surrounding Nvidia Corp.’s turmoil. Chief Executive Officer Jensen Huang will endure another round of tough questioning from US lawmakers, with the House Intelligence committee set to drill deeper into questions around Chinese espionage and protecting cutting-edge American technology. The hearing, set for 2 p.m. Thursday, will be held behind closed doors in a secure room where lawmakers can discuss classified information. Corporate Highlights: Nscale paused construction on its West Virginia Anthropic data center; Broadcom predicted a surge in AI revenue; Adobe gave a weaker-than-expected sales forecast; SpaceX cleared a key land-use hurdle for a $50 billion Arizona data center; Blue Owl is shelving a planned $20–$25 billion sale of Stack Infrastructure’s Asia Pacific data centers.",
+              "zh": "除宏观数据外，交易员继续紧盯英伟达风波的最新进展。首席执行官黄仁勋将于周四美东下午 2:00 面临美国国会议员的新一轮严厉质询，众议院情报委员会将在涉密会议室举行闭门听证会，深入审查对华技术外泄与保护美国尖端科技问题。企业要闻：Nscale 暂停西弗吉尼亚州 Anthropic 数据中心施工；博通预计 AI 算力营收激增；Adobe 给出逊于预期的年度销售指引；SpaceX 在亚利桑那州 500 亿美元数据中心项目扫清关键用地障碍；Blue Owl 搁置估值 200–250 亿美元的 Stack Infrastructure 亚太数据中心出售计划。"
             }
           ]
         }
@@ -236,108 +225,108 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           "text": ""
         },
         {
-          "label": "FOMC 12–0 全票加息至 4.00%–4.25% + 17/18 官员点阵图指向 2027 年至少再加息两次 + 沃什公开否定“股市托底”",
-          "text": "全票通过与点阵图大幅鹰派上修构成极强制度信号——在特朗普高调施压的背景下，沃什用实际行动证明美联储愿容忍股市估值回调作为抗通胀的“附带损害”，彻底抬高了风险资产的隐含折现率。"
+          "label": "11 月 CPI 实值（总体 3.7% YoY / 核心 2.9% YoY / 住房 +0.4% MoM）未能阻断 1 月加息定价 + 2Y 美债死守 4.80%",
+          "text": "尽管能源暴跌（汽油 -8.6%）拉动总体环比降至 -0.1%、核心环比放缓至 +0.2%，但同比仍远高于 2% 目标；高盛资管等机构第一时间将“1 月再加息”摆上桌面，叠加沃什昨日 12–0 全票加息并公开否定“Fed Put”，市场用脚投票把三大期指砸低至 -1.0%～-1.4%，证实“符合预期即利空出尽”的侥幸心理已被击碎。"
         },
         {
-          "label": "Nscale 停建 $450 亿 Anthropic 数据中心 + Blue Owl 搁置 $250 亿 Stack Data Centers 出售",
-          "text": "两起百亿美元级 AI 基础设施融资/退出受阻同时发生，证实 5% 无风险利率平台正在真实切断高杠杆“二线新云/私募数据中心”的资金链；正如 Roundhill 所言，市场焦点已从“AI 需求是不是真的”切换为“究竟谁有真金白银买单”。"
+          "label": "Nscale 停建 $450 亿 Anthropic 数据中心 + Blue Owl 搁置 $200–250 亿 Stack 亚太出售 vs. SpaceX 获批 $500 亿亚利桑那园区",
+          "text": "AI 基础设施融资链正式进入“强者通吃、二线出清”阶段——5% 无风险利率正在切断高杠杆新云与私募退出渠道，只有坐拥顶级自有现金流或资本动员力的巨头才能继续扩张。"
         },
         {
           "label": "博通（AVGO）FY27 AI 营收指引上调至 $1,250 亿（+2.4%）vs. Adobe 销售指引失手（-5%）",
-          "text": "真金白银的财报把 AI 产业链劈成两半——手握超大规模云巨头定制 ASIC 与网络刚需的硬件霸主仍在加速兑现，而传统应用软件龙头已开始在 AI 降价（Citadel 警示）与替代竞争中失血。"
+          "text": "真金白银的财报把 AI 产业链劈成两半——手握超大规模云巨头定制 ASIC 与网络刚需的硬件霸主仍在加速兑现，而传统应用软件龙头已开始在 AI 降价与替代竞争中失血。"
         },
         {
-          "label": "英伟达 10-Q 正式写入“可能面临重大出口管制罚款”与 Megaspeed 联邦大陪审团传票",
-          "text": "虽通过压线交表排除了短期融资工具失效的尾部休克，但将潜在刑事/行政合规风险正式载入 SEC 法定文件，意味着估值折价将伴随后续听证（含今日黄仁勋众院机密听证）长期存在。"
+          "label": "英伟达 10-Q 正式写入“可能面临重大出口管制罚款” + 黄仁勋今日 14:00 众院情报委闭门机密听证",
+          "text": "压线交表虽排除了短期融资工具失效的尾部休克，但法定文件披露的大陪审团传票与今日闭门听证意味着合规估值折价将长期压制估值上限。"
         },
         {
           "label": "潜在妥协聚点（Schelling Point）",
-          "text": "在今晚 11 月 CPI 落地与 12-11 美国政府 CR 停摆截止日 之前，机构资金收敛于“去杠杆二线 AI 融资链与承压软件股 → 聚焦具备自筹现金流的超大规模硬算力/高护城河优质股 + 高息短债/美元防御”的双重避险均衡。"
+          "text": "在 11 月 CPI 确认“降温不够快、1 月加息仍在桌面”后，叠加明日 12-11 美国政府 CR 停摆截止日与今日下午黄仁勋闭门听证，机构资金加速收敛于“回避高杠杆新云/弱软件与无 Fed Put 高估值 Beta → 集中于顶级现金流硬资产 + 高息短债/美元防御”的强防守均衡。"
         }
       ],
       "bdmMatrix": {
-        "scale": "0 = 沃什鹰派紧缩与“无 Fed Put”叠加 AI 融资链断裂/CPI 超预期引爆估值深杀 ｜ 50 = 鹰派美联储+AI 融资警报与博通高增+温和 CPI 预期拉锯震荡 ｜ 100 = 11 月 CPI 显著降温瓦解加息路径 + AI 算力硬需求带动全面风险反转",
+        "scale": "22:00 CPI 落地重算",
         "rows": [
           {
-            "actor": "美联储沃什阵营与货币政策定调（全票加息 + 2027 再加 2 次 + 撤掉 Fed Put）",
-            "stance": "25",
+            "actor": "美联储沃什阵营与“1 月再加息”定价（CPI 3.7%/2.9% 未阻紧缩 + 2Y 死守 4.80%）",
+            "stance": "22",
             "influence": "5",
             "salience": "5",
             "weight": "25",
-            "notes": "12–0 全票加息至 4.00%–4.25%，17/18 官员点阵图指向明年再加至少 2 次；沃什直言不过度关注股市，以强硬抗通胀姿态捍卫独立性，持续压制高估值权益资产"
+            "notes": "12–0 全票加息 + 撤掉 Fed Put 后，11 月 CPI 同比仍处高位，高盛资管与 Regan Capital 直指 1 月加息稳在桌面，短端美债跑输，持续压制高估值权益"
           },
           {
-            "actor": "AI 融资链挤压与软件/应用端承压阵营（Nscale 停工 + Blue Owl 搁置出售 + ADBE -5%）",
+            "actor": "AI 融资链挤压与合规追责阵营（Nscale 停工 + Blue Owl 搁置出售 + ADBE -5% + 黄仁勋闭门听证）",
             "stance": "22",
             "influence": "4",
             "salience": "5",
             "weight": "20",
-            "notes": "Nscale 暂停 $450 亿 Anthropic 园区、Blue Owl 搁置 $250 亿出售、Citadel 警示 AI 降价、Adobe 指引不及预期，暴露高利率下 AI 资本开支传导至融资端与变现端的真实裂痕"
+            "notes": "Nscale 停建 $450 亿园区、Blue Owl 搁置 $200–250 亿亚太出售、Adobe 失手，叠加今日 14:00 黄仁勋众院情报委机密听证，暴露高利率下 AI 融资与合规双重裂痕"
           },
           {
-            "actor": "11 月 CPI 温和预期与美债利率企稳阵营（10Y 4.95%–4.96% + 核心 CPI 料创四月最小涨幅）",
-            "stance": "56",
+            "actor": "通胀环比降温与美债长端喘息阵营（总体环比 -0.1% / 核心环比 +0.2% / 10Y 微降至 4.94%）",
+            "stance": "46",
             "influence": "5",
             "salience": "4",
             "weight": "20",
-            "notes": "美债长端在鹰派 FOMC 后未再大幅破位上冲（10Y 锚定 4.96%），若今晚 08:30 AM 11 月 CPI 符合或低于预期（总体 ~3.73% / 核心 ~2.87%），将为市场提供短期出清与喘息窗口"
+            "notes": "汽油大跌 8.6% 拉动总体环比转负、核心环比自 0.3% 放缓至 0.2%，10Y 微降 2bp 守住 4.94% 未破 5.0%；但住房 +0.4% 与同比粘性导致市场未能触发出清反抽"
           },
           {
-            "actor": "超大规模 AI 硬需求与合规靴子暂落阵营（AVGO AI 指引升至 $1,250 亿 + NVDA 压线交 10-Q）",
+            "actor": "超大规模 AI 硬需求与顶级金主扩产阵营（AVGO $1,250 亿指引 + SpaceX $500 亿园区获批）",
             "stance": "64",
             "influence": "4",
             "salience": "4",
             "weight": "16",
-            "notes": "博通 Q4 营收 $354 亿（AI 芯片 $223 亿 / +245%）并上调 FY27 AI 指引至 $1,250 亿，证伪顶层算力崩塌；英伟达压线提交 10-Q 避免融资违约，但“重大罚款”与大陪审团传票限制其反弹上限"
+            "notes": "博通 Q4 AI 芯片营收暴涨 245% 并上调 FY27 指引至 $1,250 亿，SpaceX 扫清亚利桑那 $500 亿数据中心土地障碍，证伪顶层算力崩塌并强化“龙头通吃”"
           },
           {
-            "actor": "全球资金跨区轮动与实体/信用隐忧阵营（UBS 唱多欧股 + 美元走强/黄金跌 1.2% + UPS 降级）",
-            "stance": "38",
+            "actor": "跨资产流动性抽血与全球轮动阵营（美元升至 104.98 + 现货黄金 -1.5% + 欧股 -0.7%）",
+            "stance": "35",
             "influence": "3",
             "salience": "4",
             "weight": "12",
-            "notes": "美元走强与高利率同步抽血大宗（黄金 -1.2%）与加密资产（BTC -4.4%）；UBS 公开呼吁转向低估值欧股，叠加 UPS 遭降级与博彩消费信用违约警告，分流美股增量买盘"
+            "notes": "美元指数拉升至 104.98、欧元跌 0.4%，抽血大宗（现货黄金 -1.5%）与全球风险偏好；UBS 喊多欧股与实体信用隐忧（UPS 降级/博彩违约）分流美股买盘"
           }
         ]
       },
       "putnam": [
         {
-          "label": "国际与商业牌桌（AI 产业链“金主分层”取代“普涨信仰”）",
-          "text": "商业牌桌在过去 24 小时完成了关键范式切换。博通（AVGO）245% 的 AI 芯片增速证明，谷歌、微软、亚马逊、Meta 等坐拥千亿自由现金流的超大规模巨头（Hyperscalers）的定制芯片投入依然坚挺；但 Nscale 停建 Anthropic 旗舰园区、Blue Owl 搁置 250 亿美元数据中心退出以及 Adobe 销售指引失手同时证明，依赖外部债市/私募股权加杠杆的“新云（Neocloud）”与被 AI 降价冲击的传统软件商，在 5% 利率环境下正在失去 Win-Set。与此同时，中国信贷市场抛售担忧与欧洲股市的估值折价诉求（UBS 喊多欧股），也在加剧全球跨资产资金的再平衡摩擦。"
+          "label": "国际与商业牌桌（AI 产业链“顶级金主 vs. 二线新云”彻底决裂）",
+          "text": "博通（AVGO）245% AI 芯片增速与 SpaceX 获批 500 亿美元亚利桑那数据中心证明，顶级自有资本/超大规模巨头的硬算力开支依然强劲；但 Nscale 停建 Anthropic 旗舰园区、Blue Owl 搁置 200–250 亿美元亚太数据中心退出以及 Adobe 销售指引失手同时证明，依赖外部债市与私募杠杆的二线新云和弱变现软件正在 5% 利率下失去 Win-Set。"
         },
         {
-          "label": "国内政治牌桌（“央行独立性防线”硬顶白宫施压 + 执法与财政双重紧箍咒）",
-          "text": "沃什在特朗普公开喊话降息次日以 12–0 全票加息 并强硬表态不盯股市，本质上是在国内政治牌桌划下了一条不可退让的制度独立性红线——只要通胀尚未回落至目标区间，白宫越施压，FOMC 就越难给市场释放“宽松幻想”。叠加英伟达 10-Q 揭露的联邦大陪审团传票与潜在“重大”出口管制罚款（今日黄仁勋还将出席众院情报委机密听证），以及明日（12-11）到期的美国联邦政府临时拨款（CR）停摆死线，华盛顿短期内只有紧缩与监管约束，缺乏对美股友好的政策交集。"
+          "label": "国内政治牌桌（“1 月再加息”紧箍咒 + 国会机密听证 + CR 停摆死线三重夹击）",
+          "text": "11 月总体 CPI 3.7%、核心 2.9% 的实值让沃什阵营握有充分的“抗通胀继续加息”正当性，彻底封死了白宫施压降息的政治空间；叠加今日美东 14:00 黄仁勋出席众议院情报委员会闭门机密听证会、以及明日（12-11）到期的联邦政府临时拨款（CR）停摆截止日，华盛顿短期内只有紧缩、合规追责与财政博弈，缺乏任何对美股友好的政策交集。"
         },
         {
           "label": "时间窗口与缓和判定",
-          "text": "今日盘前纳指期货从 -1.0% 收敛至 -0.6%，反映市场正在等待美东 08:30 AM 11 月 CPI 给出阶段性裁判。若 CPI 符合或低于预期（核心创四个月最小涨幅），市场有望迎来短暂的“事件出清式技术反抽”；但考虑到下周 12-17～18 欧/英/日三大央行接力加息周 与 12-14～15 迈阿密 G20 / 特习会 仍在前路，真正的趋势性 Win-Set 仍未打开，反弹中结构分化（剔除高杠杆 AI 与弱现金流标的）仍是主旋律。"
+          "text": "21:30 CPI 落地后美股期货反跌至 -1.0%～-1.4%，说明市场尚未完成对“无 Fed Put + 2027 连续加息”的充分定价。在明日 12-11 CR 投票、12-14～15 迈阿密 G20 / 特习会 与下周 12-17～18 欧/英/日三大央行接力加息周 全部落地前，趋势性 Win-Set 仍处于关闭状态，严守防守仓位与不追高纪律。"
         }
       ],
       "tetlock": {
-        "baseRate": "历史统计显示，当美联储在紧缩周期中给出超预期鹰派点阵图、主动否定“Fed Put”，且领涨主题（AI）同步出现百亿美元级融资链停工案例时，即便次日通胀数据贴近预期，美股在随后 1–2 周内走出“CPI 落地后短暂企稳反抽，但整体维持估值受压与剧烈结构分化（强现金流龙头抗跌、高杠杆/弱变现标的继续寻底）”的历史基准概率约为 50%；因通胀黏性超预期、AI 信用传染或政府停摆/全球央行联手加息引发二次破位下杀的概率约 35%–40%；因核心通胀显著回落直接瓦解央行加息路径并带动全面轧空反转的概率仅 10%–15%。",
+        "baseRate": "历史统计显示，当美联储在紧缩周期中刚完成鹰派加息并否定“Fed Put”，而次日公布的 CPI 虽贴近预期却未能阻止大行定价“下月继续加息”、导致股指期货在数据后加速下挫 >1% 时，随后 1–2 周内走出“估值受压延续弱势寻底与剧烈结构分化”的概率约 45%–50%；叠加财政停摆死线或全球央行联合加息触发二次流动性深杀的概率升至 40% 左右；仅凭能源拖累环比转负就在一周内反转开启单边逼空行情的概率不足 10%–12%。",
         "scenarios": [
           {
             "kind": "base",
             "label": "基准情景",
-            "prob": 50,
-            "headline": "11 月 CPI 贴近预期提供短期喘息，但“无 Fed Put + AI 融资分化”压制大盘延续弱势震荡与结构洗牌",
-            "detail": "今晚 11 月总体 CPI 约 3.7%、核心 CPI 创四个月最小增幅，10Y 维持在 4.85%–5.02% 区间窄幅拉锯；博通（AVGO）等硬需求龙头稳住半导体局部信心，但新云融资警报（Nscale/CoreWeave）、软件承压（ADBE）与英伟达合规折价压制纳指弹性，大盘在 12-11 CR 压线过关后转入防御型宽幅震荡。"
+            "prob": 48,
+            "headline": "CPI 未能触发出清反抽，大盘在高利率与“无 Fed Put”压制下延续弱势震荡与极致结构洗牌",
+            "detail": "10Y 美债维持在 4.90%–5.02% 高位拉锯，短端 2Y 锁定 4.80% 附近反映 1 月加息风险；资金持续撤离二线新云（Nscale/CoreWeave）与承压软件（ADBE），向顶级现金流龙头与高息短债收缩，大盘在 12-11 CR 压线过关后转入弱势宽幅磨底。"
           },
           {
             "kind": "bear",
             "label": "空头情景",
-            "prob": 38,
-            "headline": "CPI 反弹或 AI 新云信用/出口管制追责升级，叠加停摆与央行加息周触发二次深杀",
-            "detail": "若今晚 11 月 CPI ≥3.9% 坐实沃什鹰派立场、推动 10Y 重返 5.05% 上方，或 Nscale 停工触发 Anthropic 解约与私募信贷连锁估值重估、叠加密集央行加息周（12-17/18 ECB/BoE/BoJ）引发全球流动性收紧，美股将在“无 Fed Put”背景下加速估值出清。"
+            "prob": 42,
+            "headline": "1 月加息定价升温叠加黄仁勋听证/CR 停摆/全球央行联手加息，触发流动性二次深杀",
+            "detail": "若今日 14:00 闭门听证后传出更严厉对华芯片追责风声、明日 CR 陷入停摆僵局，或下周 12-17/18 欧英日三大央行联手加息抽走全球流动性、推升 10Y 突破 5.05%，美股将在“无 Fed Put”环境下加速估值出清。"
           },
           {
             "kind": "bull",
             "label": "多头情景",
-            "prob": 12,
-            "headline": "CPI 显著低于预期瓦解 2027 鹰派点阵图，配合硬算力盈利韧性触发空头回补",
-            "detail": "若今晚总体 CPI 跌至 ≤3.5% 且核心明显走弱，迫使利率互换大幅削减 2027 加息定价、10Y 顺势跌破 4.80%，叠加台积电（TSM）11 月营收与博通指引验证超大规模 AI 资本开支无虞，空头回补将驱动优质大盘科技股走出年末修复行情。"
+            "prob": 10,
+            "headline": "市场逐步消化核心 CPI 环比放缓至 0.2% 的边际缓和，叠加 CR 过关与硬算力业绩支撑触发超跌修复",
+            "detail": "若后续 10Y 顺势跌破 4.85%、CR 顺利延期且 G20 释放经贸缓和信号，叠加博通/TSM 业绩验证顶层 AI 资本开支无虞，超跌优质大盘科技股有望迎来年末技术修复。"
           }
         ]
       },
