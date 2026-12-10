@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-09 07:39 CST",
-  "asOf": "2026-12-09",
+  "updatedAt": "2026-12-11 07:39 CST",
+  "asOf": "2026-12-11",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 5.02% 处 ≥4.80% 高压区且临近 12-09 美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报，大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 5.02% 处 ≥4.80% 高压区且临近 12-14 迈阿密 G20 领导人峰会 & 中美“特习会”，大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -18,7 +18,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   },
   "macroAnchor": {
     "us10y": "5.02%",
-    "note": "10Y 美债基准 · 下个焦点：12-09 美联储 FOMC 议息落地（头号建仓触发窗）& 博通（AVGO）/ Adobe（ADBE）盘后财报"
+    "note": "10Y 美债基准 · 下个焦点：12-14 迈阿密 G20 领导人峰会 & 中美“特习会”"
   },
   "summary": {
     "equityPct": 33.51,
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 33.51,
       "maxWeightPct": 45.0,
-      "radarStatus": "70.8 看多 · 合理分批配置区（隐含 13.0%）",
+      "radarStatus": "70.8 看多 · 高性价比击球区（隐含 13.3%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -84,7 +84,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "66.6 看多（等回踩） · 合理分批配置区（隐含 11.0%）",
+      "radarStatus": "66.6 看多（等回踩） · 合理分批配置区（隐含 11.1%）",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "65.7 看多 · 合理分批配置区（隐含 12.4%）",
+      "radarStatus": "65.7 看多 · 高性价比击球区（隐含 12.5%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "64.9 中性（临界看多） · 合理分批配置区（隐含 12.9%）",
+      "radarStatus": "64.9 中性（临界看多） · 合理分批配置区（隐含 13.1%）",
       "radarLink": "/radar/#GOOG"
     },
     {
@@ -120,7 +120,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "62.5 中性 · 合理分批配置区（隐含 13.8%）",
+      "radarStatus": "62.5 中性 · 合理分批配置区（隐含 14.0%）",
       "radarLink": "/radar/#AMZN"
     },
     {
@@ -132,7 +132,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "61.8 中性 · 透支高估区（隐含 8.5%） · ⚠️超买",
+      "radarStatus": "61.8 中性 · 透支高估区（隐含 8.6%）",
       "radarLink": "/radar/#AAPL"
     }
   ],
@@ -201,7 +201,13 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "date": "2026-12-11（周五 · 12-08 升级）",
       "event": "美国联邦政府临时拨款法案（CR）到期（停摆最后期限）",
       "kind": "周中补录事件",
-      "plan": "两党围绕伊朗军事行动拨款条款拉锯，特朗普 12-08 公开威胁若放任停摆将从亚欧非撤军并削减援乌；若压线通过短期 CR（延至 2027 年初）则维持 12-09 后既定分批建仓节奏，若触发停摆砸出情绪黄金坑则优先观察双门禁美股卖压衰竭、严守分批纪律不梭哈。"
+      "plan": "两党围绕伊朗军事行动拨款条款拉锯，特朗普 12-08 公开威胁若放任停摆将从亚欧非撤军并削减援乌；最新进展（12-11）：参议院决定搁置五角大楼紧急拨款、周五改就众院已高票通过的精简版 CR（延至 2027-03-19）表决，停摆风险显著降温；若顺利过关则维持分批节奏，严守分批纪律不梭哈。"
+    },
+    {
+      "date": "2026-12-11～12-18（未来数日 · 12-11 补录）",
+      "event": "美国国会推进国防法案（NDAA）对华芯片与 AI 出口限制条款表决（荷兰联合欧洲反对、中方警告反制）",
+      "kind": "周中补录事件",
+      "plan": "荷兰政府担忧 ASML 对华销售受限正联合欧洲盟友施压反对，中方正式警告若美方推进立法将采取反制措施，叠加英伟达新推“区域云整机所有权留存”与 Bernstein 预警台积电 Q4 或受出口新规扰动；直接评估对 TSM 及硬件/301 关税高敏感子因子的估值冲击，待立法与 12-17 卢特尼克听证靴子落地、价格面确认卖压衰竭后再评估 TSM 建仓，严守同因子 ≤35% 上限。"
     },
     {
       "date": "2026-12-14～12-15（下下周一至二）",
