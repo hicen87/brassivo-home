@@ -141,25 +141,51 @@
 
   const getStockHistory = (ticker, weekIdx) => {
     const tk = String(ticker || "").toUpperCase();
-    const raw = [];
-    for (let i = weekIdx; i < weeks.length; i++) {
+    const byDate = new Map();
+    for (let i = weeks.length - 1; i >= weekIdx; i--) {
       const w = weeks[i];
       const hit = (w.stocks || []).find((s) => String(s.ticker || "").toUpperCase() === tk);
       if (hit) {
-        raw.push({
-          date: w.date,
-          fourDimScore: hit.fourDimScore ?? null,
-          bdmScore: hit.bdmScore ?? null,
-        });
+        // For weekIdx === 0 when dailyHistory overlays the latest snapshot, keep the weekly baseline node first
+        // only if dailyScoreDate > w.date, then append daily nodes cleanly.
+        if (i === 0 && Array.isArray(hit.dailyHistory) && hit.dailyHistory.length && hit.dailyScoreDate && hit.dailyScoreDate > w.date) {
+          if (hit.weeklyBase && (hit.weeklyBase.fourDimScore != null || hit.weeklyBase.bdmScore != null)) {
+            byDate.set(w.date, {
+              date: w.date,
+              fourDimScore: hit.weeklyBase.fourDimScore ?? null,
+              bdmScore: hit.weeklyBase.bdmScore ?? null,
+              isDaily: false,
+            });
+          }
+          for (const d of hit.dailyHistory) {
+            if (d?.date) {
+              byDate.set(d.date, {
+                date: d.date,
+                fourDimScore: d.fourDimScore ?? null,
+                bdmScore: d.bdmScore ?? null,
+                isDaily: true,
+              });
+            }
+          }
+        } else {
+          byDate.set(w.date, {
+            date: w.date,
+            fourDimScore: hit.fourDimScore ?? null,
+            bdmScore: hit.bdmScore ?? null,
+            isDaily: false,
+          });
+        }
       }
     }
-    const historyAsc = [...raw].reverse();
+    const historyAsc = [...byDate.values()]
+      .sort((a, b) => String(a.date).localeCompare(String(b.date)))
+      .slice(-10);
     let fourDimDelta = null;
     let bdmDelta = null;
     let prevDate = "";
-    if (raw.length >= 2) {
-      const curr = raw[0];
-      const prev = raw[1];
+    if (historyAsc.length >= 2) {
+      const curr = historyAsc[historyAsc.length - 1];
+      const prev = historyAsc[historyAsc.length - 2];
       prevDate = prev.date;
       if (curr.fourDimScore != null && prev.fourDimScore != null) {
         fourDimDelta = Number((curr.fourDimScore - prev.fourDimScore).toFixed(1));
@@ -168,7 +194,7 @@
         bdmDelta = Number((curr.bdmScore - prev.bdmScore).toFixed(1));
       }
     }
-    return { historyAsc, fourDimDelta, bdmDelta, prevDate, isNew: raw.length <= 1 };
+    return { historyAsc, fourDimDelta, bdmDelta, prevDate, isNew: historyAsc.length <= 1 };
   };
 
   const renderStockLedgerStrip = (stock, weekIdx) => {
@@ -178,7 +204,7 @@
     return `
       <div class="bdm-ledger-strip" style="margin-top:12px">
         <div class="bdm-ledger-head">
-          <span>个股四维 &amp; BDM 周度历史台账（共 ${escapeHTML(hist.length)} 期）</span>
+          <span>个股四维 &amp; BDM ${stock.dailyScoreDate ? `历史台账（持仓日频快变量 · 截至 ${escapeHTML(stock.dailyScoreDate)} · 共 ${escapeHTML(hist.length)} 期）` : `周度历史台账（共 ${escapeHTML(hist.length)} 期）`}</span>
           ${histInfo.isNew
             ? `<span class="bdm-delta-pill is-flat">新入池基线 · 下周更新起呈现周环比</span>`
             : `<span class="bdm-delta-pill ${deltaClass(histInfo.fourDimDelta)}">四维环比 ${escapeHTML(formatDelta(histInfo.fourDimDelta))} ｜ BDM 环比 ${escapeHTML(formatDelta(histInfo.bdmDelta))}（较 ${escapeHTML((histInfo.prevDate || "").slice(5))}）</span>`}

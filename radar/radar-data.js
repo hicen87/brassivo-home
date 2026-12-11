@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-11 23:00 CST",
+  "updatedAt": "2026-12-11 23:02 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-11",
@@ -833,10 +833,10 @@ window.BRASSIVO_RADAR_DATA = {
           "overboughtWarning": "",
           "impliedReturn": "13.3%",
           "currentZone": "高性价比击球区（隐含 13.3%）",
-          "fourDimScore": 70.8,
+          "fourDimScore": 69.5,
           "fourDimVerdict": "看多",
-          "bdmScore": 56.6,
-          "bdmVerdict": "偏多",
+          "bdmScore": 52.8,
+          "bdmVerdict": "中性偏多",
           "positioning": "微软（70.8 看多 / BDM 57.2）位居美股第一梯队榜首——现价 $450.00 已正式落入高性价比击球区（日 RSI 27.1 超卖、贴近 MA200），12-09 FOMC 靴子落地后为头号优先评估标的。",
           "metrics": [
             {
@@ -1024,9 +1024,22 @@ window.BRASSIVO_RADAR_DATA = {
             "sub": "-34% 折价",
             "tone": "discount"
           },
+          "weeklyBase": {
+            "fourDimScore": 70.8,
+            "bdmScore": 56.6
+          },
+          "dailyScoreDate": "2026-12-11",
+          "dailyScoreNote": "12-10 CPI 3.7% 引发抛售收 $441.60（-3.56%，日 RSI 32.2 中性偏超卖，保守 PE 23.1x 较 5Y 中枢折价 34%）；今晚油价暴跌 5% 带动 10Y 跌破 4.90% 至 4.88%，长坡与双门禁完好，短线受 1 月加息预期与大行入熊情绪压制",
+          "dailyHistory": [
+            {
+              "date": "2026-12-11",
+              "fourDimScore": 69.5,
+              "bdmScore": 52.8
+            }
+          ],
           "positionHint": "参考水位 30%–50%（左侧底仓）",
           "rank": 1,
-          "tier": "第一梯队"
+          "tier": "第二梯队"
         },
         {
           "ticker": "BRK.A",
