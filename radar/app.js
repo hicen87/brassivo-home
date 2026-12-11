@@ -299,6 +299,22 @@
     return "US";
   };
 
+  const renderStackedVal = (rawVal) => {
+    const s = String(rawVal || "—").trim();
+    if (!s || s === "—") return `<span class="eps-none">—</span>`;
+    const parts = s.split(/\s*\/\s*/);
+    if (parts.length >= 2) {
+      return `<div class="val-stack"><strong class="val-top">${escapeHTML(parts[0])}</strong><small class="val-sub">${escapeHTML(parts.slice(1).join(" / "))}</small></div>`;
+    }
+    return `<div class="val-stack"><strong class="val-top">${escapeHTML(s)}</strong></div>`;
+  };
+
+  const renderVal5y = (val5y) => {
+    if (!val5y || !val5y.top) return `<span class="eps-none">—</span>`;
+    const toneCls = val5y.tone === "discount" ? "is-discount" : (val5y.tone === "premium" ? "is-premium" : "is-fair");
+    return `<div class="val-stack"><span class="val-5y-top">${escapeHTML(val5y.top)}</span>${val5y.sub ? `<span class="val-5y-pill ${toneCls}">${escapeHTML(val5y.sub)}</span>` : ""}</div>`;
+  };
+
   const renderMarketBoard = (meta, marketStocks, active) => {
     const sorted = [...marketStocks].sort((a, b) => {
       const sa = a.fourDimScore ?? -1;
@@ -315,7 +331,8 @@
         <td><span class="tier-pill bench-tier">大盘锚</span></td>
         <td class="stock-cell"><strong>${escapeHTML(bench.ticker)}</strong><small>${escapeHTML(bench.name)}</small></td>
         <td class="num"><strong>${escapeHTML(bench.price)}</strong>${bench.changePct ? `<br><small class="bench-chg">${escapeHTML(bench.changePct)}</small>` : ""}</td>
-        <td class="num"><strong>${escapeHTML(bench.pe)}</strong></td>
+        <td class="num">${renderStackedVal(bench.pe)}</td>
+        <td class="num"><span class="eps-none">—</span></td>
         <td class="num"><span class="eps-none">—</span></td>
         <td><span class="eps-none">市场基准（不计入排名）</span></td>
         <td class="num"><span class="eps-none">大盘参照</span></td>
@@ -342,6 +359,7 @@
                 <th>标的</th>
                 <th>SA 现价</th>
                 <th>核心估值锚</th>
+                <th>5Y 中枢</th>
                 <th>ROIC / ROE</th>
                 <th>四维得分</th>
                 <th>BDM 均衡</th>
@@ -368,7 +386,8 @@
                     <td><span class="tier-pill ${tierClass(s.tier)}">${escapeHTML(s.tier)}</span></td>
                     <td class="stock-cell"><strong>${escapeHTML(s.ticker)}</strong><small>${escapeHTML(s.name)}</small></td>
                     <td class="num"><strong>${escapeHTML(s.price)}</strong></td>
-                    <td class="num">${escapeHTML(s.pe)}</td>
+                    <td class="num">${renderStackedVal(s.pe)}</td>
+                    <td class="num">${renderVal5y(s.val5y)}</td>
                     <td class="num">${escapeHTML(s.roic)}</td>
                     <td class="metric-cell">
                       <div class="metric-top"><strong>${s.fourDimScore != null ? escapeHTML(s.fourDimScore.toFixed(1)) : "—"}</strong><span class="verdict-tag ${verdictClass(s.fourDimVerdict)}">${escapeHTML(s.fourDimVerdict || "—")}</span></div>

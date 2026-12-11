@@ -227,6 +227,14 @@ footer a{text-decoration:underline;text-underline-offset:3px}
 .gld-flow-bar.is-neg{top:50%;background:#dc2626}
 .gld-flow-bar.is-zero{top:calc(50% - 1px);background:#cbd5e1}
 .gld-flow-axis{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px;font:500 11px/1.35 var(--sans);color:var(--muted);flex-wrap:wrap}
-@media(max-width:960px){.page-shell{padding:0 12px 24px}.ranking-table{font-size:11.5px}.ranking-table th,.ranking-table td{padding:8px 5px}.ranking-table th:nth-child(2),.ranking-table td:nth-child(2),.ranking-table th:nth-child(6),.ranking-table td:nth-child(6){display:none}.score-bar{width:46px}.eps-badge-sub{display:none}.num{white-space:normal}.gld-flow-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.val-stack{display:flex;flex-direction:column;gap:2px;line-height:1.25;white-space:nowrap}
+.val-top{font-size:12.5px;font-weight:700;color:var(--ink)}
+.val-sub{font-size:11px;color:var(--muted);font-weight:500}
+.val-5y-top{font-size:11.5px;font-weight:600;color:var(--ink-soft)}
+.val-5y-pill{display:inline-flex;align-items:center;width:fit-content;padding:1px 6px;border-radius:999px;font-size:10.5px;font-weight:600;line-height:1.35}
+.val-5y-pill.is-discount{background:#dcfce7;color:#166534}
+.val-5y-pill.is-premium{background:#fee2e2;color:#991b1b}
+.val-5y-pill.is-fair{background:#f1f5f9;color:#475569}
+@media(max-width:960px){.page-shell{padding:0 12px 24px}.ranking-table{font-size:11.5px}.ranking-table th,.ranking-table td{padding:8px 5px}.ranking-table th:nth-child(2),.ranking-table td:nth-child(2),.ranking-table th:nth-child(7),.ranking-table td:nth-child(7){display:none}.score-bar{width:46px}.eps-badge-sub{display:none}.num{white-space:normal}.gld-flow-kpis{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:860px){.intro-grid,.kpi-strip,.zones-grid,.two-col,.scenario-grid{grid-template-columns:1fr}.kpi-strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.page-shell{padding:0 10px 22px}.page-intro{padding:26px 0 20px}.detail-card{padding:16px}.detail-head h3{font-size:21px}.metric-grid{grid-template-columns:1fr}.ranking-table th:nth-child(5),.ranking-table td:nth-child(5),.ranking-table th:nth-child(8),.ranking-table td:nth-child(8){display:none}.ranking-table th,.ranking-table td{padding:8px 4px;font-size:11px}.score-bar{display:none}}

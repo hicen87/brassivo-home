@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-11 22:38 CST",
+  "updatedAt": "2026-12-11 23:00 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-11",
@@ -1019,6 +1019,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 35.0x",
+            "sub": "-34% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 30%–50%（左侧底仓）",
           "rank": 1,
           "tier": "第一梯队"
@@ -1228,6 +1233,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PB 1.42x",
+            "sub": "+11% 溢价",
+            "tone": "premium"
+          },
           "positionHint": "参考水位 30%–50%（逢跌分批）",
           "rank": 2,
           "tier": "第二梯队"
@@ -1437,6 +1447,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 23.7x",
+            "sub": "-7% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 30%–50%（左侧底仓）",
           "rank": 3,
           "tier": "第二梯队"
@@ -1646,6 +1661,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 23.8x",
+            "sub": "-18% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 15%–30%（轻仓观察）",
           "rank": 4,
           "tier": "观察梯队"
@@ -1855,6 +1875,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 44.8x",
+            "sub": "-44% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 15%–30%（轻仓观察）",
           "rank": 5,
           "tier": "观察梯队"
@@ -2064,6 +2089,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 33.9x",
+            "sub": "+12% 溢价",
+            "tone": "premium"
+          },
           "positionHint": "建议水位 0%（不追高）",
           "rank": 6,
           "tier": "观察梯队"
@@ -2273,6 +2303,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 13.3x",
+            "sub": "+11% 溢价",
+            "tone": "premium"
+          },
           "positionHint": "参考水位 30%–50%（逢跌分批）",
           "rank": 1,
           "tier": "第一梯队"
@@ -2482,6 +2517,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 18.4x",
+            "sub": "-37% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 30%–50%（左侧底仓）",
           "rank": 2,
           "tier": "第二梯队"
@@ -2691,6 +2731,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PB 0.85x",
+            "sub": "-8% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 30%–50%（逢跌分批）",
           "rank": 3,
           "tier": "第二梯队"
@@ -2900,6 +2945,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y PE 29.0x",
+            "sub": "-20% 折价",
+            "tone": "discount"
+          },
           "positionHint": "参考水位 15%–30%（轻仓观察）",
           "rank": 4,
           "tier": "观察梯队"
@@ -3109,6 +3159,11 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             }
           ],
+          "val5y": {
+            "top": "5Y 股息 3.6%",
+            "sub": "-0.3pp 偏低",
+            "tone": "premium"
+          },
           "positionHint": "建议水位 0%（不追高）",
           "rank": 5,
           "tier": "观察梯队"
