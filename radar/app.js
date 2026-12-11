@@ -358,7 +358,7 @@
         <td class="stock-cell"><strong>${escapeHTML(bench.ticker)}</strong><small>${escapeHTML(bench.name)}</small></td>
         <td class="num"><strong>${escapeHTML(bench.price)}</strong>${bench.changePct ? `<br><small class="bench-chg">${escapeHTML(bench.changePct)}</small>` : ""}</td>
         <td class="num">${renderStackedVal(bench.pe)}</td>
-        <td class="num"><span class="eps-none">—</span></td>
+        <td class="num">${renderVal5y(bench.val5y)}</td>
         <td class="num"><span class="eps-none">—</span></td>
         <td><span class="eps-none">市场基准（不计入排名）</span></td>
         <td class="num"><span class="eps-none">大盘参照</span></td>

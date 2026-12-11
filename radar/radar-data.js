@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-11 23:02 CST",
+  "updatedAt": "2026-12-11 23:17 CST",
   "latestDate": "2026-12-05",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-11",
@@ -33,6 +33,11 @@ window.BRASSIVO_RADAR_DATA = {
         "price": "$703.50",
         "changePct": "-2.93%",
         "pe": "TTM 21.8x / Fwd 17.5x",
+        "val5y": {
+          "top": "5Y Fwd 19.8x",
+          "sub": "-11% 折价",
+          "tone": "discount"
+        },
         "trend": "空头排列",
         "rsi": "日 RSI 35.7 中性偏超卖",
         "overboughtWarning": ""
@@ -46,6 +51,11 @@ window.BRASSIVO_RADAR_DATA = {
         "price": "$46.66",
         "changePct": "-1.12%",
         "pe": "TTM 10.7x / Fwd 9.6x",
+        "val5y": {
+          "top": "5Y Fwd 10.5x",
+          "sub": "-9% 折价",
+          "tone": "discount"
+        },
         "trend": "空头排列",
         "rsi": "日 RSI 37.8 中性偏超卖",
         "overboughtWarning": ""
@@ -57,6 +67,11 @@ window.BRASSIVO_RADAR_DATA = {
         "price": "$29.87",
         "changePct": "-0.76%",
         "pe": "TTM 14.1x / Fwd 11.5x",
+        "val5y": {
+          "top": "5Y PE 12.8x",
+          "sub": "+10% 溢价",
+          "tone": "premium"
+        },
         "trend": "空头排列",
         "rsi": "日 RSI 42.0 中性",
         "overboughtWarning": ""
