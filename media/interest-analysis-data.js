@@ -1,7 +1,352 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-11 20:14 CST",
-  "latestDate": "2026-12-11",
+  "updatedAt": "2026-12-14 07:39 CST",
+  "latestDate": "2026-12-14",
   "entries": [
+    {
+      "id": "2026-12-14-asia_morning",
+      "date": "2026-12-14",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 07:35 CST",
+      "title": "2026-12-14 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
+      "source": "英文 Bloomberg Morning Briefing Asia（Xi comes to town，05:34 送达）＋ Bloomberg 官网 Markets Wrap（US Stock Futures Open Higher, Oil Holds Losses: Markets Wrap，06:06 GMT+8）＋ 中文 彭博财经早茶（G20 峰会难有大成果；华为昇腾出货量突破百万，07:17 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-12 06:15 快照）",
+      "snapshot": "",
+      "bdmScore": 36.1,
+      "bdmSummary": "较上周五 12-11 的 33.7 回升 +2.4 分，由「高压偏空分化区（25–35）」微幅修复至 「谨慎防御震荡区（35–45）」下沿；边际回暖源于美国 CR 签署避停摆、布油跌破 $85 缓释通胀、纽约联储重启 $100 亿 RMP 及特习会前农产品善意，但全球三大央行加息周、OpenAI 企业端营收大降 42% 与中美科技/资本脱钩升级仍牢牢压制反弹天花板）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条主线：习近平抵迈阿密出席 G20 并将会晤特朗普，白宫淡化成果预期且拒在芯片管制让步：",
+        "“经贸善意 × 科技硬碰”双轨格局确立：中国国家主席习近平已抵达佛罗里达迈阿密出席 12-14～15 日 G20 领导人峰会，特朗普将于周二峰会尾声设私人晚宴款待习近平（今年第四次中美元首会晤）。外交官员提前淡化外界对重大贸易协议或 AI 合作协议的期待；会晤前夕，中粮集团（COFCO）据悉订购至少两船美国高粱，被视为北京释放善意信号；同时中国商务部近日约谈通用汽车等美国车企，提醒勿做有损中美经贸关系稳定之事。",
+        "华盛顿科技与国安执法持续加码：美国贸易代表格里尔（Jamieson Greer）公开无视中方对芯片限制的反制威胁，强硬表态即便力求稳定对华关系、美国也绝不在国家安全与芯片出口管制上让步。与此同时，美国正式对量子计算技术实施出口限制，并以国家安全为由启动电池及其衍生品进口调查；美国财长贝森特（Scott Bessent）亦宣称美方对伊朗的封锁已实质切断德黑兰对中国的石油出口。资本层面，中投公司（CIC）据悉已告知黑石（Blackstone）、贝莱德（BlackRock）等美国资管巨头，将暂停通过其开展新增涉美私募市场投资，并探讨把更多资金转向欧洲与亚洲市场。",
+        "AI 商业化证伪警报叠加联储鹰派重申，美联储同步重启 $100 亿短债购债护盘年末流动性：",
+        "OpenAI 营收失手引爆华尔街审慎情绪：《华尔街日报》周末披露，OpenAI 11 月几乎所有业务条线均落后于 Q4 内部营收目标，其中企业级产品销售额低于预期高达 42%（年化营收在 10–11 月徘徊于约 $500 亿停滞不前，较内部预期低约 20%，受 GPT-6.2 商业反响平淡及 Anthropic 竞争拖累）。OpenAI 紧急推出新版模型 GPT-6.3 Astra 以降本并强化编程与专业工作表现；微软总裁 Brad Smith 公开呼吁美国国会加快推进 AI 立法监管；多位华尔街策略师警示，在通胀黏性与 AI 融资担忧未散前，美股真正反弹或许还需要更深一轮洗盘。",
+        "全球央行“同步鹰派加息周”与纽约联储技术性护盘并行：芝加哥联储行长古尔斯比（Goolsbee）警告美联储抗通胀行动可能已落后于形势，暗示未来或需更激进加息；明尼阿波利斯联储行长卡什卡利（Kashkari）亦重申通胀“仍然过高”。本周 欧央行（ECB）、英央行（BoE）与日央行（BoJ） 均预计接力加息，其中互换市场几乎笃定日本央行本周行动，且日央行官员认为利率最终仍有空间由当前 1.25% 升至 2.0%。但在宏观紧缩的同时，美联储宣布自 12-14 至 1-14 重启储备管理购债操作（RMP），拟购买约 $100 亿美元美国国库券（叠加约 $124 亿到期再投资），以防范年末资金市场紧张。",
+        "华盛顿避停摆与欧美多线地缘拆弹，但以色列内乱与俄核威慑余波未平：",
+        "欧美财政与经贸多点拆弹：特朗普周六正式签署临时支出法案（CR），为大部分联邦机构拨款至 2027 年 3 月 19 日，彻底解除政府停摆警报；法国极右翼政党国民联盟（勒庞）表态不会推动倒阁，法国预算僵局有望化解；印度与加拿大完成自贸谈判，同意削减或取消逾 95% 商品关税并签署防务信息共享协议；印度亦解决与英国的关税争端，放行近 100 万升被扣押苏格兰威士忌。",
+        "中东与俄乌局部拉扯：以色列前总理内塔尼亚胡誓言发起“不懈斗争”推翻温和派新总理艾森科特（Gadi Eisenkot），引发右翼抗议者与防暴警察在特拉维夫对峙并封锁高速公路；美方官员透露艾森科特最快将于 12 月 20 日当周赴佛罗里达海湖庄园会晤特朗普。俄乌方面，双方均支持特朗普提出的节日期间停火提议并同意开展战后最大规模战俘交换，但普京同时宣称俄“萨尔马特（Sarmat）”核洲际导弹已进入“战斗值班”，且俄方将以视频方式出席 G20、目前对实质和谈不抱希望。此外，日本首相高市早苗承诺未来五年投入 66.3 万亿日元（约 $4,110 亿） 大幅扩充防卫开支。",
+        "大中华宏观政策“靠前发力”与国产算力硬突破（《彭博财经早茶》独家增量）：",
+        "财货双端齐发力，明确清欠与“类平准基金”：国务院总理李强上周五主持国常会，强调各项政策要靠前发力；财政部明确地方专项债可用于清理拖欠企业账款；中国央行部署明年重点工作，重申综合运用降准降息保持流动性充裕，并明确支持中央汇金发挥“类平准基金”功能维护金融市场稳定；国资委敦促国资央企助力构建房地产发展新模式。",
+        "华为昇腾破百万与英国涉华汽车关税风险：华为轮值董事长徐直军披露，华为今年营收规模有望突破 1 万亿元人民币创历史新高，昇腾（Ascend）AI 芯片今年发货量突破 100 万颗，未来五年有望实现十倍增长；另据英国《泰晤士报》，英国政府考虑大幅提高中国汽车进口关税，上汽、比亚迪、奇瑞、吉利在英业务面临冲击。",
+        "其他跨区域产业与企业动态：",
+        "特朗普签署备忘录扩大 AI 在联邦网络防御中的应用并要求企业加强网安事件共享；越南航空（Vietnam Airlines）签约租赁 19 架波音客机（价值 $33 亿美元）；澳大利亚超市巨头 Woolworths 遭网络攻击导致门店货架空置。",
+        "今日（12-14）精确经济数据与央行/政府关键日程（《彭博财经早茶》补齐）：",
+        "07:50：日本 Q4 大型制造企业短观调查指数（预估 26，前值 24）｜日本 Q4 大型非制造企业短观调查指数（预估 35，前值 35）",
+        "12:30：日本 10 月工业生产环比终值（初值 -1.6%）",
+        "16:30：香港 Q3 工业生产同比（前值 2.3%）｜香港 Q3 工业生产者价格指数同比（前值 13.1%）",
+        "21:30：加拿大 11 月 CPI 同比（预估 2.6%，前值 3.1%）｜美国圣路易斯联储行长穆萨莱姆（Musalem）讲话",
+        "14–15 日：迈阿密 G20 领导人峰会（含周二特朗普宴请习近平）｜中国 11 月信贷数据（待发布）"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Morning Briefing Asia · Opening",
+          "headingZh": "英文亚洲早报 · 导语",
+          "pairs": [
+            {
+              "en": "**Good morning.** **Xi** touches down in the Sunshine State for the **G20**. And a **Hong Kong** restaurant dishes up dim sum with a view. — Michelle Amponsah ([Read web edition](https://www.bloomberg.com/news/newsletters/2026-12-13/xi-arrives-for-g20-as-us-shrugs-off-china-s-chip-threats))",
+              "zh": "**早安。****习近平**抵达佛罗里达州出席 **G20** 峰会；此外，一家**香港**餐厅在云端美景中端出精致点心。—— Michelle Amponsah（[阅读网页原版](https://www.bloomberg.com/news/newsletters/2026-12-13/xi-arrives-for-g20-as-us-shrugs-off-china-s-chip-threats)）"
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Top Stories",
+          "headingZh": "英文亚洲早报 · 核心头条",
+          "pairs": [
+            {
+              "en": "**Xi Jinping** arrived in Florida ahead of this week’s **Group of 20** summit. **Donald Trump** will host the Chinese President for a [private dinner](https://www.bloomberg.com/news/articles/2026-12-12/trump-and-xi-to-dine-after-g20-as-us-officials-downplay-tension) at the end of the gathering, as diplomats [played down prospects](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance) for major trade deals or artificial intelligence agreements. US Trade Representative **Jamieson Greer** [brushed off](https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says) the threat of [Chinese retaliation against tougher](https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill) American [chip export controls](https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing), saying the US won’t compromise national security even as it seeks to stabilize relations with Beijing.",
+              "zh": "**习近平**已抵达佛罗里达，准备出席本周的 **二十国集团（G20）**峰会。**唐纳德·特朗普**将在峰会结束时设[私人晚宴](https://www.bloomberg.com/news/articles/2026-12-12/trump-and-xi-to-dine-after-g20-as-us-officials-downplay-tension)款待中国国家主席，而外交官们则[淡化了外界对达成重大贸易协议或人工智能协议的预期](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance)。美国贸易代表**杰米森·格里尔（Jamieson Greer）**[无视](https://www.bloomberg.com/news/articles/2026-12-13/us-won-t-bow-to-china-threats-over-chip-curbs-trade-chief-says)[中方针对更严厉美国芯片出口管制发出反制](https://www.bloomberg.com/news/articles/2026-12-10/china-vows-retaliation-over-us-chip-ai-curbs-in-defense-bill)的威胁（[新出口管制动向](https://www.bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing)），称即便美方寻求稳定对华关系，也绝不会在国家安全问题上妥协。"
+            },
+            {
+              "en": "AI jitters and concerns about sticky inflation cast a cloud over markets, with some on Wall Street saying [more pain may be needed](https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound) to trigger a stock rebound. Adding to the worries, **OpenAI** was running behind fourth-quarter [revenue targets](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says) for nearly every business segment in November, including a **42% shortfall** for its enterprise product, the *Wall Street Journal* reported. **Microsoft** President **Brad Smith** called on US lawmakers [to move faster on AI](https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules) regulation.",
+              "zh": "对人工智能的焦虑以及通胀黏性的担忧笼罩市场，华尔街部分人士认为，美股真正反弹前或许还[需要经历更深的洗盘阵痛](https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound)。雪上加霜的是，《华尔街日报》报道称，**OpenAI** 11 月几乎所有业务条线均落后于第四季度[营收目标](https://www.bloomberg.com/news/articles/2026-12-11/openai-misses-product-revenue-goal-by-42-wsj-says)，其中企业级产品缺口高达 **42%**。**微软**总裁**布拉德·史密斯（Brad Smith）**呼吁美国国会[加快推进 AI 监管立法](https://www.bloomberg.com/news/articles/2026-12-13/microsoft-president-calls-on-congress-to-move-faster-on-ai-rules)。"
+            },
+            {
+              "en": "**[AI Bust Threat Gets Xi’s Attention as China Faces Off Against US](https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us)**",
+              "zh": "**[在中美正面博弈之际，AI 泡沫破裂风险引起中国高层关注](https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.LhXAqzDWWA/v1/-1x-1.jpg",
+                "caption": "AI 泡沫破裂威胁引起北京高度关注，中美博弈进入新阶段"
+              }
+            },
+            {
+              "en": "**India** and **Canada** wrapped up [free trade talks](https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset) on a deal that will cut or scrap tariffs on more than **95% of goods**, alongside defense pacts that include information-sharing agreements. New Delhi also released almost **1 million liters** of impounded Scotch whisky after resolving a tariff dispute with the UK, the Press Association reported.",
+              "zh": "**印度**与**加拿大**完成[自由贸易谈判](https://www.bloomberg.com/news/articles/2026-12-12/carney-modi-agree-to-trade-and-defense-pacts-in-canada-india-reset)，协议将削减或取消逾 **95% 商品**的关税，并同步达成包含信息共享机制的防务协议。据英国新闻联合社报道，新德里在解决与英国的关税争端后，还放行了近 **100 万升**被扣押的苏格兰威士忌。"
+            },
+            {
+              "en": "Israeli right-wing protesters faced off with riot police and shut down a highway in Tel Aviv after **Benjamin Netanyahu** promised a “[relentless struggle](https://www.bloomberg.com/news/articles/2026-12-13/netanyahu-vows-to-fight-on-as-right-wing-protest-rocks-tel-aviv)” to bring down his more centrist successor **Gadi Eisenkot**. The newly sworn-in prime minister will [meet with Trump in Florida](https://www.bloomberg.com/news/articles/2026-12-13/israel-s-eisenkot-plans-to-visit-trump-at-mar-a-lago-next-week) as soon as the week of **Dec. 20**, a US official said.",
+              "zh": "在**本雅明·内塔尼亚胡**誓言展开“[不懈斗争](https://www.bloomberg.com/news/articles/2026-12-13/netanyahu-vows-to-fight-on-as-right-wing-protest-rocks-tel-aviv)”以推翻偏向温和派的继任者**加迪·艾森科特（Gadi Eisenkot）**后，以色列右翼抗议者在特拉维夫与防暴警察对峙并封锁了一条高速公路。一名美国官员称，这位新宣誓就职的总理最快将于 **12 月 20 日当周**[赴佛罗里达会晤特朗普](https://www.bloomberg.com/news/articles/2026-12-13/israel-s-eisenkot-plans-to-visit-trump-at-mar-a-lago-next-week)。"
+            },
+            {
+              "en": "**Vladimir Putin** is more determined than ever to [terrorize the Ukrainian population](https://www.bloomberg.com/news/articles/2026-12-13/putin-set-out-to-capture-ukraine-now-he-s-trying-to-destroy-it) and destroy its economy as Russia endures mounting setbacks on the battlefield. Putin told state TV that Russia’s nuclear-capable **Sarmat** intercontinental ballistic missile is now on “[combat duty](https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says).” Ukraine’s [entry into the North Atlantic Treaty Organization](https://www.bloomberg.com/news/articles/2026-12-13/ukraine-s-european-allies-see-nato-entry-as-best-security-option) would be its most cost-effective security guarantee, according to the country’s European allies.",
+              "zh": "随着俄罗斯在战场上接连受挫，**弗拉基米尔·普京**比以往任何时候都更执意[恐吓乌克兰民众](https://www.bloomberg.com/news/articles/2026-12-13/putin-set-out-to-capture-ukraine-now-he-s-trying-to-destroy-it)并摧毁其经济。普京对国家电视台表示，俄罗斯可携带核弹头的**“萨尔马特（Sarmat）”**洲际弹道导弹现已进入“[战斗值班](https://www.bloomberg.com/news/articles/2026-12-13/russia-now-has-sarmat-missile-system-on-combat-duty-putin-says)”状态。乌克兰的欧洲盟友则认为，[加入北约](https://www.bloomberg.com/news/articles/2026-12-13/ukraine-s-european-allies-see-nato-entry-as-best-security-option)将是乌克兰最具成本效益的安全保障。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Opinion",
+          "headingZh": "英文亚洲早报 · 专栏评论",
+          "pairs": [
+            {
+              "en": "China’s restrictions on **K-pop**, K-dramas and other South Korean entertainment have [outlived their usefulness](https://www.bloomberg.com/opinion/articles/2026-12-13/beijing-should-give-k-pop-another-chance), writes **Juliana Liu**. With domestic consumption sluggish, Beijing has more to gain economically from opening up.",
+              "zh": "**Juliana Liu** 撰文指出，中国对 **K-pop**、韩剧及其他韩国娱乐内容的限制已[失去原有作用](https://www.bloomberg.com/opinion/articles/2026-12-13/beijing-should-give-k-pop-another-chance)；在国内消费低迷的背景下，北京若重新开放将在经济上获益更多。"
+            },
+            {
+              "en": "**Ruth Pollard** — **[Kimchi, Bún Chả and Asia’s Battle for Soft Power](https://www.bloomberg.com/opinion/articles/2026-12-13/kimchi-bun-cha-and-asia-s-battle-for-soft-power)**",
+              "zh": "**Ruth Pollard** —— **[泡菜、越南烤肉米粉与亚洲的软实力之争](https://www.bloomberg.com/opinion/articles/2026-12-13/kimchi-bun-cha-and-asia-s-battle-for-soft-power)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iDWCCPZ93G34/v1/-1x-1.jpg",
+                "caption": "泡菜、烤肉米粉与亚洲软实力之争"
+              }
+            },
+            {
+              "en": "**Stephen Mihm** — **[J.P. Morgan’s Disastrous Testimony Led to Change. Will Huang’s?](https://www.bloomberg.com/opinion/articles/2026-12-13/jensen-huang-s-hearing-recalls-j-p-morgan-s-1912-testimony)**",
+              "zh": "**Stephen Mihm** —— **[J.P. 摩根灾难性的国会听证催生了制度变革，黄仁勋的听证会会吗？](https://www.bloomberg.com/opinion/articles/2026-12-13/jensen-huang-s-hearing-recalls-j-p-morgan-s-1912-testimony)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iRcyKYFvM7tE/v1/-1x-1.png",
+                "caption": "J.P. 摩根 1912 年听证会催生变革，黄仁勋的听证会会吗？"
+              }
+            },
+            {
+              "en": "**Miles Surrey** — **[Movie Studio A24 Is Thinking Big. Its Fans Seem to Prefer Small](https://www.bloomberg.com/opinion/articles/2026-12-12/a24-s-hollywood-expansion-will-test-its-appetite-for-creative-risks)**",
+              "zh": "**Miles Surrey** —— **[电影公司 A24 志在宏大扩张，但影迷似乎更偏爱“小而美”](https://www.bloomberg.com/opinion/articles/2026-12-12/a24-s-hollywood-expansion-will-test-its-appetite-for-creative-risks)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwrhmtyRohdY/v1/-1x-1.jpg",
+                "caption": "电影制片厂 A24 雄心勃勃扩张，但影迷似乎更偏爱小而美"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Before You Go",
+          "headingZh": "英文亚洲早报 · 临别一瞥",
+          "pairs": [
+            {
+              "en": "**Dinner with a view.** **Canton Library**, a modern Cantonese restaurant 29 floors above Tsim Sha Tsui’s waterfront, feels like stepping into a James Bond movie, writes **Katherine Doherty**. The dim lighting, sweeping skyline views and artful dishes are [quintessentially, heart-wrenchingly Hong Kong](https://www.bloomberg.com/news/articles/2026-12-13/hong-kong-restaurant-review-canton-library-has-best-views-local-food): moody, elegant, unique.",
+              "zh": "**云端晚宴。**记者 **Katherine Doherty** 评鉴坐落于尖沙咀海滨 29 层之上的现代粤菜馆 **Canton Library**，称步入其中仿佛置身詹姆斯·邦德电影——昏暗雅致的灯光、开阔维港天际线与精致菜品，堪称[最纯粹而动人的香港气质](https://www.bloomberg.com/news/articles/2026-12-13/hong-kong-restaurant-review-canton-library-has-best-views-local-food)：深沉、优雅、独一无二。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iNoOdYQmLOVY/v0/-1x-1.jpg",
+                "caption": "Canton Library 甜品（摄影：Katherine Doherty/Bloomberg）"
+              }
+            },
+            {
+              "en": "**[Vietnam Air Contracts to Lease 19 Boeing Planes at $3.3 Billion](https://www.bloomberg.com/news/articles/2026-12-13/vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion)**",
+              "zh": "**[越南航空签约租赁 19 架波音飞机，合同金额 33 亿美元](https://www.bloomberg.com/news/articles/2026-12-13/vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i6kPJ9umGKPQ/v1/-1x-1.jpg",
+                "caption": "越南航空签约租赁 19 架波音客机（33 亿美元）"
+              }
+            },
+            {
+              "en": "**[Australia’s Woolworths Shelves Empty as Stores Feel Cyberattack Impact](https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects)**",
+              "zh": "**[澳大利亚超市巨头 Woolworths 遭网络攻击冲击，门店货架空置](https://www.bloomberg.com/news/articles/2026-12-12/woolworths-shelves-thin-out-as-stores-feel-cyberattack-effects)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ibcr1_L6Nfas/v0/-1x-1.jpg",
+                "caption": "澳大利亚超市 Woolworths 遭网络攻击致货架空置"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (US Close)",
+          "headingZh": "官网美股收盘复盘",
+          "pairs": [
+            {
+              "en": "**[US Stock Futures Open Higher, Oil Holds Losses: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance)** (Updated Dec 14, 2026, 06:06 AM GMT+8) — US equity-index futures advanced alongside their Asian peers as technology stocks looked to extend a rebound, even as doubts over the sustainability of the artificial intelligence boom lingered. Oil steadied after tumbling on Friday. ([Read Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance))",
+              "zh": "**[美股期货高开、油价维持跌势：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance)**（2026-12-14 06:06 CST 更新）—— 随着科技股寻求延续反弹势头，美股股指期货随亚太股市期货走高，但市场对人工智能热潮可持续性的疑虑依然挥之不去；油价在周五暴跌后企稳。（[阅读 Markets Wrap 原文](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance)）"
+            },
+            {
+              "en": "**US & Asian Equities + Oil Relief**: Contracts for the **Nasdaq 100 Index** rose **0.2%** and those for the **S&P 500 Index** edged up **0.4%** in early Asian trading. Equity-index futures for Japan and South Korea pointed higher, while Australian shares climbed **0.2%** and Hang Seng futures rose **0.8%**. On Friday, the tech-heavy **Nasdaq 100** climbed **1.3%**, recouping some of the week’s losses, while the **S&P 500 Index** closed **0.3%** higher. Offering some relief to markets, **Brent crude** traded below **$85 a barrel** after tumbling to its lowest since August on Friday, potentially easing inflationary pressures.",
+              "zh": "**欧美亚股市与油价泄压**：亚盘早段**纳指 100 期货**涨 **0.2%**，**标普 500 期货**涨 **0.4%**；日韩股指期货走高，澳股涨 **0.2%**，恒指期货涨 **0.8%**。上周五科技权重较高的**纳指 100** 收涨 **1.3%** 收复周内部分失地，**标普 500** 收涨 **0.3%**。**布伦特原油**在周五跌至 8 月以来最低后交投于 **85 美元/桶**下方，有望缓解通胀压力，为市场带来一定喘息空间。"
+            },
+            {
+              "en": "**AI Jitters & Trump-Xi G20 Focus**: Concerns over the AI trade have whipsawed markets in recent weeks, with investors growing jittery over the rising cost of financing the data-center buildout and prospects of further Fed tightening. **OpenAI** fell short of fourth-quarter revenue goals across several key businesses, including missing its enterprise product sales target by **42%**, *The Wall Street Journal* reported over the weekend. Technology shares will remain in focus early this week as **Donald Trump** hosts **Xi Jinping** for a private dinner at the conclusion of the G20 summit, amid Beijing’s threat of countermeasures over new US chip and AI curbs.",
+              "zh": "**AI 焦虑与 G20 特习会焦点**：近几周市场因数据中心建设融资成本上升及美联储继续紧缩前景而剧烈拉锯。《华尔街日报》周末披露，**OpenAI** 多个核心业务未达 Q4 营收目标，其中企业级产品销售额低于目标 **42%**。随着**特朗普**在 G20 峰会闭幕时设私人晚宴款待**习近平**，且北京威胁就美国新一轮芯片与 AI 限令采取反制，科技股本周初仍将是交易核心。"
+            },
+            {
+              "en": "**Synchronized Central Bank Tightening & FX**: The **Bloomberg Dollar Spot Index** fell **0.3%** on Friday yet notched a **seventh straight weekly gain** (its longest streak since Trump’s 2024 election victory), as Minneapolis Fed President **Neel Kashkari** reiterated the commitment to cooling “still way too high” inflation. This week the **Bank of England, European Central Bank and Bank of Japan** are all expected to raise rates, underscoring an increasingly synchronized hawkish stance heading into 2027. Some **BOJ** officials see scope for borrowing costs to eventually reach **2%** from **1.25%** currently, though Wells Fargo strategists warn BOJ hawkishness alone is unlikely to deliver sustained yen strength. FX snapshot: **euro** $1.0786, **yen** 161.41, **offshore yuan** 6.6864, **Australian dollar** $0.6522; **WTI crude** and **spot gold** little changed early Monday.",
+              "zh": "**全球央行同步紧缩与汇市快照**：**彭博美元指数**上周五回落 **0.3%**，但仍录得**连续第七周上涨**（特朗普 2024 年胜选以来最长连涨），此前明尼阿波利斯联储行长**卡什卡利**重申致力于遏制“仍然过高”的通胀。本周**英国央行、欧洲央行与日本央行**均预计加息，凸显迈向 2027 年之际全球主要央行日趋同步的鹰派立场；部分**日本央行**官员认为利率最终有空间由当前 **1.25% 升至 2%**，但富国银行策略师指出仅靠日央行鹰派立场恐难带来日元持续升值。汇市快照：**欧元** 1.0786、**日元** 161.41、**离岸人民币** 6.6864、**澳元** 0.6522；周一早段 **WTI 原油**与**现货黄金**基本持平。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bloomberg Morning Tea (CN)",
+          "headingZh": "中文《彭博财经早茶》原文",
+          "pairs": [
+            {
+              "en": "",
+              "zh": "**核心导语**：[习近平抵达迈阿密出席 G20 峰会](https://www.bloomberg.com/news/articles/2026-12-13/g20-summit-2026-trump-s-golf-resort-gathering-won-t-have-putin-in-attendance)，白宫淡化外界对于中美元首今年第四次会晤的期待。芝加哥联储行长担忧抗通胀行动滞后，暗示未来或需更激进加息。美国对量子计算技术实施出口限制，并以国家安全为由调查电池及其衍生品进口。中国明确[地方专项债](https://www.bloomberg.com/news/articles/2026-12-13/china-details-fiscal-priorities-sets-out-to-clear-overdue-bills)可用于清理拖欠企业账款。华为称[昇腾](https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations)今年出货量突破百万，未来五年有望取得十倍增长。"
+            },
+            {
+              "en": "",
+              "zh": "**国际要闻**：① 中国国家主席习近平抵达迈阿密出席 G20 峰会，特朗普周二将宴请习近平，美方官员淡化对今年第四次中美元首会晤的期待；贸易代表格里尔称美国不会在芯片管制问题上让步；② 特朗普称普京将以视频方式出席 G20 峰会；巴西总统卢拉将在峰会期间会晤习近平，并主持与加拿大和墨西哥领导人的三边会晤；③ 互换市场几乎笃定日本央行本周将加息，据悉该央行官员认为本周决策后仍有条件进一步上调利率；④ 芝加哥联储行长警告称，美联储抗通胀行动可能落后于形势，暗示未来或需更激进加息；⑤ 美联储宣布重启储备管理购债操作，计划在截至 1 月 14 日的操作期内购买约 100 亿美元美国国库券，防范年末资金市场紧张；⑥ 美国对量子计算技术实施出口限制，并以国家安全为由调查电池及其衍生品进口；⑦ 特朗普签署备忘录，计划扩大人工智能在联邦网络防御中的应用，并要求企业分享更多网络安全事件相关信息；⑧ OpenAI 推出新版人工智能模型 GPT-6.3 Astra，旨在提升编程、视觉设计及专业工作表现并降低使用成本；⑨ 特朗普周六签署临时支出法案，为大部分政府机构提供资金至明年 3 月 19 日，避免联邦政府陷入停摆；⑩ 勒庞所在的极右翼政党国民联盟表示不会推动倒阁，法国预算僵局有望化解；⑪ 以色列前总理内塔尼亚胡筹划东山再起，誓言推翻艾森科特领导的新政府；⑫ 俄罗斯和乌克兰均支持特朗普提出的节日期间停火提议，并同意进行战争爆发以来最大规模战俘交换，据悉莫斯科目前对和谈不抱希望；⑬ 日本首相高市早苗承诺大幅增加日本防卫开支，未来五年投入 66.3 万亿日元（4,110 亿美元）。"
+            },
+            {
+              "en": "",
+              "zh": "**大中华新闻**：① 中国国资委敦促国资央企积极助力构建房地产发展新模式；财政部明确地方专项债可用于清理拖欠企业账款，财政政策将更加积极有效；② 中国总理李强上周五主持召开国务院常务会议，强调各项政策要靠前发力，保持明年经济平稳运行；③ 中国央行部署明年重点工作，提出综合运用降准降息等政策工具保持流动性充裕，并支持中央汇金发挥“类平准基金”功能维护金融市场稳定；④ 中美元首会晤前夕，中粮集团据悉订购至少两船美国高粱，被视为北京释放善意信号；⑤ 中国商务部近日约谈通用汽车等美国车企，提醒有关企业不要做有损中美经贸关系稳定的事；⑥ 据英国《泰晤士报》报道，英国政府考虑大幅提高中国汽车进口关税，上汽集团、比亚迪、奇瑞和吉利汽车等中国车企在英业务面临冲击；⑦ 中投公司据悉告知黑石、贝莱德等美国大型资产管理机构，将暂停通过这些机构进行新增涉美私募市场投资，同时探讨将更多资金转向欧洲和亚洲市场；⑧ 华为轮值董事长徐直军称，华为今年业务规模有望超过 1 万亿元人民币创历史新高，昇腾产品今年发货量突破百万，未来五年有望取得十倍增长；⑨ 美国财长贝森特称，美国对伊朗的封锁实际上已切断德黑兰对中国的石油出口。"
+            },
+            {
+              "en": "",
+              "zh": "**市场一览**：标普 500 指数上周五收 7,066.17（+0.3%，科技股带动反弹，油价大跌缓解通胀担忧）；安硕中国大盘股 ETF（FXI）收 $31.46（+1.8%，金龙中国指数上涨，百度和京东贡献最大）；美债中长期收益率跟随油价下跌、收益率曲线趋平；彭博美元指数收 1,260.76（-0.3%，但仍连涨七周创特朗普 2024 年胜选以来最长连涨纪录）；欧洲主权债普涨（市场削减央行加息押注），欧洲股市连跌两天（油价大跌打击能源股）；原油期货在清淡市况下跌至 8 月以来最低（避险浪潮引发算法抛售）；铝价下跌，金价反弹（油价下挫缓解通胀压力）。"
+            },
+            {
+              "en": "",
+              "zh": "**经济数据日程与央行/政府动态**：07:50 日本 Q4 大型制造企业短观调查指数（预估 26，前值 24）、大型非制造企业短观调查指数（预估 35，前值 35）；12:30 日本 10 月工业生产环比终值（初值 -1.6%）；16:30 香港 Q3 工业生产同比（前值 2.3%）、香港 Q3 工业生产者价格指数同比（前值 13.1%）；21:30 加拿大 11 月 CPI 同比（预估 2.6%，前值 3.1%）、美国圣路易斯联储行长穆萨莱姆讲话；14–15 日 中国 11 月信贷数据、二十国集团领导人峰会在迈阿密举行。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与政治姿态）",
+          "text": ""
+        },
+        {
+          "label": "外交官反复“淡化特习会重大成果预期”与普京宣布“萨尔马特导弹战斗值班”",
+          "text": "前者属于峰会前标准预期管理（压低市场阈值以免落空），后者属于战场承压期的惯性核威慑宣示（且俄乌同日已同意节日停火与大规模换俘），短期边际定价权重偏低；"
+        },
+        {
+          "label": "内塔尼亚胡誓言“不懈斗争”与特拉维夫街头抗议",
+          "text": "在议会已完成 58–50 组阁投票且新总理艾森科特即将赴海湖庄园会晤特朗普的既成事实下，反对派街头施压短期难以逆转权力交接。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "特朗普正式签署 CR 拨款至明年 3 月 19 日 + 法国国民联盟表态不倒阁 + 纽约联储重启 $100 亿 RMP 国库券购债",
+          "text": "三项硬动作同步落地，直接清除了美国政府停摆、法国财政失控与年末美元短端流动性挤兑三颗系统性尾部地雷。"
+        },
+        {
+          "label": "美国正式落地量子计算出口限制 + 启动电池及衍生品国安调查 + 格里尔公开拒在芯片管制让步 + 中投公司暂停通过黑石/贝莱德新增涉美私募投资",
+          "text": "这不是口头博弈，而是覆盖算力、量子、新能源供应链与主权跨境资本的四重实质脱钩升级，且已由贸易端向金融长期资本端外溢。"
+        },
+        {
+          "label": "OpenAI 11 月企业级营收低于目标 42%（WSJ 披露）+ 华为昇腾年出货破 100 万颗",
+          "text": "一抑一扬的产业硬数据——美股端强化“AI 重资产 CapEx 与应用变现错配”的估值审视，大中华端则验证国产算力供应链在封锁下的规模化突围能力。"
+        },
+        {
+          "label": "古尔斯比警告抗通胀滞后 + 本周欧英日三大央行接力加息（日央行剑指 2% 终点利率）",
+          "text": "全球主要央行在 2026 年末形成罕见同步紧缩队列，继续锁死无风险利率下限与美元强势基准（彭博美元指数已连涨七周）。"
+        },
+        {
+          "label": "中粮订购两船美高粱 + 中国财政部明确专项债清欠 + 央行支持汇金“类平准基金”",
+          "text": "北京以低政治成本的农产品善意配合迈阿密会晤，同时用真金白银的专项债清欠与平准托底加固国内基本盘。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "迈阿密 G20 中美双轨聚点",
+          "text": "双方均无意愿在 2027 年初引爆全面关税战，“贸易休战延期 + 农产品采购维持表面缓和”与“芯片/量子/电池国安管制及主权资本分散化继续刚性推进”并行，是周二特习晚宴最现实的显性聚点；"
+        },
+        {
+          "label": "全球货币流动性聚点",
+          "text": "美联储在利率端维持“鹰派抗通胀口风”，但同步通过 $100 亿 RMP 短债购买守住年末回购与准备金底线——即“价格（利率）继续偏紧、但数量（短端流动性）绝不让市场出事故”。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 全球紧缩失控、AI 变现证伪引发信用深度出清与中美科技/资本全面脱钩 ｜ 50 = 鹰派加息与 AI 营收疑虑压制风险偏好、中美经贸善意与科技硬碰双轨拉锯、油价回落与联储技术性护盘局部托底 ｜ 100 = 通胀迅速降温、AI 商业化全面兑现且中美经贸科技实质缓和",
+        "rows": [
+          {
+            "actor": "美联储鹰派与欧英日同步加息阵营（古尔斯比警示抗通胀滞后或需更激进加息 / 卡什卡利重申通胀过高 / 本周欧英日三大央行预计接力加息且日央行看升至 2% / 美元七连阳）",
+            "stance": "20",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "通胀黏性迫使主要发达经济体央行在年末形成罕见同步紧缩共识，直接封锁全球股市估值扩张上限"
+          },
+          {
+            "actor": "美国科技国安强硬派与跨境资本脱钩力量（格里尔拒在芯片管制让步 / 落地量子计算出口限制与电池国安调查 / 英国拟加征中国车税 / 中投暂停借黑石贝莱德新增涉美私募）",
+            "stance": "22",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "国安鹰派把管制边界从芯片扩至量子与电池，倒逼主权长期资本主动分散涉美敞口，持续抬升跨国产业链风险溢价"
+          },
+          {
+            "actor": "AI 商业化证伪压力与华尔街审慎洗盘力量（WSJ 曝 OpenAI 11 月多业务失手且企业端差 42% / 华尔街警示反弹前或需更深洗盘 / 微软呼吁国会加快 AI 监管）",
+            "stance": "24",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "领军模型厂商业化失速叠加高利率融资成本，迫使市场重估 AI 资本开支回报周期，限制科技股单边反弹高度"
+          },
+          {
+            "actor": "中美峰会务实稳控与欧美地缘拆弹阵营（习近平抵迈阿密周二赴特习晚宴 / 中粮购美高粱释善意 / 特朗普签 CR 避停摆 / 法国国民联盟不倒阁 / 俄乌支持节日停火换俘 / 印加 95% 零关税自贸）",
+            "stance": "64",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "各国执政联盟在年末均优先拆除非必要财政与热战尾部地雷，为风险资产守住不崩盘的政治底线"
+          },
+          {
+            "actor": "跨市场流动性托底与大中华政策/国产算力突围阵营（纽约联储重启 $100 亿 RMP 购债 / 布油跌破 $85 缓解通胀 / 财政部专项债清欠 + 央行降准降息与汇金类平准基金 / 华为昇腾出货破百万）",
+            "stance": "66",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "油价回落与联储短端护盘缓释紧缩烈度，北京“靠前发力”政策组合与华为算力突破强化亚太资产抗跌韧性"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "迈阿密 G20 的“结构性分层”",
+          "text": "在美方落地量子计算限制、电池国安调查、格里尔宣称绝不让步芯片管制、且中投暂停新增借美资巨头投美私募的背景下，中美在高科技与长期金融资本领域已几乎不存在宽阔的 Win-Set；但双方在关税休战延期与农产品采购（高粱/大豆）上存在明确的短期利益交集，以分别满足白宫控制国内物价与北京稳出口/稳预期的迫切诉求。"
+        },
+        {
+          "label": "地缘多点降温与局部暗礁",
+          "text": "印加 95% 零关税自贸协议、法国国民联盟放弃倒阁、俄乌节日停火与最大规模换俘、以及布油跌破 $85 共同压缩了跨大西洋与能源尾部风险；但以色列国内右翼抗议与英国拟提高中国汽车关税表明，区域政治极化与贸易保护扩散仍在制造间歇性扰动。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美国“高利率 × AI 变现考验 × 年末流动性护盘”三角平衡",
+          "text": "美联储在价格端（古尔斯比/卡什卡利放鹰）绝不放松抗通胀立场，但在数量端（纽约联储重启 $100 亿 RMP 买短债）提前筑起年末流动性防火墙；与此同时，OpenAI 11 月企业端营收短缺 42% 暴露出“算力投入领先于软件商业化”的现实落差，资金正从讲故事的高杠杆 AI 基建向现金流扎实、具备生态定价权的龙头与防御资产切换。"
+        },
+        {
+          "label": "中国“财货靠前发力 × 国产算力放量”的内循环托底",
+          "text": "国常会要求靠前发力、财政部开放地方专项债清欠、央行明牌支持汇金发挥类平准基金功能，叠加华为昇腾出货破百万，有效对冲了海外出口管制升级的心理冲击，这也是上周五中概 FXI 逆势收涨 +1.8%、周一恒指期货领涨 +0.8% 的核心底气。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "当前全局 Win-Set 处于“尾部危机解除、但紧缩与科技脱钩硬约束未松”的弱修复窗口。本周 5 天的密集验真链条为：12-14～15 迈阿密 G20 与周二特习晚宴 ＋ 今晚 21:30 穆萨莱姆讲话 ＋ 中国 11 月信贷数据 → 12-17 欧/英央行加息决议 & 卢特尼克参院听证 → 12-18 日本央行加息决议（核验是否释放 2% 终点利率鹰派指引）。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当单周密集叠加“重磅大国元首会晤（已提前压低预期）”与“欧英日三大主要央行同步加息周”，且前期市场刚经历近 3% 急跌、随后因油价回落与财政避停摆出现温和修复时，风险资产在靴子全部落地前维持宽幅拉锯、等待央行指引后再择向的基准概率约 50%–55%；因央行超预期放鹰或龙头业绩/监管利空触发二次下探洗盘的概率约 30%–35%；走出单边强劲逼空反转的概率仅约 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "迈阿密 G20 特习晚宴释放“斗而不破”稳控信号（延续贸易休战框架但无重大科技协议），周四至周五欧英日央行如期加息并维持偏鹰基调，OpenAI 营收压力压制 AI 估值上限，但布油跌破 $85 与纽约联储 $100 亿 RMP 托底流动性",
+            "detail": "美股与全球权益在急跌修复后维持高波动区间震荡，等待 12-18 央行周全部落地后再定方向。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 32,
+            "headline": "今晚穆萨莱姆及周四至周五欧英日央行释放超预期鹰派信号（强化 2027 连续加息路径），叠加美方在芯片/量子/电池端触发中方实质反制，或以色列局势失控引发油价暴力反弹",
+            "detail": "美元继续走强压制风险资产与黄金，兑现华尔街警示的“更深一轮洗盘”。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 13,
+            "headline": "特习晚宴释放超出市场预期的经贸与供应链缓和细节，叠加欧英日加息落地后释放“鸽派指引”且油价稳守 $85 下方压低通胀预期",
+            "detail": "美元终结七周连涨回吐涨幅，超跌优质美股科技龙头、中概与黄金迎来共振修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-11-markets_daily",
       "date": "2026-12-11",
