@@ -46,7 +46,8 @@ test("commerce dataset is 100% privacy-sanitized and ordered P1..P5", () => {
     ["p1", "p2", "p3", "p4", "p5"]
   );
   const totalTasks = data.stages.reduce((n, s) => n + s.tasks.length, 0);
-  assert.ok(totalTasks >= 15, `Expected at least 15 concrete tasks, got ${totalTasks}`);
+  assert.ok(totalTasks >= 20, `Expected at least 20 concrete tasks, got ${totalTasks}`);
+  assert.ok(Array.isArray(data.industryCoordinates) && data.industryCoordinates.length === 4);
   assert.equal(data.neverList.length, 4);
 });
 
@@ -82,7 +83,10 @@ test("commerce app renders stages, checklists, progress bar, and escapes HTML", 
   ctx.window.BRASSIVO_COMMERCE_DATA.stages[0].tasks[0].title += ' <img src=x onerror=alert(1)>';
   vm.runInNewContext(appCode, ctx);
 
-  assert.equal(dateEl.textContent, "2026-12-12");
+  assert.equal(dateEl.textContent, "2026-12-13");
+  assert.match(rootEl.innerHTML, /coord-grid/);
+  assert.match(rootEl.innerHTML, /301 关税/);
+  assert.match(rootEl.innerHTML, /Delta \/ Kohler/);
   assert.match(rootEl.innerHTML, /P1 · 最高优先/);
   assert.match(rootEl.innerHTML, /P5 · 长期定价权/);
   assert.match(rootEl.innerHTML, /实体出海不为清单/);

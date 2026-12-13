@@ -137,6 +137,18 @@
         </div>
       </div>
 
+      ${Array.isArray(dataset.industryCoordinates) && dataset.industryCoordinates.length ? `
+        <div class="coord-grid" aria-label="行业基因与三重周期坐标">
+          ${dataset.industryCoordinates.map((c) => `
+            <article class="coord-card">
+              <span>${escapeHTML(c.tag)}</span>
+              <h3>${escapeHTML(c.title)}</h3>
+              <p>${escapeHTML(c.detail)}</p>
+            </article>
+          `).join("")}
+        </div>
+      ` : ""}
+
       <div class="stage-stack">
         ${stagesHtml || '<p class="unavailable">当前筛选条件下暂无匹配任务。</p>'}
       </div>
