@@ -1,7 +1,339 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-14 07:39 CST",
+  "updatedAt": "2026-12-14 20:13 CST",
   "latestDate": "2026-12-14",
   "entries": [
+    {
+      "id": "2026-12-14-markets_daily",
+      "date": "2026-12-14",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-14 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg 邮件《Markets Daily: Dollar domination》（美东 05:45 AM ET，盘前快照截至 05:44 AM ET）＋ Bloomberg 官网实时盘前《US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap》（伦敦 11:22 AM / 美东 06:22 AM ET 跨资产表）＋ 外部权威信源交叉核验（迈阿密 G20 中美/中欧会晤、欧英日加息定价、Oracle Q2 财报与 Anthropic 锁定期解禁）＋ 本地 Data/latest_radar.md（Stock Analysis 12-12 06:15 闭市快照）",
+      "snapshot": "",
+      "bdmScore": 35.3,
+      "bdmSummary": "较 12-11 的 32.9 小幅回升 +2.4 分，勉强脱离 <35 的深度避险区但仍明确处于防守磨底区间——系统性资金去风险收尾与亚太芯片反弹带来脆弱止跌，但强美元、本周三央行加息收官及 Oracle/Anthropic 筹码与现金流大考仍牢牢压制风险偏好）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "[The Dollar Is Confounding Bears as Higher Rates Fuel Demand](https://www.bloomberg.com/news/newsletters/2026-12-14/the-dollar-is-confounding-bears-as-higher-rates-fuel-demand) — Plus, a busy week for central banks.",
+              "zh": "[高利率推升需求，美元正令空头措手不及](https://www.bloomberg.com/news/newsletters/2026-12-14/the-dollar-is-confounding-bears-as-higher-rates-fuel-demand)——此外，各国央行迎来繁忙一周。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 05:44 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 7,141.50 (+0.1%) | Stoxx Europe 600 Index: 643.33 (-0.1%) | Nikkei 225: 58,683.56 (+1.9%) | US 10-year Treasury yield: 4.89% (-0.00) | Bitcoin: $46,926.15 (-2.0%) | WTI crude oil futures: $78.29 (+1.4%).",
+              "zh": "标普 500 期货：7,141.50（+0.1%）｜欧洲斯托克 600 指数：643.33（-0.1%）｜日经 225 指数：58,683.56（+1.9%）｜美国 10 年期国债收益率：4.89%（-0.00）｜比特币：$46,926.15（-2.0%）｜WTI 原油期货：$78.29（+1.4%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "[A rally in Asian stocks failed to carry over](https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates) to US and European trading at the start of an event-packed week.",
+              "zh": "在事件密集的一周开局之际，[亚洲股市的涨势未能延续](https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates)至欧美交易时段。"
+            },
+            {
+              "en": "Anthropic’s Dario Amodei said the AI company has [no models it considers too dangerous to release](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release), and the risk of catastrophic harm from the technology remains “low.”",
+              "zh": "Anthropic 首席执行官 Dario Amodei 表示，这家人工智能公司[没有任何其认为过于危险而无法发布的模型](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-ceo-says-none-of-its-models-too-dangerous-to-release)，该技术造成灾难性危害的风险依然“很低”。"
+            },
+            {
+              "en": "[Xi Jinping acknowledged China’s trade imbalance with the EU](https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance) is a problem at the G20 summit in Florida.",
+              "zh": "在佛罗里达州举行的二十国集团（G20）峰会上，[习近平承认中国与欧盟之间的贸易失衡](https://www.bloomberg.com/news/articles/2026-12-14/xi-holds-talks-with-eu-chiefs-as-brussels-toughens-trade-stance)是一个问题。"
+            },
+            {
+              "en": "[BP is selling its UK North Sea operations](https://www.bloomberg.com/news/articles/2026-12-13/bp-to-sell-north-sea-oil-business-for-3-6-billion-to-serica) for as much as $3.6 billion to Serica Energy. It was the last global energy giant with a standalone business in the aging basin.",
+              "zh": "[英国石油（BP）正将其英国北海业务出售](https://www.bloomberg.com/news/articles/2026-12-13/bp-to-sell-north-sea-oil-business-for-3-6-billion-to-serica)给 Serica Energy，交易金额最高达 36 亿美元。BP 是最后一家在该老化油气盆地保留独立业务的全球能源巨头。"
+            },
+            {
+              "en": "[Users of Meta Platforms services reported widespread disruptions](https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage), leaving tens of thousands unable to fully use apps like Instagram for several hours.",
+              "zh": "[Meta Platforms 旗下服务的用户报告出现大范围中断](https://www.bloomberg.com/news/articles/2026-12-14/instagram-facebook-whatsapp-user-reports-signal-broad-outage)，导致数以万计的用户在数小时内无法正常使用 Instagram 等应用。"
+            }
+          ]
+        },
+        {
+          "headingEn": "‘The only game in town’",
+          "headingZh": "“城里唯一的游戏”：美元独霸全球",
+          "pairs": [
+            {
+              "en": "A year after the “Sell America” trade coursed through global markets and sparked warnings of the end of dollar hegemony, [the greenback is soaring](https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar).",
+              "zh": "在“抛售美国（Sell America）”交易席卷全球市场并引发美元霸权终结警告的一年后，[美元正一路飙升](https://www.bloomberg.com/news/articles/2026-12-13/calls-to-sell-america-give-way-to-global-rush-into-the-dollar)。"
+            },
+            {
+              "en": "The dollar is fresh off its longest weekly winning streak in two years, and a slew of Wall Street firms are calling for the rally to extend well into 2027. Last week, the currency traded at its highest since April 2025.",
+              "zh": "美元刚刚创下两年来最长的周线连涨纪录，众多华尔街机构预测这波涨势将延续至 2027 年。上周，美元汇率一度触及 2025 年 4 月以来的最高水平。"
+            },
+            {
+              "en": "All the hand-wringing about a swollen budget and current account deficits and Donald Trump’s isolationist policymaking has taken a backseat, replaced by a global frenzy to tap into the AI revolution and rising US interest rates.",
+              "zh": "此前围绕庞大财政预算与经常账户赤字以及唐纳德·特朗普孤立主义政策的种种担忧均已退居次席，取而代之的是全球资金涌入人工智能革命与攀升的美国利率的热潮。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i6CCIeyfNnKY/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：高利率与 AI 叙事双轮驱动下美元霸权回归"
+              }
+            },
+            {
+              "en": "“In many ways, the dollar is the only game in town,” said Ed Al-Hussainy at Columbia Threadneedle Investments. “Interest rates are higher, risk assets in the US are outperforming risk assets in the rest of the world. And the AI story is here.” —[Anya Andrianova](https://www.bloomberg.com/authors/ARyaBUHvMI8/anya-andrianova)",
+              "zh": "哥伦比亚天利投资（Columbia Threadneedle Investments）的 Ed Al-Hussainy 表示：“从很多方面来看，美元都是城里唯一的游戏。美国利率更高，美国风险资产跑赢全球其他地区的风险资产，而且人工智能的故事就发生在这里。”——[Anya Andrianova](https://www.bloomberg.com/authors/ARyaBUHvMI8/anya-andrianova) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "**Anthropic** drops 3.1% in premarket trading. A lockup on as many as 303 million shares [expires tomorrow](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model). Separately, brokerages [rolled out bullish recommendations](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end) on the stock in the wake of its record-setting IPO.",
+              "zh": "**Anthropic** 盘前下跌 3.1%。多达 3.03 亿股股份的锁定期将于[明日到期](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-shares-drop-on-lockup-jitters-new-openai-model)。另一方面，在其创纪录 IPO 之后，多家券商[纷纷发布了看多推荐评级](https://www.bloomberg.com/news/articles/2026-12-14/anthropic-scores-fresh-wave-of-buy-ratings-as-research-curbs-end)。"
+            },
+            {
+              "en": "**Rhythm Pharmaceuticals** rises 4% on a Wall Street Journal report that AstraZeneca is close to acquiring the drugmaker in a deal that could be worth more than $10.5 billion. —[Joe Easton](https://www.bloomberg.com/authors/AR7o_dHjBvI/joe-easton)",
+              "zh": "**Rhythm Pharmaceuticals** 上涨 4%，此前《华尔街日报》报道称，阿斯利康（AstraZeneca）接近以可能超过 105 亿美元的价格收购这家制药商。——[Joe Easton](https://www.bloomberg.com/authors/AR7o_dHjBvI/joe-easton) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "The week ahead",
+          "headingZh": "本周前瞻",
+          "pairs": [
+            {
+              "en": "Traders expect interest rate hikes this week in London, Frankfurt and Tokyo as rich economies make a concerted push to bring inflation under control.",
+              "zh": "交易员预计伦敦、法兰克福和东京本周均将宣布加息，富裕经济体正协同发力以遏制通胀。"
+            },
+            {
+              "en": "The Bank of England’s likely second move since the outbreak of Middle East hostilities, along with a third one from the ECB, come on Thursday. They’re tipped to be followed a day later by another from the Bank of Japan.",
+              "zh": "英国央行自中东冲突爆发以来可能进行的第二次加息，以及欧洲央行的第三次加息，均将于周四落地；预计一天后日本央行也将跟进加息。"
+            },
+            {
+              "en": "The week also includes earnings from **Oracle** after the close today and from **Micron Technology**, **Nike** and **General Mills** on Thursday.",
+              "zh": "本周还将迎来今日盘后的 **甲骨文（Oracle）** 财报，以及周四的 **美光科技（Micron Technology）**、**耐克（Nike）** 和 **通用磨坊（General Mills）** 财报。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iLLb2Pi7x0dw/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：欧英日央行加息周、Oracle/Micron 财报与卢特尼克听证齐聚本周"
+              }
+            },
+            {
+              "en": "Also Thursday, Commerce Secretary **Howard Lutnick** testifies to the Senate Banking Committee on the department’s handling of Nvidia AI-chip exports. [Click here](https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026) for the full rundown on the week ahead.",
+              "zh": "同样在周四，美国商务部长 **Howard Lutnick** 将在参议院银行委员会就商务部处理英伟达 AI 芯片出口事宜作证。[点击此处](https://www.bloomberg.com/news/articles/2026-12-12/ecb-boe-boj-rate-hikes-to-complete-g-7-sweep-in-finale-of-2026)查看本周完整前瞻。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Wall Street",
+          "headingZh": "华尔街之声",
+          "pairs": [
+            {
+              "en": "“Now that the Fed’s on an interest-rate-hiking path, there are a lot of people starting to get concerned about what that means for the economy in general and potentially for stocks.” — **Chris Zaccarelli**, Chief investment officer, Northlight Asset Management. The decline in US stocks broadened beyond tech last week, a signal that some investors are [growing worried about the economic outlook](https://www.bloomberg.com/news/articles/2026-12-11/stock-dip-buyers-flee-as-steady-drumbeat-of-bad-news-takes-toll).",
+              "zh": "“既然美联储已经走上加息路径，很多人开始担心这对整体经济以及潜在对股市意味着什么。”——Northlight 资产管理首席投资官 **Chris Zaccarelli**。上周美股跌势从科技股向更广泛板块扩散，这一信号表明部分投资者正[日益担忧经济前景](https://www.bloomberg.com/news/articles/2026-12-11/stock-dip-buyers-flee-as-steady-drumbeat-of-bad-news-takes-toll)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "今日关键数字",
+          "pairs": [
+            {
+              "en": "**$52 billion** — The value of Bitcoins believed to belong to Satoshi Nakamoto, the cryptocurrency’s pseudonymous inventor. The digital-asset industry is debating whether [those coins need to be frozen](https://www.bloomberg.com/news/articles/2026-12-11/satoshi-s-52-billion-fortune-looms-over-bitcoin-s-quantum-fight) to protect them from hacks.",
+              "zh": "**520 亿美元**——据信属于加密货币匿名创始人中本聪（Satoshi Nakamoto）所持比特币的市值。数字资产行业正在争论是否[需要将这些比特币冻结](https://www.bloomberg.com/news/articles/2026-12-11/satoshi-s-52-billion-fortune-looms-over-bitcoin-s-quantum-fight)，以防遭受黑客（量子计算）攻击。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "[AI Boom’s Biggest Leveraged ETF Bet Ends in a Crash](https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning)",
+              "zh": "[人工智能热潮下最大的杠杆 ETF 押注以崩盘告终](https://www.bloomberg.com/news/articles/2026-12-13/ai-boom-s-biggest-leveraged-etf-bet-ends-in-crash-and-reckoning)"
+            },
+            {
+              "en": "[Plunging US Bank Stocks Flash a Dangerous Sign for Markets](https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy)",
+              "zh": "[暴跌的美国银行股向市场发出危险信号](https://www.bloomberg.com/news/articles/2026-12-12/plunging-bank-stocks-are-a-dangerous-sign-for-market-and-economy)"
+            },
+            {
+              "en": "[Bond Market’s Revived Connection With Stocks Puts AI in Focus](https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus)",
+              "zh": "[债市与股市重燃联动，人工智能成为关注焦点](https://www.bloomberg.com/news/articles/2026-12-13/treasury-bond-market-s-revived-connection-with-stocks-puts-ai-in-focus)"
+            },
+            {
+              "en": "[Wall Street Fears ‘Washout’ Is Needed for Stocks Rebound](https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound)",
+              "zh": "[华尔街担忧股市需经历更深“洗盘”才能迎来反弹](https://www.bloomberg.com/news/articles/2026-12-13/wall-street-fears-deeper-washout-is-needed-for-stocks-rebound)"
+            },
+            {
+              "en": "[The Bitcoin Faithful Are Losing Their Religion and Cashing Out](https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out)",
+              "zh": "[比特币铁杆信徒正失去信仰并套现离场](https://www.bloomberg.com/news/articles/2026-12-12/the-bitcoin-faithful-are-losing-their-religion-and-cashing-out)"
+            },
+            {
+              "en": "[The Wall Street Strategists Who Called a Chaotic Year in Stocks](https://www.bloomberg.com/news/articles/2026-12-14/the-wall-street-strategists-who-called-a-chaotic-year-in-stocks)",
+              "zh": "[精准预言动荡股市之年的华尔街策略师们](https://www.bloomberg.com/news/articles/2026-12-14/the-wall-street-strategists-who-called-a-chaotic-year-in-stocks)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (Pre-Market)",
+          "headingZh": "官网美股盘前复盘",
+          "pairs": [
+            {
+              "en": "[US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates) — S&P 500 contracts were up 0.3% after trimming gains of as much as 0.9%, while Nasdaq 100 futures wavered. Anthropic PBC fell 3.8% ahead of its lockup expiry and following the release of a new version of rival OpenAI’s latest model. The dollar resumed its advance (BBDXY +0.2%), 10-year Treasuries held steady at 4.89%, Brent crude rose 1.3% to $85.87, and spot gold fell 1.3% to $3,684.25.",
+              "zh": "[脆弱修复延续之际美股期货小幅走高：官网美股盘前 Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates)——标普 500 期货在回吐最高 0.9% 的涨幅后仍涨 0.3%，纳指 100 期货徘徊不前。Anthropic 在锁定期到期前以及竞争对手 OpenAI 发布最新模型新版本后下跌 3.8%。美元恢复升势（BBDXY +0.2%），10 年期美债收益率稳定在 4.89%，布伦特原油涨 1.3% 至 $85.87，现货黄金跌 1.3% 至 $3,684.25。"
+            },
+            {
+              "en": "Despite the lack of conviction, the S&P 500 is on course for a rare back-to-back gain after falling nearly 10% below its October high. Options are pricing in a 14% swing in Oracle’s stock ahead of its earnings tonight, with focus on whether it can fund data center projects without straining its balance sheet. In Europe, Belgian bonds underperformed after Prime Minister Bart De Wever resigned over a budget deadlock; in Asia, chipmakers led gains before paring advances.",
+              "zh": "尽管缺乏坚定信念，但在较 10 月高点回落近 10% 后，标普 500 指数有望录得罕见的连续两日上涨。期权市场定价甲骨文（Oracle）今晚财报前后股价波动幅度达 14%，焦点在于其能否在不压垮资产负债表的情况下为数据中心项目融资。欧洲方面，比利时首相 Bart De Wever 因预算僵局辞职导致比利时国债跑输同业；亚洲方面，芯片股领涨后涨幅收窄。"
+            },
+            {
+              "en": "“While some confidence is returning, it’s too early to conclude that the market has found a definitive bottom,” said Santiago Mateo at CaixaBank AM. Separately, Robert Scholtes at Singular Bank noted: “De-risking by systematic strategies appears to be well advanced, while equity fund inflows continue. As a result, equity markets appear to be finding a floor.”",
+              "zh": "CaixaBank AM 的 Santiago Mateo 表示：“虽然部分信心正在回归，但现在断定市场已经找到明确底部还为时过早。”与此同时，Singular Bank 的 Robert Scholtes 指出：“系统性策略的去风险进程似乎已大幅推进，而股票基金资金流入仍在继续。因此，股市似乎正在寻找底部支撑。”"
+            },
+            {
+              "en": "**Cross-Asset Snapshot (11:22 AM London)** — Stocks: S&P 500 futures +0.3%, Nasdaq 100 flat, Dow futures +0.3%, Stoxx 600 flat, MSCI Asia Pacific +0.5%, MSCI EM +0.6% | Currencies: BBDXY +0.2%, EUR $1.0755 (-0.3%), JPY 161.97 (-0.4%), CNH 6.6968 (-0.2%), GBP $1.2882 (-0.3%) | Bonds: US 10Y 4.89% (flat), Germany 10Y 3.11% (-1bp), UK 10Y 5.02% (flat) | Commodities: Brent $85.87 (+1.3%), Spot Gold $3,684.25 (-1.3%).",
+              "zh": "**跨资产实时快照（伦敦 11:22 AM）**——股市：标普 500 期货 +0.3%、纳指 100 期货持平、道指期货 +0.3%、欧洲斯托克 600 持平、MSCI 亚太 +0.5%、MSCI 新兴市场 +0.6%｜外汇：彭博美元现货指数 +0.2%、欧元 $1.0755（-0.3%）、日元 161.97（-0.4%）、离岸人民币 6.6968（-0.2%）、英镑 $1.2882（-0.3%）｜债市：美债 10Y 4.89%（持平）、德债 10Y 3.11%（-1bp）、英债 10Y 5.02%（持平）｜大宗：布伦特原油 $85.87（+1.3%）、现货黄金 $3,684.25（-1.3%）。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "Anthropic CEO Dario Amodei 称“无模型危险到不可发布、灾难性风险仍低”及承销投行静默期结束密集给出“买入”评级",
+          "text": "解禁前夕的 CEO 安抚表态与投行例行首次覆盖唱多属于标准公关与卖方纪律，无法对冲明日 3.03 亿股真实解禁筹码的供给冲击（盘前股价照跌 -3.8% 即为明证）。"
+        },
+        {
+          "label": "摩根士丹利策略师 Michael Wilson 称“投资者正定价更不鹰派的美联储、美股具备反弹条件”",
+          "text": "属于卖方逆向看多叙事，与上周美联储 12–0 全票加息、美元创 20 个月新高、10Y 牢守 4.89% 以及本周欧/英/日集体加息的利率现实存在明显背离。"
+        },
+        {
+          "label": "迈阿密 G20 峰会上的中欧外交辞令（中方承认贸易失衡、同时反对“去中国化”）",
+          "text": "峰会场边口头表态意在避免外交撕裂，但欧盟对华日均超 10 亿欧元逆差的结构矛盾及刚抛出的“DiversifyEU”关税/管制工具箱均具硬制度推力，短期难凭口头表态逆转。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆政策/资本/筹码硬证据）",
+          "text": ""
+        },
+        {
+          "label": "美元连续 7 周上涨并创 2025 年 4 月以来新高 + 日元跌破 161.97 / 欧元逼近 1.0755",
+          "text": "真金白银的外汇流向彻底推翻了一年前的“抛售美国（Sell America）”叙事——高利率利差与美国 AI 生态垄断双重磁吸，令美元成为全球资本的“唯一游戏”，但也反向加剧非美央行被动加息与全球美元融资收紧。"
+        },
+        {
+          "label": "G7 央行联合收紧收官周（12-17 ECB/BoE、12-18 BoJ 预计全线 +25bp）+ 10Y 死守 4.89%",
+          "text": "继美联储重启加息后，富裕经济体罕见同步收紧货币以压制供给冲击通胀；且今日布油回升 +1.3% 至 $85.87、WTI 涨 +1.4% 至 $78.29，表明原油单边暴跌的通胀泄压红利已暂歇。"
+        },
+        {
+          "label": "AI 资产负债表与筹码端双重硬考（Oracle 期权定价 ±14% 波动 + Anthropic 明日 3.03 亿股/$369 亿解禁 + AI 杠杆 ETF 爆仓）",
+          "text": "市场不再为单纯的 RPO 订单故事买单，而是用期权波动率与真金白银的解禁抛压，严厉拷问重资产云基建的融资可持续性与高估值 AI 龙头的二级市场承接力。"
+        },
+        {
+          "label": "比利时首相 Bart De Wever 因预算僵局辞职导致比债承压",
+          "text": "高利率环境下欧洲主权财政脆弱性再次显性化，印证债市对赤字失控的容忍度正系统性下降。"
+        },
+        {
+          "label": "BP $36 亿剥离北海油气业务 + 亚太芯片反弹后涨幅收窄",
+          "text": "跨国能源巨头持续收缩高成本旧资产聚焦现金流；权益端虽出现系统性策略去风险尾声（Singular Bank）带来的超跌缓冲，但欧美盘前未能承接亚太 +2% 涨势，显示机构在重大事件落地前拒绝追高。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "系统性策略去风险接近尾声与亚太芯片反弹，在标普回调近 -10% 位置形成了“短线跌势趋缓、尝试筑底”的脆弱平衡；但在强美元、欧英日联手加息及 Oracle/Anthropic 筹码与现金流大考落地前，多空双方收敛于“拒绝追高、缩量观望、严控杠杆与高估值久期敞口，等待周中密集事件出清”的防守聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 强美元叠加欧英日联手加息与 AI 资本开支/解禁抛压触发二次“洗盘（Washout）”深杀 ｜ 50 = 系统性去风险接近尾声与亚太芯片反弹对冲高利率压制，大盘弱势拉锯磨底 ｜ 100 = 美元见顶回落叠加 Oracle 财报与 G20 释放超预期利好开启年底强反转",
+        "rows": [
+          {
+            "actor": "G7 央行联合紧缩与强美元吸金阵营（美联储加息周期 + 12-17 ECB/BoE、12-18 BoJ 预计接力 + 美元创 2025-04 新高）",
+            "stance": "22",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "欧美日协同对抗供给冲击通胀，高利差与 AI 叙事令美元成“唯一游戏（BBDXY +0.2%）”，10Y 死守 4.89%，持续压制风险资产估值与全球流动性"
+          },
+          {
+            "actor": "AI 资本开支验真与筹码/竞争承压阵营（Oracle 盘后财报 ±14% 波动 + Anthropic 明日 3.03 亿股解禁跌 -3.8% + AI 杠杆 ETF 爆仓）",
+            "stance": "25",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "市场严厉拷问债融 AI 数据中心能否兑现现金流，叠加巨量 IPO 解禁抛压、OpenAI 新模型竞争与杠杆多头出清，压制纳指 100 期货徘徊不前"
+          },
+          {
+            "actor": "宏观增长担忧与“洗盘论”避险阵营（跌势外溢至银行/非科技 + 华尔街警示需更深 Washout + 比利时首相辞职 + 油价小幅反弹）",
+            "stance": "28",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "美国大行股入熊引发实体经济担忧，比利时预算崩盘暴露欧洲财政裂痕，布油反弹至 $85.87 阻断通胀单边降温，买方普遍拒绝在事件前贸然抄底"
+          },
+          {
+            "actor": "系统性去风险收尾与超跌修复阵营（标普距高点近 -10% 冲刺两连阳 + 亚太芯片反弹日经 +1.9% + 权益基金净流入）",
+            "stance": "62",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "系统性策略去风险已大幅推进且权益基金维持净流入，亚太芯片率先止跌，大盘短线卖压减轻，标普期货温和回升 +0.3% 提供弱势托底"
+          },
+          {
+            "actor": "迈阿密 G20 经贸博弈与跨国巨头防御并购阵营（中美低预期稳控风险 + 中欧承认失衡但反“去中国化” + BP $36 亿剥离 / 阿斯利康 $105 亿并购）",
+            "stance": "54",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "白宫压低特习会突破预期但维持高层接触，中欧硬碰硬中保留沟通阀门，产业资本加速剥离低效资产与现金并购，提供“斗而不破”的中性缓冲"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（强美元“唯一游戏”吸干全球流动性 vs. G20 贸易分歧低位控险）",
+          "text": "在迈阿密 G20 牌桌上，中美与中欧均展现出“守住底线、不求突破”的有限 Win-Set——习近平向欧盟承认贸易失衡但划出反对“去中国化”红线，白宫亦主动压低特习会预期，避免了地缘失控的极端尾部；但在金融商业牌桌上，美国高利率叠加 AI 资本开支虹吸形成强美元单极格局（欧元跌至 1.0755、日元破 161.97），迫使欧/英/日央行本周不得不接力加息以防本币失守与输入性通胀，同时 AI 商业链正经历从“叙事溢价”到“资产负债表与自由现金流硬考核（Oracle）”及“二级市场解禁承接（Anthropic）”的残酷洗牌。"
+        },
+        {
+          "label": "国内政治牌桌（欧美财政与货币双轨挤压，国会科技国安听证箭在弦上）",
+          "text": "欧洲端，比利时首相 Bart De Wever 因预算谈判破裂辞职，再次印证高利率时代国内政治牌桌对财政紧缩的极度排斥，主权债风险溢价难以消除；美国端，随着周四（12-17）商务部长 Howard Lutnick 就英伟达 AI 芯片出口监管接受参议院银行委员会公开质询，科技出口管制的国内政治压力继续维持高压，而美联储在通胀黏性（明日 PPI 将迎新考）下维持加息周期，彻底封死了国内政策牌桌的短期宽松空间。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日标普盘前小涨仅属于系统性去风险尾声叠加亚太反弹驱动的“脆弱技术性喘息”，并非趋势性 Win-Set 打开。真正决定年末方向的核心窗口集中在未来 96 小时：今晚 Oracle 财报 → 明日美国 PPI 与 Anthropic 3.03 亿股解禁 → 周四卢特尼克听证与 ECB/BoE 加息 → 周五 BoJ 加息。在此之前，市场 Win-Set 仍偏窄，维持防守节奏与不追高纪律。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当标普 500 距前高回撤近 10% 且系统性策略去风险接近尾声，但同时遭遇美元创年内新高、一周内三大主要央行（ECB/BoE/BoJ）密集加息及头部 AI 财报/巨量 IPO 解禁叠加冲击时，未来 5 个交易日内走出“盘前脆弱修复遇阻、维持高波动低位拉锯磨底”的概率约 45%–50%；因关键财报或鹰派央行表态触发二次“洗盘（Washout）”深杀的概率约 40%；直接开启 V 型反转收复失地的概率约 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 49,
+            "headline": "脆弱修复遇阻，大盘在密集事件周内维持高波动低位拉锯磨底",
+            "detail": "亚太芯片反弹与系统性资金去风险收尾暂稳标普 7,100 附近防线，但强美元、10Y 美债锚定 4.85%–4.98% 及油价企稳反弹限制估值修复空间；Oracle 财报与 Anthropic 解禁加剧科技内部剧烈分化，市场静待周四至周五欧英日加息全部靴子落地。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 41,
+            "headline": "AI 融资链证伪或三大央行鹰派超预期，触发华尔街担心的“更深洗盘（Washout）”",
+            "detail": "若今晚 Oracle 财报暴露高债务 AI 资本开支现金流恶化、明日 PPI 超预期或 Anthropic 3.03 亿股解禁引发科技抛售，叠加 12-17/18 ECB/BoE/BoJ 强硬加息推升 10Y 重返 5.00% 上方，卖压将从科技与银行进一步扩散至全市场，标普跌破 10% 回调防线。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 10,
+            "headline": "Oracle 现金流过关 + G20 释放缓和信号 + 央行周“买事实”触发系统性资金回补",
+            "detail": "若 Oracle 证明 AI 数据中心建设与资产负债表可控、明日通胀数据温和、迈阿密 G20 释放超预期中美/中欧贸易缓和信号，且三大央行加息靴子落地后波动率回落，系统性策略将启动仓位重建，推动超跌优质现金流大盘股走出年底修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-14-asia_morning",
       "date": "2026-12-14",
