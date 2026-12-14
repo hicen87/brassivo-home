@@ -1,7 +1,372 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-14 20:13 CST",
-  "latestDate": "2026-12-14",
+  "updatedAt": "2026-12-15 07:39 CST",
+  "latestDate": "2026-12-15",
   "entries": [
+    {
+      "id": "2026-12-15-asia_morning",
+      "date": "2026-12-15",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 07:35 CST",
+      "title": "2026-12-15 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
+      "source": "英文 Bloomberg Morning Briefing Asia（Trade takes center stage at G20，05:45 送达）＋ Bloomberg 官网 Markets Wrap（US Stock Futures Rise as Oracle Beat Lifts Tech: Markets Wrap，06:19 GMT+8）＋ 中文 彭博财经早茶（中国信贷数据疲软；LME 干预铝市，07:21 送达）＋ 官方/外媒交叉核验 ＋ 本地 SA 雷达（12-12 06:15 快照）",
+      "snapshot": "",
+      "bdmScore": 38.4,
+      "bdmSummary": "较昨日 12-14 的 36.1 微升 +2.3 分，继续稳居 「谨慎防御震荡区（35–45）」中下沿；周一盘中虽受穆萨莱姆鹰派言论、高盛 20% 衰退预警及中国创纪录低位社融冲击导致标普跌 1.2%/纳指跌 1.4%，但盘后甲骨文 $100 亿云基建超预期、G20 美印越土多边贸易落地、北京元旦消费税改革与 9,000 亿逆回购、以及欧洲气价大跌逾 6% 共同加固了结构性底盘，市场进入“上方受紧缩压顶、下方有业绩与政策托底”的典型拉锯态）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [
+        "头条主线：迈阿密 G20 贸易协议成全场主角——美印签 $5,000 亿协议、美越近乎零关税、土弃 S-400，中美酝酿能源破冰：",
+        "美印越土多线交易密集落地：佛罗里达迈阿密 G20 峰会首日虽伴随各国元首对 AI 风险的严厉警告及普京就俄乌战争引发的激烈交锋，但双边贸易与防务交易主导全场——美国与印度签署临时双边贸易框架，承诺到 2030 年将双边贸易额推升至 $5,000 亿美元（含印方采购波音飞机、能源与数据中心设备）；特朗普与越南最高领导人苏林（To Lam）签署协议，越方将取消对几乎所有美国商品的关税；土耳其同意剥离俄制 S-400 防空系统，扫清重返美制 F-35 战机交付的最大障碍。",
+        "中美与中欧信号分化中现务实缝隙：特朗普表示正商谈将美国原油运往中国炼化的协议（若成行将是近两年来首次，中方尚未证实）；习近平在 G20 发言中批评关税等贸易保护主义，强调化解贸易失衡不应靠人为限制贸易，同时承认中欧存在贸易不平衡——欧盟贸易事务负责人定性此为“非常重要的政治信号”。另悉黄仁勋虽获邀参加特朗普与 G20 领导人的晚宴，但已确认不会出席；中美元首双边晚宴定于北京时间 12 月 16 日（周三）06:30 举行。",
+        "AI 算力链“业绩验真 × 融资紧绷”并存：甲骨文云基建暴增 146% 救场，Anthropic 罕见替数据中心分担利息：",
+        "甲骨文 FY27 Q2 强劲超预期提振盘后期指：Oracle 截至 11 月 30 日财季总营收同比大增 38% 至 $221 亿，核心云基础设施（IaaS）营收同比飙升 146% 至 $100 亿（远超市场预估 $90.6 亿），未履约订单（RPO）高达 $6,380 亿，盘后股价一度大涨 7% 并拉动纳指/标普期货翻红；但激进扩建亦推升其总债务逼近 $1,350 亿，自由现金流承压仍是市场紧盯焦点。",
+        "AI 资本开支与生态竞争进入深水区：在 AI 融资成本飙升背景下，Anthropic 据悉罕见同意为一家数据中心出租方分担利息，凸显高利率下的算力融资压力，同时至少九家华尔街投行给予 Anthropic 相当于买入评级（摩根士丹利最看涨）；OpenAI 推出 ChatGPT 语音操控电脑新功能，谷歌同步进军消费级 AI 智能体赛道，而苹果因隐私争议无限期推迟智能手表 AI 对话分析功能。",
+        "美联储鹰派加码与高盛上调衰退概率，欧洲央行换帅与法国预算案尘埃落定：",
+        "联储官宣再加息路径、华尔街预警衰退与波动：圣路易斯联储行长穆萨莱姆（Alberto Musalem）周一明确表态，当前利率仍具刺激性，预计美联储至明年春季“仍需再加息数次”才能将通胀压回 2%；高盛下调美国明年经济增长预期，并将未来 12 个月经济衰退概率由 15% 上调至 20%，同时警示尚难断言标普 500 已触底；高盛等华尔街七大行建议客户押注美债收益率曲线趋平。",
+        "欧洲政经与能源双线泄压：欧洲央行管理委员会支持西班牙前央行行长德科斯（Pablo Hernández de Cos）接替拉加德出任下任行长，预计周三获最终批准；法国总理挺过四场不信任投票，2027 年预算案有望顺利过关；受亚洲需求偏弱与美国创纪录出口推动，欧洲天然气期货重挫逾 6% 跌破 70 欧元。",
+        "大中华宏观“信贷创纪录新低 × 财税与稳市政策重磅加码”（《彭博财经早茶》独家增量）：",
+        "11 月信贷数据疲软与外币存款新高：中国 11 月信贷扩张弱于预期，社融存量同比增速创纪录最低，住宅销售疲软与消费低迷继续拖累居民加杠杆意愿，同期外币存款再创历史新高；市场紧盯今日 09:30–10:00 密集出炉的 11 月房价、消费、工增与投资硬数据。",
+        "财税改革、外债松绑与“国家队”稳市三箭齐发：中国承诺 2027 年财政支出“只增不减”并加大对地方转移支付；财政部、海关总署与税务总局联合落地消费税重磅改革（2027-01-01 起生效），将汽车、摩托车、游艇及部分珠宝征收环节后移至零售端，激励地方政府扩内需；国家外汇局拟放宽外债借用限制便利跨境投融资；中国证监会强调加强逆周期调节、加力发挥“国家队”稳市作用；中国央行今日开展 4,000 亿 14 天期逆回购 + 5,000 亿 6 个月期买断式逆回购呵护流动性。",
+        "国产 AI 混训、铜冶炼减产与港股/中资投行动态：DeepSeek 升级最先进 AI 模型，训练时同时采用英伟达与华为芯片；字节跳动发布新一代 AI 3D 生成模型；中国多家铜冶炼厂据悉酝酿明年联合减产以缓解加工亏损；在美上市新兴市场 ETF 连续第三周净流入中国内地与香港股票（规模仅次于印度）；港交所拟明年 3 月推出港元兑离岸人民币期货；中金公司时隔 20 年重登中资企业境外股权发行承销榜首；中投公司披露截至 2025 年末过去十年对外投资累计年化净收益率为 8.6%；美国多名议员敦促调查百富环球（PAX）支付设备国安风险。",
+        "跨资产异动与系统性风险警示：LME 第三次干预铝市、霍尔木兹风险与 AI 网安浪潮：",
+        "LME 强制压制铝市逼空：伦敦金属交易所（LME）周二起第三次出手遏制历史性铝逼空，将单日跨期价差上限减半至 0.5%，拖累铝价回落。",
+        "AI 赋能网络攻击向政府与金融/民生蔓延：AI 加速漏洞挖掘与量子计算威胁叠加上升，除政府机构与银行外，澳大利亚超市巨头 Woolworths 遭网络攻击迄今已造成 1.8 亿澳元（约 $1.18 亿）销售损失，迫使澳总理阿尔巴尼斯紧急磋商全球 AI 巨头应对。",
+        "今日（12-15）及明晨精确经济数据与央行/政府关键日程（《彭博财经早茶》补齐）：",
+        "09:30：中国 11 月 70 城新建商品住宅价格环比（前值 -0.15%）",
+        "10:00：中国国家统计局 11 月经济运行发布会 ＋ 11 月社零同比（预估 0.75%，前值 0.4%）｜11 月工业增加值同比（预估 5.0%，前值 4.8%）｜1–11 月固投同比（预估 -8.3%，前值 -8.1%）｜11 月调查失业率（预估 5.1%，前值 5.1%）｜1–11 月房地产开发投资同比（预估 -22.1%，前值 -21.6%）｜1–11 月住宅销售额同比（前值 -14.1%）",
+        "15:00：英国 10 月 ILO 失业率（预估 4.6%，前值 4.6%）",
+        "18:00：欧元区 10 月工业生产环比（预估 -0.1%，前值 0.2%）",
+        "21:30：美国 11 月 PPI 同比（预估 5.9%，前值 6.5%）｜美国 12 月纽约州制造业指数（预估 10，前值 7.8）",
+        "23:00：美联储监管副主席鲍曼（Bowman）出席参议院银行委员会听证",
+        "15 日全天：中国央行 9,000 亿逆回购操作（4,000 亿 14 天 + 5,000 亿 6 个月买断式）｜中国 11 月银行代客结售汇数据（前值顺差 4,382 亿元）｜迈阿密 G20 峰会次日议程",
+        "16 日（周三）02:15：纽约联储行长威廉姆斯（Williams）讲话",
+        "16 日（周三）06:30：美国总统特朗普与中国国家主席习近平双边晚宴"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Morning Briefing Asia · Opening",
+          "headingZh": "英文亚洲早报 · 导语",
+          "pairs": [
+            {
+              "en": "**Good morning.** Trade takes center stage at the **G20** summit. Cyberattacks are multiplying. And **Crete** is having a moment. — Michelle Amponsah ([Read web edition](https://www.bloomberg.com/news/newsletters/2026-12-14/trade-deals-with-us-dominate-g20-summit-in-florida))",
+              "zh": "**早安。**贸易协议成为 **G20** 峰会的主角；网络攻击事件正成倍增加；此外，希腊**克里特岛**正迎来高光时刻。—— Michelle Amponsah（[阅读网页原版](https://www.bloomberg.com/news/newsletters/2026-12-14/trade-deals-with-us-dominate-g20-summit-in-florida)）"
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Top Stories",
+          "headingZh": "英文亚洲早报 · 核心头条",
+          "pairs": [
+            {
+              "en": "The **Group of 20** gathering in Florida began with discussions of artificial intelligence and Russia’s war in Ukraine, with heads of state delivering stark [warnings about the risks of AI](https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand), and **Vladimir Putin**’s defense of his war sparking [heated backlash](https://www.bloomberg.com/news/articles/2026-12-14/putin-s-defense-of-war-on-ukraine-sparks-heated-pushback-at-g20). But trade was the star of the show.",
+              "zh": "在佛罗里达召开的 **二十国集团（G20）**峰会以讨论人工智能和俄乌战争拉开帷幕，各国元首就 [AI 风险发出严厉警告](https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand)，**弗拉基米尔·普京**对战争的辩护则引发[激烈反击](https://www.bloomberg.com/news/articles/2026-12-14/putin-s-defense-of-war-on-ukraine-sparks-heated-pushback-at-g20)。但贸易才是全场真正的主角。"
+            },
+            {
+              "en": "**US and Indian** representatives inked a **$500 billion** trade pact. **Donald Trump** and [Vietnam’s To Lam](https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods) signed an agreement that eliminates levies on almost all American exports to the Southeast Asian nation. **Turkey** agreed to offload its Russian **S-400** air defense systems, the US president said, [removing a major obstacle](https://www.bloomberg.com/news/articles/2026-12-14/trump-says-turkey-agreed-to-offload-s-400s-to-get-us-f-35s) in its pursuit of **F-35** fighter jet deliveries. Trump said he is working on an arrangement to [send American oil to China](https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3) for refining, which would be the first shipments of their kind in almost two years. China hasn’t confirmed the talks.",
+              "zh": "**美国与印度**代表签署了一项规模达 **5,000 亿美元**的贸易协议；**唐纳德·特朗普**与[越南领导人苏林（To Lam）](https://www.bloomberg.com/news/articles/2026-12-14/us-vietnam-reach-trade-deal-cutting-tariffs-on-american-goods)签署协议，取消几乎所有美国出口至越南商品的关税。特朗普称**土耳其**已同意剥离其俄制 **S-400** 防空系统，为其争取 **F-35** 战机交付[扫清了重大障碍](https://www.bloomberg.com/news/articles/2026-12-14/trump-says-turkey-agreed-to-offload-s-400s-to-get-us-f-35s)。特朗普还表示正在商谈[向中国运送美国原油用于炼化](https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3)的安排，若成行将是近两年来首次，但中方尚未证实相关磋商。"
+            },
+            {
+              "en": "**[Oracle’s cloud infrastructure sales topped estimates last quarter](https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand)**, suggesting the company is successfully delivering on massive data center projects for customers like **OpenAI**. Total revenue gained **38%** to **$22.1 billion**.",
+              "zh": "**[甲骨文上财季云基础设施销售额超出市场预期](https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand)**，表明公司正顺利推进面向 **OpenAI** 等客户的大规模数据中心项目交付。总营收同比增长 **38%** 至 **221 亿美元**。"
+            },
+            {
+              "en": "**[DeepSeek Releases AI Upgrade Trained on Nvidia, Huawei Chips](https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips)**",
+              "zh": "**[DeepSeek 发布采用英伟达与华为芯片联合训练的升级版 AI 模型](https://www.bloomberg.com/news/articles/2026-12-14/deepseek-releases-ai-upgrade-trained-on-nvidia-huawei-chips)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i5Yjb4PZvMjI/v1/-1x-1.jpg",
+                "caption": "DeepSeek 发布升级版 AI 模型，训练同时采用英伟达与华为芯片"
+              }
+            },
+            {
+              "en": "**[China will expand government spending](https://www.bloomberg.com/news/articles/2026-12-14/china-pledges-bigger-fiscal-spending-in-2027-to-backstop-growth)** next year to ease a fiscal drag that has weighed on domestic spending. Beijing also announced a [major reform to the tax system](https://www.bloomberg.com/news/articles/2026-12-14/china-unveils-major-tax-reform-plan-in-move-to-spur-consumption), shifting collection to point of sale on cars, motorcycles, yachts and some jewelry to spur household consumption. It also intends to ease some [restrictions on foreign financing](https://www.bloomberg.com/news/articles/2026-12-14/china-plans-to-ease-foreign-borrowing-rules-to-support-economy).",
+              "zh": "**[中国明年将扩大政府财政支出](https://www.bloomberg.com/news/articles/2026-12-14/china-pledges-bigger-fiscal-spending-in-2027-to-backstop-growth)**，以缓解拖累内需的财政收缩压力。北京同时宣布[重大税制改革](https://www.bloomberg.com/news/articles/2026-12-14/china-unveils-major-tax-reform-plan-in-move-to-spur-consumption)，将汽车、摩托车、游艇及部分珠宝的税收征收环节后移至零售端以提振居民消费，并计划放宽部分[跨境外债融资限制](https://www.bloomberg.com/news/articles/2026-12-14/china-plans-to-ease-foreign-borrowing-rules-to-support-economy)。"
+            },
+            {
+              "en": "A 17-year-old facing murder charges in last month’s fatal beating of Chinese immigrant Liang Jie Cai in the New York City subway [will be tried as an adult](https://www.bloomberg.com/en/news/thp/2026-12-14/a-17-year-old-faces-arraignment-on-murder-charges-in-chinese-immigrant-s-nyc-subway-beating-death), a Brooklyn judge ruled. Naizaya Gaddist, who pleaded not guilty, may face life in prison if convicted.",
+              "zh": "纽约布鲁克林法官裁定，上月在纽约地铁殴打致死华裔移民 Liang Jie Cai 的 17 岁谋杀案嫌犯[将以成年人身份受审](https://www.bloomberg.com/en/news/thp/2026-12-14/a-17-year-old-faces-arraignment-on-murder-charges-in-chinese-immigrant-s-nyc-subway-beating-death)。嫌犯 Naizaya Gaddist 拒不认罪，若定罪可能面临终身监禁。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Deep Dive & The Big Take",
+          "headingZh": "英文亚洲早报 · 深度聚焦与重磅专题",
+          "pairs": [
+            {
+              "en": "**AI-Enabled Cyberattacks Spread to Governments, Banks & Supply Chains**: More sophisticated, [artificial intelligence-enabled attacks](https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says) are spilling into public and financial services. [Governments](https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff) and [companies](https://www.bloomberg.com/news/articles/2026-12-14/athene-says-cyberattack-hit-substantial-number-of-individuals) including [banks](https://www.bloomberg.com/opinion/articles/2026-12-14/bank-stocks-ai-heist-fears-are-going-global-fast) have been hit. A breach of [grocery giant Woolworths Group](https://www.bloomberg.com/news/articles/2026-12-14/woolworths-hack-roils-australian-farm-supply-chains-at-christmas) has caused **A$180 million ($118 million)** in lost sales so far, leading Australian PM Anthony Albanese to [consult global AI leaders](https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers). AI is helping hackers [find flaws in underlying technology](https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop), and [AI-assisted quantum computing](https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets) is adding to worries. What’s remarkable about recent infiltrations is their speed and scale, writes [Catherine Thorbecke](https://www.bloomberg.com/opinion/articles/2026-12-14/cyberattacks-every-six-minutes-are-just-the-beginning).",
+              "zh": "**AI 赋能网络攻击向政府、银行与实体供应链外溢**：更复杂的 [AI 赋能网络攻击](https://www.bloomberg.com/news/articles/2026-12-14/crypto-hacks-hit-record-near-9-billion-in-ai-threat-trm-says)正蔓延至公共部门与金融服务领域。[政府机构](https://www.bloomberg.com/news/articles/2026-12-10/fbi-hack-exposed-data-on-agents-judges-and-white-house-staff)及包括[银行](https://www.bloomberg.com/opinion/articles/2026-12-14/bank-stocks-ai-heist-fears-are-going-global-fast)在内的[多家企业](https://www.bloomberg.com/news/articles/2026-12-14/athene-says-cyberattack-hit-substantial-number-of-individuals)接连遇袭；[澳大利亚超市巨头 Woolworths](https://www.bloomberg.com/news/articles/2026-12-14/woolworths-hack-roils-australian-farm-supply-chains-at-christmas) 遭入侵迄今已造成 **1.8 亿澳元（1.18 亿美元）**销售损失，促使澳总理阿尔巴尼斯[紧急磋商全球 AI 领军企业](https://www.bloomberg.com/news/articles/2026-12-13/albanese-meets-ai-chiefs-as-fallout-from-cyberattacks-lingers)。AI 正助推黑客[挖掘底层技术漏洞](https://www.bloomberg.com/news/articles/2026-12-10/ai-and-cybersecurity-why-cyberattacks-are-getting-harder-to-stop)，[AI 辅助量子计算](https://www.bloomberg.com/news/features/2026-12-08/ai-quantum-computing-discoveries-presents-threats-to-world-s-secrets)进一步加剧安全忧虑；专栏作者 [Catherine Thorbecke](https://www.bloomberg.com/opinion/articles/2026-12-14/cyberattacks-every-six-minutes-are-just-the-beginning) 指出，近期攻击最惊人之处在于其爆发速度与规模。"
+            },
+            {
+              "en": "**The Big Take — [AI, Oil, Debt and War: Eight Risks for the Global Economy in 2027](https://www.bloomberg.com/news/features/2026-12-13/global-economy-2027-the-economic-cost-of-eight-major-risks)**: From AI-powered hacks to conflict in Taiwan — modeling scenarios that may upend markets and economies in the year ahead.",
+              "zh": "**重磅专题 —— [AI、石油、债务与战争：2027 年全球经济的八大风险](https://www.bloomberg.com/news/features/2026-12-13/global-economy-2027-the-economic-cost-of-eight-major-risks)**：从 AI 驱动的网络攻击到台海冲突——量化推演未来一年可能颠覆全球市场与经济的八大情景。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9lve6Uk06BQ/v0/-1x-1.jpg",
+                "caption": "The Big Take：AI、石油、债务与战争——2027 年全球经济八大风险"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Opinion",
+          "headingZh": "英文亚洲早报 · 专栏评论",
+          "pairs": [
+            {
+              "en": "**Nvidia**’s pivot to leasing rather than selling the AI technology it supplies to “regional” cloud companies may in fact [be a shrewd move](https://www.bloomberg.com/opinion/articles/2026-12-14/nvidia-s-mea-culpa-on-chip-exports-could-be-smart-business-too), writes **Dave Lee**. Despite the logistical headache, the new business model may end up becoming a significant source of revenue growth in years to come.",
+              "zh": "**Dave Lee** 撰文指出，**英伟达**将面向“区域性”云厂商的 AI 技术供应由出售转向租赁，实际上可能是[一招精明之举](https://www.bloomberg.com/opinion/articles/2026-12-14/nvidia-s-mea-culpa-on-chip-exports-could-be-smart-business-too)；尽管执行与物流层面存在麻烦，但该新商业模式未来数年或成为重要的营收增长引擎。"
+            },
+            {
+              "en": "**Liam Denning** — **[Waymos Are Safe. That’s Just 0.001% of What We Need to Know](https://www.bloomberg.com/opinion/articles/2026-12-14/waymos-are-safe-that-s-just-0-001-of-what-we-need-to-know)**",
+              "zh": "**Liam Denning** —— **[Waymo 确实安全，但这只是我们需要搞清楚的 0.001%](https://www.bloomberg.com/opinion/articles/2026-12-14/waymos-are-safe-that-s-just-0-001-of-what-we-need-to-know)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ix34yNWXNKis/v1/-1x-1.jpg",
+                "caption": "Waymo 很安全，但这只是我们需要了解的 0.001%"
+              }
+            },
+            {
+              "en": "**Chris Bryant** — **[Nscale Is the Acid Test for Nvidia and the AI Boom](https://www.bloomberg.com/opinion/articles/2026-12-14/ai-bubble-nscale-needs-the-bank-of-nvidia-again)**",
+              "zh": "**Chris Bryant** —— **[Nscale 正成为检验英伟达与 AI 热潮的试金石](https://www.bloomberg.com/opinion/articles/2026-12-14/ai-bubble-nscale-needs-the-bank-of-nvidia-again)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iDXq6GmmpSLA/v1/-1x-1.jpg",
+                "caption": "Nscale 是检验英伟达与 AI 热潮的试金石"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Before You Go",
+          "headingZh": "英文亚洲早报 · 临别一瞥",
+          "pairs": [
+            {
+              "en": "**Crete** is Greece’s next must-visit island. [The Mediterranean oasis](https://www.bloomberg.com/news/articles/2026-12-14/crete-greece-s-next-it-island-takes-travelers-beyond-brilliant-beaches) sports rugged natural beauty, blue lagoons, farm-to-table restaurants and ample sunbathing opportunities. Hoteliers are trying to catch up, and with a new international airport set to open in 2028, Cretans are bracing for the onslaught.",
+              "zh": "**克里特岛**正成为希腊下一个必游岛屿。这座[地中海绿洲](https://www.bloomberg.com/news/articles/2026-12-14/crete-greece-s-next-it-island-takes-travelers-beyond-brilliant-beaches)兼具粗犷自然风光、碧蓝泻湖与农场直供餐厅；随着新国际机场定于 2028 年启用，当地酒店业正加速扩容以迎接客流浪潮。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0scpo1stMkQ/v1/-1x-1.jpg",
+                "caption": "希腊克里特岛 Balos 海滩（来源：Getty Images）"
+              }
+            },
+            {
+              "en": "**[A Shark in the Panama Canal Shows the Threat of Salty Waters to the Trade Hub](https://www.bloomberg.com/news/features/2026-12-14/panama-canal-shipping-trade-fishing-industry-threatened-by-rising-salt-levels)**",
+              "zh": "**[巴拿马运河惊现鲨鱼，折射水体盐度上升对这座全球航运枢纽的威胁](https://www.bloomberg.com/news/features/2026-12-14/panama-canal-shipping-trade-fishing-industry-threatened-by-rising-salt-levels)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iu3swW0aWPlE/v1/-1x-1.jpg",
+                "caption": "巴拿马运河现鲨鱼，盐度上升威胁全球航运枢纽"
+              }
+            },
+            {
+              "en": "**[Ferrari F1 Chief Resigns as Team Struggles to End Title Drought](https://www.bloomberg.com/news/articles/2026-12-14/ferrari-f1-chief-resigns-as-team-struggles-to-end-title-drought)**",
+              "zh": "**[法拉利 F1 车队领队辞职，车队仍难终结冠军荒](https://www.bloomberg.com/news/articles/2026-12-14/ferrari-f1-chief-resigns-as-team-struggles-to-end-title-drought)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iPls3fuLiaeA/v0/-1x-1.jpg",
+                "caption": "法拉利 F1 车队领队辞职"
+              }
+            },
+            {
+              "en": "**[Buffett Leaves Assistant $3 Million, CFO $2 Million, AP Says](https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports)**",
+              "zh": "**[美联社：巴菲特向助理留赠 300 万美元、向 CFO 留赠 200 万美元](https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iHLTgKYX.eM4/v1/-1x-1.jpg",
+                "caption": "巴菲特遗嘱向助理留赠 300 万美元、向 CFO 留赠 200 万美元"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (US Close)",
+          "headingZh": "官网美股收盘复盘",
+          "pairs": [
+            {
+              "en": "**[US Stock Futures Rise as Oracle Beat Lifts Tech: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates)** (Updated Dec 15, 2026, 06:19 AM GMT+8) — US equity-index futures advanced after **Oracle Corp.** reported stronger-than-expected revenue growth, helping ease concerns over the sustainability of the artificial intelligence boom. Contracts for the **Nasdaq 100** and **S&P 500** indexes edged **0.3%** higher in early Asian trading after the underlying benchmarks fell **1.4%** and **1.2%**, respectively. Stock futures for Japan, South Korea and Taiwan pointed to losses at the open, while Australian shares declined **0.5%**. ([Read Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates))",
+              "zh": "**[甲骨文业绩超预期提振科技股、美股期货走高：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates)**（2026-12-15 06:19 CST 更新）—— 在**甲骨文（Oracle）**公布超预期营收增长、缓解市场对 AI 热潮可持续性的担忧后，美股股指期货走高。亚盘早段**纳指 100** 与**标普 500** 期货小幅上涨 **0.3%**，此前周一正股基准分别收跌 **1.4%** 和 **1.2%**；日、韩、台股指期货指向低开，澳洲股市下跌 **0.5%**。（[阅读 Markets Wrap 原文](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates)）"
+            },
+            {
+              "en": "**Oracle Cloud Beat vs. Fed Tightening & Rare 4-Month Slide**: Oracle’s sales in the closely watched cloud infrastructure business more than doubled to **$10 billion** in the quarter ended Nov. 30, beating the **$9.06 billion** analyst estimate; shares jumped as much as **7%** in extended trading before paring gains. Still, St. Louis Fed President **Alberto Musalem** said Monday that interest rates remain stimulative and further hikes are needed to return inflation to 2%. The **S&P 500** has fallen **3.8%** in December, putting it on course for a fourth straight monthly decline — the first time the benchmark has fallen in each of the final four months of a year in data back to 1941.",
+              "zh": "**甲骨文云业务大超预期 vs. 美联储鹰派与 1941 年来罕见四连月跌**：甲骨文截至 11 月 30 日财季的云基础设施销售额增长逾一倍至 **100 亿美元**，高于市场预估的 **90.6 亿美元**，盘后股价一度大涨 **7%** 后回吐部分涨幅。但圣路易斯联储行长**穆萨莱姆**周一称利率仍具刺激性、需进一步加息以将通胀拉回 2%。**标普 500** 12 月迄今已跌 **3.8%**，若跌势延续，将创下自 **1941 年**以来首次在年内最后四个月连续收跌的纪录。"
+            },
+            {
+              "en": "**Bonds, FX, Commodities & Weekly Macro Tests**: The dollar strengthened (**Bloomberg Dollar Spot Index +0.3%**) and Treasuries rallied on safety demand, with the **30-year yield** dropping to **5.23%** (lowest close since late August). US producer prices (Tuesday) and retail sales (Wednesday) will shape rate expectations ahead of expected rate hikes in **London, Frankfurt and Tokyo** this week. Cross-Asset Snapshot — **Stocks**: S&P 500 futures **+0.2%** (8:05 a.m. Tokyo), Hang Seng futures **-0.6%**, ASX 200 **-0.5%**; **Currencies**: euro **$1.0741**, yen **161.79**, offshore yuan **6.6981**, Australian dollar **$0.6453**; **Commodities**: WTI crude **-0.1% to $77.44/bbl** (Strait of Hormuz attacks clouding supply glut), spot gold little changed.",
+              "zh": "**债市、汇市、大宗与本周宏观大考**：美元走强（**彭博美元指数 +0.3%**），美债因避险买盘上涨，**30 年期美债收益率**收降至 **5.23%**（8 月下旬以来最低收盘）。周二美国 PPI 与周三零售销售数据将在**伦敦、法兰克福与东京**本周预计加息前重塑利率预期。跨资产快照——**股市**：标普期货 **+0.2%**（东京 8:05）、恒指期货 **-0.6%**、澳股 **-0.5%**；**汇市**：欧元 **1.0741**、日元 **161.79**、离岸人民币 **6.6981**、澳元 **0.6453**；**大宗**：WTI 原油 **-0.1% 报 77.44 美元/桶**（霍尔木兹海峡持续遇袭扰动过剩预期）、现货黄金基本持平。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bloomberg Morning Tea (CN)",
+          "headingZh": "中文《彭博财经早茶》原文",
+          "pairs": [
+            {
+              "en": "",
+              "zh": "**核心导语**：[特朗普称正在商谈美中炼油协议](https://www.bloomberg.com/news/articles/2026-12-14/trump-says-us-hopes-for-deal-to-send-oil-to-china-for-refining-mxnhrwv3)，习近平承认中欧存在贸易不平衡。美国和印度签署贸易协议。[LME 第三次出手干预铝市场](https://www.bloomberg.com/news/articles/2026-12-14/lme-makes-third-market-intervention-to-rein-in-aluminum-squeeze)，将关键价差上限减半。[甲骨文](https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand)季度云业务收入超预期。中国承诺明年财政支出只增不减，11 月信贷扩张低于预期，关注周二将公布的工业增加值等多项数据。"
+            },
+            {
+              "en": "",
+              "zh": "**国际要闻**：① 特朗普称希望与习近平达成将美国石油运往中国提炼的协议；习近平在 G20 峰会发言中批评关税等贸易保护主义，称处理贸易不平衡的正确办法不是人为限制贸易往来；② 欧盟贸易事务负责人表示，习近平对中欧贸易不平衡问题的承认是一个非常重要的政治信号，有助于双方更有效解决这一问题；③ 黄仁勋据悉获邀参加特朗普与 G20 领导人的晚宴，但他不会出席；④ 甲骨文上财季云基础设施业务收入增长逾一倍，超过预期水平，股价盘后上涨；⑤ 在人工智能融资成本飙升之际，据悉 Anthropic 罕见同意为一家数据中心出租方分担利息；⑥ 华尔街投行唱多 Anthropic，至少九家机构给予其相当于买入的评级，其中摩根士丹利最为看涨；⑦ 圣路易斯联储行长表示，预计美联储需要再加息数次以遏制通胀；高盛等华尔街七大行建议客户押注美债收益率曲线趋平；⑧ 美国和印度签署贸易协议，承诺到 2030 年将双边贸易额提高至 5,000 亿美元；美国与越南也达成贸易协议，越方将取消对几乎所有美国商品的关税；⑨ 伦敦金属交易所（LME）第三次出手遏制铝市场历史性逼空，周二起将单日跨期价差上限减半至 0.5%；⑩ 受亚洲需求低迷、美国出口创纪录等因素影响，欧洲天然气期货重挫逾 6%，自 9 月以来首次跌破 70 欧元；⑪ 欧洲央行管理委员会支持德科斯接替拉加德成为下一任行长，预计任命将在周三获得最终批准；⑫ 法国总理挺过四场不信任投票，2027 年预算案有望获通过；⑬ 高盛下调美国明年经济增长预测，并将未来 12 个月经济陷入衰退的概率从此前的 15% 上调至 20%；⑭ 高盛策略师称尚难断言标普 500 指数已经触底，Oppenheimer 预计明年末该指数将升至 8,550 点；⑮ OpenAI 推出一项 ChatGPT 新功能，让用户能够通过语音操控电脑；因涉及隐私争议，苹果无限期推迟智能手表 AI 对话分析功能；⑯ 谷歌进军消费级 AI 智能体市场，与 Meta 和 OpenAI 展开竞争。"
+            },
+            {
+              "en": "",
+              "zh": "**大中华新闻**：① 中国周二将公布 11 月多项经济数据，预计工业增加值和消费增速有所回升，今年前 11 个月固定资产投资同比降幅进一步扩大；② 中国 11 月信贷扩张速度弱于预期，社融存量同比增速创纪录最低，住宅销售疲软和消费低迷继续抑制居民信贷需求，同期外币存款再创纪录新高；③ 中国承诺明年财政支出只增不减，加大对地方转移支付力度；外汇局表示将进一步便利跨境投融资，包括放宽外债借用限制；④ 中国财政部等部门推进消费税改革，以增强地方政府提振消费支出的动力；⑤ 中国证监会称要加强逆周期调节，进一步健全用好稳市机制，加力发挥“国家队”稳市作用；⑥ 中投公司表示，截至 2025 年末，过去十年对外投资累计年化净收益率为 8.6%；⑦ DeepSeek 升级其最先进 AI 模型，训练时采用了英伟达和华为的芯片；字节跳动发布新一代人工智能 3D 生成模型；⑧ 中国多家铜冶炼厂据悉酝酿明年联合减产，以减轻加工进口原材料造成的亏损；⑨ 在美国上市的新兴市场 ETF 中，中国内地和香港股票连续第三周吸金，规模仅次于印度；⑩ 港交所计划明年 3 月推出港元兑离岸人民币期货，以丰富离岸市场汇率对冲工具；⑪ 彭博数据显示，在为中资企业安排境外股权发行的机构中，中金公司时隔二十年重登榜首，赶超摩根士丹利和高盛；⑫ 美国多名议员敦促调查百富环球旗下支付设备商 PAX，担忧可能构成国家安全风险。"
+            },
+            {
+              "en": "",
+              "zh": "**市场一览**：标普 500 指数收 6,984.58（-1.2%，市场等待周二 PPI 数据，甲骨文盘后上涨）；安硕中国大盘股 ETF（FXI）收 $31.06（-1.3%，金龙中国指数回落，阿里巴巴和京东拖累最大）；美债上涨（美股下跌刺激避险需求）；彭博美元指数收 1,264.38（+0.3%，市场继续押注美联储明年加息）；德国国债受天然气大跌提振上涨，欧洲股市小幅走低（矿业股三连跌）；油价在交投清淡中小幅上涨（霍尔木兹海峡供应风险加剧）；铝价因 LME 收紧管控下跌，金价受美元走强与加息预期承压回落。"
+            },
+            {
+              "en": "",
+              "zh": "**经济数据日程与央行/政府动态**：09:30 中国 11 月 70 城新建商品住宅价格环比（前值 -0.15%）；10:00 中国国家统计局发布会 ＋ 11 月社零同比（预估 0.75%，前值 0.4%）、工业增加值同比（预估 5%，前值 4.8%）、1–11 月不含农户固投同比（预估 -8.3%，前值 -8.1%）、11 月调查失业率（预估 5.1%，前值 5.1%）、1–11 月房地产开发投资同比（预估 -22.1%，前值 -21.6%）、住宅销售额同比（前值 -14.1%）；15:00 英国 10 月 ILO 失业率（预估 4.6%，前值 4.6%）；18:00 欧元区 10 月工业生产环比（预估 -0.1%，前值 0.2%）；21:30 美国 12 月纽约州制造业指数（预估 10，前值 7.8）、美国 11 月 PPI 同比（预估 5.9%，前值 6.5%）；23:00 美联储监管副主席鲍曼出席参院银行委员会听证；15 日 中国 11 月银行代客结售汇数据（前值顺差 4,382 亿元）、中国央行开展 4,000 亿元 14 天期逆回购及 5,000 亿元 6 个月期买断式逆回购、迈阿密 G20 峰会；16 日 02:15 纽约联储行长威廉姆斯讲话；16 日 06:30 美国总统特朗普与中国国家主席习近平双边晚宴。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与外交试探）",
+          "text": ""
+        },
+        {
+          "label": "特朗普单方面释放“拟向中国运送美国原油炼化”的意向",
+          "text": "中方尚未确认谈判，更像峰会期间面向能源选民与晚宴议程的交易型试探气球，在具体配额与关税豁免落地前边际权重偏低；"
+        },
+        {
+          "label": "G20 峰会上的 AI 风险口头警示与普京视频辩护引发的口水交锋",
+          "text": "属于多边峰会例行政治表态，不改变各国算力军备竞赛与战场现实。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "美印签署 $5,000 亿双边贸易框架 + 美越取消近乎全部美国商品关税 + 土耳其同意剥离俄制 S-400",
+          "text": "白宫在迈阿密主场以“关税豁免/军售解禁换市场准入与去俄化”拿下一连串可验证的书面成果，实质重塑印太与北约供应链阵营。"
+        },
+        {
+          "label": "甲骨文云基建 IaaS 暴增 146% 至 $100 亿（RPO $6,380 亿）vs. Anthropic 罕见替数据中心出租方分担利息",
+          "text": "两条硬信号同时成立——一方面证伪了“AI 顶层算力需求断崖崩塌”的极端悲观叙事，另一方面暴露高利率环境下债融扩产的资金成本已逼近边际承受线。"
+        },
+        {
+          "label": "圣路易斯联储行长穆萨莱姆公开定调“至春季仍需再加息数次”+ 高盛上调美国衰退概率至 20%",
+          "text": "美联储鹰派口径已由“观望通胀”升级为“明牌连续加息路径”，直接解释了周一美股标普跌 1.2%、纳指跌 1.4% 而 30 年期美债收益率却逆势跌至 5.23%（避险 + 曲线趋平定价）的典型滞胀/衰退担忧组合。"
+        },
+        {
+          "label": "中国 11 月社融存量增速创纪录新低 + 消费税零售端后移改革定档 2027-01-01 + 2027 财政“只增不减” + 央行 9,000 亿逆回购与证监会“国家队”稳市表态",
+          "text": "经济内生信用周期仍在磨底，但北京不再停留在口号层，而是以制度性税改（把消费税激励直接挂钩地方零售）和真金白银流动性投放强行托底。"
+        },
+        {
+          "label": "LME 第三次强制将铝跨期价差上限减半至 0.5% + 欧洲天然气重挫逾 6% + 法国总理挺过四场不信任投票",
+          "text": "交易所行政介入压制工业金属投机逼空，叠加欧洲财政与气价双双泄压，降低了跨大西洋通胀二次失控风险。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "中美与中欧经贸聚点",
+          "text": "在明天（12-16 06:30）特习晚宴前，习近平公开承认“中欧贸易不平衡”、特朗普抛售“美油赴华炼化”议题，显示三方正在寻找“不触碰芯片/AI 国家安全红线、但在能源/大宗/市场准入上做增量平衡”的务实聚点；"
+        },
+        {
+          "label": "美股科技估值聚点",
+          "text": "市场不再为单纯的 AI 故事买单，资金正收敛至“算力交付已兑现营收（如甲骨文）vs. 高利率债务融资成本（如 $1,350 亿负债/分担利息）”的现金流与资产负债表硬博弈。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 美联储持续鹰派加息、衰退风险升温、AI 资本开支泡沫证伪与地缘能源冲击引发风险资产深度出清 ｜ 50 = 美联储鹰派与高盛衰退警示压制大盘，但甲骨文云基建超预期、G20 贸易多边破冰与中国财政/消费税加码形成结构托底 ｜ 100 = 全球紧缩提前见顶、AI 商业化与现金流全面兑现、中美欧经贸与中东航道全面缓和",
+        "rows": [
+          {
+            "actor": "美联储鹰派加息阵营与华尔街衰退警示力量（穆萨莱姆称利率仍具刺激性、至春季需再加息数次 / 高盛下调美国明年增速并将衰退概率升至 20% / 七大行推美债曲线趋平 / 标普 12 月跌 3.8% 逼近四连月跌）",
+            "stance": "16",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "美联储把抗通胀置于增长之上，迫使债市定价“高利率叠加经济放缓”（30Y 跌至 5.23% 避险），直接锁死权益风险溢价扩张"
+          },
+          {
+            "actor": "AI 算力交付验证与高杠杆融资约束博弈阵营（甲骨文 IaaS 暴增 146% 至 $100 亿、RPO $6,380 亿带动期指反弹 / 但总负债逼近 $1,350 亿、Anthropic 罕见替数据中心分担利息、黄仁勋缺席 G20 晚宴）",
+            "stance": "45",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "算力订单交付验真避免 AI 叙事崩塌，但高利率下的资本开支融资成本与债务扩张持续压制估值倍数上限"
+          },
+          {
+            "actor": "迈阿密 G20 务实交易与美印越土多边破冰阵营（美印签 $5,000 亿贸易框架 / 美越近乎零关税 / 土同意剥离 S-400 换 F-35 / 特朗普释美油赴华炼化意向 / 习近平承认中欧贸易不平衡获欧方积极定性）",
+            "stance": "62",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "白宫借主场多边交易对冲孤立风险、北京借中欧与能源议题稳控外交底盘，显著缓和全面贸易战失控预期（但科技管制未松）"
+          },
+          {
+            "actor": "中国“信贷探底 × 财税/稳市加码”内循环拉锯阵营（11 月社融存量增速创纪录新低、FXI 跌 1.3% / 但 2027 财政“只增不减”、元旦落地消费税零售端后移、外管局放宽外债、证监会加力“国家队”稳市 + 央行 9,000 亿逆回购）",
+            "stance": "42",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "内生居民信贷需求仍弱，迫使决策层以财政扩张、税制重构与流动性/国家队托底对冲下行惯性，支撑亚太资产底部韧性"
+          },
+          {
+            "actor": "霍尔木兹航道风险、LME 铝市干预与 AI 网安外溢力量（霍尔木兹持续遇袭支撑油价 / LME 第三次将铝价差上限减半至 0.5% / AI 网安攻击冲击银行与 Woolworths 损失 1.8 亿澳元 / 欧洲气价大跌逾 6% 且法国挺过倒阁）",
+            "stance": "30",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "航道风险与 AI 网安威胁不断制造尾部扰动，但欧洲天然气暴跌与法国预算过关有效削弱了欧洲系统性风险"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "G20“去意识形态化交易”打开增量 Win-Set",
+          "text": "美国在迈阿密接连敲定印度 $5,000 亿框架、越南零关税协议与土耳其 S-400 剥离，核心逻辑是用贸易与军售筹码换取供应链对齐；对于中国与欧洲，尽管芯片与国安红线（如黄仁勋缺席 G20 晚宴、美议员盯上百富环球）依然铁板一块，但习近平承认中欧贸易不平衡与特朗普试探对华供油炼化，表明各方在非敏感经贸与能源领域仍有可谈判的战术交集，周三 06:30 特习晚宴的焦点在于能否把这种试探转化为可延续的经贸稳定框架。"
+        },
+        {
+          "label": "欧洲内部政治与货币交接顺利去风险",
+          "text": "法国总理挺过四场不信任投票保住 2027 预算案，叠加欧央行管委会一致支持德科斯接任拉加德，欧洲政治与货币政策交接的制度不确定性大幅收敛。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美国“高利率挤压估值 × 债市开始定价衰退”的错位博弈",
+          "text": "穆萨莱姆称利率仍具刺激性并暗示春季前继续加息，推动美元走强至 1,264.38；但长端 30 年期美债收益率反而大跌至 5.23%（8 月下旬新低），加上高盛上调衰退概率至 20% 与七大行集体推曲线趋平，说明华尔街已开始担心“过度紧缩伤及实体”。在此背景下，甲骨文虽然用 $100 亿 IaaS 业绩证明 AI 需求真实存在，但 $1,350 亿总负债与 Anthropic 替出租方分担利息提醒市场：高利率正在成为筛选 AI 真伪龙头的最严苛筛子。"
+        },
+        {
+          "label": "中国“信用周期探底 × 财税制度改革托底”",
+          "text": "11 月社融存量创纪录新低与外币存款新高印证居民和民企预期仍偏谨慎，仅靠降息降准已难单兵破局；财政部将消费税后移至零售端（2027-01-01 生效）直接重构央地财税激励，配合央行 9,000 亿流动性投放与证监会“国家队”稳市，属于典型“以时间换空间”的制度托底组合。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "当前全局 Win-Set 处于“多边贸易与 AI 头部业绩提供局部缓冲，但全球加息与美国通胀/消费硬数据仍未出清”的紧平衡状态。接下来 72 小时将迎来本轮最密集的四大验真节点：今日 10:00 中国 11 月经济一揽子数据 → 今夜 21:30 美国 11 月 PPI（预估 5.9%）& 23:00 鲍曼听证 → 明晨 02:15 威廉姆斯讲话 & 06:30 特习双边晚宴 + 晚间美国 11 月零售销售 → 周四至周五欧/英/日三大央行加息周。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当标普 500 面临“四连月跌”压力且美联储官员在关键通胀数据（PPI/零售销售）与欧英日央行加息周前连续放鹰，同时科技龙头盘后财报超预期（甲骨文）且多边峰会释放务实经贸信号时，未来 3–4 个交易日风险资产在数据与央行靴子落地前维持高波动箱体震荡的基准概率约 50%–55%；因通胀数据反弹或央行超预期鹰派指引引发二次探底洗盘的概率约 30%–35%；因通胀显著降温与外交/央行鸽派惊喜触发单边趋势反转的概率约 10%–15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 54,
+            "headline": "今夜美国 11 月 PPI（预估 5.9%）与明日零售销售大致落入预期区间，周三 06:30 特习晚宴释放“斗而不破”务实稳控信号（不碰芯片管制底线但保留能源/经贸沟通），周四至周五欧英日如期加息，甲骨文云基建超预期与高盛衰退警示形成拉锯",
+            "detail": "美股与全球权益在 12-18 央行周落地前维持宽幅震荡筑底，资金继续向现金流扎实龙头与防御资产收敛。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 33,
+            "headline": "今夜 PPI 超预期反弹或鲍曼/威廉姆斯释放更强紧缩信号，叠加周四至周五欧英日超预期鹰派指引、今日中国 11 月消费/投资数据弱于预期或霍尔木兹海峡袭击升级推升油价",
+            "detail": "美元继续走强压制权益与黄金，标普 500 坐实 1941 年以来罕见年末四连月跌，触发华尔街警示的二次深幅洗盘。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 13,
+            "headline": "今夜 PPI 明显低于 5.9% 预估、周三 06:30 特习晚宴落地中美能源/经贸超预期务实成果，且欧英日加息落地后释放温和前瞻指引",
+            "detail": "美元高位回落、美债曲线趋平压力缓释，超跌优质科技龙头、中概与黄金迎来共振修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-14-markets_daily",
       "date": "2026-12-14",
