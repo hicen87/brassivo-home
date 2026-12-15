@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-15 13:30 CST",
+  "updatedAt": "2026-12-15 18:30 CST",
   "latestDate": "2026-12-12",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-15",
