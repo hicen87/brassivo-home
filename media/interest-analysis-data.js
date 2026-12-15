@@ -1,7 +1,359 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-15 07:39 CST",
+  "updatedAt": "2026-12-15 20:13 CST",
   "latestDate": "2026-12-15",
   "entries": [
+    {
+      "id": "2026-12-15-markets_daily",
+      "date": "2026-12-15",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-15 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg 邮件《Markets Daily: Too much stock》（美东 06:02 AM ET，盘前快照截至 06:01 AM ET）＋ Bloomberg 官网实时盘前《US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap》（伦敦 11:14 AM / 美东 06:14 AM ET 跨资产表）＋ 外部权威信源交叉核验（Oracle FY27 Q2 财报、Anthropic 3.03 亿股解禁、美国 11 月 PPI 预期、英伟达/Megaspeed 调查、澳洲联储抛售 36 吨黄金与迈阿密 G20）＋ 本地 Data/latest_radar.md（Stock Analysis 12-15 19:00 闭市快照）",
+      "snapshot": "",
+      "bdmScore": 35.6,
+      "bdmSummary": "较 12-14 的 35.3 微升 +0.3 分，几乎原地踏步，继续滞留防守磨底区间——Oracle 与 Cloudflare 的硬业绩/大单提供了短线止血垫，但美股历史级股权供给洪峰、英伟达超长赊销暴露的融资张力、非美增长走弱以及今晚 PPI 与周四五三大央行加息周仍死死封住反弹高度）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "[Wall Street’s New Problem Is Too Much Stock](https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock) — Plus, people have different ideas about gold.",
+              "zh": "[华尔街的新难题是股票供给过多](https://www.bloomberg.com/news/newsletters/2026-12-15/wall-street-s-new-problem-is-too-much-stock)——此外，各方对黄金看法分歧巨大。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 06:01 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 7,077.75 (+0.3%) | Nasdaq 100 futures: 26,346.00 (+0.3%) | US 10-year Treasury yield: 4.86% (+0.01) | Bitcoin: $45,316.13 (-2.2%) | Brent crude: $83.47 (-1.5%).",
+              "zh": "标普 500 期货：7,077.75（+0.3%）｜纳指 100 期货：26,346.00（+0.3%）｜美国 10 年期国债收益率：4.86%（+0.01）｜比特币：$45,316.13（-2.2%）｜布伦特原油：$83.47（-1.5%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "[US stock futures are higher](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates) on some good news from Oracle, but that wasn’t enough to prevent losses in Europe and Asia. Bitcoin [tumbled](https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns) below $44,000.",
+              "zh": "受甲骨文（Oracle）利好消息提振，[美股期货走高](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates)，但这不足以阻止欧洲和亚洲股市下跌。比特币一度[暴跌](https://www.bloomberg.com/news/articles/2026-12-15/bitcoin-weakens-as-macro-headwinds-compound-security-concerns)至 44,000 美元下方。"
+            },
+            {
+              "en": "Oracle reported [quarterly cloud sales that more than doubled](https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand) on demand for AI work, sending a positive signal to skeptical investors. The shares are up 3.6% in premarket trading.",
+              "zh": "受人工智能工作负载需求推动，甲骨文公布[季度云业务销售额翻倍有余](https://www.bloomberg.com/news/articles/2026-12-14/oracle-reports-revenue-that-tops-estimates-on-cloud-demand)，向持怀疑态度的投资者释放了积极信号。该公司股价盘前上涨 3.6%。"
+            },
+            {
+              "en": "[AstraZeneca agreed to buy](https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion) US biotech Rhythm Pharmaceuticals for as much as $11.2 billion to gain experimental drugs for rare diseases.",
+              "zh": "[阿斯利康（AstraZeneca）同意以最高 112 亿美元收购](https://www.bloomberg.com/news/articles/2026-12-15/astrazeneca-to-buy-us-biotech-rhythm-for-up-to-11-2-billion)美国生物科技公司 Rhythm Pharmaceuticals，以获取罕见病实验性药物。"
+            },
+            {
+              "en": "The latest Nvidia revelation: A Shanghai firm controlled by an Alibaba Group executive [was a big customer](https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao) for computing from companies affiliated with Megaspeed founder Alice Huang.",
+              "zh": "英伟达（Nvidia）最新爆料：一家由阿里巴巴集团高管控制的上海公司，曾是与 Megaspeed 创始人 Alice Huang 关联企业算力服务的[重要大客户](https://www.bloomberg.com/news/articles/2026-12-15/alibaba-executive-firm-client-alleged-nvidia-smuggler-megaspeed-alice-huang-shuwei-sam-shao)。"
+            },
+            {
+              "en": "Nvidia is giving Amazon up to a year to pay for its AI hardware, helping the e-commerce company lower upfront costs, according to the [Financial Times](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d).",
+              "zh": "据[《金融时报》](https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d)报道，英伟达正给予亚马逊（Amazon）长达一年的 AI 硬件付款账期，以帮助这家电商巨头降低前期资本支出压力。"
+            }
+          ]
+        },
+        {
+          "headingEn": "A wave of AI equity supply",
+          "headingZh": "人工智能股票供给浪潮",
+          "pairs": [
+            {
+              "en": "[Wall Street’s stock shortage has turned into a glut](https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure).",
+              "zh": "[华尔街原本的股票短缺已演变为供给过剩](https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure)。"
+            },
+            {
+              "en": "According to one estimate, the amount of equity hitting the US market is outpacing what companies are buying back by a margin rarely seen since the end of the Roaring ’20s. Over 40% of that supply comes from a half dozen or so tech giants, including Anthropic, SpaceX and Alphabet.",
+              "zh": "据一项测算，涌入美国市场的股票供给规模超出企业回购规模的幅度，已达到自 1920 年代末“咆哮的二十年代”结束以来罕见的水平。其中超过 40% 的供给来自包括 Anthropic、SpaceX 和 Alphabet 在内的约六家科技巨头。"
+            },
+            {
+              "en": "That’s a drastic departure from much of the past two decades, when ultra-low interest rates allowed companies to largely rely on debt to fund expansion and boost shareholder returns via buybacks that cut the supply of equity.",
+              "zh": "这与过去二十年大部分时间形成了剧烈反差——当时超低利率让企业得以主要依靠发债为扩张融资，并通过回购缩减股票供给来提振股东回报。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ifNuSwWAJLMc/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：科技巨头 AI 股权融资洪峰令美股净供给远超企业回购"
+              }
+            },
+            {
+              "en": "To some, the switch marks a perilous new moment on Wall Street. They see an unprecedented rush for funding from companies at the center of the AI investment boom at times overwhelming the market’s capacity to put up that cash and, in turn, triggering sudden plunges.",
+              "zh": "在部分人士看来，这一转变标志着华尔街进入了危险的新阶段。他们认为，处于 AI 投资热潮核心的企业史无前例的融资狂潮，有时会压垮市场掏出现金的承接能力，进而引发突然暴跌。"
+            },
+            {
+              "en": "The best examples? Anthropic’s $119.5 billion share sale fed into the recent selloff, while the other major drawdown this year coincided with SpaceX’s IPO in June.",
+              "zh": "最好的例子？Anthropic 高达 1,195 亿美元的股票发行助推了近期的抛售，而今年另一轮重大回撤则恰好与 SpaceX 6 月份的 IPO 重合。"
+            },
+            {
+              "en": "“The market is telling you, ‘We’re getting to a point where issuance is creating more problems,’” said Graham Secker of Pictet Wealth Management.",
+              "zh": "百达财富管理（Pictet Wealth Management）的 Graham Secker 表示：“市场正在告诉你，‘我们正接近股票发行制造越来越多问题的临界点。’”"
+            },
+            {
+              "en": "**Read more**: Bloomberg is tracking another consequence of the AI boom today, looking at how it’s creating [a modern-day equivalent of the petrodollar](https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks). —[Lu Wang](https://www.bloomberg.com/authors/ADsAO0-u3Jw/lu-wang-news), [Sujata Rao](https://www.bloomberg.com/authors/AV8F5N9qkEA/sujata-rao), and [Carmen Reinicke](https://www.bloomberg.com/authors/AT8Yc28TTKE/carmen-reinicke)",
+              "zh": "**延伸阅读**：彭博今日还追踪了 AI 热潮的另一项后果，剖析其如何催生出[现代版“石油美元”（科技美元）](https://www.bloomberg.com/news/articles/2026-12-14/ai-boom-turns-the-us-currency-into-technodollar-with-new-risks)。——[Lu Wang](https://www.bloomberg.com/authors/ADsAO0-u3Jw/lu-wang-news)、[Sujata Rao](https://www.bloomberg.com/authors/AV8F5N9qkEA/sujata-rao) 与 [Carmen Reinicke](https://www.bloomberg.com/authors/AT8Yc28TTKE/carmen-reinicke) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "**Cloudflare** rallies 5.9% after [signing a seven-year deal](https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab) worth more than $8.6 billion with a US-based AI company for computing infrastructure.",
+              "zh": "**Cloudflare** 大涨 5.9%，此前该公司与一家美国人工智能企业[签署了为期七年、价值超过 86 亿美元的算力基础设施协议](https://www.bloomberg.com/news/articles/2026-12-14/cloudflare-signs-8-6-billion-computing-deal-with-major-ai-lab)。"
+            },
+            {
+              "en": "**AI stocks** are up. **Anthropic**, **Coherent**, **Lumentum** and **Sandisk** rise more than 2%.",
+              "zh": "**AI 概念股** 走高。**Anthropic**、**Coherent**、**Lumentum** 和 **Sandisk** 涨幅均超过 2%。"
+            },
+            {
+              "en": "**Crypto stocks** slide. **Strategy** -3.8%, **Coinbase** -2.8% and **Robinhood** -1.6%. —[Henry Ren](https://www.bloomberg.com/authors/AU9jKkMZcro/henry-ren)",
+              "zh": "**加密概念股** 下挫。**Strategy** 跌 3.8%、**Coinbase** 跌 2.8%、**Robinhood** 跌 1.6%。——[Henry Ren](https://www.bloomberg.com/authors/AU9jKkMZcro/henry-ren) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Buyers and sellers",
+          "headingZh": "黄金多空博弈：买方与卖方",
+          "pairs": [
+            {
+              "en": "Gold has come back to Earth following a huge run-up. Against that backdrop, governments are displaying rather different appetites for the metal.",
+              "zh": "经历一轮猛烈暴涨后，黄金已回归地面。在此背景下，各国及地方政府对黄金展现出了截然不同的胃口。"
+            },
+            {
+              "en": "Australia’s central bank offloaded about 36 metric tons of gold in recent months, a little under half of its holdings, marking its [first sale in almost 30 years](https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings). The divestment began in late September at an average price of $4,140.",
+              "zh": "澳大利亚央行（RBA）近几个月抛售了约 36 吨黄金（略低于其总持仓的一半），标志着其[近 30 年来首次售金](https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings)。此次减持始于 9 月下旬，平均成交价为 4,140 美元。"
+            },
+            {
+              "en": "“The rising share of gold in our portfolio led to an increase in our market risk and it would have reduced our ability to quickly and effectively draw on our reserves had that been necessary,” said Assistant Governor Christopher Kent.",
+              "zh": "澳洲联储助理行长 Christopher Kent 表示：“黄金在我们投资组合中的占比上升导致市场风险增加，并且在必要时会削弱我们迅速有效动用外汇储备的能力。”"
+            },
+            {
+              "en": "**Texas** is a buyer. The state doesn’t have a central bank, of course, but it’s key to the AI boom and US energy production. Here’s how Comptroller Don Huffines recently [explained his decision](https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund) to acquire $500 million in gold bars:",
+              "zh": "**德克萨斯州** 则是买家。该州当然没有央行，但它是 AI 热潮和美国能源生产的核心重镇。德州审计长 Don Huffines 近期这样[解释他斥资 5 亿美元购入实物金条的决定](https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund)：",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iR5yiNnx8RbM/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：澳洲联储近 30 年首抛半数黄金储备，德州逆势购入 5 亿美元实物金条"
+              }
+            },
+            {
+              "en": "“I don’t trust US fiat currency, and neither should anyone else,” he said. “Texas needs insurance, and this gold will help protect Texans as the currency is debased.”",
+              "zh": "他表示：“我不信任美国法定货币，其他人也不应该信任。德州需要保险，在货币贬值之际，这些黄金将有助于保护德州人民。”"
+            },
+            {
+              "en": "What’s an investor to think about this? Perhaps it’s a reminder that some big players are treating gold as an asset to be managed, while others see it as a hedge against a financial system they don’t trust. —[Charles Riley](https://www.bloomberg.com/authors/AXaNtvarAGI/charles-riley)",
+              "zh": "投资者该如何看待这种分歧？这或许是一个提醒：部分大型参与者将黄金视为需要动态管理的资产，而另一些参与者则将其视为对抗其不信任的金融体系的对冲工具。——[Charles Riley](https://www.bloomberg.com/authors/AXaNtvarAGI/charles-riley) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Miami",
+          "headingZh": "迈阿密 G20 现场之声",
+          "pairs": [
+            {
+              "en": "“All of us are under attack, constantly, the number of attacks have gone up ten-fold. We need to get ahead of this crisis.” — **Mark Carney**, Prime minister of Canada and former Bank of England governor. Carney and others are [raising the alarm about AI-powered cyberattacks](https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand).",
+              "zh": "“我们所有人都在持续遭受攻击，攻击数量已经激增了十倍。我们必须在这场危机前面采取行动。”——加拿大总理、前英国央行行长 **Mark Carney**。卡尼及其他领导人正就[人工智能驱动的网络攻击拉响警报](https://www.bloomberg.com/news/articles/2026-12-14/leaders-sound-alarm-on-ai-at-g20-dancing-around-trump-s-rebrand)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "今日关键数字",
+          "pairs": [
+            {
+              "en": "**1,000** — That’s how many people [joined a call](https://www.bloomberg.com/news/articles/2026-12-15/investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears) to grill a Chinese state-owned developer on rumors it was struggling to meet debt payments. There are signs of credit stress in Guangdong, the country’s richest province.",
+              "zh": "**1,000**——这是[涌入一场电话会议](https://www.bloomberg.com/news/articles/2026-12-15/investors-flood-chinese-state-science-city-guangzhou-investment-group-debt-fears)质询某中国国有开发商（科学城广州投资集团）的与会人数，市场传闻该公司正面临偿债困难。中国最富裕的省份广东正出现信用压力迹象。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "[Goldman Alum Shuts Hedge Fund Pamalican After Losing Backer](https://www.bloomberg.com/news/articles/2026-12-15/goldman-alum-to-shut-hedge-fund-pamalican-after-losing-backer)",
+              "zh": "[前高盛校友因失去金主关闭对冲基金 Pamalican](https://www.bloomberg.com/news/articles/2026-12-15/goldman-alum-to-shut-hedge-fund-pamalican-after-losing-backer)"
+            },
+            {
+              "en": "[Iraq’s Deep Oil Discounts Create Once-in-a-Generation Trade](https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz)",
+              "zh": "[伊拉克大幅原油折价催生一代人难遇的套利交易](https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz)"
+            },
+            {
+              "en": "[Pepsi CEO’s Wife Sits In on Meetings, Staffers Uncomfortable](https://www.bloomberg.com/news/articles/2026-12-14/pepsi-ceo-s-wife-is-sitting-in-on-meetings-making-staffers-uncomfortable)",
+              "zh": "[百事 CEO 妻子旁听公司会议引发员工不适](https://www.bloomberg.com/news/articles/2026-12-14/pepsi-ceo-s-wife-is-sitting-in-on-meetings-making-staffers-uncomfortable)"
+            },
+            {
+              "en": "[Buffett Leaves Assistant $3 Million, CFO $2 Million, AP Says](https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports)",
+              "zh": "[美联社：巴菲特留给助理 300 万美元、首席财务官 200 万美元](https://www.bloomberg.com/news/articles/2026-12-14/buffett-leaves-assistant-3-million-cfo-2-million-ap-reports)"
+            },
+            {
+              "en": "[Apollo’s Brightspeed Files Chapter 11, Gets Funding Lifeline](https://www.bloomberg.com/news/articles/2026-12-15/apollo-s-brightspeed-files-chapter-11-amid-costly-fiber-rollout)",
+              "zh": "[阿波罗旗下光纤商 Brightspeed 申请第 11 章破产保护并获融资生命线](https://www.bloomberg.com/news/articles/2026-12-15/apollo-s-brightspeed-files-chapter-11-amid-costly-fiber-rollout)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (Pre-Market)",
+          "headingZh": "官网美股盘前复盘",
+          "pairs": [
+            {
+              "en": "[US Futures Rise After Oracle Beat, Bitcoin Falls: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates) — US stock futures rose after better-than-expected results from Oracle Corp. offered some relief to investors rattled by doubts over the sustainability of the artificial intelligence boom. Futures on the S&P 500 and Nasdaq 100 were up 0.5% each after the underlying indexes fell more than 1% on Monday, though both contracts pared earlier gains of 1% in a sign that sentiment remained fragile. Oracle’s quarterly cloud sales more than doubled on demand for AI work, sending the stock 1.6% higher in early trading.",
+              "zh": "[甲骨文业绩超预期提振美股期指、比特币下挫：官网美股盘前 Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-14/stock-market-today-dow-s-p-live-updates)——甲骨文（Oracle）公布好于预期的财报，为因质疑人工智能热潮可持续性而惶恐不安的投资者带来些许宽慰，美股期货随之走高。在标普 500 和纳指周一均跌超 1% 后，两者期货盘前各涨 0.5%，但均回吐了早盘 1% 的涨幅，显示市场情绪依然脆弱。甲骨文季度云销售额在 AI 需求拉动下翻倍有余，早盘股价涨 1.6%。"
+            },
+            {
+              "en": "The modest rebound in US futures contrasted with a broad selloff in Asia, a 0.7% drop in European stocks and a slide in cryptocurrencies, while a haven-driven rally in Treasuries stalled. Sentiment for US tech stocks was also buoyed by a Financial Times report that Nvidia Corp. signed a deal earlier this year giving Amazon.com Inc. 364 days to pay for deliveries of its most advanced GPUs. Meanwhile, official data published Tuesday showed China’s economy disappointed across the board as industrial production growth unexpectedly decelerated for the second straight month.",
+              "zh": "美股期货温和反弹，与亚洲股市普跌、欧洲股市跌 0.7% 及加密货币下挫形成反差，美债避险涨势也陷入停滞。美国科技股情绪同时受到《金融时报》报道提振，称英伟达今年早些时候与亚马逊签署协议，允许后者在 364 天内支付最先进 GPU 的货款。与此同时，周二公布的中国官方经济数据全线令人失望，工业增加值增速意外连续第二个月放缓。"
+            },
+            {
+              "en": "While futures pointed to gains on Wall Street later Tuesday, the S&P 500 has fallen 3.8% in December, putting it on course for a fourth straight monthly decline — the first time the benchmark has fallen in each of the final four months of the year in data going back to 1941. “Investors aren’t questioning AI demand. They’re worried about how the buildout gets financed now that rates are rising,” said Ulrich Urbahn, head of multi-asset strategy at Berenberg. “Oracle’s numbers were strong, and the stock reaction looks like relief rather than renewed confidence. A short-term bounce is possible because pessimism is so heavy, but a lasting year-end rally depends on inflation data and Micron’s results.”",
+              "zh": "尽管期货指向美股周二开盘走高，但标普 500 指数 12 月已累计下跌 3.8%，正迈向连续第四个月下跌——若跌势延续，将成为自 1941 年有数据以来该基准指数首次在年末最后四个月全线收跌。贝伦贝格银行（Berenberg）多资产策略主管 Ulrich Urbahn 表示：“投资者并非质疑 AI 需求，而是担忧在利率上升之际基建扩张如何融资。甲骨文的数据很强，但股价反应看起来更像是松了一口气，而非信心重燃。由于悲观情绪极重，短期反弹是可能的，但持续的年底行情取决于通胀数据与美光（Micron）的财报。”"
+            },
+            {
+              "en": "**Cross-Asset Snapshot (11:14 AM London)** — Stocks: S&P 500 futures +0.5%, Nasdaq 100 futures +0.5%, Dow futures +0.5%, Stoxx Europe 600 -0.7%, MSCI Asia Pacific -1.5%, MSCI EM -1.6% | Currencies: BBDXY little changed, EUR $1.0740 (flat), JPY 161.89 (flat), CNH 6.7018 (flat), GBP $1.2830 (-0.1%) | Bonds: US 10Y 4.86% (+2bp), Germany 10Y 3.10% (flat), UK 10Y 4.98% (flat) | Commodities: Brent $83.77 (-1.2%), Spot Gold $3,699.27 (+0.9%).",
+              "zh": "**跨资产实时快照（伦敦 11:14 AM）**——股市：标普 500 期货 +0.5%、纳指 100 期货 +0.5%、道指期货 +0.5%、欧洲斯托克 600 -0.7%、MSCI 亚太 -1.5%、MSCI 新兴市场 -1.6%｜外汇：彭博美元现货指数基本持平、欧元 $1.0740（持平）、日元 161.89（持平）、离岸人民币 6.7018（持平）、英镑 $1.2830（-0.1%）｜债市：美债 10Y 4.86%（+2bp）、德债 10Y 3.10%（持平）、英债 10Y 4.98%（持平）｜大宗：布伦特原油 $83.77（-1.2%）、现货黄金 $3,699.27（+0.9%）。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "美国德州审计长 Don Huffines 宣称“我不信任美元法币，德州需要黄金防范货币贬值”",
+          "text": "州级政治人物迎合本土选民的意识形态宣示，其 $5 亿购金体量远不足以抵消主权央行资产再平衡（澳洲联储单家即抛售约 $46–$47 亿）与美元维持 2025-04 高位的真实资本流向。"
+        },
+        {
+          "label": "美股期指盘前受 Oracle 业绩带动一度冲高 +1.0% 的脉冲式喘息",
+          "text": "机构（Panmure Liberum、Berenberg）明确指出 Oracle 盘前仅涨 +1.6%～+3.6% 属于“解脱式反弹（relief）而非信心重建”，且期指涨幅迅速腰斩至 +0.5%，无法逆转标普 12 月跌 -3.8% 的弱势结构。"
+        },
+        {
+          "label": "迈阿密 G20 上加拿大总理卡尼（Mark Carney）等政要对“AI 驱动网络攻击激增十倍”的口头警示",
+          "text": "属于多边峰会例行议程与政治表态，短期缺乏具有强制约束力的跨国监管协议落地。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆资金/筹码/信用/政策硬证据）",
+          "text": ""
+        },
+        {
+          "label": "美股股权净发行远超回购创 1920 年代末以来罕见剪刀差 + Anthropic 今日 3.03 亿股解禁",
+          "text": "过去二十年支撑美股长牛的“低息发债→持续回购缩股”引擎正被“高息环境→巨额 AI 股权融资抽血”逆转。SpaceX 6 月 IPO 与 Anthropic $1,195 亿发股均已直接诱发大盘深撤，这是真金白银的流动性结构拐点。"
+        },
+        {
+          "label": "英伟达向亚马逊提供长达 364 天 GPU 付款账期 + Apollo 旗下 Brightspeed 申请破产",
+          "text": "前者证明即便顶级云巨头也在竭力压缩 AI 硬件前期现金流出，供应商被迫承担类“厂商融资（Vendor Financing）”角色；后者印证高利率（10Y 4.86%）正持续击穿高杠杆重资产基建项目（昂贵光纤铺设）的现金流底线。"
+        },
+        {
+          "label": "Oracle 云营收翻倍 + Cloudflare 签下 7 年 $86 亿 AI 算力大单",
+          "text": "硬合同与硬财报双向证伪了“AI 底层需求崩塌”的极端空头叙事，说明核心矛盾已彻底从“有没有需求”转向“高利率下如何融资且不稀释股权”。"
+        },
+        {
+          "label": "中国 11 月工业增加值意外连降两月 + 超千人电话会质询广州国企债风险 + 欧亚股市普跌（MSCI 亚太 -1.5% / 欧股 -0.7%）",
+          "text": "非美实体经济减速与信用隐患通过真实数据与资金外流显性化，强化强美元吸金格局。"
+        },
+        {
+          "label": "澳洲联储近 30 年首次抛售 36 吨黄金（均价 $4,140，砍仓近半）+ 英伟达/Megaspeed 涉阿里高管客户新证据",
+          "text": "前者证实发达经济体央行在金价暴涨后严格执行风控再平衡（将黄金视为需管理波动的储备资产而非单边信仰）；后者在周四（12-17）美国商务部长卢特尼克参院宣誓听证前 48 小时精准放出，直接加重国会追责筹码。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "Oracle 财报与 Cloudflare 大单验证了 AI 需求的底线，布油跌破 $84 亦提供边际通胀缓冲，但华尔街“股票供给过剩”、高利率下的资本开支融资焦虑及今晚 PPI/本周欧英日加息悬剑令买盘不敢追高。多空双方收敛于“承认 AI 需求未崩、但拒绝为高杠杆重资产与股权稀释买单，在 PPI 与欧英日央行决议全部落地前维持防守拉锯”的均衡聚点。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = AI 股权供给泛滥叠加高利率融资焦虑、非美走弱与央行加息周触发年底“四连阴”深杀 ｜ 50 = Oracle 业绩与 AI 算力大单带来超跌喘息，但融资约束与宏观逆风压制，大盘弱势震荡磨底 ｜ 100 = 美国 PPI 显著降温叠加 AI 盈利全面验真，打破强美元与高利率压制开启年底强反转",
+        "rows": [
+          {
+            "actor": "高利率融资约束与全球央行紧缩阵营（10Y 升至 4.86% + 美元盘踞 2025-04 高位 + 今晚 PPI 与周四五 ECB/BoE/BoJ 加息 + 标普迈向 1941 年来首次年底四连跌）",
+            "stance": "22",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "美联储加息后欧英日接力收紧，通胀唯有大幅回落至足以动摇紧缩预期才能救市；高融资成本持续压制估值并推高企业破产风险（Brightspeed 破产）"
+          },
+          {
+            "actor": "AI 股权供给泛滥与重资产融资压力阵营（美股净发行超回购创 1920s 末罕见缺口 + Anthropic $1,195 亿发行及今日 3.03 亿股解禁 + 英伟达给亚马逊 364 天账期）",
+            "stance": "26",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "科技巨头巨量发股抽干二级市场承接资金，供应商被迫放宽近一年账期维系出货，市场对 CapEx 过度开支与股权稀释保持高度警惕"
+          },
+          {
+            "actor": "非美增长失速与芯片出口管制追责阵营（中国 11 月工业增加值连降 + 广东国企债恐慌 + 亚太 -1.5%/欧股 -0.7% + 英伟达/Megaspeed 涉阿里高管新料 + 周四听证）",
+            "stance": "25",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "中国经济数据全面逊预期叠加地方国企信用隐忧拖累新兴市场与亚太；周四卢特尼克听证前再曝绕道新加坡算力线索，半导体监管高压难松"
+          },
+          {
+            "actor": "AI 底层需求验真与超跌修复阵营（Oracle 云营收翻倍盘前涨 +1.6%～+3.6% + Cloudflare 签 $86 亿七年大单涨 +5.9% + 标普/MSFT 落入超卖区）",
+            "stance": "64",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "硬订单与翻倍云增速证伪“AI 需求塌方”，叠加市场极度悲观情绪（MSFT 日 RSI 29.1 超卖），推动美股期指盘前逆势企稳 +0.5%"
+          },
+          {
+            "actor": "跨国防御并购与能源/大宗泄压缓冲阵营（布油跌破 $84 至 $83.47–$83.77 + 伊拉克深度折价供油 + 阿斯利康 $112 亿并购 + 央行/州政府黄金多空分歧）",
+            "stance": "56",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "产油国折价保出口令油价延续回落，边际缓解通胀担忧；医药现金并购活跃、RBA 理性高抛锁利与德州配置对冲，提供局部结构性缓冲"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（“科技美元”单极虹吸 vs. AI 商业模式的股权抽血反噬）",
+          "text": "彭博今日点破了当前全球金融牌桌的深层悖论——美国 AI 革命叠加高利率正将美元重塑为新时代的“科技美元（Technodollar）”，虹吸全球资金、加剧非美市场失血（MSCI 亚太 -1.5%、欧股 -0.7%）；但与此同时，在美股内部商业牌桌上，AI 基建的巨额资本开支已突破企业自由现金流与低息发债极限，迫使巨头转向天量股权融资（净发行超回购创 1920 年代末罕见缺口）与供应商超长账期（英伟达给亚马逊 364 天）。这意味着商业牌桌的 Win-Set 正从“估值扩张”收窄为“流动性承压与筹码消化”。"
+        },
+        {
+          "label": "国内政治与政策牌桌（央行抗通胀刚性锁定 + 国会芯片出口追责加码）",
+          "text": "在货币政策牌桌上，上周 CPI 偏热已将美联储锚定在加息轨道，今晚 11 月 PPI（市场紧盯传导至 PCE 的分项，预期环比 -0.1%～-0.2%）与明日零售销售若无显著超预期降温，无法撼动紧缩预期，且周四至周五 ECB/BoE/BoJ 料将接力加息；在国安与监管牌桌上，彭博于周四商务部长卢特尼克参院听证前夕曝出“阿里高管控制公司为 Megaspeed 算力大客户”，进一步挤压了中美科技出口管制领域在迈阿密 G20 场边达成实质松绑的国内政治 Win-Set。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日美股期指反弹属于“Oracle 业绩证伪需求崩塌 + 极度悲观仓位触发的弱势喘息”，并非趋势性 Win-Set 打开。真正决定标普是否坐实 1941 年以来首次年底四连跌的关键检验链在未来 72 小时：今晚 21:30 美国 11 月 PPI 与 Anthropic 解禁承接 → 明晚（12-16）美国 11 月零售销售与中美特习晚宴 → 周四（12-17）卢特尼克听证、Micron 财报与 ECB/BoE 决议 → 周五（12-18）BoJ 决议。靴子全部落地前，维持防守磨底判断，严守不追高纪律。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计表明，当标普 500 处于连续数月回调（12 月已跌 -3.8%）、情绪极度悲观且龙头业绩超预期带来盘前修复，但同时面临历史级股权供给抽血、美元锚定年内高位、非美经济数据转弱以及一周内 PPI/零售/三大央行加息密集落地时，未来 3–4 个交易日内走出“盘前反弹受阻、高波动低位拉锯磨底”的客观基准率约 48%–52%；因通胀黏性或央行鹰派加息打破支撑、引发年底二次深杀的概率约 38%–42%；直接开启持续性年底反转行情的概率仅 10% 左右。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 50,
+            "headline": "Oracle 业绩与低油价提供弱势喘息，美股在密集宏观/央行周内低位高波动磨底",
+            "detail": "AI 需求端硬数据（Oracle/Cloudflare）与布油跌破 $84 暂稳恐慌，但股权供给过剩、10Y 锚定 4.82%–4.95% 及欧英日加息悬剑封顶反弹高度，标普维持弱势震荡静待周五全部靴子落地。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 40,
+            "headline": "PPI 传导 PCE 分项顽固或三大央行鹰派共振，坐实标普年底“四连阴”深杀",
+            "detail": "若今晚美国 PPI 关键分项超预期偏热、Anthropic 3.03 亿股解禁引发科技抛售，叠加周四卢特尼克听证强化芯片封锁与欧英日强硬加息推升 10Y 重返 4.95%–5.00% 上方，卖压将击穿短线支撑引发年底流动性洗盘。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 10,
+            "headline": "PPI 显著降温动摇加息定价 + Micron 财报验真触发超卖空头回补",
+            "detail": "若今晚 PPI 与明日零售数据明显走软、削弱美联储 1 月再加息预期，叠加周四 Micron 财报强力印证 AI 算力链盈利与央行周“买事实”，重度悲观仓位回补将推动超卖优质大盘股（如 MSFT 日 RSI 29.1）走出阶段性修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-15-asia_morning",
       "date": "2026-12-15",
