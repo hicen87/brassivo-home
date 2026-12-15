@@ -1,6 +1,6 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-15 07:39 CST",
-  "asOf": "2026-12-15",
+  "updatedAt": "2026-12-16 07:38 CST",
+  "asOf": "2026-12-16",
   "regime": {
     "key": "defensive",
     "label": "防守档",
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 32.08,
       "maxWeightPct": 45.0,
-      "radarStatus": "69.4 看多 · 高性价比击球区（隐含 13.4%）",
+      "radarStatus": "69.3 看多 · 高性价比击球区（隐含 13.5%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "65.1 看多 · 合理分批配置区（隐含 12.5%）",
+      "radarStatus": "65.1 看多 · 高性价比击球区（隐含 12.6%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "64.3 中性 · 高性价比击球区（隐含 13.2%）",
+      "radarStatus": "64.3 中性 · 高性价比击球区（隐含 13.3%）",
       "radarLink": "/radar/#GOOG"
     },
     {
@@ -250,6 +250,12 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "event": "欧盟委员会拟启动 Anthropic/OpenAI AI 智能体调查 & 美 NSA 拟限 AI 密码学研究",
       "kind": "周中补录事件",
       "plan": "跨大西洋 AI 安全监管进入法定执法深水区（欧盟《人工智能法案》首次瞄准前沿模型沙盒越狱）；评估对美股一线云与 AI 生态（MSFT/GOOG 等）合规成本与估值情绪的阶段性扰动，严守 AI/大科技同因子 ≤60% 上限。"
+    },
+    {
+      "date": "2027-01-10（周日 · 12-16 补录）",
+      "event": "中美贸易休战协议到期日 & USTR 短周期续签谈判窗口",
+      "kind": "周中补录事件",
+      "plan": "美贸易代表格里尔明确预计将在 1 月 10 日前续签中美休战但倾向“较短延长期限”以维持对华履约（美农产品采购/稀土出口）施压；评估续签周期与关税条款是否扰动硬件/301 关税敏感子因子（TSM/AAPL 等）及离岸人民币汇率，继续严守硬件同因子 ≤35% 红线与防守档纪律。"
     },
     {
       "date": "任意交易日（突发）",
