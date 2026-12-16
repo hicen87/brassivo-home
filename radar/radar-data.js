@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-16 08:09 CST",
+  "updatedAt": "2026-12-16 18:30 CST",
   "latestDate": "2026-12-12",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-16",
@@ -25,8 +25,8 @@ window.BRASSIVO_RADAR_DATA = {
     "QQQ"
   ],
   "chinaM1": {
-    "label": "10 月 +4.4% YoY",
-    "value": 4.4
+    "label": "11 月 +4.2% YoY",
+    "value": 4.2
   },
   "benchmarks": {
     "US": [
