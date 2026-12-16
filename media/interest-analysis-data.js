@@ -1,7 +1,351 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-16 07:38 CST",
+  "updatedAt": "2026-12-16 20:13 CST",
   "latestDate": "2026-12-16",
   "entries": [
+    {
+      "id": "2026-12-16-markets_daily",
+      "date": "2026-12-16",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-16 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg 邮件《Markets Daily: Stock gains evaporate》（美东 06:18 AM ET，盘前快照截至 06:16 AM ET；官网 Markets Wrap RSS 今晚暂未更新，已安全自动降级为纯邮件模式）＋ 外部权威信源交叉核验（美国 11 月 BLS PPI 总体/核心数据、欧元区 12 月 Flash 综合 PMI、迈阿密 G20 特习晚宴）＋ 本地 Data/latest_radar.md（Stock Analysis 12-16 19:00 闭市快照）",
+      "snapshot": "",
+      "bdmScore": 34.7,
+      "bdmSummary": "较 12-15 的 35.6 下移 -0.9 分，继续深陷防守磨底与增长担忧加深区间——核心拖累在于昨晚美国核心 PPI 环比 +0.4% 坐实滞胀黏性，叠加 2s10s 利差缩至 10bp、欧元区 PMI 跌破 51.5 与周期股同步下挫，单纯依靠 AI 超跌反抽已不足以扭转全市场防守定调）。",
+      "validationWindow": "至 2026-12-18",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "[Stock Gains Are Evaporating as Concerns Mount on Economic Growth](https://www.bloomberg.com/news/newsletters/2026-12-16/stock-gains-are-evaporating-as-concerns-mount-on-economic-growth) — Plus, bond-market recession indicator.",
+              "zh": "[随着经济增长担忧加剧，股市涨幅正迅速蒸发](https://www.bloomberg.com/news/newsletters/2026-12-16/stock-gains-are-evaporating-as-concerns-mount-on-economic-growth)——此外，债市衰退预警指标亮灯在即。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 06:16 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 6,989.50 (+0.4%) | Stoxx Europe 600 Index: 630.23 (-0.7%) | Nikkei 225: 58,033.11 (-0.3%) | US 10-year Treasury yield: 4.84% (+0.01) | Bitcoin: $43,782.61 (-3.1%) | WTI crude oil futures: $76.92 (+1.1%).",
+              "zh": "标普 500 期货：6,989.50（+0.4%）｜欧洲斯托克 600 指数：630.23（-0.7%）｜日经 225 指数：58,033.11（-0.3%）｜美国 10 年期国债收益率：4.84%（+0.01）｜比特币：$43,782.61（-3.1%）｜WTI 原油期货：$76.92（+1.1%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "Tech stocks drove US equity futures higher in the latest attempt to [mount a recovery](https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates). Early gains gave way to losses in the past two sessions.",
+              "zh": "科技股推动美股期货走高，市场正发起最新一轮[反弹尝试](https://www.bloomberg.com/news/articles/2026-12-15/stock-market-today-dow-s-p-live-updates)。过去两个交易日，早盘涨幅均在盘中悉数回吐转跌。"
+            },
+            {
+              "en": "[Nvidia is down 50% from its all-time high](https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm) amid [intense scrutiny](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-and-president-trump-could-have-a-rough-2027) of CEO Jensen Huang.",
+              "zh": "在 CEO 黄仁勋面临[密集审查](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-s-huang-and-president-trump-could-have-a-rough-2027)之际，[英伟达（Nvidia）股价已较历史高点暴跌 50%](https://www.bloomberg.com/news/articles/2026-12-15/nvidia-s-stock-swings-wildly-as-huang-scrutiny-lingers-over-firm)。"
+            },
+            {
+              "en": "[Donald Trump and Xi Jinping agreed to cooperate on semiconductors](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner), Chinese state media reported. Congress is pushing for new export controls.",
+              "zh": "据中国官方媒体报道，[特朗普与习近平同意在半导体领域开展合作](https://www.bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)。与此同时，美国国会正推动出台新的出口管制措施。"
+            },
+            {
+              "en": "[Business activity in the euro area unexpectedly eased](https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint) as Germany’s recovery lost a little steam and France’s slump worsened.",
+              "zh": "随着德国经济复苏势头略有减弱、法国萎缩加剧，[欧元区商业活动意外放缓](https://www.bloomberg.com/news/articles/2026-12-16/eurozone-business-activity-slows-as-top-economies-disappoint)。"
+            },
+            {
+              "en": "Guggenheim Partners and insurance companies controlled by Mark Walter are no longer the subject of [an investigation by US prosecutors](https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe), who had been probing their failure to disclose inter-company loans.",
+              "zh": "Guggenheim Partners 及由 Mark Walter 控制的保险公司已不再是[美国检方调查](https://www.bloomberg.com/news/articles/2026-12-16/mark-walter-s-insurance-firms-no-longer-subject-of-doj-probe)的对象；此前检方一直在调查其未披露关联公司间贷款的问题。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Faltering bull",
+          "headingZh": "步履蹒跚的牛市",
+          "pairs": [
+            {
+              "en": "Four years in a row of stock market gains might have been too much to hope for.",
+              "zh": "寄望股市连续四年录得上涨，或许本就有些奢望。"
+            },
+            {
+              "en": "[Global stocks are on the cusp of erasing all their gains for 2026](https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels) on worries that the AI trade is unraveling and hawkish central banks will halt the economy in its tracks.",
+              "zh": "由于担忧 AI 交易正在瓦解以及鹰派央行将令经济增长戛然而止，[全球股市正处于抹去 2026 年全部涨幅的边缘](https://www.bloomberg.com/news/articles/2026-12-16/global-stocks-on-brink-of-losing-2026-gains-as-ai-trade-unravels)。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/idizdAba7YBo/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：全球股市与标普 500 指数 2026 年涨幅濒临全部蒸发"
+              }
+            },
+            {
+              "en": "The MSCI All-Country World Index is now up just 0.5% in dollar terms for 2026 after surging as much as 14% to a peak in August. The S&P 500 has trimmed its annual gain to 0.7%, heading for its worst performance since 2022.",
+              "zh": "MSCI 全球所有国家指数在 8 月一度大涨 14% 触顶后，目前 2026 年美元计价涨幅仅剩 0.5%。标普 500 指数年内涨幅已收窄至 0.7%，正迈向 2022 年以来最差年度表现。"
+            },
+            {
+              "en": "Meanwhile, [Europe bulls are feeling vindicated](https://www.bloomberg.com/news/articles/2026-12-16/rare-back-to-back-beats-embolden-european-bulls-taking-stock): The Stoxx Europe 600 Index has returned almost 10% this year in euro terms, though the gains evaporate if you look at it in dollars.",
+              "zh": "与此同时，[欧洲股市多头感到扬眉吐气](https://www.bloomberg.com/news/articles/2026-12-16/rare-back-to-back-beats-embolden-european-bulls-taking-stock)：欧洲斯托克 600 指数今年以欧元计价回报接近 10%，但如果换算成美元计价，这些涨幅同样荡然无存。"
+            },
+            {
+              "en": "By some metrics, a retreat is overdue. The market has ripped higher each of the past three calendar years, with the S&P 500 returning 23% annually including dividends from 2023 to 2025. To put that in context, over the past century, large-cap stocks have returned an average of just under 11% a year, according to Morningstar data.",
+              "zh": "从某些指标来看，这场回调早就该来了。过去三个自然年股市连年飙升，2023 至 2025 年间标普 500 指数含股息年均回报高达 23%。作为参照，晨星（Morningstar）数据显示，过去一个世纪大盘股的年均回报略低于 11%。"
+            },
+            {
+              "en": "Since the US market peaked on Oct. 6, tech shares have fallen the most, as might be expected given the concern that AI is a rapidly deflating bubble. But it’s worth noting that energy, industrial and basic materials shares have also slumped — a sign investors see an economy headed for trouble.",
+              "zh": "自美股于 10 月 6 日见顶以来，科技股跌幅最大——鉴于市场担忧 AI 是正在迅速破灭的泡沫，这并不令人意外。但值得注意的是，能源、工业和基础材料板块同样大幅下挫，这是投资者认为经济正滑向困境的明确信号。"
+            },
+            {
+              "en": "“This is a market that has started to worry about growth while the Fed continues talking inflation,” said Florian Ielpo at Lombard Odier Investment Managers. —[Phil Serafino](https://www.bloomberg.com/authors/ABoP3GGeTtg/phil-serafino), [Sagarika Jaisinghani](https://www.bloomberg.com/authors/AVngXf5Td30/sagarika-jaisinghani) and [Abhishek Vishnoi](https://www.bloomberg.com/authors/ASxY3iVjhAY/abhishek-vishnoi)",
+              "zh": "隆奥投资管理（Lombard Odier Investment Managers）的 Florian Ielpo 表示：“这是一个已经开始担忧经济增长、但美联储仍在高谈通胀的市场。”——[Phil Serafino](https://www.bloomberg.com/authors/ABoP3GGeTtg/phil-serafino)、[Sagarika Jaisinghani](https://www.bloomberg.com/authors/AVngXf5Td30/sagarika-jaisinghani) 与 [Abhishek Vishnoi](https://www.bloomberg.com/authors/ASxY3iVjhAY/abhishek-vishnoi) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "**The AI trade** strengthens after two days of losses in the Nasdaq 100 Index. Among semiconductor stocks, **Cerebras Systems** rises 3.6% in premarket trading, **Western Digital** gains 3.3% and **Micron** is up 3.1%.",
+              "zh": "纳斯达克 100 指数连跌两日后，**AI 交易** 盘前走强。半导体板块中，**Cerebras Systems** 盘前涨 3.6%，**西部数据（Western Digital）** 涨 3.3%，**美光（Micron）** 涨 3.1%。"
+            },
+            {
+              "en": "**Anthropic** is up 3.5%, extending gains after setting a new high on Tuesday. The company [said overnight](https://www.anthropic.com/institute/scaling-agents) that agentic AI tools are doing more work in a much shorter time compared with earlier this year.",
+              "zh": "**Anthropic** 盘前涨 3.5%，在周二创下历史新高后延续升势。该公司[隔夜发文称](https://www.anthropic.com/institute/scaling-agents)，与今年早些时候相比，智能体 AI（Agentic AI）工具正以更短的时间完成更多工作。"
+            },
+            {
+              "en": "**Annexon** slides 34% after its experimental drug to treat a serious eye condition failed to meet one of the goals in a late-stage clinical trial.",
+              "zh": "**Annexon** 暴跌 34%，因其治疗严重眼部疾病的实验性药物在后期临床试验中未能达到其中一项预设终点。"
+            },
+            {
+              "en": "Shares of building product company **Worthington Enterprises** gain 13% after reporting estimate-beating sales. —[Henry Ren](https://www.bloomberg.com/authors/AU9jKkMZcro/henry-ren)",
+              "zh": "建材公司 **Worthington Enterprises** 公布超预期销售额后，股价大涨 13%。——[Henry Ren](https://www.bloomberg.com/authors/AU9jKkMZcro/henry-ren) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Recession watch",
+          "headingZh": "衰退观察：美债收益率曲线逼近倒挂",
+          "pairs": [
+            {
+              "en": "It’s not just the stock market that’s showing concerns about economic growth: For the first time in about two years, bond investors’ favorite recession indicator is [close to flashing a warning sign](https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time).",
+              "zh": "担忧经济增长的并非只有股市：近两年来首次，债市投资者最看重的衰退指标正[逼近拉响警报](https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time)。"
+            },
+            {
+              "en": "In bondland, though, investors are making the case that the indicator — the inversion of the Treasury yield curve — isn’t as ominous as it looks this time.",
+              "zh": "不过在债市内部，投资者正辩称这一指标——美国国债收益率曲线倒挂——这一次并不像表面看起来那样凶险。"
+            },
+            {
+              "en": "An inversion happens when rates on short-term US securities move above their longer-term counterparts. The difference between US two- and 10-year yields, one closely watched measure, shrank yesterday to about 10 basis points.",
+              "zh": "当短期美债利率高于长期美债利率时，便会出现收益率曲线倒挂。备受关注的美国 2 年期与 10 年期国债收益率利差昨日已收窄至约 10 个基点。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqcEQrAZvPco/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：美国 2 年期与 10 年期国债利差收窄至约 10 个基点，逼近倒挂线"
+              }
+            },
+            {
+              "en": "In effect, traders are signaling that they see the Fed tightening so much that it puts the brakes on growth, leading to rate cuts. But many experts are interpreting the inversion in a more sanguine way.",
+              "zh": "实质上，交易员正在释放信号：他们认为美联储紧缩力度过大，将踩下经济增长的刹车并最终倒逼降息。但许多专家对此次逼近倒挂给出了更为乐观的解读。"
+            },
+            {
+              "en": "“The flattening primarily reflects growing recognition that the Fed is serious about bringing inflation under control,” said Oliver Levingston at Bank of America. “We wouldn’t necessarily interpret the flattening as a recession signal.” —[Ye Xie](https://www.bloomberg.com/authors/AOaIfVMEEws/ye-xie) and [Ruth Carson](https://www.bloomberg.com/authors/AS35-mFs7Fw/ruth-carson)",
+              "zh": "美国银行（Bank of America）的 Oliver Levingston 表示：“曲线平坦化主要反映出市场越来越认可美联储在控制通胀方面是动真格的。我们未必会将这种平坦化解读为衰退信号。”——[Ye Xie](https://www.bloomberg.com/authors/AOaIfVMEEws/ye-xie) 与 [Ruth Carson](https://www.bloomberg.com/authors/AS35-mFs7Fw/ruth-carson) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Wall Street",
+          "headingZh": "华尔街之声",
+          "pairs": [
+            {
+              "en": "“We’re living in a world where the opportunity set is unlike anything we’ve seen before. It’s the pace of innovation, the scale of ambition and the scale of opportunity driving the size of these deals.” — **Kim Posnett**, Co-head of investment banking, Goldman Sachs. Wall Street enjoyed [another year of blockbuster M&A](https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year) in 2026 tied to the rapid and still largely unchecked rise of AI. Companies have announced about $4.9 trillion of transactions, the second-highest tally ever.",
+              "zh": "“我们正生活在一个机遇集合前所未有的世界里。正是创新的速度、野心的规模以及机遇的体量，推动了这些交易的庞大规模。”——高盛（Goldman Sachs）投行部联席主管 **Kim Posnett**。在人工智能迅猛且总体仍未受阻的崛起带动下，华尔街在 2026 年迎来了[又一个重磅并购大年](https://www.bloomberg.com/news/articles/2026-12-16/ai-fueled-deals-drive-wall-street-to-brink-of-5-trillion-year)。企业已宣布约 4.9 万亿美元的并购交易，创下历史第二高纪录。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "今日关键数字",
+          "pairs": [
+            {
+              "en": "**50%** — [The decline in Bitcoin this year](https://www.bloomberg.com/news/articles/2026-12-16/bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials). The drop has dealt a blow to the cryptocurrency’s billing as a hedge against uncertainty.",
+              "zh": "**50%**——[比特币今年的累计跌幅](https://www.bloomberg.com/news/articles/2026-12-16/bitcoin-s-50-rout-in-2026-deals-blow-to-its-hedging-credentials)。这轮腰斩重创了该加密货币作为“不确定性对冲工具”的市场定位。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "[Distressed Debt Funds Gear Up for Once-in-Career Bonanza](https://www.bloomberg.com/news/articles/2026-12-15/distressed-debt-funds-are-gearing-up-for-once-in-career-bonanza)",
+              "zh": "[困境债务基金整装待发，准备迎接职业生涯难遇的收割盛宴](https://www.bloomberg.com/news/articles/2026-12-15/distressed-debt-funds-are-gearing-up-for-once-in-career-bonanza)"
+            },
+            {
+              "en": "[Japan Unicorn’s 80% Valuation Cut Is a Lesson in the Power of AI](https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai)",
+              "zh": "[日本独角兽估值暴砍 80%：领教人工智能颠覆威力的深刻一课](https://www.bloomberg.com/news/articles/2026-12-16/japan-unicorn-s-80-valuation-cut-is-a-lesson-in-the-power-of-ai)"
+            },
+            {
+              "en": "[Poland Stock Boom Set to Cool as Election Risk Clouds Outlook](https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook)",
+              "zh": "[选举风险蒙蔽前景，波兰股市繁荣料将降温](https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook)"
+            },
+            {
+              "en": "[French Stocks, Bonds Tempt Bargain Hunters Eyeing Bounce](https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce)",
+              "zh": "[法国股债吸引逢低吸纳者押注反弹](https://www.bloomberg.com/news/articles/2026-12-16/french-stocks-bonds-tempt-bargain-hunters-looking-for-a-bounce)"
+            },
+            {
+              "en": "[Taiwan Stocks Rebound on Suspected Buying by Government](https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund)",
+              "zh": "[疑似获官股基金进场护盘，台湾股市迎来反弹](https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund)"
+            },
+            {
+              "en": "[The Capitalist’s Guide to the New Democratic-Majority Congress](https://www.bloomberg.com/news/features/2026-12-16/how-democrats-agenda-could-reshape-corporate-america-after-midterm-wins)",
+              "zh": "[资本家指南：新一届民主党主导国会或如何重塑美国企业界](https://www.bloomberg.com/news/features/2026-12-16/how-democrats-agenda-could-reshape-corporate-america-after-midterm-wins)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (Pre-Market)",
+          "headingZh": "官网美股盘前复盘",
+          "pairs": [
+            {
+              "en": "*Pre-market Markets Wrap was temporarily unavailable via the Bloomberg Markets RSS feed tonight (`FALLBACK: rss_not_found`); this brief has been safely completed using the full Gmail Markets Daily edition cross-checked with official US PPI, Eurozone PMI, and local Stock Analysis closing data.*",
+              "zh": "*今晚彭博官网 Markets RSS 暂未检索到最新美股盘前 `Markets Wrap` 条目（`FALLBACK: rss_not_found`），已按安全降级规范基于 Gmail《Markets Daily》完整原文，并交叉核验美国 11 月官方 PPI、欧元区 12 月 Flash PMI 与本地 Stock Analysis 收盘数据完成本期研判。*"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "迈阿密特习晚宴后中方单边通稿称“特朗普同意在半导体领域合作”",
+          "text": "在缺乏白宫联合公报、商务部许可细则或关税豁免清单背书的情况下，元首晚宴的宏观善意表态属于典型的外交缓和修辞，无法直接对抗美国国会两党正在推进的强制性出口管制立法。"
+        },
+        {
+          "label": "华尔街部分债市策略师淡化 2s10s 趋平（如美银称“仅反映市场相信美联储抗通胀动真格，未必是衰退信号”）",
+          "text": "属于卖方机构安抚情绪的叙事包装；无论动机为何，短端利率被联储死死钉在高位而长端因增长忧虑上行乏力，其对实体融资和银行净息差的挤压效应完全是真实发生的。"
+        },
+        {
+          "label": "美股期指盘前再次反弹 +0.4% 的“第三次自救尝试”",
+          "text": "过去两个交易日（周一、周二）盘前/早盘涨幅均在常规盘中全数回吐收跌，在今晚零售销售与明后两天欧英日央行决议落地前，盘前薄流动性时段的反弹不具备反转效力。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆宏观/筹码/价格硬证据）",
+          "text": ""
+        },
+        {
+          "label": "美国 11 月核心 PPI 环比 +0.4%（同比 4.9%）+ 美债 2s10s 利差缩至 10bp",
+          "text": "前者从官方统计层面锁死了美联储维持紧缩（甚至 1 月继续加息）的制度刚性，后者用全球最大债市的真金白银定价出“联储过度紧缩将踩死增长”的硬警告。"
+        },
+        {
+          "label": "周期板块（能源/工业/基础材料）自 10-06 峰值以来与科技股同步重挫 + 欧元区 12 月综合 PMI 跌至 51.3",
+          "text": "股票市场跨行业共振下跌叠加欧洲实体 PMI 走弱，证明当前抛压绝非单一板块估值挤泡沫，而是全球资金在系统性下修 2027 年经济增速预期。"
+        },
+        {
+          "label": "英伟达股价自历史高点腰斩 50% + 国会两党强推新出口管制",
+          "text": "市值腰斩是二级市场对监管审查、芯片走私追责与地缘脱钩溢价的不可逆重定价；国会立法程序（叠加明日卢特尼克听证）具备高度制度黏性，远超口头表态。"
+        },
+        {
+          "label": "Anthropic 创出新高后再涨 +3.5% + 2026 全球 AI 并购额逼近 $4.9 万亿",
+          "text": "在二级市场普跌的冰点期，前沿模型龙头凭借智能体提效数据创出股价新高，且产业资本仍砸下历史第二高的近 5 万亿美元并购筹码，再次证伪“AI 产业逻辑终结”，证实当前是“宏观利率与流动性杀估值，而非技术需求证伪”。"
+        },
+        {
+          "label": "困境债务基金集结备战 + 比特币年内腰斩 50%",
+          "text": "高利率维持高位叠加融资收紧，已让另类信贷资本嗅到企业违约潮血腥味，而纯流动性驱动的高 Beta 资产（加密资产）率先遭遇系统性去杠杆。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "市场在“美联储紧缩杀增长（核心 PPI 4.9% + 2s10s 10bp + 周期股普跌）”与“AI 前沿生产力与并购需求强劲（Anthropic 新高 + $4.9 万亿并购 + 科技股深度超卖）”之间激烈拉扯。多空双方的短期均衡聚点收敛于“承认 AI 龙头具备超跌反抽动能，但拒绝在 2s10s 逼近倒挂与欧英日央行加息靴子落地前给出趋势性估值扩张，标普围绕全年盈亏平衡线（+0.7%）展开高波动拉锯”。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 滞胀式紧缩叠加 2s10s 倒挂与欧英日鹰派加息，击穿标普全年涨幅防线引发年底深杀 ｜ 50 = AI 生产力验真与深度超卖支撑短线弱反抽，但增长担忧与利率压制封顶高度，标普围绕盈亏线弱势磨底 ｜ 100 = 零售数据温和不失速叠加央行周鸽派落地、Micron 财报大超预期，逆转衰退担忧开启年底反攻",
+        "rows": [
+          {
+            "actor": "滞胀式紧缩与收益率曲线逼近倒挂阵营（美国 11 月核心 PPI 环比 +0.4%/同比 4.9% 锁死联储鹰派 + 2s10s 利差缩至 10bp + 明日 ECB/BoE 及周五 BoJ 加息周）",
+            "stance": "20",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "底层通胀黏性令美联储毫无降息空间，欧英日三大央行接力收紧，美债曲线逼近两年来首次倒挂，高利率对估值的系统性重力持续强化"
+          },
+          {
+            "actor": "经济衰退定价与全球股市涨幅蒸发阵营（ACWI 全年涨幅缩至 +0.5% / 标普 +0.7% + 能源/工业/材料周期股同步重挫 + 欧元区 PMI 跌至 51.3 + 困境债基金备战）",
+            "stance": "22",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "市场焦点正式从“AI 估值”蔓延至“宏观硬着陆”，跨资产从高 Beta 加密资产（BTC 腰斩 -50%）向周期股全线撤退，避险资金转向黄金（GLD +1.12%）与短债"
+          },
+          {
+            "actor": "芯片监管追责与估值腰斩承压阵营（英伟达距历史高点腰斩 -50% + 国会两党强推新出口管制 + 明日卢特尼克参院听证 + 新民主党主导国会 2027 监管议程）",
+            "stance": "26",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "半导体龙头筹码重创叠加国会立法硬约束，科技监管与出口执法追责在 2027 年前难见实质松绑，持续压制硬件与算力链风险溢价"
+          },
+          {
+            "actor": "AI 生产力验真与超卖短线修复阵营（Anthropic 创新高后盘前再涨 +3.5% + Micron/Cerebras/WDC 盘前涨超 +3% + 2026 全球并购逼近 $4.9 万亿 + MSFT 日 RSI 27.8 超卖）",
+            "stance": "65",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "前沿智能体生产力突破与天量产业并购夯实基本面底线，叠加标普/微软深度超卖，驱动资金在盘前连续第三日尝试组织技术性反抽"
+          },
+          {
+            "actor": "中美高层外交缓和与政策托底试探阵营（迈阿密特习晚宴中方称特朗普同意半导体合作 + 美银等淡化倒挂衰退论 + 台湾疑似官股护盘 + DOJ 撤销 Mark Walter 调查）",
+            "stance": "58",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "中美元首外交保底信号、亚太官股托盘与局部司法松绑边际缓解极端恐慌，但缺乏硬法规或流动性反转背书，仅能作为弱缓冲垫"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（“元首外交暖风” vs. “高利率信用出清与宏观衰退定价”）",
+          "text": "在迈阿密 G20 双边晚宴上，中美元首就半导体合作释放了斗而不破的外交缓和意图，叠加 2026 年全球近 $4.9 万亿的 AI 并购狂潮，显示商业界与高层外交仍在极力维护增量合作空间；但在全球金融定价牌桌上，资本用脚投票的结果截然相反——美国核心 PPI 黏性与欧元区 PMI 放缓并存，迫使机构同时面对“高利率不降”与“增长下滑”的双重夹击，导致标普 500 与 MSCI 全球指数全年涨幅濒临归零，比特币腰斩、困境债务基金摩拳擦掌，商业牌桌的短期流动性 Win-Set 进一步收窄。"
+        },
+        {
+          "label": "国内政治与政策牌桌（白宫行政弹性 vs. 国会立法刚性与央行独立性）",
+          "text": "美国国内牌桌呈现典型的双层割裂——一方面，白宫在外交场合对半导体合作留出谈判余地；但另一方面，国会两党不仅强推新一轮芯片出口管制（且明日卢特尼克将接受参院宣誓听证），新一届民主党主导的国会亦即将于 2027 年重塑对华尔街与大科技的监管议程，严重压缩了行政部门单边松绑科技管制的国内政治 Win-Set。同时在货币政策牌桌上，核心 PPI 4.9% 令美联储完全被抗通胀声誉锁死，哪怕股票市场已开始定价衰退，联储短期内也绝无转向放水的政治空间。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日美股期指盘前 +0.4% 属于“连续两日冲高回落后、叠加 Anthropic 新高与半导体超卖的第三次弱势试探”，绝非双层博弈 Win-Set 实质打开。未来 48 小时将迎来本周最密集的生死验证链：今晚美国 11 月零售销售（检验消费是否失速）→ 明晚（12-17）卢特尼克参院听证、Micron 财报与 ECB/BoE 利率决议 → 周五（12-18）BoJ 利率决议。在此之前，美股仍处于“反弹即遇抛压”的防守格局，严守不追高纪律。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计表明，当标普 500 连续三年大涨（年均 23%）后进入年末回撤、全年涨幅收窄至 1% 以内，且同时出现核心通胀黏性（核心 PPI +0.4%）、2s10s 收益率曲线逼近倒挂（10bp）、周期股与科技股共振下跌以及未来 48 小时密集迎来三大央行利率决议时，未来 2–3 个交易日内走出“盘前弱反抽受阻、围绕全年盈亏线高波动拉锯磨底”的客观基准率约 48%–52%；因零售数据走弱或央行鹰派共振触发标普年内转负、坐实年底深杀的概率约 40%–44%；直接爆发持续性反转行情的概率不足 10%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 48,
+            "headline": "标普围绕全年盈亏平衡线高波动磨底，AI 超跌反抽与宏观衰退担忧反复拉锯",
+            "detail": "Anthropic 提效逻辑与微软（日 RSI 27.8）等权重的深度超卖封住短线恐慌下限，但核心 PPI 4.9%、2s10s 逼近倒挂与欧英日央行加息周死死压住反弹高度，市场在周五靴子落地前维持防守震荡（10Y 锚定 4.80%–4.92%）。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 43,
+            "headline": "零售数据失速或欧英日鹰派共振叠加芯片听证升级，击穿标普全年涨幅防线引发年底洗盘",
+            "detail": "若今晚美国 11 月零售销售坐实消费放缓（触发 2s10s 正式倒挂），或明日卢特尼克听证与国会新出口管制引爆半导体二次抛售、三大央行鹰派加息推升流动性紧缩，标普 500 将彻底抹去 2026 年全部涨幅并录得 1941 年以来罕见年底“四连阴”。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 9,
+            "headline": "零售展现韧性 + Micron 财报强力验真 + 央行周“卖预期买事实”触发超卖空头回补",
+            "detail": "若今晚美国零售数据温和稳健（既不过热刺激加息、也不失速引发衰退），叠加明日 Micron 财报印证 AI 存储高景气与欧英日决议后靴子落地，极端悲观仓位回补将带动深度超卖的优质核心科技股走出阶段性修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-16-asia_morning",
       "date": "2026-12-16",
@@ -8155,150 +8499,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 15,
             "headline": "美方聚焦双边定向谈判收回无差别威胁 + OPEC+ 稳产压低油价",
             "detail": "亚太出口链与全球风险偏好迎来实质修复。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-11-26-markets_daily",
-      "date": "2026-11-26",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-11-26 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Bloomberg Markets Daily: This volatility is extreme（Thu, 26 Nov 2026 10:57:14 +0000，市场快照截至 05:56 AM ET）及晨间《Markets Wrap》《亚洲早报》核验",
-      "snapshot": "标普 500 期货（ES1）：7,218.00（+0.3%）（周三现货收 7,182.78，-0.3%；今日美股感恩节休市） ｜ 纳指 100 前收（11-25）：26,046.90（-0.6%）（开盘 15 分钟一度暴跌近 5% 逼近 -20% 技术性熊市门槛，尾盘逢低买盘拉回） ｜ 10 年期美债收益率：4.85%（-8bp，11-25 节前收盘）（今日美债现货随感恩节休市）",
-      "bdmScore": 30.4,
-      "bdmSummary": "较昨日 32.0 / 100 下移 1.6 分，落在偏空去杠杆区间 25–35）。",
-      "validationWindow": "至 2026-12-15",
-      "highlights": [
-        "标普 500 期货（ES1）：7,218.00（+0.3%）（周三现货收 7,182.78，-0.3%；今日美股感恩节休市）",
-        "纳指 100 前收（11-25）：26,046.90（-0.6%）（开盘 15 分钟一度暴跌近 5% 逼近 -20% 技术性熊市门槛，尾盘逢低买盘拉回）",
-        "10 年期美债收益率：4.85%（-8bp，11-25 节前收盘）（今日美债现货随感恩节休市）",
-        "欧亚联动与大宗商品：欧洲 Stoxx 600 636.05（+1.6%）｜日经 225 57,499.16（+0.9%）｜韩国 Kospi 4,711.21（+0.3%，内存股领涨）｜布伦特原油 $94.86（+0.3%）｜现货黄金 $3,558.12（-0.8%）"
-      ],
-      "bilingualEmail": [],
-      "schelling": [
-        {
-          "label": "短期情绪脉冲 / 战术信号（高噪声，未改中期约束）",
-          "text": ""
-        },
-        {
-          "label": "感恩节低流动性反弹",
-          "text": "美股今日感恩节休市，标普期货微涨 +0.3%、欧洲 Stoxx 600 涨 +1.6%、亚太内存股领涨，本质是昨日纳指开盘急杀近 5% 后的假日清淡空头回补，并非宏观或基本面拐点。"
-        },
-        {
-          "label": "Michael Burry 平空转多",
-          "text": "曾精准做空 2008 年次贷的 Michael Burry 清仓纳指 100 看跌期权并转为净多头股票，反映极度拥挤空头头寸的战术性获利了结，但不足以对冲 AI 信用与实体供应链收缩。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 不可逆实质收缩）",
-          "text": ""
-        },
-        {
-          "label": "英伟达截停东南亚 AI 服务器出货 + 数据中心冻结",
-          "text": "《金融时报》披露英伟达已通知 AI 硬件制造商停止向东南亚运送服务器，配合美国对华高级芯片封锁；同时彭博报道数十亿美元数据中心交易因芯片管制陷入停滞，直接打击算力基建兑现节奏。"
-        },
-        {
-          "label": "AI 信用裂痕实质暴露",
-          "text": "软银（SoftBank）信用违约互换（CDS）突破 500 个基点；Leopold Aschenbrenner 旗下 AI 对冲基金 Situational Awareness 第三季度扣费后暴亏 65%；2026 年最稳的套息交易（Carry Trade）因 AI 疑虑与高波动开始动摇。"
-        },
-        {
-          "label": "AI 从“股权狂热”转入“债务承压”",
-          "text": "摩根大通测算企业 2027 年需向公开高评级债市融资 $4,500 亿美元以支撑 AI 项目（2028 年支出增速将骤降）；Solstein Capital 指出市场已不再争论“AI 能否改变世界”，而是拷问“谁赚到钱、赚多少及 CapEx 回报率”，Hedgeye 两名分析师更罕见就 Anthropic 公开给出多空截然相反评级并公开切割。"
-        },
-        {
-          "label": "301 关税外溢与通胀锁死利率",
-          "text": "美国伙伴国对新一轮关税反应愤怒并密集交涉；布油 $94.86 叠加 10 月整体 PCE 3.8% 锁死 12-09 美联储加息预期，现货黄金受利率压制回落 0.8% 至 $3,558.12。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "假日窗口下资金默契以“降科技仓位、增短债/现金防御”为主，等待 11-27 美股复市放量检验 与 12-09 FOMC 议息 对“CapEx 回报率 vs. 利率上限”的二次定价。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 信用收缩 / 熊市深杀 ｜ 50 = 宽幅震荡筑底 ｜ 100 = 全面反转重启牛市",
-        "rows": [
-          {
-            "actor": "美国白宫与芯片/关税管制线",
-            "stance": "20",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "推进 301 关税引发盟友抗议；逼英伟达叫停东南亚服务器出货，冻结数十亿数据中心交易"
-          },
-          {
-            "actor": "美联储鹰派与高通胀约束",
-            "stance": "20",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "整体 PCE 3.8% 叠加布油 $94.86，12-09 加息预期锁死，维护抗通胀信誉、无意托市"
-          },
-          {
-            "actor": "全球信用定价方与去杠杆盘",
-            "stance": "25",
-            "influence": "4",
-            "salience": "5",
-            "weight": "20",
-            "notes": "软银 CDS 破 500bp、Situational Awareness 季亏 65%、套息交易承压；重估 $4,500 亿 AI 债潮"
-          },
-          {
-            "actor": "华尔街基本面买方（ROI 审查派）",
-            "stance": "35",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "焦点转向“谁赚钱与 CapEx 回报”；Hedgeye 内部就 Anthropic 多空公开分裂，拒绝追高"
-          },
-          {
-            "actor": "逆向抄底与空头回补盘（Burry 等）",
-            "stance": "72",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "Burry 清仓纳指看跌期权转净多头；昨日纳指 -5% 拉回至 -0.6%，假日借低流动性小幅修复"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "商业与交易牌桌",
-          "text": "感恩节休市带来的流动性真空，加上 Burry 平空转多与昨日纳指盘中 -5% 后的逢低买盘，撑出了短线喘息窗口；但产业实质面正承受物理封锁（东南亚停运 + 数据中心交易卡壳）× 金融重估（软银 CDS >500bp + 2027 年 $4,500 亿举债）的双重夹击。"
-        },
-        {
-          "label": "国内政治与政策牌桌",
-          "text": "三周前美国选民在中期选举中明确反感 AI 膨胀与数据中心扩张；白宫顶着盟友抗议推进 301 关税与芯片封锁；美联储面对 3.8% 通胀绝不轻易松口。华盛顿政策牌桌与华尔街“重燃 AI 牛市”的 Win-Set 完全不存在交集。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日标普期货 +0.3% 与亚欧反弹属于假日低成交量脉冲，绝非实质性政策或信用缓和；真正能检验 Win-Set 是否松动的关键节点依次为：11-27 感恩节后美股复市放量检验 → 12-01 众议院听证与芯片管制细则 → 12-09 FOMC 议息决议。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史上当热门高估值科技赛道同时遭遇“明星主题基金单季亏损 >60% + 标志性投资主体 CDS 突破 500bp + 出口管制冻结实体项目 + 临近央行加息窗口”四重信号时，节假日清淡盘面的首次反抽直接 V 型反转开启新一轮牛市的历史基准率 < 15%；超过 75% 的样本会在节后 1–2 周内二次回踩前低或经历更充分的估值出清。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 55,
-            "headline": "节后反抽遇阻，二次回踩测试前低",
-            "detail": "感恩节休市带来短暂情绪喘息后，周五复市及下周在芯片管制细则、301 关税摩擦与 12-09 FOMC 前再度回踩纳指 100 前低（熊市边缘），市场围绕 AI ROI 分歧与高利率宽幅拉锯。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 33,
-            "headline": "AI 信用风险外溢 + 鹰派加息触发深水杀跌",
-            "detail": "若软银 CDS >500bp 引发跨市场套息交易踩踏，叠加数十亿数据中心停摆冲击盈利预期、12-09 美联储释放 2027 年续加鹰派指引，标普向自高点 −15%～−20% 下探。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 12,
-            "headline": "空头回补 + 12-09 鸽派加息与管制微调",
-            "detail": "12-09 美联储在加息 25bp 同时释放明确止步措辞、芯片管制落地温和、布油回落至 $85 下方，配合 Burry 式空头回补带动科技股放量修复。"
           }
         ]
       },
