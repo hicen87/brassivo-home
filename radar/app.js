@@ -139,6 +139,208 @@
     return "is-flat";
   };
 
+  const parsePriceNum = (v) => {
+    if (v == null) return null;
+    if (typeof v === "number") return Number.isFinite(v) ? v : null;
+    const m = String(v).replace(/,/g, "").match(/([0-9]+(?:\.[0-9]+)?)/);
+    return m ? Number(m[1]) : null;
+  };
+
+  const detectCurrency = (ticker, priceStr) => {
+    const s = String(priceStr || "");
+    if (s.includes("HK$")) return "HK$";
+    if (s.includes("¥") || /^(SHA|SHE):/i.test(String(ticker || ""))) return "¥";
+    if (/^HKG:/i.test(String(ticker || ""))) return "HK$";
+    return "$";
+  };
+
+  const formatShortPrice = (val, ccy = "$") => {
+    if (val == null || !Number.isFinite(val)) return "—";
+    if (val >= 100000) return `${ccy}${(val / 1000).toFixed(0)}k`;
+    if (val >= 1000) return `${ccy}${Math.round(val).toLocaleString("en-US")}`;
+    return `${ccy}${val.toFixed(val >= 100 ? 1 : 2)}`;
+  };
+
+  const renderBdmPriceOverlayChart = ({
+    title,
+    points,
+    bdmDelta,
+    prevDate,
+    prevBdmScore,
+    fourDimDelta,
+    currency = "$",
+    priceLabel = "标的现价",
+    isNew = false,
+    extraMarginTop = false,
+  }) => {
+    const list = (Array.isArray(points) ? points : []).filter((p) => p && p.date);
+    if (!list.length) return "";
+
+    const bdmVals = list.map((p) => (p.bdmScore != null ? Number(p.bdmScore) : null)).filter((v) => v != null && Number.isFinite(v));
+    const priceVals = list.map((p) => parsePriceNum(p.price)).filter((v) => v != null && Number.isFinite(v));
+    const hasPrice = priceVals.length >= 1;
+
+    let pricePctDelta = null;
+    if (priceVals.length >= 2) {
+      const pCurr = priceVals[priceVals.length - 1];
+      const pPrev = priceVals[priceVals.length - 2];
+      if (pPrev > 0) pricePctDelta = Number((((pCurr - pPrev) / pPrev) * 100).toFixed(2));
+    }
+
+    const W = 760;
+    const H = 216;
+    const padL = 44;
+    const padR = hasPrice ? 62 : 24;
+    const padT = 26;
+    const padB = 30;
+    const plotW = W - padL - padR;
+    const plotH = H - padT - padB;
+
+    const bMinRaw = bdmVals.length ? Math.min(...bdmVals) : 35;
+    const bMaxRaw = bdmVals.length ? Math.max(...bdmVals) : 65;
+    const bMin = Math.max(0, Math.floor((Math.min(bMinRaw, 40) - 5) / 5) * 5);
+    const bMax = Math.min(100, Math.ceil((Math.max(bMaxRaw, 60) + 5) / 5) * 5);
+    const bSpan = Math.max(10, bMax - bMin);
+
+    let pMin = 0;
+    let pMax = 100;
+    let pSpan = 100;
+    if (hasPrice) {
+      const rawMin = Math.min(...priceVals);
+      const rawMax = Math.max(...priceVals);
+      const pad = Math.max((rawMax - rawMin) * 0.22, rawMax * 0.015, 0.5);
+      pMin = Math.max(0, rawMin - pad);
+      pMax = rawMax + pad;
+      pSpan = Math.max(0.01, pMax - pMin);
+    }
+
+    const xOf = (i) => (list.length === 1 ? padL + plotW / 2 : padL + (i / (list.length - 1)) * plotW);
+    const yBdm = (v) => padT + plotH - ((v - bMin) / bSpan) * plotH;
+    const yPrice = (v) => padT + plotH - ((v - pMin) / pSpan) * plotH;
+
+    const ticks = [0, 0.333, 0.667, 1];
+    const gridSvg = ticks.map((t) => {
+      const y = padT + plotH - t * plotH;
+      const bVal = bMin + t * bSpan;
+      const pVal = pMin + t * pSpan;
+      return `
+        <line x1="${padL}" y1="${y.toFixed(1)}" x2="${W - padR}" y2="${y.toFixed(1)}" stroke="#e2e8f0" stroke-width="1" />
+        <text x="${padL - 8}" y="${(y + 3.5).toFixed(1)}" text-anchor="end" class="ov-axis-bdm">${bVal.toFixed(0)}</text>
+        ${hasPrice ? `<text x="${W - padR + 8}" y="${(y + 3.5).toFixed(1)}" text-anchor="start" class="ov-axis-price">${escapeHTML(formatShortPrice(pVal, currency))}</text>` : ""}
+      `;
+    }).join("");
+
+    const ref50Svg = (50 > bMin && 50 < bMax)
+      ? `<line x1="${padL}" y1="${yBdm(50).toFixed(1)}" x2="${W - padR}" y2="${yBdm(50).toFixed(1)}" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4" />`
+      : "";
+
+    const priceCoords = [];
+    list.forEach((p, i) => {
+      const pv = parsePriceNum(p.price);
+      if (pv != null) priceCoords.push({ i, x: xOf(i), y: yPrice(pv), v: pv, date: p.date });
+    });
+    let pricePathSvg = "";
+    if (priceCoords.length >= 2) {
+      const pts = priceCoords.map((c) => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+      const areaPts = `${priceCoords[0].x.toFixed(1)},${(padT + plotH).toFixed(1)} ${pts} ${priceCoords[priceCoords.length - 1].x.toFixed(1)},${(padT + plotH).toFixed(1)}`;
+      pricePathSvg = `
+        <polygon points="${areaPts}" fill="#d97706" fill-opacity="0.08" />
+        <polyline fill="none" stroke="#d97706" stroke-width="2.2" stroke-dasharray="5 3" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
+      `;
+    }
+
+    const bdmCoords = [];
+    list.forEach((p, i) => {
+      if (p.bdmScore != null && Number.isFinite(Number(p.bdmScore))) {
+        const bv = Number(p.bdmScore);
+        const prevB = bdmCoords.length ? bdmCoords[bdmCoords.length - 1].v : null;
+        const delta = prevB != null ? Number((bv - prevB).toFixed(1)) : null;
+        bdmCoords.push({ i, x: xOf(i), y: yBdm(bv), v: bv, delta, date: p.date, price: parsePriceNum(p.price) });
+      }
+    });
+    let bdmPathSvg = "";
+    if (bdmCoords.length >= 2) {
+      const pts = bdmCoords.map((c) => `${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+      bdmPathSvg = `<polyline fill="none" stroke="#15803d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />`;
+    }
+
+    const compactLabels = list.length > 7;
+    const priceDotsSvg = priceCoords.map((c, idx) => {
+      const showLbl = !compactLabels || idx === 0 || idx === priceCoords.length - 1;
+      const bdmHit = bdmCoords.find((b) => b.i === c.i);
+      const below = bdmHit && Math.abs(bdmHit.y - c.y) < 22 && c.y >= bdmHit.y;
+      const dy = below ? 15 : (c.y < padT + 18 ? 15 : -9);
+      return `
+        <g class="ov-pt">
+          <circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="3.6" fill="#ffffff" stroke="#d97706" stroke-width="2">
+            <title>${escapeHTML(c.date)} · ${escapeHTML(priceLabel)} ${escapeHTML(formatShortPrice(c.v, currency))}</title>
+          </circle>
+          ${showLbl ? `<text x="${c.x.toFixed(1)}" y="${(c.y + dy).toFixed(1)}" text-anchor="middle" class="ov-lbl-price">${escapeHTML(formatShortPrice(c.v, currency))}</text>` : ""}
+        </g>
+      `;
+    }).join("");
+
+    const bdmDotsSvg = bdmCoords.map((c, idx) => {
+      const showLbl = !compactLabels || idx === 0 || idx === bdmCoords.length - 1 || (c.delta != null && Math.abs(c.delta) >= 2);
+      const isLast = idx === bdmCoords.length - 1;
+      const dy = c.y < padT + 20 ? 17 : -10;
+      const deltaStr = !compactLabels && c.delta != null ? ` (${c.delta > 0 ? "+" : ""}${c.delta.toFixed(1)})` : "";
+      const tip = `${c.date} · BDM ${c.v.toFixed(1)}${c.delta != null ? ` (${formatDelta(c.delta)})` : ""}${c.price != null ? ` · ${priceLabel} ${formatShortPrice(c.price, currency)}` : ""}`;
+      return `
+        <g class="ov-pt">
+          <circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="${isLast ? 4.8 : 3.8}" fill="#15803d" stroke="#ffffff" stroke-width="1.5">
+            <title>${escapeHTML(tip)}</title>
+          </circle>
+          ${showLbl ? `<text x="${c.x.toFixed(1)}" y="${(c.y + dy).toFixed(1)}" text-anchor="middle" class="ov-lbl-bdm${isLast ? " is-latest" : ""}">${c.v.toFixed(1)}${escapeHTML(deltaStr)}</text>` : ""}
+        </g>
+      `;
+    }).join("");
+
+    const xLabelsSvg = list.map((p, i) => {
+      const step = list.length > 9 ? Math.ceil(list.length / 7) : 1;
+      if (i !== 0 && i !== list.length - 1 && i % step !== 0) return "";
+      return `<text x="${xOf(i).toFixed(1)}" y="${H - 8}" text-anchor="middle" class="ov-axis-date">${escapeHTML(String(p.date).slice(5))}</text>`;
+    }).join("");
+
+    let rightPill = "";
+    if (isNew || list.length <= 1) {
+      rightPill = `<span class="bdm-delta-pill is-flat">首期基线建档 · 下期更新起连线叠加对比</span>`;
+    } else {
+      const parts = [];
+      if (fourDimDelta != null) parts.push(`四维 ${formatDelta(fourDimDelta)}`);
+      if (bdmDelta != null) parts.push(`BDM 边际 ${formatDelta(bdmDelta)}`);
+      if (pricePctDelta != null) parts.push(`现价 ${pricePctDelta > 0 ? "+" : ""}${pricePctDelta.toFixed(2)}%`);
+      const refTxt = prevDate ? `（较 ${prevDate.slice(5)}${prevBdmScore != null ? ` · ${Number(prevBdmScore).toFixed(1)}` : ""}）` : "";
+      rightPill = `<span class="bdm-delta-pill ${deltaClass(bdmDelta)}">${escapeHTML(parts.join(" ｜ "))}${escapeHTML(refTxt)}</span>`;
+    }
+
+    return `
+      <div class="bdm-ledger-strip ov-chart-card"${extraMarginTop ? ' style="margin-top:12px"' : ""}>
+        <div class="bdm-ledger-head">
+          <div class="ov-title-wrap">
+            <span>${escapeHTML(title)}</span>
+            <div class="ov-legend" aria-label="图例">
+              <span class="ov-leg-item"><i class="ov-leg-line is-bdm"></i>BDM 博弈均衡（左轴）</span>
+              ${hasPrice ? `<span class="ov-leg-item"><i class="ov-leg-line is-price"></i>${escapeHTML(priceLabel)}（右轴 · ${escapeHTML(currency)}）</span>` : ""}
+            </div>
+          </div>
+          ${rightPill}
+        </div>
+        <div class="ov-svg-wrap">
+          <svg class="ov-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeHTML(title)}">
+            ${gridSvg}
+            ${ref50Svg}
+            ${pricePathSvg}
+            ${bdmPathSvg}
+            ${priceDotsSvg}
+            ${bdmDotsSvg}
+            ${xLabelsSvg}
+          </svg>
+        </div>
+      </div>
+    `;
+  };
+
   const getStockHistory = (ticker, weekIdx) => {
     const tk = String(ticker || "").toUpperCase();
     const byDate = new Map();
@@ -146,14 +348,14 @@
       const w = weeks[i];
       const hit = (w.stocks || []).find((s) => String(s.ticker || "").toUpperCase() === tk);
       if (hit) {
-        // For weekIdx === 0 when dailyHistory overlays the latest snapshot, keep the weekly baseline node first
-        // only if dailyScoreDate > w.date, then append daily nodes cleanly.
+        const weeklyPrice = parsePriceNum(hit.price);
         if (i === 0 && Array.isArray(hit.dailyHistory) && hit.dailyHistory.length && hit.dailyScoreDate && hit.dailyScoreDate > w.date) {
           if (hit.weeklyBase && (hit.weeklyBase.fourDimScore != null || hit.weeklyBase.bdmScore != null)) {
             byDate.set(w.date, {
               date: w.date,
               fourDimScore: hit.weeklyBase.fourDimScore ?? null,
               bdmScore: hit.weeklyBase.bdmScore ?? null,
+              price: weeklyPrice,
               isDaily: false,
             });
           }
@@ -163,6 +365,7 @@
                 date: d.date,
                 fourDimScore: d.fourDimScore ?? null,
                 bdmScore: d.bdmScore ?? null,
+                price: parsePriceNum(d.price) ?? weeklyPrice,
                 isDaily: true,
               });
             }
@@ -172,6 +375,7 @@
             date: w.date,
             fourDimScore: hit.fourDimScore ?? null,
             bdmScore: hit.bdmScore ?? null,
+            price: weeklyPrice,
             isDaily: false,
           });
         }
@@ -179,14 +383,16 @@
     }
     const historyAsc = [...byDate.values()]
       .sort((a, b) => String(a.date).localeCompare(String(b.date)))
-      .slice(-10);
+      .slice(-14);
     let fourDimDelta = null;
     let bdmDelta = null;
     let prevDate = "";
+    let prevBdmScore = null;
     if (historyAsc.length >= 2) {
       const curr = historyAsc[historyAsc.length - 1];
       const prev = historyAsc[historyAsc.length - 2];
       prevDate = prev.date;
+      prevBdmScore = prev.bdmScore;
       if (curr.fourDimScore != null && prev.fourDimScore != null) {
         fourDimDelta = Number((curr.fourDimScore - prev.fourDimScore).toFixed(1));
       }
@@ -194,32 +400,29 @@
         bdmDelta = Number((curr.bdmScore - prev.bdmScore).toFixed(1));
       }
     }
-    return { historyAsc, fourDimDelta, bdmDelta, prevDate, isNew: historyAsc.length <= 1 };
+    return { historyAsc, fourDimDelta, bdmDelta, prevDate, prevBdmScore, isNew: historyAsc.length <= 1 };
   };
 
   const renderStockLedgerStrip = (stock, weekIdx) => {
     const histInfo = getStockHistory(stock.ticker, weekIdx);
     const hist = histInfo.historyAsc;
     if (!hist.length) return "";
-    return `
-      <div class="bdm-ledger-strip" style="margin-top:12px">
-        <div class="bdm-ledger-head">
-          <span>个股四维 &amp; BDM ${stock.dailyScoreDate ? `历史台账（持仓日频快变量 · 截至 ${escapeHTML(stock.dailyScoreDate)} · 共 ${escapeHTML(hist.length)} 期）` : `周度历史台账（共 ${escapeHTML(hist.length)} 期）`}</span>
-          ${histInfo.isNew
-            ? `<span class="bdm-delta-pill is-flat">新入池基线 · 下周更新起呈现周环比</span>`
-            : `<span class="bdm-delta-pill ${deltaClass(histInfo.fourDimDelta)}">四维环比 ${escapeHTML(formatDelta(histInfo.fourDimDelta))} ｜ BDM 环比 ${escapeHTML(formatDelta(histInfo.bdmDelta))}（较 ${escapeHTML((histInfo.prevDate || "").slice(5))}）</span>`}
-        </div>
-        <div class="bdm-ledger-nodes">
-          ${hist.map((p, idx) => `
-            <div class="bdm-node${idx === hist.length - 1 ? " is-latest" : ""}">
-              <time>${escapeHTML(p.date)}</time>
-              <strong>四维 ${p.fourDimScore != null ? escapeHTML(Number(p.fourDimScore).toFixed(1)) : "—"}</strong>
-              <small class="bdm-delta-inline is-flat">BDM ${p.bdmScore != null ? escapeHTML(Number(p.bdmScore).toFixed(1)) : "—"}</small>
-            </div>
-          `).join('<span class="bdm-arrow" aria-hidden="true">→</span>')}
-        </div>
-      </div>
-    `;
+    const ccy = detectCurrency(stock.ticker, stock.price);
+    const title = stock.dailyScoreDate
+      ? `BDM 博弈均衡 × 股价双轴走势（持仓日频快变量 · 截至 ${stock.dailyScoreDate} · 共 ${hist.length} 期）`
+      : `BDM 博弈均衡 × 股价双轴走势（周度追踪 · 共 ${hist.length} 期）`;
+    return renderBdmPriceOverlayChart({
+      title,
+      points: hist,
+      bdmDelta: histInfo.bdmDelta,
+      prevDate: histInfo.prevDate,
+      prevBdmScore: histInfo.prevBdmScore,
+      fourDimDelta: histInfo.fourDimDelta,
+      currency: ccy,
+      priceLabel: `${stock.ticker} 股价`,
+      isNew: histInfo.isNew,
+      extraMarginTop: true,
+    });
   };
 
   const extractBdmWeight = (text) => {
@@ -532,53 +735,18 @@
     const renderBdmHistoryStrip = (item) => {
       const hist = Array.isArray(item.history) ? item.history : [];
       if (!hist.length) return "";
-      let sparkSvg = "";
-      if (hist.length >= 2) {
-        const w = 140;
-        const h = 34;
-        const pad = 6;
-        const scores = hist.map((p) => Number(p.bdmScore) || 50);
-        const minV = Math.min(...scores, 35);
-        const maxV = Math.max(...scores, 65);
-        const span = Math.max(10, maxV - minV);
-        const pts = scores.map((v, i) => {
-          const x = pad + (i / (scores.length - 1)) * (w - pad * 2);
-          const y = h - pad - ((v - minV) / span) * (h - pad * 2);
-          return `${x.toFixed(1)},${y.toFixed(1)}`;
-        });
-        const last = pts[pts.length - 1].split(",");
-        const stroke = (item.bdmDelta ?? 0) > 0 ? "#166534" : ((item.bdmDelta ?? 0) < 0 ? "#991b1b" : "#475569");
-        sparkSvg = `
-          <svg class="bdm-spark" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-label="BDM 博弈均衡趋势折线">
-            <polyline fill="none" stroke="${stroke}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="${pts.join(" ")}" />
-            <circle cx="${last[0]}" cy="${last[1]}" r="3" fill="${stroke}" />
-          </svg>
-        `;
-      }
-      return `
-        <div class="bdm-ledger-strip">
-          <div class="bdm-ledger-head">
-            <span>BDM 博弈均衡历史台账（共 ${escapeHTML(hist.length)} 期）</span>
-            ${item.bdmDelta != null ? `<span class="bdm-delta-pill ${deltaClass(item.bdmDelta)}">环比 ${escapeHTML(formatDelta(item.bdmDelta))}（较 ${escapeHTML((item.prevDate || "").slice(5))} · ${escapeHTML(Number(item.prevBdmScore).toFixed(1))}）</span>` : `<span class="bdm-delta-pill is-flat">首期基线建档 · 下期更新起呈现环比变化</span>`}
-          </div>
-          <div class="bdm-ledger-body">
-            <div class="bdm-ledger-nodes">
-              ${hist.map((p, idx) => {
-                const prev = idx > 0 ? hist[idx - 1] : null;
-                const d = prev && p.bdmScore != null && prev.bdmScore != null ? Number((p.bdmScore - prev.bdmScore).toFixed(1)) : null;
-                return `
-                  <div class="bdm-node${idx === hist.length - 1 ? " is-latest" : ""}">
-                    <time>${escapeHTML(p.date)}</time>
-                    <strong>${p.bdmScore != null ? escapeHTML(Number(p.bdmScore).toFixed(1)) : "—"}</strong>
-                    ${d != null ? `<small class="bdm-delta-inline ${deltaClass(d)}">${escapeHTML(formatDelta(d))}</small>` : `<small class="bdm-delta-inline is-flat">基线</small>`}
-                  </div>
-                `;
-              }).join('<span class="bdm-arrow" aria-hidden="true">→</span>')}
-            </div>
-            ${sparkSvg}
-          </div>
-        </div>
-      `;
+      const sym = item.symbol || item.key || "";
+      return renderBdmPriceOverlayChart({
+        title: `BDM 每日边际变化 × ${sym} 现价双轴叠加走势（共 ${hist.length} 期）`,
+        points: hist,
+        bdmDelta: item.bdmDelta,
+        prevDate: item.prevDate,
+        prevBdmScore: item.prevBdmScore,
+        currency: "$",
+        priceLabel: `${sym} 现价`,
+        isNew: hist.length <= 1,
+        extraMarginTop: false,
+      });
     };
 
     const commodityMeta = commodities.length

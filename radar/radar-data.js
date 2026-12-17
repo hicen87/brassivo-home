@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-17 20:36 CST",
+  "updatedAt": "2026-12-17 23:22 CST",
   "latestDate": "2026-12-12",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-17",
@@ -189,52 +189,62 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "date": "2026-11-28",
           "bdmScore": 46.7,
-          "bdmVerdict": "震荡"
+          "bdmVerdict": "震荡",
+          "price": 332.15
         },
         {
           "date": "2026-12-03",
           "bdmScore": 51.7,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 335.41
         },
         {
           "date": "2026-12-04",
           "bdmScore": 56.0,
-          "bdmVerdict": "偏多震荡"
+          "bdmVerdict": "偏多震荡",
+          "price": 342.82
         },
         {
           "date": "2026-12-05",
           "bdmScore": 57.5,
-          "bdmVerdict": "偏多震荡"
+          "bdmVerdict": "偏多震荡",
+          "price": 346.91
         },
         {
           "date": "2026-12-10",
           "bdmScore": 58.0,
-          "bdmVerdict": "偏多震荡"
+          "bdmVerdict": "偏多震荡",
+          "price": 352.71
         },
         {
           "date": "2026-12-11",
           "bdmScore": 54.3,
-          "bdmVerdict": "中性偏多震荡"
+          "bdmVerdict": "中性偏多震荡",
+          "price": 338.14
         },
         {
           "date": "2026-12-12",
           "bdmScore": 54.6,
-          "bdmVerdict": "中性偏多震荡"
+          "bdmVerdict": "中性偏多震荡",
+          "price": 340.79
         },
         {
           "date": "2026-12-15",
           "bdmScore": 45.5,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 337.55
         },
         {
           "date": "2026-12-16",
           "bdmScore": 44.3,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 339.13
         },
         {
           "date": "2026-12-17",
           "bdmScore": 44.2,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 335.09
         }
       ],
       "actionSignal": {
@@ -507,17 +517,20 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "date": "2026-12-15",
           "bdmScore": 45.7,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 38.55
         },
         {
           "date": "2026-12-16",
           "bdmScore": 42.8,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 38.58
         },
         {
           "date": "2026-12-17",
           "bdmScore": 45.4,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 38.25
         }
       ],
       "actionSignal": {
@@ -630,17 +643,20 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "date": "2026-12-15",
           "bdmScore": 41.4,
-          "bdmVerdict": "中性偏弱"
+          "bdmVerdict": "中性偏弱",
+          "price": 31.57
         },
         {
           "date": "2026-12-16",
           "bdmScore": 40.3,
-          "bdmVerdict": "中性偏弱"
+          "bdmVerdict": "中性偏弱",
+          "price": 31.52
         },
         {
           "date": "2026-12-17",
           "bdmScore": 44.8,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 31.65
         }
       ],
       "actionSignal": {
@@ -753,37 +769,44 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "date": "2026-12-02",
           "bdmScore": 56.3,
-          "bdmVerdict": "偏多震荡"
+          "bdmVerdict": "偏多震荡",
+          "price": 143.55
         },
         {
           "date": "2026-12-05",
           "bdmScore": 49.3,
-          "bdmVerdict": "中性偏弱震荡"
+          "bdmVerdict": "中性偏弱震荡",
+          "price": 138.58
         },
         {
           "date": "2026-12-11",
           "bdmScore": 33.6,
-          "bdmVerdict": "逆风看空"
+          "bdmVerdict": "逆风看空",
+          "price": 136.33
         },
         {
           "date": "2026-12-12",
           "bdmScore": 33.1,
-          "bdmVerdict": "逆风看空"
+          "bdmVerdict": "逆风看空",
+          "price": 128.87
         },
         {
           "date": "2026-12-15",
           "bdmScore": 30.7,
-          "bdmVerdict": "逆风看空"
+          "bdmVerdict": "逆风看空",
+          "price": 128.1
         },
         {
           "date": "2026-12-16",
           "bdmScore": 29.1,
-          "bdmVerdict": "逆风看空"
+          "bdmVerdict": "逆风看空",
+          "price": 127.39
         },
         {
           "date": "2026-12-17",
           "bdmScore": 36.8,
-          "bdmVerdict": "逆风偏空"
+          "bdmVerdict": "逆风偏空",
+          "price": 132.34
         }
       ],
       "actionSignal": {
@@ -896,17 +919,20 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "date": "2026-12-15",
           "bdmScore": 46.7,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 29.79
         },
         {
           "date": "2026-12-16",
           "bdmScore": 47.0,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 29.68
         },
         {
           "date": "2026-12-17",
           "bdmScore": 46.0,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 29.97
         }
       ],
       "actionSignal": {
@@ -1019,17 +1045,20 @@ window.BRASSIVO_RADAR_DATA = {
         {
           "date": "2026-12-15",
           "bdmScore": 35.8,
-          "bdmVerdict": "空头占优"
+          "bdmVerdict": "空头占优",
+          "price": 632.92
         },
         {
           "date": "2026-12-16",
           "bdmScore": 32.4,
-          "bdmVerdict": "空头占优"
+          "bdmVerdict": "空头占优",
+          "price": 626.53
         },
         {
           "date": "2026-12-17",
           "bdmScore": 43.9,
-          "bdmVerdict": "中性震荡"
+          "bdmVerdict": "中性震荡",
+          "price": 638.94
         }
       ],
       "actionSignal": {
@@ -1147,52 +1176,62 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "date": "2026-11-28",
         "bdmScore": 46.7,
-        "bdmVerdict": "震荡"
+        "bdmVerdict": "震荡",
+        "price": 332.15
       },
       {
         "date": "2026-12-03",
         "bdmScore": 51.7,
-        "bdmVerdict": "中性震荡"
+        "bdmVerdict": "中性震荡",
+        "price": 335.41
       },
       {
         "date": "2026-12-04",
         "bdmScore": 56.0,
-        "bdmVerdict": "偏多震荡"
+        "bdmVerdict": "偏多震荡",
+        "price": 342.82
       },
       {
         "date": "2026-12-05",
         "bdmScore": 57.5,
-        "bdmVerdict": "偏多震荡"
+        "bdmVerdict": "偏多震荡",
+        "price": 346.91
       },
       {
         "date": "2026-12-10",
         "bdmScore": 58.0,
-        "bdmVerdict": "偏多震荡"
+        "bdmVerdict": "偏多震荡",
+        "price": 352.71
       },
       {
         "date": "2026-12-11",
         "bdmScore": 54.3,
-        "bdmVerdict": "中性偏多震荡"
+        "bdmVerdict": "中性偏多震荡",
+        "price": 338.14
       },
       {
         "date": "2026-12-12",
         "bdmScore": 54.6,
-        "bdmVerdict": "中性偏多震荡"
+        "bdmVerdict": "中性偏多震荡",
+        "price": 340.79
       },
       {
         "date": "2026-12-15",
         "bdmScore": 45.5,
-        "bdmVerdict": "中性震荡"
+        "bdmVerdict": "中性震荡",
+        "price": 337.55
       },
       {
         "date": "2026-12-16",
         "bdmScore": 44.3,
-        "bdmVerdict": "中性震荡"
+        "bdmVerdict": "中性震荡",
+        "price": 339.13
       },
       {
         "date": "2026-12-17",
         "bdmScore": 44.2,
-        "bdmVerdict": "中性震荡"
+        "bdmVerdict": "中性震荡",
+        "price": 335.09
       }
     ],
     "actionSignal": {
@@ -1807,22 +1846,26 @@ window.BRASSIVO_RADAR_DATA = {
             {
               "date": "2026-12-11",
               "fourDimScore": 69.4,
-              "bdmScore": 53.4
+              "bdmScore": 53.4,
+              "price": 441.6
             },
             {
               "date": "2026-12-15",
               "fourDimScore": 69.3,
-              "bdmScore": 56.0
+              "bdmScore": 56.0,
+              "price": 430.05
             },
             {
               "date": "2026-12-16",
               "fourDimScore": 68.3,
-              "bdmScore": 55.6
+              "bdmScore": 55.6,
+              "price": 422.28
             },
             {
               "date": "2026-12-17",
               "fourDimScore": 68.4,
-              "bdmScore": 57.6
+              "bdmScore": 57.6,
+              "price": 422.29
             }
           ],
           "positionHint": "参考水位 30%–50%（左侧底仓）",
