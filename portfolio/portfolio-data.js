@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-17 20:14 CST",
-  "asOf": "2026-12-17",
+  "updatedAt": "2026-12-18 07:39 CST",
+  "asOf": "2026-12-18",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 4.90% 处 ≥4.80% 高压区且临近 12-17 全球主要央行联合加息周（12-17 ECB 加息 25bp / BoE 5–4 按兵不动维持 4.00% + 12-18 BoJ 决议），大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 4.90% 处 ≥4.80% 高压区，大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -18,7 +18,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
   },
   "macroAnchor": {
     "us10y": "4.90%",
-    "note": "10Y 美债基准 · 下个焦点：12-17 全球主要央行联合加息周（12-17 ECB 加息 25bp / BoE 5–4 按兵不动维持 4.00% + 12-18 BoJ 决议）"
+    "note": "10Y 美债基准 · 下个焦点：常规宏观跟踪期"
   },
   "summary": {
     "equityPct": 32.08,
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 32.08,
       "maxWeightPct": 45.0,
-      "radarStatus": "68.1 看多 · 高性价比击球区（隐含 13.5%）",
+      "radarStatus": "68.4 看多 · 高性价比击球区（隐含 13.4%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -84,7 +84,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "74.3 看多 · 合理分批配置区（隐含 11.2%）",
+      "radarStatus": "74.3 看多 · 合理分批配置区（隐含 11.1%）",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "65.1 看多 · 合理分批配置区（隐含 12.4%）",
+      "radarStatus": "65.1 看多 · 合理分批配置区（隐含 12.1%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "64.3 中性 · 高性价比击球区（隐含 13.2%）",
+      "radarStatus": "64.3 中性 · 合理分批配置区（隐含 13.0%）",
       "radarLink": "/radar/#GOOG"
     },
     {
@@ -120,7 +120,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "61.4 中性 · 合理分批配置区（隐含 14.0%）",
+      "radarStatus": "61.4 中性 · 合理分批配置区（隐含 13.8%）",
       "radarLink": "/radar/#AMZN"
     },
     {
@@ -262,6 +262,18 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "event": "欧盟委员会拟启动 Anthropic/OpenAI AI 智能体调查 & 美 NSA 拟限 AI 密码学研究",
       "kind": "周中补录事件",
       "plan": "跨大西洋 AI 安全监管进入法定执法深水区（欧盟《人工智能法案》首次瞄准前沿模型沙盒越狱）；评估对美股一线云与 AI 生态（MSFT/GOOG 等）合规成本与估值情绪的阶段性扰动，严守 AI/大科技同因子 ≤60% 上限。"
+    },
+    {
+      "date": "2026-12 下旬～2027-01（待定排期 · 12-18 补录）",
+      "event": "参院银行委拟传唤贝森特、格里尔及英伟达董事/总法务长作证 & 特朗普签署《中国汽车 15 年禁令》",
+      "kind": "周中补录事件",
+      "plan": "卢特尼克听证会甩锅引发内阁公开裂痕，两党芯片走私追责扩围至财政部/贸易代表署与英伟达董事会，叠加台湾当局研议扩大先进芯片出口管制及国会通过中国汽车 15 年禁令，科技硬件与中美脱钩情绪窗口拉长；严守硬件/301 关税高敏感子因子 ≤35% 红线与防守档纪律。"
+    },
+    {
+      "date": "2027-01-01 起（2027 年初 · 12-18 补录）",
+      "event": "德国 2027 创纪录国债发行启动 & 欧央行进一步加息窗口 / 英国央行 2 月加息复审",
+      "kind": "重大宏观窗口",
+      "plan": "欧央行年内第三次加息至 2.75% 并警告 2029 年前通胀难回 2%、对明年续加息持开放态度，叠加德国明年创纪录发债推升全球长端期限溢价，10Y 美债已触及 4.99% 临界位；继续以 10Y 是否站稳 5.0% 上方作为防守/均衡档切换的核心标尺。"
     },
     {
       "date": "2027-01-10（周日 · 12-16 补录）",
