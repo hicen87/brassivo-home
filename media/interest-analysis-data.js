@@ -1,7 +1,377 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-17 20:14 CST",
-  "latestDate": "2026-12-17",
+  "updatedAt": "2026-12-18 07:39 CST",
+  "latestDate": "2026-12-18",
   "entries": [
+    {
+      "id": "2026-12-18-asia_morning",
+      "date": "2026-12-18",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 07:35 CST",
+      "title": "2026-12-18 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
+      "source": "英文 Bloomberg Morning Briefing Asia（Lutnick plays the blame game，05:35 送达）＋ Bloomberg 官网 Markets Wrap（Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap，06:19 GMT+8）＋ 中文 彭博财经早茶（日本央行料升息；英伟达新商业模式，07:18 送达）＋ 欧/英央行决议、卢特尼克参院听证与美光财报交叉核验 ＋ 本地 SA 雷达（12-18 06:15 快照）",
+      "snapshot": "",
+      "bdmScore": 38.7,
+      "bdmSummary": "较昨日 12-17 的 39.0 微降 -0.3 分，仍稳居 「谨慎防御震荡区（35–45）」中段；尽管美股录得逾四年来最大两日涨幅、科技多头情绪剧烈修复，但债市用 10Y 暴涨 9bp 直抵 4.99% 与欧央行鹰派表态对冲了全部乐观溢价，叠加白宫内阁在芯片听证会上公开互咬、美光盘后回吐以及今日日银决议与史上最大四巫日共振，宏观底盘仍属高压紧绷状态）。",
+      "validationWindow": "至 2026-12-25",
+      "highlights": [
+        "头条主线：卢特尼克参院听证会“甩锅”引爆特朗普内阁公开裂痕，英伟达却凭海外 GPU 租赁分成新模式暴涨 12%：",
+        "华盛顿内阁内讧与国会追责扩围：美国商务部长卢特尼克（Howard Lutnick）在参院银行委员会就芯片出口管制失职作证时强硬反击，多次将推迟制裁新加坡 Megaspeed 等责任甩锅给财长贝森特（Scott Bessent）与贸易代表格里尔（Jamieson Greer），称贸易团队主导对华谈判与宏观决策；其听证会上声称 Alice Huang 将“很快”遭司法部起诉的言论，随即被司法部长 Todd Blanche 当场否认（称不知晓任何即刻指控）。两党参议员（主席 Tim Scott 与民主党首席委员 Elizabeth Warren）联手炮轰其推诿，参院银行委已决定要求贝森特、格里尔及英伟达多名董事和总法律顾问赴国会作证并提交全部通信记录；同时众院司法委候任主席亦要求司法部长与 FBI 局长就英伟达丑闻处置作出说明。",
+        "英伟达抛出海外算力商业模式重构 + AI 资本狂欢与美光盘后降温：尽管卢特尼克称英伟达可能面临重罚、黄仁勋私生活值得调查，但市场因未见立即全面断供新令叠加英伟达新商业模式而暴力拉升——据悉英伟达拟保留美国境外数据中心服务器的所有权，并与云服务商实行 GPU 租赁收入分成（试图以资产留存与合规可控性重构海外变现），并承诺收购 Hugging Face 后保持平台中立。然盘后美光（MU）虽交出创纪录 FY27 Q1 营收 $636.1 亿、调后 EPS $39.93 及加码 $360 亿回购，但 Q2 约 $680 亿营收展望不及部分 $700 亿+ 买方预期，盘后急跌逾 5%–7%，给连续两日狂飙的科技多头泼下冷水。",
+        "全球超级央行日分化落幕：欧央行鹰派加息警告“2029 年前难回 2%”、英央行 5–4 惊险按兵不动、今日日银料加息 25bp 压轴：",
+        "欧央行年内第三次加息 + 德国明年创纪录发债：欧洲央行加息 25bp 将存款利率升至 2.75%，拉加德指出中东冲突带来更持久的能源冲击，将 2027 年通胀预期大幅上修至 3.1%，并警告通胀在 2029 年之前恐难回到 2% 目标，官员对明年进一步加息持开放态度；叠加德国计划明年发行创纪录规模国债以扩大国防与基建支出，长端欧债承压。",
+        "英央行意外按兵不动、日银今压轴：英国央行以 5–4 的极微弱优势意外维持基准利率在 4.00% 不变（行长贝利投下决定性一票，称 2 月形势将更明朗但不排除再加息）；今日（12-18）日本央行料进行今年第三次加息（25bp 至 1.50%），决议前日元大幅跳涨至 161.50 引发市场对汇市干预的高度警觉。",
+        "美国通胀结构警报与地产冰冻并存，10Y 美债直逼 5.0% 且迎史上最大规模四巫日：",
+        "硬数据揭示“AI 基建推通胀 × 高利率冻地产”裂痕：美国 11 月进口价格意外上涨，其中资本品价格涨幅创历史纪录，直接暴露 AI 数据中心基建潮的输入性通胀传导；受高企抵押贷款利率压制，美国 11 月二手房签约量跌至历史新低，新屋开工与建筑许可双双下滑（建筑许可创 2020 年来新低）；上周初请失业金降至历史低位则系多州申领系统遭网络攻击离线所致，数据失真。",
+        "美联储鹰派加码与年末资金面双向冲击：克利夫兰联储行长明确表示 2027 年还需“几次”加息，芝加哥联储行长亦称节奏取决于通胀降温速度；10Y 美债单日飙升 9bp 至 4.99%。资金面上，摩根大通将年末全球机构股债再平衡的股票买盘预估从 $1,000 亿上调至 $1,400 亿，但周五（12-18）同步迎来花旗测算约 $7.6 万亿（Asym 测算达 $8.3 万亿）的史上最大规模期权到期日，薄流动性下日内双向波动风险陡增。",
+        "华盛顿政治重挫与跨行业动向：国会推翻特朗普否决权、耐克业绩承压、黑石重注体育抗 AI 颠覆：",
+        "共和党罕见倒戈：共和党控制的美国参众两院以压倒性多数推翻特朗普对爱泼斯坦文件公开法案的否决，令特朗普在中期选举失利后再遭重大党内政治挫败。",
+        "企业与行业动态：耐克（NKE）季度营收报 $110 亿逊于预期，中国区与运动休闲疲软拖累复苏；黑石（Blackstone）借假日视频释放重注体育资产信号（正洽谈入股 NBA 球队及媒体版权），视现场体育的稀缺性与不可预测性为“抗 AI 颠覆”护城河；Moderna 与默沙东定制 mRNA 癌症疫苗面临严峻量产工程瓶颈；《The Big Take》披露 ChatGPT 仍保存了逾三分之一用户的敏感对话信息；量化巨头 Two Sigma 两位创始人据悉酝酿出售股权，寻求远超 $200 亿估值。",
+        "大中华政经与科技专线（《彭博财经早茶》独家增量）：",
+        "中美硬脱钩与经贸缓和并行：美国国会两院正式表决通过针对中国汽车的 15 年禁令（禁止进口、销售及在美生产），即将提交特朗普签署；同时台湾当局研议扩大先进芯片出口管制，鸿海已解雇涉嫌将英伟达芯片倒卖至大陆的子公司员工。但经贸底盘仍留缓冲——中国商务部表示将推进延长原定明年 1 月到期的中美贸易休战安排；不过美能源部长称潜在对华石油协议仅涉私企且规模或小于预期，特朗普亦淡化中美就 AI 安全护栏开展合作的可能性。",
+        "中国 AI 链砍单传闻、监管重罚与跨境债市资金流向：据 The Information 报道，阿里巴巴、字节跳动等中国 AI 企业正寻求修改与三星、SK 海力士的合同条款以削减存储芯片采购量；欧盟以成瘾性设计为由对 TikTok 重罚 19.1 亿欧元（创欧盟数字内容监管最高罚款纪录，TikTok 拟上诉）；中国监管部门因未依法核验外卖商家资质对快手处以逾 4 亿元罚款并暂停新增外卖店铺三个月；台湾央行近三年来首次升息（定调预防性升息）并取消民众第二户购房贷款上限。金融开放与配置层面，中国农发行首次直接面向境内外投资者发行 50 亿元政策性金融债；中国主权资金、银行与保险机构近月积极逢低买入遭抛售的法国国债；太盟拟私有化雅生活服务并向雅居乐提供至多 8 亿元融资；中国盐业撤回上交所主板上市申请。",
+        "今日（12-18）精确经济数据与央行/政府关键日程（《彭博财经早茶》补齐，均为北京时间）：",
+        "07:30：日本 11 月 CPI 同比（预估 2.5%，前值 2.3%）",
+        "15:00：英国 11 月零售销售环比（预估 -0.3%，前值 0.7%）",
+        "18 日（日内）：日本央行利率决策（预估加息至 1.50%，现值 1.25%）",
+        "19:00：欧洲央行管委、法国央行行长 Moulin 讲话",
+        "21:30：加拿大 10 月零售销售环比（预估 -1.5%，前值 0.8%）｜美国第三季度经常项目余额（预估逆差 $3,390 亿，前值逆差 $2,460 亿）",
+        "23:00：美国 11 月咨商会领先指数（预估 -0.1%，前值 -0.3%）｜美国 12 月密歇根大学消费者信心指数终值（预估 55.8，初值 55.7）",
+        "次日 00:00（12-19）：美联储负责监管的副主席鲍曼（Michelle Bowman）讲话"
+      ],
+      "bilingualEmail": [
+        {
+          "headingEn": "Morning Briefing Asia · Opening",
+          "headingZh": "英文亚洲早报 · 导语",
+          "pairs": [
+            {
+              "en": "**Good morning.** It’s **Lutnick**’s turn in the hot seat. **Blackstone**’s holiday antics highlight its big bet on sports. And the world still has more to learn from the bombing of **Nagasaki**. — Samantha Stewart ([Read web edition](https://www.bloomberg.com/news/newsletters/2026-12-17/lutnick-faults-bessent-greer-at-nvidia-chip-hearing))",
+              "zh": "**早安。**现在轮到**卢特尼克**坐上舆论热锅；**黑石**的假日整活视频凸显其对体育产业的重金押注；而世界仍可从**长崎**原子弹轰炸中汲取更多教训。—— Samantha Stewart（[阅读网页原版](https://www.bloomberg.com/news/newsletters/2026-12-17/lutnick-faults-bessent-greer-at-nvidia-chip-hearing)）"
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Top Stories",
+          "headingZh": "英文亚洲早报 · 核心头条",
+          "pairs": [
+            {
+              "en": "**Nvidia** is still under close watch and this time **Howard Lutnick** is [taking center stage](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing). Testifying about his efforts to enforce restrictions on chip exports to **China**, the US commerce secretary [shifted the blame to administration officials](https://www.bloomberg.com/news/audio/2026-12-17/big-take-nvidia-scandal-s-focus-shifts-to-washington-podcast) including Treasury Secretary **Scott Bessent** and US Trade Representative **Jamieson Greer**, revealing [deepening rifts in Donald Trump’s cabinet](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-bessent-wrong-to-blame-megaspeed-delay-on-commerce). Lutnick even broke some news during the hearing, [telling lawmakers Alice Huang will be indicted](https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate) by the Department of Justice “very soon,” though Attorney General **Todd Blanche** said he wasn’t aware of any immediate charges.",
+              "zh": "**英伟达**依然处于严密审视之下，而这一次**霍华德·卢特尼克**[站上了聚光灯中央](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing)。在就对**华**芯片出口限制执法作证时，这位美国商务部长[将责任推给其他政府官员](https://www.bloomberg.com/news/audio/2026-12-17/big-take-nvidia-scandal-s-focus-shifts-to-washington-podcast)，包括财政部长**斯科特·贝森特**与美国贸易代表**贾米森·格里尔**，暴露出[特朗普内阁日益加深的裂痕](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-bessent-wrong-to-blame-megaspeed-delay-on-commerce)。卢特尼克甚至在听证会上爆出猛料，[向议员称 Alice Huang 将“很快”遭到司法部起诉](https://www.bloomberg.com/news/articles/2026-12-17/alice-huang-to-be-indicted-very-soon-lutnick-tells-senate)，但司法部长**托德·布兰奇**随后表示自己并不知晓有任何即刻指控。"
+            },
+            {
+              "en": "**US stocks soared**, notching their best day since **Jensen Huang**’s reinstatement as **Nvidia**’s chief executive officer, with tech [leading the charge](https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum). But **Micron**’s [underwhelming](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally) adjusted revenue forecast may dampen investors’ renewed enthusiasm. **Brent crude** [pushed toward $90 a barrel](https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17) amid the broader market advance and [continued attacks in the Middle East](https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong).",
+              "zh": "**美股飙升**，创下**黄仁勋**复职**英伟达** CEO 以来的最佳单日表现，科技股[领涨大盘](https://www.bloomberg.com/news/articles/2026-12-17/us-stock-futures-rally-as-tech-rebound-gathers-fresh-momentum)。但**美光**[未能打动市场的](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally)调整后营收指引可能令投资者重燃的热情降温。在大盘走强及[中东袭击持续](https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong)的推动下，**布伦特原油**[逼近每桶 90 美元](https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17)。"
+            },
+            {
+              "en": "**Another rough lap for Nike.** The company reported [worse-than-expected sales](https://www.bloomberg.com/news/articles/2026-12-17/nike-reports-another-weak-quarter-as-sales-slump-deepens) as CEO **Elliott Hill**’s turnaround efforts continue to flounder. Sales came in at **$11 billion**, below estimates, reinforcing Nike’s message from last month’s investor day that [a return to revenue growth will be drawn out](https://www.bloomberg.com/news/articles/2026-11-17/nike-vows-return-to-growth-by-2029-driven-by-performance-sports). While some areas of the business, including running, are growing, those segments have been overshadowed by weakness in **China** and its sportswear business.",
+              "zh": "**耐克再遇艰难一程。**随着 CEO **Elliott Hill** 的转型努力继续受挫，该公司公布了[逊于预期的销售额](https://www.bloomberg.com/news/articles/2026-12-17/nike-reports-another-weak-quarter-as-sales-slump-deepens)。季度营收录得 **110 亿美元**，低于市场预期，印证了耐克在上月投资者日传递的信号——[重返营收增长将是一场持久战](https://www.bloomberg.com/news/articles/2026-11-17/nike-vows-return-to-growth-by-2029-driven-by-performance-sports)。尽管跑步等部分业务仍在增长，但已被**中国区**及运动休闲板块的疲软所掩盖。"
+            },
+            {
+              "en": "**[Dream of Custom Cancer Vaccines Runs Head First Into Production Reality](https://www.bloomberg.com/news/features/2026-12-17/moderna-merck-mrna-cancer-vaccine-faces-unprecedented-engineering-hurdles)** — **Moderna** and **Merck**’s personalized shots will have to overcome manufacturing challenges.",
+              "zh": "**[定制癌症疫苗的梦想正面遭遇量产现实](https://www.bloomberg.com/news/features/2026-12-17/moderna-merck-mrna-cancer-vaccine-faces-unprecedented-engineering-hurdles)** —— **Moderna** 与**默沙东**的个性化 mRNA 疫苗必须克服前所未有的制造工程障碍。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iGeB275rM9os/v1/-1x-1.jpg",
+                "caption": "定制癌症疫苗的梦想正面遭遇量产现实挑战"
+              }
+            },
+            {
+              "en": "**Congress** passed legislation [banning Chinese cars from being imported, sold or manufactured in the US](https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house) for **15 years**, a historic move intended to [address national security and economic risks](https://www.bloomberg.com/news/articles/2026-09-18/auto-industry-urges-trump-to-keep-chinese-carmakers-out-of-us) posed by China’s growing automotive might. The bill, which represents the [most significant piece of automobile industry legislation](https://www.bloomberg.com/news/articles/2026-12-15/china-puts-us-carmakers-in-crosshairs-ahead-of-xi-trump-meeting) in decades, now heads to **Trump** for his signature.",
+              "zh": "**美国国会**表决通过立法，[禁止中国汽车在未来 15 年内进口、销售或在美国生产](https://www.bloomberg.com/news/articles/2026-12-16/senate-passes-chinese-car-ban-setting-up-final-vote-in-house)，这一历史性举措旨在[应对中国汽车产业崛起带来的国家安全与经济风险](https://www.bloomberg.com/news/articles/2026-09-18/auto-industry-urges-trump-to-keep-chinese-carmakers-out-of-us)。该法案堪称数十年来[最具分量的汽车行业立法](https://www.bloomberg.com/news/articles/2026-12-15/china-puts-us-carmakers-in-crosshairs-ahead-of-xi-trump-meeting)，现已提交**特朗普**等待签署。"
+            },
+            {
+              "en": "The Republican-controlled **US House and Senate** voted by overwhelming majorities to [override Trump’s veto of legislation](https://www.bloomberg.com/news/articles/2026-12-17/congress-overrides-epstein-veto-in-major-gop-rebuff-to-trump) aimed at compelling the DOJ to [turn over more files](https://www.bloomberg.com/news/articles/2026-12-01/new-epstein-disclosure-bill-passes-house-in-rebuke-to-trump-doj) on disgraced financier **Jeffrey Epstein**. The veto [raises obvious questions](https://www.bloomberg.com/opinion/articles/2026-12-17/trump-s-epstein-veto-raises-questions-about-who-he-s-protecting), Bloomberg Opinion’s **Timothy L. O’Brien** writes: What is Trump hiding and who is he protecting?",
+              "zh": "共和党控制的**美国参众两院**以压倒性多数投票[推翻了特朗普对相关法案的否决](https://www.bloomberg.com/news/articles/2026-12-17/congress-overrides-epstein-veto-in-major-gop-rebuff-to-trump)，该法案旨在迫使司法部[公开更多关于声名狼藉金融家杰弗里·爱泼斯坦的档案](https://www.bloomberg.com/news/articles/2026-12-01/new-epstein-disclosure-bill-passes-house-in-rebuke-to-trump-doj)。彭博评论专栏作家 **Timothy L. O’Brien** 指出，特朗普的否决[引发了显而易见的质疑](https://www.bloomberg.com/opinion/articles/2026-12-17/trump-s-epstein-veto-raises-questions-about-who-he-s-protecting)：他究竟在隐瞒什么，又在保护谁？"
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Deep Dive & The Big Take",
+          "headingZh": "英文亚洲早报 · 深度聚焦与重磅专题",
+          "pairs": [
+            {
+              "en": "**Deep Dive: Betting Big on Sports** — **Blackstone**’s 2026 holiday video — featuring icons like Alex Rodriguez and Russell Wilson — went beyond touting the firm’s culture and poking fun at its executives to showcase its [big push](https://www.bloomberg.com/news/articles/2026-12-17/blackstone-s-holiday-antics-mask-a-serious-bet-on-sports) into an industry it sees as resilient to AI disruption: **sports**. While AI helped create Blackstone’s sporting fantasy — the firm has plowed billions into [AI infrastructure](https://www.bloomberg.com/news/articles/2026-10-15/blackstone-s-huge-ai-bet-runs-from-data-centers-to-google-and-nvidia-deals) — the tech can’t duplicate the “scarcity value” and unpredictability of live sports. The asset manager is in talks to [acquire stakes in NBA teams](https://www.bloomberg.com/news/articles/2026-09-18/nba-paves-way-for-lakers-deal-with-private-equity-policy-change), is targeting media rights, and earlier this year joined a consortium buying **Royal Challengers Bengaluru** at an [~$1.8 billion valuation](https://www.bloomberg.com/news/articles/2026-03-24/aditya-birla-consortium-set-to-buy-india-ipl-s-royal-challengers), alongside peers **KKR** ([Arctos](https://www.bloomberg.com/news/articles/2026-01-06/kkr-agrees-to-buy-sports-investor-arctos-at-1-billion-valuation)), **Carlyle** ([Oracle Red Bull Racing](https://www.bloomberg.com/news/articles/2026-04-29/carlyle-banks-on-red-bull-f1-racing-deal-to-catch-up-in-wealth)), and **Ares** ([Miami Dolphins](https://www.bloomberg.com/news/articles/2024-10-02/miami-dolphins-owner-ross-nears-selling-stakes-to-ares-joe-tsai) & [Inter Miami](https://www.bloomberg.com/news/articles/2023-08-04/lionel-messi-s-inter-miami-gets-75-million-investment-from-ares)).",
+              "zh": "**深度聚焦：重押体育赛道** —— **黑石** 2026 年假日视频邀请了 Alex Rodriguez 与 Russell Wilson 等体坛名宿出镜，不仅在宣扬企业文化与自嘲高管，更凸显了其[大举进军](https://www.bloomberg.com/news/articles/2026-12-17/blackstone-s-holiday-antics-mask-a-serious-bet-on-sports)一个被视为能抵御 AI 颠覆的行业：**体育**。尽管该公司向 [AI 基础设施](https://www.bloomberg.com/news/articles/2026-10-15/blackstone-s-huge-ai-bet-runs-from-data-centers-to-google-and-nvidia-deals)投入了数十亿美元，但 AI 无法复制现场体育赛事的“稀缺价值”与不可预测性。黑石正洽谈[收购 NBA 球队股权](https://www.bloomberg.com/news/articles/2026-09-18/nba-paves-way-for-lakers-deal-with-private-equity-policy-change)并瞄准媒体版权；今年早些时候已参与财团以约 [18 亿美元估值](https://www.bloomberg.com/news/articles/2026-03-24/aditya-birla-consortium-set-to-buy-india-ipl-s-royal-challengers)收购印度板球队 Royal Challengers Bengaluru，而同行 **KKR**（收购 [Arctos](https://www.bloomberg.com/news/articles/2026-01-06/kkr-agrees-to-buy-sports-investor-arctos-at-1-billion-valuation)）、**凯雷**（合作 [F1 红牛车队](https://www.bloomberg.com/news/articles/2026-04-29/carlyle-banks-on-red-bull-f1-racing-deal-to-catch-up-in-wealth)）与 **Ares**（入股[迈阿密海豚](https://www.bloomberg.com/news/articles/2024-10-02/miami-dolphins-owner-ross-nears-selling-stakes-to-ares-joe-tsai)及[迈阿密国际](https://www.bloomberg.com/news/articles/2023-08-04/lionel-messi-s-inter-miami-gets-75-million-investment-from-ares)）亦纷纷加码布局。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivYL4hg2jXkw/v6/-1x-1.jpg",
+                "caption": "黑石假日视频中 Jon Gray 与 Steve Schwarzman 接受佳得乐泼水庆祝（来源：Blackstone）"
+              }
+            },
+            {
+              "en": "**The Big Take — [ChatGPT’s Questions Draw Out Sensitive Information That It Saves](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/)**: **OpenAI** had said the chatbot would avoid saving sensitive details. It recorded them for more than a third of users in an analysis.",
+              "zh": "**重磅专题 —— [ChatGPT 的提问正套出并保存用户的敏感信息](https://www.bloomberg.com/graphics/2026-openai-chatgpt-saves-sensitive-data/)**：**OpenAI** 曾声称该聊天机器人会避免保存敏感细节，但一项分析发现它记录了超过三分之一用户的敏感信息。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iCoM2PXPW2Uo/v0/-1x-1.png",
+                "caption": "The Big Take：ChatGPT 引导并保存了逾三分之一用户的敏感信息"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Opinion",
+          "headingZh": "英文亚洲早报 · 专栏评论",
+          "pairs": [
+            {
+              "en": "The **AI stock selloff** is here, and [it’s not the wrecking ball](https://www.bloomberg.com/opinion/articles/2026-12-17/the-ai-stock-selloff-is-here-and-the-market-is-just-fine) many feared it would be, **Nir Kaissar** writes. The sector has taken a beating over the past several weeks, yet most companies in the **S&P 500** have shaken it off and kept rising. Maybe the market is telling doomsayers to lighten up — and take another look at newly discounted AI shares.",
+              "zh": "**Nir Kaissar** 撰文指出，**AI 股抛售潮**已经到来，但[并未如许多人担忧的那样成为摧毁大盘的铁球](https://www.bloomberg.com/opinion/articles/2026-12-17/the-ai-stock-selloff-is-here-and-the-market-is-just-fine)。该板块在过去几周饱受重创，但**标普 500** 中的大多数公司已摆脱拖累并继续上涨；或许市场正在告诉悲观论者放轻松，并重新审视估值回调后的 AI 股票。"
+            },
+            {
+              "en": "**Liam Denning** — **[Forget China. The US Has an Old-Trucks Problem](https://www.bloomberg.com/opinion/articles/2026-12-17/china-us-automakers-like-ford-and-gm-have-an-old-trucks-problem)**",
+              "zh": "**Liam Denning** —— **[先别盯着中国了：美国车企面临的是老旧卡车困局](https://www.bloomberg.com/opinion/articles/2026-12-17/china-us-automakers-like-ford-and-gm-have-an-old-trucks-problem)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivVI39Ox2Ono/v1/-1x-1.jpg",
+                "caption": "美国传统车企面临老旧皮卡产品线困局"
+              }
+            },
+            {
+              "en": "**The Editors** — **[AI Debt Is Becoming Big Enough to Worry About](https://www.bloomberg.com/opinion/articles/2026-12-17/ai-debt-is-becoming-big-enough-to-worry-about)**",
+              "zh": "**彭博编辑部** —— **[AI 债务规模正变得大到足以令人担忧](https://www.bloomberg.com/opinion/articles/2026-12-17/ai-debt-is-becoming-big-enough-to-worry-about)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iUGEtDHOfdjk/v1/-1x-1.jpg",
+                "caption": "AI 债务规模已大到足以令人担忧"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Morning Briefing Asia · Before You Go",
+          "headingZh": "英文亚洲早报 · 临别一瞥",
+          "pairs": [
+            {
+              "en": "When the **US** bombed **Hiroshima** and **Nagasaki** in 1945, the world learned what an atomic bomb can do in an instant. It’s still learning what it can do over a lifetime. Two survivors and a scientist grapple with radiation’s lingering dangers amid a new nuclear age. [Read more here](https://www.bloomberg.com/news/features/2026-12-17/nagasaki-and-the-lingering-health-effects-of-the-atomic-bomb).",
+              "zh": "1945 年**美国**轰炸**广岛**与**长崎**时，世界见识了原子弹在瞬间造成的毁灭；而时至今日，人类仍在认识它跨越一生的深远伤害。在新的核时代背景下，两位幸存者与一位科学家正直面辐射挥之不去的威胁。[点击阅读全文](https://www.bloomberg.com/news/features/2026-12-17/nagasaki-and-the-lingering-health-effects-of-the-atomic-bomb)。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imBrfzPEQbm0/v0/-1x-1.jpg",
+                "caption": "长崎原子弹轰炸与跨越一生的辐射健康影响（插画：Andrei Cojocaru for Bloomberg Businessweek）"
+              }
+            },
+            {
+              "en": "**[‘Witcher IV’ Makers Say They’re in Awe of ‘GTA VI’](https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi)**",
+              "zh": "**[《巫师 4》开发商坦言对《GTA VI》深感敬畏](https://www.bloomberg.com/news/articles/2026-12-17/-witcher-iv-makers-say-they-re-in-awe-of-gta-vi)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iwEhGHXVRJco/v1/-1x-1.jpg",
+                "caption": "《巫师 4》开发商称对《GTA VI》深感敬畏"
+              }
+            },
+            {
+              "en": "**[CEOs Make Their 2027 Predictions](https://www.bloomberg.com/news/articles/2026-12-17/glp-1-rehab-and-lots-of-ai-ceos-make-their-bold-predictions-for-2027)**",
+              "zh": "**[GLP-1 与海量 AI：全球 CEO 们发布 2027 年大胆预测](https://www.bloomberg.com/news/articles/2026-12-17/glp-1-rehab-and-lots-of-ai-ceos-make-their-bold-predictions-for-2027)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imHr8uN00CNI/v1/-1x-1.jpg",
+                "caption": "全球 CEO 们的 2027 年大胆预测"
+              }
+            },
+            {
+              "en": "**[Forget Dior and Armani, Men Are Flocking to This Brazilian Label for Cologne](https://www.bloomberg.com/news/features/2026-12-17/how-brazil-s-grupo-boticario-grew-into-a-global-beauty-empire)**",
+              "zh": "**[忘掉迪奥与阿玛尼：男士们正涌向这家巴西香水品牌](https://www.bloomberg.com/news/features/2026-12-17/how-brazil-s-grupo-boticario-grew-into-a-global-beauty-empire)**",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/idRHnATXvhuA/v2/-1x-1.jpg",
+                "caption": "巴西美妆帝国 Grupo Boticário 崛起抢占男士香水市场"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (US Close)",
+          "headingZh": "官网美股收盘复盘",
+          "pairs": [
+            {
+              "en": "**[Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates)** (Updated Dec 18, 2026, 06:19 AM GMT+8) — Asian stocks were poised to climb after a blistering rally in US technology shares pointed to a resurgence in the artificial intelligence trade, even as chipmaker **Micron Technology Inc.**’s revenue guidance missed some estimates. Bonds slumped. Equity-index futures for Japan, South Korea and Taiwan all pointed higher, and stocks in Australia rose **0.7%** in early trading after the **Nasdaq 100** surged **4.4%** and the **S&P 500** jumped **3.2%** — the best day since **Jensen Huang**’s reinstatement as **Nvidia Corp.**’s CEO on Nov. 23. A gauge of US chipmakers rallied **8.7%**, with **Nvidia** soaring almost **12%**. ([Read Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates))",
+              "zh": "**[AI 交易复苏助推亚股走高、债市下挫：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates)**（2026-12-18 06:19 CST 更新）—— 尽管芯片制造商**美光科技**的营收指引未能满足部分市场预期，美国科技股的凌厉飙升仍显示 AI 交易强势复苏，推动亚洲股市有望走高、债市重挫。在**纳指 100** 大涨 **4.4%**、**标普 500** 跃升 **3.2%**（创 11 月 23 日**黄仁勋**复职**英伟达** CEO 以来最佳单日表现）后，日、韩、台股指期货全线指向高开，澳洲股市早盘上涨 **0.7%**。美国芯片股指数飙升 **8.7%**，**英伟达**大涨近 **12%**。（[阅读 Markets Wrap 原文](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates)）"
+            },
+            {
+              "en": "**Micron After-Hours Pullback, Nvidia’s New Model & Year-End Positioning**: US stock futures opened lower in Asia as **Micron** forecast fiscal Q2 revenue of about **$68 billion** (short of some analyst estimates exceeding **$70 billion**), sending its shares down more than **5%** in extended trading after a **7%** regular-session jump. Still, financing deals and partnerships eased doubts over the AI boom, with **Nvidia** proposing a new business model to retain ownership of non-US data center servers and share revenue with cloud providers. Moomoo strategist **Greg Boland** said the rebound improves Santa Claus rally odds, while **JPMorgan** raised its estimate of year-end global portfolio rebalancing equity purchases to **$140 billion** (from ~$100 billion a week ago). Friday also brings the largest-ever options expiration, with roughly **$7.6 trillion** in notional value expiring per **Citigroup**.",
+              "zh": "**美光盘后回调、英伟达新模式与年末资金博弈**：由于**美光**预计第二财季营收约 **680 亿美元**（不及部分逾 **700 亿美元**的分析师预期），该股常规时段大涨 **7%** 后盘后下挫逾 **5%**，拖累美股期货亚洲早盘低开。不过，一系列融资协议与合作缓解了市场对 AI 热潮可持续性的疑虑，**英伟达**正提议保留美国境外数据中心服务器所有权并与云服务商共享收入。Moomoo 策略师 **Greg Boland** 认为本周反弹提升了“圣诞老人行情”概率；**摩根大通**将年末全球机构再平衡带来的股票买盘预估从上周约 1,000 亿美元上调至 **1,400 亿美元**。同时，周五将迎来花旗测算规模约 **7.6 万亿美元**的史上最大期权到期日。"
+            },
+            {
+              "en": "**Treasuries, BoJ Watch, Macro & Cross-Asset Snapshot**: Treasuries slumped as haven demand ebbed and oil rallied, sending the **US 10-year yield** up **9 bps to 4.99%**, with **Brent crude** trading above **$89/bbl** amid Middle East attacks. US initial jobless claims dropped to a historic low after cyberattacks forced several states offline, while November housing starts fell and building permits hit their lowest since 2020. The **yen** held near **161.51** ahead of Friday’s **Bank of Japan** rate hike amid intervention watch. **Cross-Asset Snapshot** — **Stocks**: S&P 500 futures **-0.3%** (8:03 a.m. Tokyo), Hang Seng futures **+0.5%**, Australia ASX 200 **+0.8%**; **Currencies**: Bloomberg Dollar Spot Index **-0.4%**, euro **$1.0729**, yen **161.50**, offshore yuan **6.7140**, Aussie dollar **$0.6448**; **Commodities**: WTI crude **-0.4% to $81.15/bbl**, spot gold little changed.",
+              "zh": "**美债大跌、日银前瞻、美国宏观看点与跨资产快照**：避险需求消退叠加高油价推升通胀忧虑，美债遭遇抛售，**10 年期美债收益率**跳升 **9bp 至 4.99%**；中东袭击升级推动**布伦特原油**升破 **89 美元/桶**。宏观面上，因网络攻击迫使多州申领系统离线，美国上周初请失业金降至历史低位，11 月新屋开工下滑且建筑许可降至 2020 年来新低。**日元**在周五**日本央行**加息前交投于 **161.51** 附近，市场紧盯汇市干预风险。**跨资产快照**——**股市**：标普 500 期货 **-0.3%**（东京 8:03）、恒指期货 **+0.5%**、澳股 ASX 200 **+0.8%**；**汇市**：彭博美元指数 **-0.4%**、欧元 **$1.0729**、日元 **161.50**、离岸人民币 **6.7140**、澳元 **$0.6448**；**大宗**：WTI 原油 **-0.4% 报 $81.15/桶**、现货黄金基本持平。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bloomberg Morning Tea (CN)",
+          "headingZh": "中文《彭博财经早茶》原文",
+          "pairs": [
+            {
+              "en": "",
+              "zh": "**核心导语**：欧洲央行和台湾央行升息，英国央行意外按兵不动，[日本央行](https://www.bloomberg.com/news/articles/2026-12-14/boj-set-to-cap-historic-year-of-rate-hikes-with-more-to-come)周五料加息 25 基点。美国商务部长在听证会上[反驳出口管制失职指控](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-defends-record-on-chip-controls-to-start-senate-hearing)，国会拟让更多高官作证。[英伟达](https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers)拟与云服务商实行 GPU 租赁收入分成。[美光科技](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally)营收展望未打动投资者，股价盘后重挫。中国监管部门对快手处以逾 4 亿元罚款。"
+            },
+            {
+              "en": "",
+              "zh": "**国际要闻**：① 日本央行周五料进行今年第三次加息，决策公布前日元兑美元大幅走强，交易员密切关注汇市干预风险；② 欧洲央行年内第三次加息并警告通胀在 2029 年前恐难回到 2%，官员对明年进一步升息持开放态度；③ 英国央行以 5–4 维持利率不变，贝利称 2 月形势更明朗、不排除未来升息；④ 卢特尼克参院听证反击失职指控并将问题归咎于财政部等部门，两党议员拟邀贝森特与格里尔作证；英伟达多名董事及总法律顾问被要求到国会作证，卢特尼克称英伟达或面临重罚且 Alice Huang 将很快被起诉（遭司法部长反驳）；众院司法委候任主席要求司法部长与 FBI 局长说明相关行动；⑤ 英伟达拟保留美国境外数据中心服务器所有权并与云服务商实行 GPU 租赁收入分成，并承诺保持 Hugging Face 中立性；⑥ 美光科技本财季营收展望未打动投资者，股价盘后重挫约 7%；⑦ 克利夫兰联储行长称 2027 年还需“几次”加息，芝加哥联储行长称加息步伐取决于通胀降温速度；⑧ 美国 11 月进口价格意外上涨、资本品涨幅创纪录，凸显 AI 基建通胀压力；11 月二手房签约量降至历史新低，新屋开工与建筑许可双降；上周初请因多州系统遭网攻降至历史低位；⑨ 美国国会以压倒性多数推翻特朗普对爱泼斯坦文件公开法案的否决，共和党议员罕见倒戈；⑩ 英国宪政改革遇阻（白金汉宫罕见介入上议院问题）；德国计划明年发行创纪录规模国债用于国防与基建；Two Sigma 两位创始人据悉酝酿出售股权、寻求远超 200 亿美元估值。"
+            },
+            {
+              "en": "",
+              "zh": "**大中华新闻**：① 台湾央行近三年来首次升息（定调预防性升息、未来逐季评估），并取消民众第二户购房贷款上限；② 台湾当局研议扩大先进芯片出口管制，鸿海解雇涉嫌将英伟达芯片倒卖至中国大陆的子公司员工；③ 中国商务部表示将推进延长明年 1 月到期的中美贸易休战安排；特朗普淡化美中 AI 安全护栏合作可能性；美国能源部长称潜在对华石油协议仅涉私企而非政府，规模或小于预期；④ 美国国会两院表决通过针对中国汽车的 15 年禁令，将提交特朗普签署；⑤ 法国国债遭抛售后，中国主权资金、银行和保险公司近月积极逢低买入；⑥ 中国监管部门因未依法核验外卖商家资质对快手处以逾 4 亿元罚款并责令暂停新增外卖店铺三个月；⑦ 欧盟因成瘾性设计对 TikTok 重罚 19.1 亿欧元（创欧盟网络内容监管最高罚款纪录，TikTok 拟上诉）；⑧ 太盟拟私有化雅生活服务并向雅居乐提供至多 8 亿元融资；⑨ 中国农业发展银行首次直接面向境内外投资者发行 50 亿元人民币金融债；⑩ 据 The Information 报道，阿里巴巴、字节跳动等中国 AI 企业寻求修改与三星和 SK 海力士的合同条款以削减存储芯片采购量；⑪ 国务院食安办督办哈尔滨销售濒死猪肉事件；中国盐业撤回上交所主板上市申请。"
+            },
+            {
+              "en": "",
+              "zh": "**市场一览**：标普 500 创逾四年来最大两日涨幅，AI 利好推动科技股领涨；中概股金龙中国指数三连跌后反弹（阿里巴巴贡献居前）；美债下跌（美股与油价大涨削弱避险需求）；彭博美元指数从 20 个月高点回落、G10 普涨、日元决议前跳涨引发干预猜测；欧股受科技股与英央行按兵不动提振走高，德英国债双跌；伊朗加大商船袭击力度叠加风险偏好回暖推升油价大涨；伦铜延续反弹，美元回落带动金价上涨。"
+            },
+            {
+              "en": "",
+              "zh": "**经济数据与央行日程（12-18 北京时间）**：07:30 日本 11 月 CPI 同比（预估 2.5%，前值 2.3%）｜15:00 英国 11 月零售销售环比（预估 -0.3%，前值 0.7%）｜18 日 日本央行利率决策（预估 1.5%，现值 1.25%）｜19:00 欧央行管委/法国央行行长 Moulin 讲话｜21:30 加拿大 10 月零售销售环比（预估 -1.5%，前值 0.8%）& 美国 Q3 经常项目余额（预估逆差 3,390 亿美元，前值逆差 2,460 亿美元）｜23:00 美国 11 月咨商会领先指数（预估 -0.1%，前值 -0.3%）& 美国 12 月密歇根大学消费者信心终值（预估 55.8，初值 55.7）｜19 日 00:00 美联储监管副主席鲍曼讲话。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低权重噪音与政治姿态）",
+          "text": ""
+        },
+        {
+          "label": "卢特尼克听证会上宣称“Alice Huang 将很快被司法部起诉”",
+          "text": "随即遭司法部长 Todd Blanche 公开否认“不知晓任何即刻指控”，暴露该表态系卢特尼克在国会高压质询下转移火力的临场危机公关，缺乏司法部立案协同支撑；"
+        },
+        {
+          "label": "特朗普淡化中美 AI 安全护栏合作 + 前一日中美高层关于“芯片合作”的泛泛外交辞令",
+          "text": "两者均随政治风向快速摇摆，缺乏约束性条约文本，不足以作为科技出口管制放松的依据；"
+        },
+        {
+          "label": "美光盘后因 $680 亿指引未达部分 $700 亿+ 买方“私下耳语预期”引发的即时情绪抛压",
+          "text": "实际营收与 EPS 均大幅超越一致预期且追加 $360 亿回购，短期回吐更多反映两日暴涨后的仓位兑现，而非行业基本面骤然反转。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "10 年期美债收益率单日暴涨 9bp 触及 4.99% + 欧央行年内第三次加息至 2.75%（警告 2029 年前通胀难回 2%）+ 德国明年创纪录发债 + 布伦特原油突破 $89",
+          "text": "债市与大宗商品用真金白银定下了不可忽视的硬约束——全球主权供给扩张、中东油运受袭与 AI 基建拉动美国进口资本品价格创纪录上涨，正在把“二次通胀 + 5% 无风险利率”锁死为 2027 年初的核心宏观顶盖。"
+        },
+        {
+          "label": "美国国会两院压倒性通过《中国汽车 15 年禁令》+ 参院银行委启动传唤贝森特、格里尔及英伟达董事/总法律顾问 + 台湾当局研议扩大先进芯片出口管制",
+          "text": "这是具备永久法律效力与跨党派强制约束力的制度硬动作，表明即便白宫内阁在经贸谈判与国安执法间存在内讧，美国国会与供应链盟友的“科技/汽车硬脱钩”齿轮仍在不可逆地向前咬合。"
+        },
+        {
+          "label": "共和党议员罕见大规模倒戈，参众两院推翻特朗普对爱泼斯坦法案的否决",
+          "text": "首次在关键议题上形成跨党派反制特朗普的制度事实，大幅削弱白宫对新一届国会的控制力，意味着未来涉及贸易、财政与科技监管的立法权将进一步向强硬的国会两党倾斜。"
+        },
+        {
+          "label": "英伟达提出“保留海外数据中心服务器所有权 + 与云商实行 GPU 租赁收入分成”新模式 + 摩根大通上调年末机构股债再平衡股票买盘至 $1,400 亿",
+          "text": "前者是硬件巨头为绕开出口合规追责、锁定长期现金流所作的实质商业架构重构；后者则是跨年配置资金的刚性买盘底座。"
+        },
+        {
+          "label": "中国 AI 企业（阿里/字节）寻求修改合同削减三星与 SK 海力士存储芯片采购 + 欧盟对 TikTok 开出 19.1 亿欧元创纪录罚单",
+          "text": "揭示中国大厂在出口限制与算力本土化权衡下正主动收缩海外高端存储敞口，且中资出海科技平台在欧美面临常态化天价合规成本。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": ""
+        },
+        {
+          "label": "中美政经博弈聚点",
+          "text": "形成“常规贸易休战短期续约保底（商务部推进延至明年 1 月后），但战略硬件/汽车/AI 芯片彻底制度化隔离（15 年汽车禁令 + 台湾扩大出口管制 + 国会持续听证追责）”的双轨均衡；"
+        },
+        {
+          "label": "跨资产定价聚点",
+          "text": "权益市场凭借 AI 商业模式演进与 $1,400 亿年末再平衡买盘获得阶段性反弹弹性，但 10Y 美债 4.99%–5.00% 红线与今日 $7.6–$8.3 万亿四巫日 + 日银加息构成明确阻力天花板，市场大概率围绕“高利率下的剧烈震荡换手”寻找年末平衡。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 10Y 失控站稳 5.0% 上方 + 日银超预期鹰派引爆套息平仓 + 内阁内讧与芯片追责压垮科技反弹 ｜ 50 = AI 商业模式重构与年末 $1,400 亿再平衡托底风险偏好，但 10Y 逼近 5.0%、美光盘后回吐、ECB 鹰派与华盛顿芯片追责锁死上行空间 ｜ 100 = 日银温和落地未扰动汇市、10Y 回落至 4.85% 下方、中美休战顺利续签且 AI 盈利兑现驱动年末单边牛市",
+        "rows": [
+          {
+            "actor": "全球紧缩利率与通胀粘性压制阵营（10Y 美债暴涨 9bp 至 4.99% / ECB 年内第三次加息至 2.75% 且警告 2029 年前难回 2% / 克利夫兰联储称 2027 需“几次”加息 / 今日日银料加息至 1.50% / 美 11 月进口资本品创纪录涨价 + 布油破 $89）",
+            "stance": "20",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "央行抗通胀信誉与主权债供给扩张形成刚性利率顶盖，5.0% 美债红线直接挤压一切长久期权益估值"
+          },
+          {
+            "actor": "AI 算力商业模式创新与年末机构资金托底阵营（标普 +3.2% / 纳指 100 +4.4% / 芯片股 +8.7% / 英伟达 +12% 拟推海外服务器留所有权+GPU 租赁分成 / 摩根大通上调年末再平衡买盘至 $1,400 亿；但美光盘后跌逾 5% 且中国 AI 厂拟削减存储采购）",
+            "stance": "68",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "算力龙头借商业模式升级重塑叙事，叠加年末养老金再平衡刚性买盘托底，但美光指引与海外砍单制约单边逼空"
+          },
+          {
+            "actor": "华盛顿内阁内讧、两党芯片追责与对华硬脱钩立法阵营（卢特尼克甩锅贝森特与格里尔 / 参院银行委拟传唤财长、贸易代表及英伟达董事与法务长 / 国会两院通过中国汽车 15 年禁令 / 共和党倒戈推翻特朗普否决 / 台湾研议扩大芯片管制）",
+            "stance": "22",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "中期选举后国会两党独立性与追责动能飙升，内阁互咬反促出口管制与对华隔离立法加速制度化"
+          },
+          {
+            "actor": "跨大西洋央行分化与财政/地缘脉冲阵营（英国央行 5–4 意外按兵不动提振欧股 / 彭博美元自 20 个月高点回落 0.4% 至 1,266.44 / 日元决议前跳涨至 161.50 引发干预猜测；但德国明年创纪录发债 + 伊朗扩大商船袭击推升油价）",
+            "stance": "48",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "英央行暂缓加息与美元喘息释放局部流动性弹性，但德国发债与中东航运风险继续向长端通胀传导"
+          },
+          {
+            "actor": "大中华政策稳底与中美经贸/监管双向拉锯阵营（中国商务部推进延长 1 月中美贸易休战 / 金龙指数止步三连跌 / 农发行首向境外直发 50 亿债、中国机构逢低大买法债；但美能源部长缩小石油协议预期 / 欧盟重罚 TikTok 19.1 亿欧元 / 快手被罚逾 4 亿）",
+            "stance": "44",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "北京力保经贸休战窗口与跨境资本渠道畅通，但欧美数字监管重罚与大厂存储砍单反映外需与合规双承压"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "外交与政策牌桌（Level I）",
+          "text": ""
+        },
+        {
+          "label": "白宫对华谈判团队的国内授权被国会与内阁内讧双向架空",
+          "text": "商务部长卢特尼克在国会听证会上公开将 Megaspeed 执法延误推给财长贝森特与贸易代表格里尔，不仅暴露特朗普政府内部“经贸保和派 vs. 科技鹰派”的路线裂痕，更直接给了参院银行委传唤核心经贸官僚的绝佳把柄；与此同时，共和党议员在爱泼斯坦法案上罕见倒戈推翻特朗普否决，证明白宫在国内牌桌（Level II）的政治资本正快速折损。这使得即便中国商务部主动推进续签 1 月中美贸易休战、Level I 存在“小额私企能源采购 + 关税暂缓”的窄幅 Win-Set，美方在科技、汽车与芯片领域的让步空间也已彻底锁死。"
+        },
+        {
+          "label": "全球央行进入“非对称紧缩尾声”，日元成今日最大引爆点",
+          "text": "英国央行 5–4 惊险暂停、台湾央行定调预防性升息，说明部分经济体国内增长牌桌已难承受持续加息；但欧央行受能源冲击被迫给出“2029 年前通胀难回 2%”的强硬指引，而日本央行今日若如期加息至 1.50% 且配合口头/实质汇市干预，将直接测试 161.50 附近日元套息盘的脆弱度。"
+        },
+        {
+          "label": "国内政治与金融市场牌桌（Level II）",
+          "text": ""
+        },
+        {
+          "label": "美股“年末再平衡买盘 × 5% 美债重力 × 史上最大四巫日”的三力对撞",
+          "text": "标普 500 连续两日暴涨背后，既有英伟达海外租赁分成新叙事的空头回补，也有摩根大通测算的 $1,400 亿年末机构股债再平衡资金抢跑；但美股每涨一步，债市抛售就将 10Y 收益率推向 5.0%（已达 4.99%），且美光盘后回调已提示买方对 AI 业绩的容错率极低。今日 $7.6–$8.3 万亿四巫日期权到期叠加薄流动性，极易放大盘中 Gamma 双向洗盘。"
+        },
+        {
+          "label": "美国实体经济的“K 型通胀撕裂”",
+          "text": "AI 数据中心拉动美国 11 月进口资本品价格创纪录上涨，迫使美联储官员继续释放 2027 年多次加息信号；但高抵押贷款利率已把二手房签约量打至历史新低、建筑许可打至 2020 年低位，美国国内消费与地产牌桌正在为 AI 资本开支的通胀外溢买单。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "今日（12-18）是 12 月宏观压力测试的最终收官日——日内日本央行利率决议 → 晚间美国 Q3 经常项目/密大信心终值 → 美股史上最大规模四巫日期权到期 → 次日 00:00 美联储鲍曼讲话。下周一（12-21）起随着 Anthropic 纳入纳指 100 与年末机构再平衡进入执行期，若 10Y 美债能守住不失控站稳 5.0% 上方且日银决议未引爆套息踩踏，市场有望在下周迎来为期 1–2 周的节前喘息窗口；但真正的宏观趋势反转仍需等待 2027 年 1 月中美休战续签落地与美联储加息终点明朗。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，当标普 500 连续两日录得逾 4% 级别超跌暴力反弹、同时 10Y 美债单日跳升逼近 5.0% 整数关口并紧接日本央行加息与创纪录四巫日期权到期时，未来一周内有约 50%–55% 的概率演变为高位剧烈双向震荡、消化涨幅并出现明显板块轮动；有约 30%–35% 的概率因 10Y 有效突破 5.0% 或日银/汇市干预冲击而回吐超半数两日涨幅；仅约 10%–15% 的概率无视 5% 利率天花板走出单边逼空圣诞行情。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "今日日本央行如期加息 25bp 至 1.50% 且指引偏渐进未引发日元无序飙升，美股在四巫日与美光盘后回调影响下出现日内剧烈双向洗盘但守住本周大部分涨幅",
+            "detail": "10Y 美债在 4.90%–5.05% 区间拉锯，年末 $1,400 亿再平衡买盘与高利率重力相互抵消，市场在圣诞周转入窄幅结构分化（现金流扎实龙头与非美低估资产相对抗跌）。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 31,
+            "headline": "日本央行释放超预期鹰派加息路径或当局直接入市干预引爆日元飙升与套息交易平仓，叠加布油突破 $90 推动 10Y 美债放量站稳 5.05% 上方，且美光回调拖累半导体板块获利了结",
+            "detail": "周三至周四两日暴涨迅速回吐，标普回踩 7,000 点关口，强避险冲击压制风险资产。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 14,
+            "headline": "日本央行加息靴子落地后日元利多出尽、10Y 美债在 5.0% 遇配置盘抄底回落至 4.88% 下方，叠加中美释放 1 月贸易休战续签实质进展与 $1,400 亿再平衡买盘集中入场",
+            "detail": "美股顺利消化美光盘后利空并开启年末圣诞反弹行情，金价（GLD）与中概资产同步受益于美元回落而延续修复。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-17-markets_daily",
       "date": "2026-12-17",
@@ -8798,156 +9168,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 17,
             "headline": "非农温和降温打消“3 次加息”预期 + 听证可控触发年末冲刺",
             "detail": "若 12-04 非农低于预期且失业率微升，迫使债市砍掉明年续加定价、10Y 回落至 4.80% 下方，叠加亚太芯片稳市外溢与 Salesforce 等科技财报稳健，兑现 Wilson 预期的跨年主升浪。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-11-30-asia_morning",
-      "date": "2026-11-30",
-      "edition": "asia_morning",
-      "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 07:35 CST",
-      "title": "2026-11-30 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
-      "source": "Bloomberg Morning Briefing Asia（主题：White House weighs stricter chip curbs，UTC 11-29 21:36 / 北京时间 05:36 送达）",
-      "snapshot": "",
-      "bdmScore": 33.0,
-      "bdmSummary": "落在 「管制补漏升级 × 亚太市场与消费双线防御」高压摩擦区 25–40，较上周五 38.9 重新回落，主因白宫与国会针对芯片出口管制的双线施压在周二听证会前显著升温）。",
-      "validationWindow": "至 2027-01",
-      "highlights": [
-        "头条：白宫威胁进一步收紧 AI 芯片出口管制，黄仁勋周二（12-01）赴国会山直面敌对听证：白宫首席经济顾问凯文·哈塞特（Kevin Hassett）向 CNN 明确表态，若证实尖端 AI 芯片流入中国，美国出口管制将被“进一步收紧（tightened up）”。英伟达 CEO 黄仁勋与公司总法律顾问将于本周二起接受美国国会议员质询，焦点直指尖端 Blackwell 芯片现身中国据点（与 Alice Huang 相关线索）以及黄仁勋是否曾成为北京情报行动目标。暗线：事件已从单一企业合规审查升级为白宫经济团队与国会鹰派联手的国家安全施压。",
-        "韩国股市剧震触发高层干预，救市基金拟扩容近一倍：韩国总统李在明（Lee Jae Myung）公开表示“异常高企的市场波动需要应对”，据报韩国金融机构正酝酿将股市平准/救市基金规模扩大近一倍。硬数据：韩国 Kospi 指数今年上演罕见大起大落——截至 6 月底一度狂飙 +116%，随后在 AI 概念股抛售潮中急剧回吐，年内涨幅萎缩至仅 +17%，凸显亚洲科技权重市场的高杠杆脆弱性。",
-        "跨洲选举结果集中落地，亚太与欧洲政治风向同步右转/承压：",
-        "台湾地方选举：亲大陆在野阵营失利，彭博指出这对北京的统一战略构成显著打击；",
-        "澳大利亚维多利亚州选举：选民在生活成本焦虑下给了执政工党一场历史性惨败，中右翼自由党-国家党联盟胜出，对总理阿尔巴尼斯（Anthony Albanese）形成直接警示；",
-        "西班牙大选：初步结果显示保守派人民党党魁费霍（Alberto Núñez Feijóo）宣布胜选，有望出任首相；同日以色列埃森科特与内塔尼亚胡的联合政府谈判因重大分歧宣告中止。",
-        "深度剖析：路易威登（LV）拟撤换中国区掌门，欧洲企业在华困境全面外溢：路易威登计划与上任不足两年的中国区负责人 Daniel DiCicco（前苹果高管）分道扬镳。中国销售疲软导致 LVMH 上季度亚太（不含日本）营收下滑 5%，公司股价年内重挫约 38%；背后叠加居民消费偏弱、经济增速偏缓、税务合规收紧以及起诉本土茶饮品牌的商标争议反噬。暗线：爱马仕、卡地亚、古驰同步深陷低迷，且欧洲企业在华压力已从高端零售与电动车蔓延至饮料、医疗科技与建筑行业（本土竞争者全面崛起）。",
-        "地缘避险实体化 × 政治人事与美国消费暗线：",
-        "中东战事外溢至海湾豪宅基建：受伊朗战争影响，海湾金融中心富裕家庭与学校对地下防空掩体和安全屋（bunkers and safe rooms）的定制询盘激增，地缘安全溢价正转化为实体刚需；",
-        "高层人事与美国“黑五”消费：评论专栏聚焦距五年一度党代会不足一年之际的中国政治局重要人事调整及其经济传导；另一侧，美国黑色星期五消费在电子产品需求带动下大幅跃升，消费者信心回暖。"
-      ],
-      "bilingualEmail": [],
-      "schelling": [
-        {
-          "label": "廉价嘴炮（低权重宣示与试探）",
-          "text": "白宫首席经济顾问哈塞特在 CNN 的条件式放风（“若证实流入则收紧”）属听证会前的舆论定调与预期施压；韩国总统李在明对“异常高波动需要应对”的口头表态，在具体增资方案与入场节奏敲定前亦属安抚性政治姿态。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals）",
-          "text": ""
-        },
-        {
-          "label": "黄仁勋与总法律顾问本周二亲赴国会山宣誓作证",
-          "text": "围绕 Blackwell 芯片流向与国家安全指控的公开听证具有不可逆的制度记录效力，一旦留存证词硬伤将直接触发立法或执法加码；"
-        },
-        {
-          "label": "跨洲选票与内阁谈判的硬结果",
-          "text": "台湾地方选举、澳大利亚维州工党历史性败选、西班牙保守派胜选及以色列联合政府谈判破裂，均是已落地的硬政治约束；"
-        },
-        {
-          "label": "资本与实体的真金白银重定价",
-          "text": "LVMH 年内跌 38% 后果断换帅、韩国金融界实质商讨翻倍救市基金、海湾富豪真金白银修建地下防空掩体，说明实体经济与资金已按“长期高摩擦”调整行为。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "美国芯片管制大概率走向“强化终端流向审计 + 封堵第三国转口补丁”（而非一刀切瘫痪英伟达全球出货）；亚太市场则在“本土资金托底”与“外部地缘/管制冲击”之间寻找震荡底线。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 全面加码封锁与地缘/市场对抗升级 ｜ 50 = 严密审计下的有限妥协与托底共存 ｜ 100 = 实质松绑与风险全面缓和",
-        "rows": [
-          {
-            "actor": "美国国会鹰派与国家安全线",
-            "stance": "15",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "借周二听证会深挖 Blackwell 流向与情报风险，倒逼更严芯片立法补漏"
-          },
-          {
-            "actor": "美国白宫经济团队（哈塞特等）",
-            "stance": "25",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "公开释放“证实即收紧”强硬预期，同时需权衡美股科技权重与黑五消费韧性"
-          },
-          {
-            "actor": "英伟达（黄仁勋与法务团队）",
-            "stance": "60",
-            "influence": "3",
-            "salience": "5",
-            "weight": "15",
-            "notes": "赴国会山直面敌对质询，力证合规免责并保住全球算力生态与市场份额"
-          },
-          {
-            "actor": "亚太政策层与本地金融护盘力量",
-            "stance": "45",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "韩国拟翻倍救市基金对冲 Kospi 剧震，台澳选后执政层优先稳住本土基本盘"
-          },
-          {
-            "actor": "欧洲跨国消费巨头与全球买方资金",
-            "stance": "38",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "LVMH 股价 -38% 后撤换 LV 中国区负责人，多行业在华承压下资本维持防御"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "外交与政策牌桌（Level I）",
-          "text": "华盛顿围绕 AI 芯片流向的听证与白宫“收紧”预告，叠加台湾地方选举结果、以色列联合政府谈崩及伊朗战争外溢至海湾地下掩体需求，使科技管制与地缘安全两条主线同时收紧。"
-        },
-        {
-          "label": "国内政治与金融市场牌桌（Level II）",
-          "text": ""
-        },
-        {
-          "label": "",
-          "text": "美国两党在对华尖端芯片管制上国内政治共识极强，几乎无松绑空间；但美国“黑五”电子消费强劲反弹与科技巨头市值权重，也限制了白宫采取伤及本土 AI 产业链的休克式举措；"
-        },
-        {
-          "label": "",
-          "text": "韩国 Kospi 从 +116% 跌回 +17% 直接冲击国内投资者信心，倒逼青瓦台与金融界加速推出翻倍救市基金；澳大利亚维州与西班牙选举则再次印证，高通胀/生活成本环境下执政党国内政治容错率极低；"
-        },
-        {
-          "label": "",
-          "text": "欧洲跨国消费巨头（LVMH 等）面对中国消费偏弱、税务整顿与本土品牌崛起的三重挤压，管理层被迫以换帅与控本守住股东底线。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "本周二（12-01）黄仁勋国会听证会是短期最关键的政策分水岭。中美在尖端算力领域的政府 Win-Set 仍处于持续收窄通道，但在“定向封堵转口漏洞 + 保留合规范畴内全球交付”上仍存在窄幅商业缓冲带。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史上美国科技巨头高管就出口管制漏洞赴国会公开作证后，60%–65% 概率在 1–3 个月内触发商务部（BIS）定向补丁新规（强化终端追踪与转口惩罚，而非全面吊销主流市场出货许可）；主权级股市救市基金扩容在宣布初期多能缓和短期恐慌，但 3 个月内独立逆转产业周期下行的历史概率 <30%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 60,
-            "headline": "国会严厉质询 + 商务部定向收紧转口与审计补丁 + 亚太市场震荡筑底",
-            "detail": "周二听证会交锋激烈但未演变为全面禁售，美方针对第三国转口与终端核查加码细则；韩国救市基金扩容缓和 Kospi 尾部波动，欧洲高端消费在华延续磨底。"
-          },
-          {
-            "kind": "bear",
-            "label": "悲观情景",
-            "prob": 25,
-            "headline": "听证会爆出实质合规硬伤 + 白宫落地新一轮全面芯片限售 + 地缘外溢升级",
-            "detail": "若听证会坐实系统性流向失控或情报风险，华盛顿大幅扩大算力封锁面，叠加中东战事外溢，引发全球 AI 硬件链与亚太资产二次重挫。"
-          },
-          {
-            "kind": "bull",
-            "label": "乐观情景",
-            "prob": 15,
-            "headline": "黄仁勋顺利过关化解核心指控 + 管制停留在现有框架微调",
-            "detail": "英伟达提交令国会接受的合规与追踪方案，美国“黑五”消费韧性支撑风险偏好，亚太科技与欧股消费迎来情绪修复。"
           }
         ]
       },
