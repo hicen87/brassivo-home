@@ -793,8 +793,19 @@
       cnM1Val != null ? `M1 ${cnM1Val > 0 ? "+" : ""}${cnM1Val.toFixed(1)}%` : ""
     ].filter(Boolean).join(" × ");
 
+    const derivHitCnt = commodities.filter((c) => c.actionSignal?.kind === "hit").length;
+    const derivScores = commodities.map((c) => c.bdmScore).filter((v) => v != null && Number.isFinite(Number(v))).map(Number);
+    const derivAvgBdm = derivScores.length ? derivScores.reduce((a, b) => a + b, 0) / derivScores.length : null;
+    let derivRegimePos = "建议总水位 0%–25%（中性轻仓观望）";
+    if (derivHitCnt >= 2 || (derivAvgBdm != null && derivAvgBdm >= 60)) {
+      derivRegimePos = "建议总水位 50%–75%（顺风配置）";
+    } else if (derivHitCnt === 1 || (derivAvgBdm != null && derivAvgBdm >= 52)) {
+      derivRegimePos = "建议总水位 25%–50%（结构分批）";
+    } else if (derivAvgBdm != null && derivAvgBdm < 40) {
+      derivRegimePos = "建议总水位 0%（逆风空仓防守）";
+    }
     const derivPosText = commodities.length
-      ? `建议水位：${commodities.map((c) => `${c.name || c.symbol} ${c.actionSignal?.allocation || "—"}`).join(" / ")}`
+      ? `${derivRegimePos} · ${derivHitCnt} 只击球区`
       : "";
 
     root.innerHTML = `
