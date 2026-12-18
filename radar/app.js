@@ -750,7 +750,7 @@
     };
 
     const commodityMeta = commodities.length
-      ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} BDM ${c.bdmScore != null ? c.bdmScore.toFixed(1) : "—"}${c.bdmDelta != null ? ` (${formatDelta(c.bdmDelta)})` : ""}`).join(" / ")}`
+      ? `${commodities.length} 只 · ${commodities.map((c) => `${c.name || c.symbol} BDM ${c.bdmScore != null ? c.bdmScore.toFixed(1) : "—"}`).join(" / ")}`
       : "纯利益分析法 2.0（谢林 × BDM × 帕特南）";
 
     const parse10Y = (s) => {
