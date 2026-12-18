@@ -1,7 +1,335 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-18 07:39 CST",
+  "updatedAt": "2026-12-18 20:13 CST",
   "latestDate": "2026-12-18",
   "entries": [
+    {
+      "id": "2026-12-18-markets_daily",
+      "date": "2026-12-18",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-18 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
+      "source": "Bloomberg 邮件《Markets Daily: Bitcoin’s 5% problem》（美东 05:41 AM ET，盘前快照截至 05:41 AM ET）＋ Bloomberg 官网实时盘前版《US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap》（北京时间 06:19 抓取更新，跨资产截至美东 06:34 AM ET）＋ 外部权威信源交叉核验（12-18 日本央行 BoJ 7–2 加息 25bp 至 1.50% 与植田和男发布会、12-17 盘后美光 Micron FY27 Q1 财报及 Q2 指引）＋ 本地 Data/latest_radar.md（Stock Analysis 12-18 19:00 闭市快照）",
+      "snapshot": "",
+      "bdmScore": 40.9,
+      "bdmSummary": "较 12-17 的 43.5 小幅回落 -2.6 分，依然显著高于本周初恐慌低点 34.7，处于“大涨后获利回吐 + 5% 利率顶压制下的中性偏防守拉锯区”）。",
+      "validationWindow": "至 2026-12-23",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Headline & Preheader",
+          "headingZh": "邮件标题与导语",
+          "pairs": [
+            {
+              "en": "[Bitcoin Is a Tough Sell When There’s a Risk-Free, 5% Alternative](https://www.bloomberg.com/news/newsletters/2026-12-18/bitcoin-is-a-tough-sell-when-there-s-a-risk-free-5-alternative) — Plus, analysts still love neoclouds.",
+              "zh": "[当无风险 5% 收益的替代品摆在眼前，比特币变得难以推销](https://www.bloomberg.com/news/newsletters/2026-12-18/bitcoin-is-a-tough-sell-when-there-s-a-risk-free-5-alternative)——此外，分析师依然钟爱“新云（Neocloud）”概念股。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 05:41 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 7,242.50 (-0.3%) | Stoxx Europe 600 Index: 638.93 (+0.4%) | Nikkei 225: 60,482.35 (+1.2%) | US 10-year Treasury yield: 4.98% (-0.02) | Bitcoin: $44,374.22 (-3.4%) | WTI crude oil futures: $80.88 (-0.8%).",
+              "zh": "标普 500 期货：7,242.50（-0.3%）｜欧洲斯托克 600 指数：638.93（+0.4%）｜日经 225 指数：60,482.35（+1.2%）｜美国 10 年期国债收益率：4.98%（-0.02）｜比特币：$44,374.22（-3.4%）｜WTI 原油期货：$80.88（-0.8%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "Micron Technology slipped in premarket trading after the memory-chip maker delivered [an underwhelming sales forecast](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally), a sign some investors were hoping for a bigger payoff from AI spending.",
+              "zh": "存储芯片制造商美光科技（Micron Technology）在公布[令人失望的销售预期](https://www.bloomberg.com/news/articles/2026-12-17/micron-outlook-underwhelms-investors-after-ai-fueled-stock-rally)后盘前走低，表明部分投资者原本期待 AI 支出带来更大回报。"
+            },
+            {
+              "en": "[US equities are poised to give back some of the gains](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates) from Thursday’s extraordinary rally after the lackluster outlook from Micron.",
+              "zh": "受美光乏善可陈的业绩展望拖累，[美股料将回吐部分涨幅](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates)——此前美股在周四刚刚经历了一轮惊人的大涨。"
+            },
+            {
+              "en": "[The Bank of Japan raised interest rates](https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989) for the third time in 2026 and signaled more hikes are coming as it focuses on stabilizing inflation.",
+              "zh": "[日本央行加息](https://www.bloomberg.com/news/articles/2026-12-18/boj-raises-rates-capping-2026-with-most-hikes-since-1989)，完成 2026 年年内第三次上调利率，并释放更多加息在途的信号，将政策重心放在稳定通胀上。"
+            },
+            {
+              "en": "Nike’s stock is falling after [the company’s sales slump deepened](https://www.bloomberg.com/news/articles/2026-12-17/nike-reports-another-weak-quarter-as-sales-slump-deepens), with weakness spreading beyond troubled areas such as sportswear and the Jordan brand to products for specific sports.",
+              "zh": "[耐克（Nike）销售滑坡进一步加剧](https://www.bloomberg.com/news/articles/2026-12-17/nike-reports-another-weak-quarter-as-sales-slump-deepens)引发股价下跌，疲软态势已从休闲运动装和 Jordan 品牌等原本受困的业务，蔓延至面向特定运动项目的专业产品线。"
+            },
+            {
+              "en": "Commerce Secretary Howard Lutnick’s implication of fellow officials in testimony over how advanced Nvidia chips ended up in China [deepened the rift](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-bessent-wrong-to-blame-megaspeed-delay-on-commerce) in Donald Trump’s cabinet.",
+              "zh": "美国商务部长霍华德·卢特尼克（Howard Lutnick）在就英伟达高端芯片如何流入中国作证时牵连同僚官员，[进一步加深了特朗普内阁内部的裂痕](https://www.bloomberg.com/news/articles/2026-12-17/lutnick-says-bessent-wrong-to-blame-megaspeed-delay-on-commerce)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bitcoin’s flaw",
+          "headingZh": "比特币的软肋：无息资产遭遇 5% 无风险收益挤压",
+          "pairs": [
+            {
+              "en": "Finance traditionalists have always looked askance at Bitcoin in part because it generates no income, leaving its value up to speculators who depend on another trader to take it off their hands at a higher price.",
+              "zh": "传统金融界人士一直对比特币持怀疑态度，部分原因在于它不产生任何现金流收益，其价值只能依赖投机者寄望于下一位交易者以更高价格接盘。"
+            },
+            {
+              "en": "[Never has that flaw been more costly](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5). With 10-year US government bonds yielding close to 5%, investors can earn handsome rewards just for playing it safe.",
+              "zh": "[这一软肋的代价从未像今天这样高昂](https://www.bloomberg.com/news/articles/2026-12-17/bitcoin-faces-a-familiar-foe-as-playing-it-safe-pays-nearly-5)。随着 10 年期美国国债收益率逼近 5%，投资者只需采取稳健策略便能轻松赚取丰厚回报。"
+            },
+            {
+              "en": "And after a bruising year of losses, Bitcoin is no longer offering the prospect of spectacular capital gains. The same forces are weighing on gold, another asset whose appeal tends to diminish when investors can earn generous returns on their money elsewhere. Bitcoin is [down almost 50% this year](https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop), while the yellow metal has lost roughly 14%.",
+              "zh": "经历惨痛亏损的一年后，比特币已不再能提供惊人的资本利得前景。同样的力量也在压制黄金——当投资者能在其他资产上获得丰厚利息回报时，黄金的吸引力往往会随之减弱。比特币[今年以来已累计暴跌近 50%](https://www.bloomberg.com/news/articles/2026-12-18/bitcoin-struggles-near-45-000-as-traders-brace-for-another-drop)，而黄金也已下跌约 14%。"
+            },
+            {
+              "en": "A related problem: Higher US interest rates have pumped up the value of the dollar, and a strong greenback tends to tighten financial conditions around the world, making it more expensive for some investors to fund speculative positions.",
+              "zh": "与此相关的一个问题是：更高的美国利率推升了美元汇率，而强势美元往往会收紧全球金融环境，令部分投资者为投机仓位融资的成本大幅上升。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i2_P8G_Pbhx4/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：10 年期美债收益率逼近 5%，无息资产比特币与黄金年内双双承压"
+              }
+            },
+            {
+              "en": "“Interest rate differentials have swung so aggressively in the dollar’s favor that currencies across the board have come under considerable pressure, and cryptocurrencies have been no exception,” said Joel Kruger at LMAX Group.",
+              "zh": "LMAX 集团的 Joel Kruger 表示：“利差已大幅向有利于美元的方向倾斜，导致各类货币普遍承压，加密货币也未能幸免。”"
+            },
+            {
+              "en": "Put another way, for all the distinctly crypto anxieties swirling around Bitcoin — from waning ETF demand to fears that advances in computing threaten its security — the market backdrop poses a challenge that the digital-asset industry can’t easily solve. —[Sidhartha Shukla](https://www.bloomberg.com/authors/AVqtJtvz_s8/sidhartha-shukla)",
+              "zh": "换言之，尽管比特币周围充斥着加密行业特有的种种焦虑——从 ETF 需求降温到担忧算力进步威胁其安全性——但眼下的宏观市场环境构成的挑战，绝非数字资产行业自身所能轻易化解。——[Sidhartha Shukla](https://www.bloomberg.com/authors/AVqtJtvz_s8/sidhartha-shukla) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "**Memory and storage stocks** fall in premarket trading on Micron’s forecast. **SK Hynix’s US-listed shares** -5.5%, **Sandisk** -5.4%, **Western Digital** -2.3% and **Seagate** -2.7%.",
+              "zh": "受美光业绩展望拖累，**存储与数据储存板块** 盘前普跌：**SK 海力士美股** 跌 5.5%，**Sandisk** 跌 5.4%，**西部数据（Western Digital）** 跌 2.3%，**希捷（Seagate）** 跌 2.7%。"
+            },
+            {
+              "en": "**Neocloud stocks** move lower after Micron’s CEO acknowledged that demand from some Southeast Asian data centers has been affected by new US export restrictions. **CoreWeave** -2.7%, **Nebius** -2.7%, **IREN** -3.0%, **Applied Digital** -2.7%, **Hut 8** -2.4%.",
+              "zh": "美光 CEO 承认部分东南亚数据中心需求受到美国新出口限制的影响，拖累 **新云（Neocloud）概念股** 盘前走低：**CoreWeave** 跌 2.7%，**Nebius** 跌 2.7%，**IREN** 跌 3.0%，**Applied Digital** 跌 2.7%，**Hut 8** 跌 2.4%。"
+            },
+            {
+              "en": "**Novo Nordisk** rises 4.4% in Copenhagen after [winning US approval](https://www.bloomberg.com/news/articles/2026-12-17/novo-gets-us-approval-for-stronger-next-generation-obesity-shot) to sell its next-generation obesity shot.",
+              "zh": "**诺和诺德（Novo Nordisk）** 在哥本哈根股市大涨 4.4%，此前该公司[获美国批准](https://www.bloomberg.com/news/articles/2026-12-17/novo-gets-us-approval-for-stronger-next-generation-obesity-shot)销售其下一代强效减重针剂。"
+            },
+            {
+              "en": "**Carnival** and **Darden Restaurants** report before the opening bell. —[Subrat Patnaik](https://www.bloomberg.com/authors/AVr07GqbP-I/subrat-patnaik)",
+              "zh": "**嘉年华邮轮（Carnival）** 与 **达登餐厅（Darden Restaurants）** 将于盘前公布财报。——[Subrat Patnaik](https://www.bloomberg.com/authors/AVr07GqbP-I/subrat-patnaik) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Neocloud bulls",
+          "headingZh": "新云多头：股价遭重创，华尔街分析师却依然力挺",
+          "pairs": [
+            {
+              "en": "Neocloud stocks have been battered over the past few months as doubts about the wave of spending to develop AI raise existential questions about companies like CoreWeave and Nebius.",
+              "zh": "过去几个月，随着市场对 AI 开发支出热潮的质疑引发对 CoreWeave 与 Nebius 等公司生存前景的拷问，新云（Neocloud）概念股遭受重创。"
+            },
+            {
+              "en": "But don’t tell that to Wall Street, where [analysts remain overwhelmingly bullish](https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care) on shares of the data center operators. Roughly 70% of analysts covering Nebius and CoreWeave rate them as a buy and expect the stocks to double over the next year.",
+              "zh": "但华尔街似乎并不这么看——[分析师们对这些数据中心运营商的股票依然压倒性看多](https://www.bloomberg.com/news/articles/2026-12-18/neocloud-stocks-struggle-with-ai-doubts-but-analysts-don-t-care)。覆盖 Nebius 和 CoreWeave 的分析师中，约有 70% 给予“买入”评级，并预计其股价未来一年有望翻倍。"
+            },
+            {
+              "en": "The reason for the optimism is the continuing robust demand for computing power. However, those estimates may need to be cut if the slowdown in AI development gets serious.",
+              "zh": "这种乐观情绪的根源在于市场对算力的需求依然强劲。然而，一旦 AI 开发放缓演变为严峻趋势，这些盈利与目标价预期恐怕都将被迫下调。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i1WarPMz2kaY/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：尽管股价深跌，华尔街对 CoreWeave 与 Nebius 仍维持约七成“买入”评级"
+              }
+            },
+            {
+              "en": "Neoclouds are essentially computing landlords, building data centers and renting out capacity to firms that need it. Warning signs are coming from the midterm elections, in which voters decidedly turned against construction of new data centers, and the rising cost of financing as bond yields stay high.",
+              "zh": "新云公司本质上是“算力包租公”，负责建设数据中心并将算力产能出租给有需求的企业。但警示信号正在浮现：一方面，美国中期选举中选民明确倒向反对新建数据中心；另一方面，债券收益率高企正不断推高其融资成本。"
+            },
+            {
+              "en": "“The environment is a total headwind right now,” said Ted Mortonson at Robert Baird & Co. —[Carmen Reinicke](https://www.bloomberg.com/authors/AT8Yc28TTKE/carmen-reinicke)",
+              "zh": "Robert Baird & Co. 的 Ted Mortonson 表示：“当前的大环境完全是逆风。”——[Carmen Reinicke](https://www.bloomberg.com/authors/AT8Yc28TTKE/carmen-reinicke) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Wall Street",
+          "headingZh": "华尔街之声",
+          "pairs": [
+            {
+              "en": "“Our view is that AI volatility will continue, and for that you need to be diversified into 2027. And that’s where Europe comes in.” — **Beata Manthey**, Equity strategist, Citigroup. [European stocks will extend their winning streak](https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks) to a record fifth year, handing investors gains of more than 10% in 2027, according to a Bloomberg survey of strategists.",
+              "zh": "“我们的观点是 AI 波动仍将持续，因此迈入 2027 年你需要做好分散配置，而这正是欧洲市场的用武之地。”——**Beata Manthey**，花旗集团股票策略师。根据彭博对策略师的调查，[欧洲股市将把连涨纪录延续](https://www.bloomberg.com/news/articles/2026-12-18/citi-and-hsbc-see-record-winning-streak-for-european-stocks)至创纪录的第五年，并在 2027 年为投资者带来逾 10% 的回报。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "每日一数",
+          "pairs": [
+            {
+              "en": "**$44 billion** — The decline in market value for Singapore’s banks since the US tightened chip export restrictions in mid-November, fueling concerns over their [loan exposure to Southeast Asian data center developers](https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow).",
+              "zh": "**440 亿美元**——自美国 11 月中旬收紧芯片出口限制以来，新加坡银行股累计蒸发的市值规模，因市场担忧其[对东南亚数据中心开发商的贷款风险敞口](https://www.bloomberg.com/news/articles/2026-12-18/singapore-banks-suffer-44-billion-rout-as-ai-lending-fears-grow)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "[BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal](https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal) · [Luxury’s Rough Year Leaves Stock Investors Few Places to Hide](https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide) · [Czechs Fear JPMorgan Upgrade Would Spur Bond Losses](https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses) · [Tether’s $526 Million Case Exposes Battle Over Crypto Freezes](https://www.bloomberg.com/news/articles/2026-12-17/tether-s-526-million-case-exposes-battle-over-crypto-freezes) · [Trump Stablecoin Sheds $3 Billion in Latest Hit to Crypto Empire](https://www.bloomberg.com/news/articles/2026-12-17/trump-stablecoin-sheds-3-billion-in-latest-hit-to-crypto-empire) · [SaaSpocalypse Risk Returns as Debt Wall Meets Higher Rates](https://www.bloomberg.com/news/articles/2026-12-18/saaspocalypse-risk-returns-as-huge-debt-wall-meets-higher-rates).",
+              "zh": "[美银 Hartnett 称股市正发出逆向买入信号](https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal) · [奢侈品行业艰难一年令股票投资者无处藏身](https://www.bloomberg.com/news/articles/2026-12-18/luxury-s-rough-year-leaves-stock-investors-few-places-to-hide) · [捷克担忧摩根大通上调评级反致债市亏损](https://www.bloomberg.com/news/articles/2026-12-18/czechs-fear-jpmorgan-upgrade-would-backfire-and-spur-bond-losses) · [Tether 5.26 亿美元诉讼暴露加密资产冻结之争](https://www.bloomberg.com/news/articles/2026-12-17/tether-s-526-million-case-exposes-battle-over-crypto-freezes) · [特朗普稳定币缩水 30 亿美元，加密帝国再遭打击](https://www.bloomberg.com/news/articles/2026-12-17/trump-stablecoin-sheds-3-billion-in-latest-hit-to-crypto-empire) · [巨额债务墙撞上高利率，“SaaS 末日”风险卷土重来](https://www.bloomberg.com/news/articles/2026-12-18/saaspocalypse-risk-returns-as-huge-debt-wall-meets-higher-rates)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (Pre-Market)",
+          "headingZh": "官网美股盘前复盘",
+          "pairs": [
+            {
+              "en": "[US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates) — Nasdaq 100 futures retreated 0.4%, while S&P 500 contracts dropped 0.2% as of 6:34 a.m. New York time, halting the biggest two-day rebound in US stocks since April 2025. Chipmakers slid in early trading as Micron fell 5.6% and Nvidia dropped 1.4% after adding more than $350 billion in market value on Thursday.",
+              "zh": "[美光降温 AI 乐观情绪，美股涨势消退：盘前市场复盘](https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates)——截至美东早 6:34，纳指 100 期货回落 0.4%，标普 500 期货下跌 0.2%，终结 2025 年 4 月以来美股最大两日反弹。芯片股早盘走低，美光下跌 5.6%，周四单日市值大增逾 3,500 亿美元的英伟达回调 1.4%。"
+            },
+            {
+              "en": "“Volatility doesn’t disappear simply because equity markets start moving higher,” said Mathieu Racheter at Julius Baer. “A 4% rally in the Nasdaq can be as much a manifestation of market stress as a 4% decline. We’re more inclined to sell rallies than buy dips at this stage.”",
+              "zh": "瑞士宝盛（Julius Baer）的 Mathieu Racheter 表示：“波动率不会仅仅因为股市开始上涨就消失。纳斯达克单日大涨 4% 与大跌 4% 一样，都可能是市场承压的表现。现阶段我们更倾向于逢反弹卖出，而非逢低买入。”"
+            },
+            {
+              "en": "December’s selloff in global stocks has triggered a contrarian buy signal, according to Bank of America Corp. strategists, with 91% of country indexes trading below their 50- and 200-day moving averages. Equities have generally gained up to 5% on average in the four weeks after this signal was activated. “Since we are going into the least liquid period of the year, we think the bounce can last into year-end on low liquidity but will eventually fade again in January,” said Joachim Klement at Panmure Liberum.",
+              "zh": "美国银行策略师指出，12 月全球股市抛售已触发逆向买入信号——91% 的国家股指跌破 50 日与 200 日均线；历史上该信号触发后四周内股市平均涨幅最高可达 5%。Panmure Liberum 的 Joachim Klement 表示：“鉴于我们正步入全年流动性最低的时段，我们认为反弹有望借低流动性延续至年底，但最终将在明年 1 月再度消退。”"
+            },
+            {
+              "en": "**Cross-Asset Snapshot (6:34 a.m. ET)**: S&P 500 futures -0.2%, Nasdaq 100 futures -0.4%, Dow futures little changed, Stoxx Europe 600 +0.7%, MSCI World +0.2% | BBDXY little changed, EUR $1.0715, GBP $1.2797, JPY 161.45 | US 10Y 4.98% (unchanged), Germany 10Y 3.18% (-2bp), UK 10Y 5.01% (-3bp) | WTI crude $80.71 (-1%), Spot gold $3,652.15 (-1.1%).",
+              "zh": "**跨资产实时快照（美东 06:34 AM）**：标普 500 期货 -0.2%，纳指 100 期货 -0.4%，道指期货持平，欧洲斯托克 600 指数 +0.7%，MSCI 全球指数 +0.2%｜彭博美元指数持平，欧元 $1.0715，英镑 $1.2797，日元 161.45｜10Y 美债 4.98%（持平），10Y 德债 3.18%（-2bp），10Y 英债 5.01%（-3bp）｜WTI 原油 $80.71（-1%），现货黄金 $3,652.15（-1.1%）。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
+          "text": ""
+        },
+        {
+          "label": "华尔街卖方对 Neocloud（CoreWeave / Nebius）维持 ~70% “买入”评级并喊出一年翻倍目标",
+          "text": "属于典型的滞后线性外推；在 10Y 美债 4.98% 推高融资成本、美国中期选举选民明确反对新建数据中心、且东南亚数据中心已遭出口管制冲击的现实下，卖方一致看多本身反而构成拥挤交易隐患。"
+        },
+        {
+          "label": "卢特尼克与贝森特围绕 Megaspeed 芯片走私案的内阁互相甩锅",
+          "text": "舆论口水战虽一度令市场觉得昨日听证“不如预期致命”（刺激英伟达单日暴涨 $3,500 亿），但并不能逆转国会两党扩大传唤范围与强化芯片出口执法的法定进程。"
+        },
+        {
+          "label": "市场将单日 4% 暴涨误读为“全面回归单边牛市”",
+          "text": "正如瑞士宝盛（Julius Baer）的 Mathieu Racheter 所言，“纳斯达克单日暴涨 4% 与暴跌 4% 一样，都是市场处于高压力状态的体现”。"
+        },
+        {
+          "label": "高权重可信承诺（Costly Signals · 不可逆宏观/筹码/价格硬证据）",
+          "text": ""
+        },
+        {
+          "label": "BoJ 7–2 加息 25bp 至 1.50%（31 年新高）+ 植田和男将明年 1 月纳入逐次加息评估窗口 + 10Y 美债 4.98% / 10Y 英债 5.01%",
+          "text": "继 12-09 美联储、12-17 欧央行加息后，全球主要央行“联合紧缩周”以 BoJ 鹰派收官；接近 5.0% 的无风险收益 正以真实资金成本全面抽血无息资产（黄金、高风险投机资产）及高杠杆软件/算力基建债务墙（“SaaSpocalypse” 风险再起）。"
+        },
+        {
+          "label": "Micron CEO 亲口证实东南亚数据中心受美出口管制冲击 + 新加坡银行股蒸发 $440 亿市值",
+          "text": "芯片出口管制首次从“政策口风”实质传导至海外算力基建订单与区域银行信贷资产负债表，证明地缘管制对 AI 资本开支的边际摩擦已开始量化兑现。"
+        },
+        {
+          "label": "Micron 创纪录指引（Q2 营收 $680 亿、毛利率 87%）却遭市场用脚投票跌 -5.6%",
+          "text": "经典的“好消息出尽 / 预期满打满算”价格反馈——AI 硬件基本面虽未崩塌，但市场对估值与资本成本的容忍度已显著收紧。"
+        },
+        {
+          "label": "美银 Hartnett 逆向买入信号触发（91% 全球股指位于 50/200 日均线下方）+ 今日史上最大 $8.3 万亿四巫日期权到期 + 下周一 Anthropic 纳入纳指 100 与年末 $1,400 亿再平衡买盘",
+          "text": "确定性的技术超卖与被动资金流将在年末低流动性窗口提供显著托盘，但也意味着 1 月流动性恢复后易现回吐。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "本周最密集的宏观与政策雷区（欧/英/日三大央行决议、卢特尼克听证、Micron 财报）已全部落地，市场短期均衡聚点收敛于“无风险 5% 收益率封锁估值上限 + 出口管制外溢压制高估值算力边缘链，但超卖逆向信号与年末低流动性/再平衡买盘托住下沿，美股在四巫日剧烈换手后转入‘上有利率顶、下有资金托’的年底宽幅震荡期”。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 10Y 击穿 5.0% 与 BoJ 鹰派/东南亚芯片限令外溢击穿反弹，四巫日巨量期权引发回吐深杀 ｜ 50 = 两日暴涨后获利回吐与高利率天花板拉锯，低流动性下围绕 7,120–7,280 宽幅震荡换手 ｜ 100 = 逆向超卖买盘与年末机构再平衡压倒利率压力，带动美股收复 12 月失地开启跨年反转",
+        "rows": [
+          {
+            "actor": "全球紧缩与“5% 无风险收益虹吸”重力阵营（BoJ 7–2 加息 25bp 至 1.50% 创 31 年新高且未排除 1 月再加息 + 10Y 美债 4.98% / 10Y 英债 5.01% + 5% 无风险替代品抽血无息资产与高杠杆 SaaS 债务墙）",
+            "stance": "25",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "全球无风险长端收益率集体锚定 5% 关口且日央行敞开 1 月续加息窗口，硬性抬升全市场贴现率并持续分流高估值风险资产资金"
+          },
+          {
+            "actor": "AI 算力链“高预期兑现 + 东南亚出口管制外溢”承压阵营（Micron 创纪录指引仍盘前跌 -5.6% 拖累存储与 Neocloud 普跌 + CEO 证实东南亚数据中心受限 + 新加坡银行股蒸发 $440 亿 + 特朗普内阁裂痕加深）",
+            "stance": "30",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "算力业绩“达标不够、须大幅超预期”的严苛定价叠加出口管制实质向东南亚数据中心与银行信贷链传导，压制 AI 板块风险偏好"
+          },
+          {
+            "actor": "逆向超卖买盘与年末低流动性托盘阵营（美银 Hartnett 触发逆向买入信号：91% 全球股指破 50/200 日线 + 昨日创 2025 年 4 月来最大两日反弹、英伟达单日增逾 $3,500 亿 + 年末 $1,400 亿再平衡与下周一 Anthropic 入纳指 100）",
+            "stance": "70",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "极端技术超卖触发机构逆向配置，叠加节前低流动性窗口与确定性被动再平衡买盘，强力托住大盘下沿"
+          },
+          {
+            "actor": "消费分化与“逢反弹减仓 / 跨区域分散”防御资金阵营（Nike 销售滑坡扩散至专业运动线 + 瑞士宝盛倾向逢反弹卖出 + 花旗/汇丰借 2027 欧股五连涨预期推动资金向欧洲防御资产分散）",
+            "stance": "36",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "实体消费裂纹扩大与高波动令机构拒绝追高，利用反弹窗口减持美股高 Beta 仓位并向防御型欧洲股市及固收资产分散"
+          },
+          {
+            "actor": "事件靴子集中落地与局部缓和缓冲阵营（欧/英/日央行决议与听证/Micron 财报全落地 + WTI 原油回落 -0.8%～-1.0% 至 $80.71 + Novo Nordisk 新减重药获 FDA 批准涨 +4.4%）",
+            "stance": "58",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "最密集的宏观与财报事件风险出清，配合油价小幅回落与医药个体利好，避免市场情绪再度陷入单边恐慌"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（“美国芯片限令向东南亚信贷链外溢” vs. “跨区域资金向欧股与 5% 债市分流”）",
+          "text": "在国际商业牌桌上，美国 11 月中旬收紧芯片出口管制的影响正式跨出中美双边，穿透至东南亚数据中心开发商及新加坡商业银行资产负债表（市值蒸发 $440 亿），同时 Micron 证实该区域需求受损，迫使跨国算力租赁商（Neocloud）与贷款银行同步收紧风险敞口；在资本配置牌桌上，彭博策略师调查显示机构普遍看多欧股在 2027 年实现创纪录五连涨（涨幅超 10%），叠加美债提供近 5% 无风险回报，全球长线资金对美股 AI 高波动资产的“非买不可”溢价正在消退。"
+        },
+        {
+          "label": "国内政治与政策牌桌（白宫内阁裂痕公开化 + 选民反数据中心浪潮 + 日央行货币正常化刚性）",
+          "text": "美国国内政治牌桌上，卢特尼克在参院公开反咬财政部（贝森特），暴露白宫经济团队在“对华芯片执法责任”上的深刻内耗，反而令国会两党获得更大筹码继续扩大传唤范围（剑指贝森特、格里尔及英伟达高管），进一步压缩出口管制松绑的国内 Win-Set；同时中期选举中美国选民明确反对新建高耗能数据中心，给 Neocloud 本土扩产再添地方政治阻力。日本国内牌桌上，BoJ 在 1989 年以来首次单年三度加息至 1.50%，标志着日本货币政策彻底告别通缩思维，转向以“锚定 2% 通胀与应对弱日元输入性通胀”为主导，令全球套息交易资金成本不可逆抬升。"
+        },
+        {
+          "label": "时间窗口与缓和判定",
+          "text": "随着今日 BoJ 决议落地与史上最大 $8.3 万亿四巫日期权到期 结束，市场将正式进入 12 月下旬节前低流动性窗口。正如 Panmure Liberum 策略师 Joachim Klement 所判，事件风险出清 + 低流动性 + 逆向超卖信号 有望支撑美股在年底前维持震荡修复而非立即破位，但在 10Y 美债 4.98% 实质性回落前，1 月流动性回归叠加 BoJ 1 月加息评估与高利率债务墙考验仍可能触发二次回吐，当前仍须严守防守节奏与不追高纪律。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计表明，当美股刚经历罕见两日暴力反弹（创一年半最大两日涨幅）后恰逢史上最大规模四巫日期权到期、标普权重科技/芯片龙头财报“超预期但遭获利回吐”、且 10 年期美债收益率紧贴 5.0% 整数大关之际，随后 3 个交易日（迈入圣诞低流动性周）内走出“首日消化回吐、随后在年末再平衡资金与利率天花板之间宽幅震荡拉锯”的客观基准率约 50%–54%；因 10Y 击穿 5.0% 或四巫日 Gamma 负反馈导致反弹大幅回吐、二次回测前低的概率约 30%–35%；直接无视 5% 利率压制并单边突破收复全月失地的概率约 14%–17%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 52,
+            "headline": "四巫日消化回吐后转入年末低流动性宽幅震荡，上有 5% 利率顶、下有再平衡与逆向买盘托底",
+            "detail": "Micron 与存储/Neocloud 盘前回调引发周四获利盘兑现，但事件风险集中出清、下周一 Anthropic 纳入纳指 100 及 $1,400 亿年末机构再平衡提供下方买盘，10Y 美债围绕 4.92%–5.02% 反复拉锯，标普在 7,120–7,280 区间宽幅换手。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 33,
+            "headline": "10Y 有效站稳 5.0% 上方 + 东南亚出口管制信贷外溢发酵，反弹沦为机构“逢高减仓”窗口",
+            "detail": "若今日四巫日 $8.3 万亿期权到期放大卖压、10Y 顺势击穿并站稳 5.0% 上方，叠加市场进一步重估东南亚数据中心/SaaS 债务墙风险与 Nike 折射的消费裂纹，美股回吐周四大半涨幅并重新下探 7,000 关口。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 15,
+            "headline": "美银逆向买盘与年末资金共振，叠加原油走弱压低 10Y 至 4.90% 下方，开启圣诞修复行情",
+            "detail": "若原油继续回调缓和通胀担忧、10Y 顺利回落至 4.90% 下方，配合美银 91% 市场超卖逆向信号与下周一纳指 100 被动资金流入，推动美股收复 12 月 2% 失地并向年内高点靠拢。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-18-asia_morning",
       "date": "2026-12-18",
@@ -9023,151 +9351,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 15,
             "headline": "听证会顺利过关 + 中美在 AI 安全护栏上形成有限底线默契",
             "detail": "英伟达合规与董事会重组方案获华盛顿两党默许，市场解除治理折价；中美双方在前沿 AI 安全与防失控红线上达成非正式技术对话机制，叠加算力基建创新（浮动数据中心等）缓解瓶颈，科技板块迎来风险偏好修复。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-11-30-markets_daily",
-      "date": "2026-11-30",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-11-30 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Bloomberg Markets Daily: When +24% is a terrible year（Mon, 30 Nov 2026 11:28:47 +0000，市场快照截至 06:20 AM ET）+ 外部权威信源交叉核验（NBS 11 月 PMI、韩国 FSC 稳市基金、Hassett 出口管制表态、11 月非农前瞻）",
-      "snapshot": "标普 500 期货（ES1）：7,348.00（+0.5%） ｜ 纳指 100 期货（NQ1）：盘前反弹逾 +1%（科技与 AI 芯片股延续上周晚段修复行情） ｜ 10 年期美债收益率（GT10）：4.92%（-0.01 / -1bp）（盘初紧贴 4.92%–4.94% 高位，市场已定价 12-09 加息 25bp 概率 95%–99% 及本轮累计再加息 3 次）",
-      "bdmScore": 45.8,
-      "bdmSummary": "较 11-27 45.6 / 100 微升 +0.2 分，继续稳居 40–50“政策托底 vs. 高利率/管制压制”中性拉锯区，尚未突破 50 多头分水岭）。",
-      "validationWindow": "至 2026-12-15",
-      "highlights": [
-        "标普 500 期货（ES1）：7,348.00（+0.5%）",
-        "纳指 100 期货（NQ1）：盘前反弹逾 +1%（科技与 AI 芯片股延续上周晚段修复行情）",
-        "10 年期美债收益率（GT10）：4.92%（-0.01 / -1bp）（盘初紧贴 4.92%–4.94% 高位，市场已定价 12-09 加息 25bp 概率 95%–99% 及本轮累计再加息 3 次）",
-        "欧亚联动与大宗商品：韩国 KOSPI 5,221.17（+6.2%）（当局激活 10.76 万亿韩元稳市基金并酝酿翻倍至 20 万亿韩元）｜日经 225 60,070.75（+2.3%）｜欧洲 Stoxx 600 645.22（+0.2%）｜布伦特原油期货 $91.57（+0.8%）（美军海上封锁致伊朗货币跌至历史新低）",
-        "核心宏观与事件催化：白宫 NEC 主任凯文·哈塞特（Kevin Hassett）称若查实高端芯片流入中国将“收紧出口管制”；中国 11 月官方制造业 PMI 报 49.4（连续第二个月收缩，新订单 49.4 偏弱，高技术制造业 50.9 仍扩张），且中方停发追踪“国家队”买盘的实时 ETF 流向数据；瑞士化工巨头 Clariant 以 $47 亿收购美国同行 Ashland；本周焦点：12-01 黄仁勋赴国会听证、12-04（周五）美国 11 月非农就业报告（预期 +9.0 万、失业率 4.1%）及 Salesforce / Macy's / 加拿大六大行财报。"
-      ],
-      "bilingualEmail": [],
-      "schelling": [
-        {
-          "label": "廉价嘴炮 / 情绪级表态（低制度约束，谨防过度外推）",
-          "text": ""
-        },
-        {
-          "label": "摩根士丹利 Mike Wilson 高调喊多",
-          "text": "Wilson 重申看多并称“新一轮牛市主升浪正在开启，投资者应在美联储风险出清前买入，犹豫只会错失机会”。卖方策略师在连跌后的逆向喊话有助点燃短线空头回补，但本身无法改变 4.92% 无风险利率与联储紧缩路径。"
-        },
-        {
-          "label": "Hassett 对芯片外流的“双面缓颊”",
-          "text": "白宫 NEC 主任 Hassett 一方面宣称若查实将“收紧出口管制”，另一方面又淡化短期冲击称“硬件迭代极快、现款芯片很快过时”。后半句属安抚资本市场的口头降温，真正决定科技板块合规天花板的是本周国会宣誓听证与商务部实操细则。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 实质资金、数据与硬约束）",
-          "text": ""
-        },
-        {
-          "label": "韩国稳市基金真金白银激活并拟翻倍",
-          "text": "韩国金融委员会（FSC）已对 10.76 万亿韩元（约 $81 亿）股市稳定基金发出缴款指令，并正与金融机构磋商将其规模翻倍至约 20 万亿韩元（~$150 亿），叠加 SK 海力士等企业回购，直接引爆 KOSPI 单日暴涨 +6.2%、日经 +2.3%，为全球 AI 硬件链注入高确定性的“政策止血垫”。"
-        },
-        {
-          "label": "债市硬定价“本轮仍需再加息 3 次” + 10Y 紧钉 4.92%",
-          "text": "10 月核心 PCE 仍高达 3.3% YoY，美联储进入 12-09 议息前静默期，利率期货不仅几乎完全锁死 12 月加息 25bp（95%–99%），更将终端路径延伸至累计 3 次加息。周五（12-04）非农报告（预期 +9 万、失业率 4.1%）将成为打破或强化这一鹰派定价的唯一硬触发器。"
-        },
-        {
-          "label": "中国经济收缩延续 + 国家队 ETF 实时数据断流",
-          "text": "11 月官方制造业 PMI 报 49.4（连续两月处于荣枯线下方），新订单 49.4 印证内需承压；同时监管暂停追踪国家队买入的实时 ETF 流向数据，降低了外资对亚太救市透明度的即时可见度。"
-        },
-        {
-          "label": "美军海上封锁伊朗推升油价至 $91.57",
-          "text": "伊朗货币跌至历史新低、布油回升 +0.8% 至 $91.57，地缘能源供给溢价持续给美国再通胀压力火上浇油。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "在 12-01 国会听证与 12-04 非农报告两大硬验证落地前，市场默契形成“借亚太救市资金与超跌估值延续温和反弹，但受 4.92% 美债与出口管制审查压制而不敢发动趋势性逼空”的谨慎修复平衡。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 紧缩压制与估值重杀 ｜ 50 = 政策护盘与加息拉锯震荡 ｜ 100 = 反转重启牛市",
-        "rows": [
-          {
-            "actor": "美联储鹰派与美债利率定价盘",
-            "stance": "20",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "10 月核心 PCE 3.3% 迫使联储聚焦抗通胀；静默期内债市定价 12-09 加息及本轮累计 3 次加息，10Y 紧钉 4.92%"
-          },
-          {
-            "actor": "白宫出口管制线与国会两党鹰派",
-            "stance": "25",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "NEC 主任 Hassett 放话查实即收紧芯片出口管制，叠加 12-01 黄仁勋国会敌意听证，压制算力链合规溢价"
-          },
-          {
-            "actor": "亚太官方救市联盟（韩 FSC + 中/台）",
-            "stance": "78",
-            "influence": "4",
-            "salience": "5",
-            "weight": "20",
-            "notes": "韩国激活 10.76 万亿韩元基金并拟翻倍至 20 万亿，KOSPI 飙 +6.2%、日经 +2.3%，真金白银托底全球半导体情绪"
-          },
-          {
-            "actor": "华尔街看多策略与科技超跌回补盘",
-            "stance": "75",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "大摩 Wilson 喊话“新牛市开启、抢跑联储风险出清”，推动 NQ 盘前反弹 >1%、ES +0.5%，叠加 $47 亿化工并购回暖"
-          },
-          {
-            "actor": "全球中长线基本面买方（审慎验证派）",
-            "stance": "45",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "韩国年内 +24% 却从 6 月高点 +116% 惨烈回撤警示 AI 泡沫脆弱性；中国 PMI 49.4 与 $91.57 油价令买方静待非农定调"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "国际与商业牌桌（跨市场资金与产业链博弈）",
-          "text": "韩国 KOSPI 成为全球 AI 泡沫“暴涨 +116% 后惨烈回撤至 +24%”的典型缩影，此次首尔当局拟将稳市基金翻倍至 20 万亿韩元，实质是用主权级流动性为全球半导体估值筑起临时防波堤；与此同时，欧洲/美国出现 Clariant $47 亿收购 Ashland 的实体并购，显示产业资本对高利率环境下并购并非全面冻结。但另一侧，中国制造业连续两月收缩（PMI 49.4）与美军封锁伊朗引发的 $91.57 油价，仍在压缩全球周期需求与通胀回落空间。"
-        },
-        {
-          "label": "国内政治牌桌（华盛顿权力互搏）",
-          "text": "华府内部呈现清晰的双重撕裂——① 白宫既想维持股市企稳（Hassett 淡化芯片外流影响），又不得不回应国会两党国安压力（宣称查实即“收紧出口管制”），导致芯片政策 Win-Set 仍偏紧；② 美联储已进入 12-09 议息前静默期，抗通胀政治独立性压倒市场短期情绪，若周五非农不明显降温，白宫与华尔街都无法阻止债市继续强化“3 次加息”定价。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日是感恩节后的首个正常全天放量交易日，可检验上周五“黑色星期五”半日反抽的真实承接力；但真正的双层 Win-Set 破局窗口并非今日，而是三大连续硬节点：12-01（周二）黄仁勋国会听证 → 12-04（周五）美国 11 月非农就业报告 → 12-09（周三）FOMC 议息与点阵图。在此之前，反弹仍定性为政策托底下的结构性修复。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史复盘显示，在科技股经历暴涨暴跌式去泡沫（类比 2000 年纳指或 2015 年 A 股，及本轮韩国 KOSPI 从 +116% 回撤至 +24%）且官方强力介入稳市后，首轮政策反抽延续 1–2 周并在关键宏观数据前转入宽幅震荡的历史基准概率约 55%–60%；而在债市定价连续 3 次加息且 10Y 收益率紧贴 5% 的环境中，仅靠卖方喊多与亚太救市就走出单边 V 型反转的历史概率仍 < 20%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 55,
-            "headline": "亚太救市延续科技修复，但受制 4.92% 利率与非农/听证观望呈区间拉锯",
-            "detail": "正常放量周承接住上周五反抽，ES/NQ 震荡消化，但 12-01 听证与 12-04 非农（预期 +9 万）前上方空间受 4.92% 美债与“3 次加息”定价封顶，整体维持箱体换手。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 28,
-            "headline": "非农过热或出口管制加码刺破反弹，10Y 冲破 5% 引发二次探底",
-            "detail": "若 12-01 听证曝出实质违规证据触发白宫收紧出口管制，或 12-04 非农远超 9 万/薪资加速推动 10Y 突破 5.0% 坐实“3 次加息”，科技股回吐反弹并再测 11 月低点。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 17,
-            "headline": "非农温和降温打消“3 次加息”预期 + 听证可控触发年末冲刺",
-            "detail": "若 12-04 非农低于预期且失业率微升，迫使债市砍掉明年续加定价、10Y 回落至 4.80% 下方，叠加亚太芯片稳市外溢与 Salesforce 等科技财报稳健，兑现 Wilson 预期的跨年主升浪。"
           }
         ]
       },
