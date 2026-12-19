@@ -1,6 +1,6 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-18 20:13 CST",
-  "asOf": "2026-12-18",
+  "updatedAt": "2026-12-19 08:09 CST",
+  "asOf": "2026-12-19",
   "regime": {
     "key": "defensive",
     "label": "防守档",
@@ -21,14 +21,14 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     "note": "10Y 美债基准 · 下个焦点：常规宏观跟踪期"
   },
   "summary": {
-    "equityPct": 32.08,
-    "cashPct": 67.92
+    "equityPct": 32.73,
+    "cashPct": 67.27
   },
   "factorCaps": [
     {
       "label": "权益总水位 & 单股集中上限",
       "kind": "max",
-      "currentPct": 32.08,
+      "currentPct": 32.73,
       "limitPct": 45.0,
       "members": "单股上限 = 当前宏观总水位上限（防守 ≤45% / 均衡 ≤75% / 进攻 ≤90%）",
       "note": "取消机械单股 40% 限制，允许集中押注最看得懂的双门禁龙头"
@@ -44,7 +44,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     {
       "label": "SGOV / 现金安全垫下限",
       "kind": "min",
-      "currentPct": 67.92,
+      "currentPct": 67.27,
       "limitPct": 55.0,
       "members": "SGOV 短期美债蓄水池 + 纯美元活钱",
       "note": "防守档 ≥55% / 均衡档 ≥25% / 进攻档 ≥10% · 永不加杠杆"
@@ -58,7 +58,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "role": "零久期生息现金蓄水池",
       "gateCode": "CASH",
       "gateLabel": "生息现金底盘",
-      "weightPct": 67.92,
+      "weightPct": 67.27,
       "maxWeightPct": null,
       "radarStatus": "随时划拨击球区 · 吃无风险短端利息",
       "radarLink": ""
@@ -70,9 +70,9 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "role": "企业级软件与云水电煤",
       "gateCode": "PASS",
       "gateLabel": "干净通过",
-      "weightPct": 32.08,
+      "weightPct": 32.73,
       "maxWeightPct": 45.0,
-      "radarStatus": "69.5 看多 · 高性价比击球区（隐含 13.4%）",
+      "radarStatus": "71.5 看多 · 高性价比击球区（隐含 13.2%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -84,7 +84,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "74.3 看多 · 合理分批配置区（隐含 11.1%）",
+      "radarStatus": "74.4 看多 · 合理分批配置区（隐含 11.1%）",
       "radarLink": "/radar/#BRK.A"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "65.1 看多 · 合理分批配置区（隐含 12.1%）",
+      "radarStatus": "65.0 看多 · 合理分批配置区（隐含 12.1%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "64.3 中性 · 合理分批配置区（隐含 13.0%）",
+      "radarStatus": "64.6 中性 · 合理分批配置区（隐含 12.9%）",
       "radarLink": "/radar/#GOOG"
     },
     {
@@ -120,7 +120,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "61.4 中性 · 合理分批配置区（隐含 13.8%）",
+      "radarStatus": "62.1 中性 · 合理分批配置区（隐含 13.7%）",
       "radarLink": "/radar/#AMZN"
     },
     {
@@ -240,10 +240,16 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "plan": "继 12-09 美联储加息后，12-17 ECB 年内第三次加息 25bp、BoE 惊险按兵不动、台湾央行加息，12-18 BoJ 7–2 加息 25bp 至 1.50%（31 年新高，植田和男未排除 1 月续加息），全球央行加息周全部落地；待四巫日消化且确认价格面卖压衰竭后，按 2026-12-12 确立的“MSFT（企业流量入口）+ GOOG（自研 TPU/云现金流反转）互补组合”思路：暂不继续加仓 MSFT，优先动用防守档剩余 ~12.9%（约 合规比例内） 额度分批建仓 GOOG（优先盯 $235–$260 击球区）；后期若宏观水位升至均衡档（50%–75%），继续优先增配 GOOG（严守 MSFT+GOOG 同因子合计 ≤60%），超额部分再配低相关压舱石（BRK）或 TSM（$300–$325）。"
     },
     {
-      "date": "2026-12-18（周五 · 12-17 补录）",
+      "date": "2026-12-18（周五 · ✅ 已落地）",
       "event": "美股史上最大规模 $8.3 万亿四巫日期权到期 & 美韩首脑峰会（三星 $1,330 亿赴美扩产）",
       "kind": "周中补录事件",
-      "plan": "Asym Research 测算周五期权到期名义规模创历史纪录，叠加 BoJ 利率决议易引发盘中剧烈 Gamma 双向洗盘；三星扩产承诺对芯片链形成结构性情绪扰动，严禁在四巫日剧烈波动时段追单，静待下周初消化后再做仓位决策。"
+      "plan": "合规比例内亿期权到期与 BoJ 加息平稳过关，VIX 暴跌 -14.67% 至 17.39，NQ=F 收复 MA50、MSFT 放量 +2.95% 收复日 MA200（$449.39）；下周初观察 $1,400 亿再平衡资金能否延续修复。"
+    },
+    {
+      "date": "2026-12-19（周六 · ✅ 已落地）",
+      "event": "周度慢变量定锚窗口（✅ 已落地）",
+      "kind": "周六定锚",
+      "plan": "完成 SA 全池 11 只个股 + 6 大衍生品周度定锚，确认 BRK.A（74.4）/ MSFT（71.5）稳居美股前二，GOOG（64.6）保持防守档剩余 ~12.3% 额度第一顺位（回踩 $235–$265 分批建仓）。"
     },
     {
       "date": "2026-12-20 当周（12-14 补录）",
