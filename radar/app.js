@@ -296,10 +296,19 @@
       `;
     }).join("");
 
+    const formatSlotLabel = (d) => {
+      const s = String(d || "");
+      const m = s.match(/^\d{4}-(\d{2}-\d{2})(?:\s+(AM|PM))?$/);
+      if (!m) return s.slice(5);
+      if (m[2] === "AM") return `${m[1]}早`;
+      if (m[2] === "PM") return `${m[1]}晚`;
+      return m[1];
+    };
+
     const xLabelsSvg = list.map((p, i) => {
       const step = list.length > 9 ? Math.ceil(list.length / 7) : 1;
       if (i !== 0 && i !== list.length - 1 && i % step !== 0) return "";
-      return `<text x="${xOf(i).toFixed(1)}" y="${H - 8}" text-anchor="middle" class="ov-axis-date">${escapeHTML(String(p.date).slice(5))}</text>`;
+      return `<text x="${xOf(i).toFixed(1)}" y="${H - 8}" text-anchor="middle" class="ov-axis-date">${escapeHTML(formatSlotLabel(p.date))}</text>`;
     }).join("");
 
     let rightPill = "";
@@ -310,7 +319,7 @@
       if (fourDimDelta != null) parts.push(`四维 ${formatDelta(fourDimDelta)}`);
       if (bdmDelta != null) parts.push(`BDM 边际 ${formatDelta(bdmDelta)}`);
       if (pricePctDelta != null) parts.push(`现价 ${pricePctDelta > 0 ? "+" : ""}${pricePctDelta.toFixed(2)}%`);
-      const refTxt = prevDate ? `（较 ${prevDate.slice(5)}${prevBdmScore != null ? ` · ${Number(prevBdmScore).toFixed(1)}` : ""}）` : "";
+      const refTxt = prevDate ? `（较 ${formatSlotLabel(prevDate)}${prevBdmScore != null ? ` · ${Number(prevBdmScore).toFixed(1)}` : ""}）` : "";
       rightPill = `<span class="bdm-delta-pill ${deltaClass(bdmDelta)}">${escapeHTML(parts.join(" ｜ "))}${escapeHTML(refTxt)}</span>`;
     }
 
@@ -383,7 +392,7 @@
     }
     const historyAsc = [...byDate.values()]
       .sort((a, b) => String(a.date).localeCompare(String(b.date)))
-      .slice(-14);
+      .slice(-16);
     let fourDimDelta = null;
     let bdmDelta = null;
     let prevDate = "";

@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-21 20:33 CST",
+  "updatedAt": "2026-12-21 23:00 CST",
   "latestDate": "2026-12-19",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-21",
@@ -90,6 +90,7 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "GLD / COMEX GC",
       "tag": "COMMODITY MACRO · GLD / COMEX GC",
       "date": "2026-12-21",
+      "livePrice": 333.99,
       "score": null,
       "verdict": "",
       "bdmScore": 39.7,
@@ -186,6 +187,12 @@ window.BRASSIVO_RADAR_DATA = {
       "prevBdmScore": 40.1,
       "bdmDelta": -0.4,
       "history": [
+        {
+          "date": "2026-11-28",
+          "bdmScore": 46.7,
+          "bdmVerdict": "震荡",
+          "price": 332.15
+        },
         {
           "date": "2026-12-03",
           "bdmScore": 51.7,
@@ -434,6 +441,7 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "SLV / COMEX SI",
       "tag": "COMMODITY MACRO · SLV / COMEX SI",
       "date": "2026-12-21",
+      "livePrice": 38.51,
       "score": null,
       "verdict": "",
       "bdmScore": 40.8,
@@ -578,6 +586,7 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "CPER / COMEX HG",
       "tag": "COMMODITY MACRO · CPER / COPPER",
       "date": "2026-12-21",
+      "livePrice": 32.37,
       "score": null,
       "verdict": "",
       "bdmScore": 52.7,
@@ -674,7 +683,7 @@ window.BRASSIVO_RADAR_DATA = {
           "date": "2026-12-15",
           "bdmScore": 41.4,
           "bdmVerdict": "中性偏弱",
-          "price": 31.57
+          "price": 31.67
         },
         {
           "date": "2026-12-16",
@@ -722,6 +731,7 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "USO / WTI·Brent",
       "tag": "COMMODITY MACRO · USO / CRUDE OIL",
       "date": "2026-12-21",
+      "livePrice": 136.62,
       "score": null,
       "verdict": "",
       "bdmScore": 43.1,
@@ -890,6 +900,7 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "IF / 沪深 300 · ASHR",
       "tag": "INDEX FUTURES · IF / CSI 300 · ASHR",
       "date": "2026-12-21",
+      "livePrice": 29.31,
       "score": null,
       "verdict": "",
       "bdmScore": 42.8,
@@ -1034,6 +1045,7 @@ window.BRASSIVO_RADAR_DATA = {
       "subtitle": "NQ / 纳斯达克 100 · QQQ",
       "tag": "INDEX FUTURES · NQ / NASDAQ 100 · QQQ",
       "date": "2026-12-21",
+      "livePrice": 677.9,
       "score": null,
       "verdict": "",
       "bdmScore": 56.2,
@@ -1130,7 +1142,7 @@ window.BRASSIVO_RADAR_DATA = {
           "date": "2026-12-15",
           "bdmScore": 35.8,
           "bdmVerdict": "空头占优",
-          "price": 632.92
+          "price": 632.46
         },
         {
           "date": "2026-12-16",
@@ -1181,6 +1193,7 @@ window.BRASSIVO_RADAR_DATA = {
     "subtitle": "GLD / COMEX GC",
     "tag": "COMMODITY MACRO · GLD / COMEX GC",
     "date": "2026-12-21",
+    "livePrice": 333.99,
     "score": null,
     "verdict": "",
     "bdmScore": 39.7,
@@ -1277,6 +1290,12 @@ window.BRASSIVO_RADAR_DATA = {
     "prevBdmScore": 40.1,
     "bdmDelta": -0.4,
     "history": [
+      {
+        "date": "2026-11-28",
+        "bdmScore": 46.7,
+        "bdmVerdict": "震荡",
+        "price": 332.15
+      },
       {
         "date": "2026-12-03",
         "bdmScore": 51.7,
