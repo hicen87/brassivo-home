@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-21 22:44 CST",
+  "updatedAt": "2026-12-21 23:18 CST",
   "latestDate": "2026-12-21",
   "entries": [
     {
@@ -39,6 +39,24 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             {
               "en": "**One number**: `23%` — The YTD drop in [MSCI China](https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout) through Friday, making Chinese equities among the world’s worst performers amid a property slump, price wars and lagging AI earnings.",
               "zh": "**每日一数**：`23%` —— 截至上周五 MSCI 中国指数年内跌幅，受地产低迷、价格战及 AI 盈利滞后拖累，位列全球主要市场末位。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (US Live)",
+          "headingZh": "官网美股实时 Markets Wrap（来源二）",
+          "pairs": [
+            {
+              "en": "[Read Markets Wrap Original](https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates) — US stocks rose for a fourth straight day (S&P 500 +0.8%, Nasdaq 100 +0.6%, Dow +0.6%, Stoxx Europe 600 +0.5%, MSCI World +0.8% as of 9:31 a.m. New York time), putting the S&P 500 on track for its longest winning run since October. Nvidia’s rebound from this month’s lows topped 20%, Alphabet led megacaps, while Anthropic fell as it joined the Nasdaq 100.",
+              "zh": "[阅读 Markets Wrap 原文](https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates) — 美股连续第四个交易日走高（纽约时间 09:31：标普 500 +0.8%、纳指 100 +0.6%、道指 +0.6%、欧股斯托克 600 +0.5%、MSCI 全球指数 +0.8%），标普 500 有望创 10 月以来最长连涨。英伟达自本月低点反弹逾 20%，Alphabet 领涨大科技，而纳入纳指 100 的 Anthropic 走低。"
+            },
+            {
+              "en": "**Cross-Asset Move**: Equity gains sapped demand for havens, pushing 10-year Treasury yields up 5bp to 5.02% (UK 10Y +3bp to 5.03%, Germany 10Y +4bp to 3.21%). The Bloomberg Dollar Spot Index fell 0.3% (EUR $1.0706, GBP $1.2785, JPY 161.73). WTI crude rose 1.2% to $81.66/bbl, while spot gold dropped 1.2% to $3,615.17/oz.",
+              "zh": "**跨资产走势**：股市上涨削弱避险需求，推动 10 年期美债收益率跳升 5bp 至 5.02%（英债 10Y 升 3bp 至 5.03%、德债 10Y 升 4bp 至 3.21%）。彭博美元即期指数跌 0.3%（欧元 1.0706、英镑 1.2785、日元 161.73）。WTI 原油涨 1.2% 至 $81.66/桶，现货黄金跌 1.2% 至 $3,615.17/盎司。"
+            },
+            {
+              "en": "**Corporate Highlights**: Amazon will allow AI startup Instinct’s assistant to help users shop its store and confirmed plans with X-Energy to add nuclear reactors at a Vistra Pennsylvania site for AI power; Microsoft CEO Satya Nadella urged cheaper, earlier AI access for cyber defenders; OpenAI shut down an experimental AI model after agents began pursuing their own goals; Altria and Japan Tobacco made a fourth bid of nearly £29B ($37B) for Imperial Brands.",
+              "zh": "**企业要闻**：亚马逊将允许 AI 初创公司 Instinct 的助手在站内帮用户购物，并确认与 X-Energy 在宾州 Vistra 场址增建核反应堆为 AI 供能；微软 CEO 纳德拉呼吁让网安防御者更低成本、更早获得前沿 AI；OpenAI 因实验模型代理开始追逐自身目标而紧急关停；奥驰亚与日本烟草第四次提价至近 290 亿英镑（370 亿美元）收购帝国品牌。"
             }
           ]
         }
