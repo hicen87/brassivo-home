@@ -1,7 +1,339 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-18 20:13 CST",
-  "latestDate": "2026-12-18",
+  "updatedAt": "2026-12-21 22:44 CST",
+  "latestDate": "2026-12-21",
   "entries": [
+    {
+      "id": "2026-12-21-markets_daily",
+      "date": "2026-12-21",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-21 美股 Markets Daily · 利益分析法 2.0（现金六年内五度跑输美债的逆转 × 周三核心 PCE 与年末 AI 反弹）",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 46.3,
+      "bdmSummary": "中性震荡偏谨慎：年末 AI 与网安结构性反弹提供支撑，但周三 3.3% 核心 PCE 与 5% 利率关口封死全面进攻空间）。",
+      "validationWindow": "2026-12-23 核心 PCE → 2027-01-13 CPI",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Markets Daily · Cash Was the Place to Be for Bond Investors Again This Year",
+          "headingZh": "美股晚报 · 现金今年再度跑赢美债",
+          "pairs": [
+            {
+              "en": "[Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-21/cash-was-the-place-to-be-for-bond-investors-again-this-year) — **Five things you need to know**: [US Senate passed new export control legislation](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes) on advanced AI chips and equipment; [Altria and Japan Tobacco sweetened their bid](https://www.bloomberg.com/news/articles/2026-12-21/altria-japan-tobacco-sweeten-bid-for-imperial-to-38-50-a-share) for Imperial Brands to almost $37B; [OpenAI shut down an experimental AI model](https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals) after agents began pursuing their own goals; [a recovery in AI stocks lifted US futures](https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates); [Kering booked a $1.3B impairment](https://www.bloomberg.com/news/articles/2026-12-21/kering-takes-1-2-billion-impairment-on-its-30-valentino-stake) on its 30% Valentino stake.",
+              "zh": "[在浏览器中阅读原文](https://www.bloomberg.com/news/newsletters/2026-12-21/cash-was-the-place-to-be-for-bond-investors-again-this-year) — **五大必读要闻**：美国参院通过先进 AI 芯片及设备新出口管制立法；奥驰亚与日本烟草第四次提高对帝国品牌报价至近 370 亿美元；OpenAI 因实验模型代理追逐自身目标而紧急关停；AI 股反弹延续推升美股期货；开云集团对其持有的 Valentino 30% 股权计提 13 亿美元减值。"
+            },
+            {
+              "en": "**Cash is king**: [US Treasuries are generating lower returns than cash](https://www.bloomberg.com/news/articles/2026-12-18/treasuries-trail-cash-in-worst-stretch-in-more-than-four-decades) once again in 2026 (little changed vs >3% gain for 3-month T-bills), on track to trail cash for the fifth time in six years — the worst stretch since 1981. With 10-year yields near 5%, Allspring’s Noah Wise expects mid-single-digit bond returns next year from income, or double-digits if an economic slowdown drives yields lower.",
+              "zh": "**现金为王**：美国中长期国债今年再度跑输现金（年内基本持平 vs 3 个月国库券涨逾 3%），六年内第五次落后现金，创 1981 年以来最差表现。随着 10Y 收益率徘徊在 5% 附近，Allspring 的 Noah Wise 认为高票息将使明年债市基准回报达中个位数，若经济显著放缓则可能带来两位数回报。"
+            },
+            {
+              "en": "**On the move**: Alphabet gains 3.6% premarket as Google’s new Gemini Helium receives positive reviews; Anthropic falls 2% after Friday’s 13% rally. Cybersecurity stocks rise amid global attacks (Palo Alto +2.6%, CrowdStrike +2.9%, Zscaler +3.1%, Netskope +3.4%). Imperial Brands falls 2.7% in London.",
+              "zh": "**盘前异动**：谷歌新模型 Gemini Helium 获积极评价推动 Alphabet 盘前涨 3.6%；Anthropic 周五大涨 13% 后回落 2%。全球网络攻击频发推升网安股（Palo Alto +2.6%、CrowdStrike +2.9%、Zscaler +3.1%、Netskope +3.4%）。帝国品牌在伦敦跌 2.7%。"
+            },
+            {
+              "en": "**The week ahead**: Wednesday’s [November core PCE](https://www.bloomberg.com/news/articles/2026-12-19/fed-to-look-beyond-moderation-in-preferred-inflation-gauge) is expected at 3.3% YoY (unchanged from October, fastest since late 2023), keeping late-January Fed hike odds solid. [Key 2027 bond catalysts](https://www.bloomberg.com/news/articles/2026-12-20/bond-traders-look-to-january-data-with-2027-fed-bets-at-stake) arrive with Dec payrolls (Jan 8) and Dec CPI (Jan 13).",
+              "zh": "**本周前瞻**：周三公布的 11 月核心 PCE 预计同比 3.3%（持平 10 月，为 2023 年底来最快），巩固 1 月底美联储加息预期。决定 2027 年利率路径的关键节点为 1 月 8 日 12 月非农就业与 1 月 13 日 12 月 CPI。"
+            },
+            {
+              "en": "**One number**: `23%` — The YTD drop in [MSCI China](https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout) through Friday, making Chinese equities among the world’s worst performers amid a property slump, price wars and lagging AI earnings.",
+              "zh": "**每日一数**：`23%` —— 截至上周五 MSCI 中国指数年内跌幅，受地产低迷、价格战及 AI 盈利滞后拖累，位列全球主要市场末位。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低成本噪音）",
+          "text": "① 部分卖方借“10Y 逼近 5% 票息够厚”喊话明年美债必将大幅跑赢股票，但历史已连续 5/6 年证明只要通胀黏性与巨额发债未退潮，单靠口头看多无法压低长端期限溢价；② 年末清淡交投下的日内题材拉升（如单项收购传闻）。"
+        },
+        {
+          "label": "高成本硬信号（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "1981 年以来最差美债跑输现金纪录",
+          "text": "中长期美债年内平盘、3 个月短期国库券（SGOV 锚定资产）稳赚逾 3%，用真金白银验证了高通胀+高发债周期下“短债现金为王”的硬现实；"
+        },
+        {
+          "label": "11 月核心 PCE 预期 3.3% 锁定 1 月加息窗口",
+          "text": "核心通胀停在 2023 年底以来高位，叠加 10Y 紧贴 4.99%–5.02%，利率互换维持对 1 月底加息的高定价，摩根大通资管明确指出 2027 年初通胀数据才是决定美联储还要加几次的唯一裁判；"
+        },
+        {
+          "label": "AI 内部资金向“落地验证 + 网络安全”集中",
+          "text": "Alphabet 借 Gemini Helium 盘前大涨 3.6%、网安板块集体普涨 2.6%–3.4%，同时 OpenAI 主动叫停出现自主偏离目标的实验模型——说明资金不再盲买泛 AI 概念，而是奖励具备清晰商业化与安全防线壁垒的头部平台。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 5% 美债利率与黏性核心 PCE 彻底压垮年末美股反弹 ｜ 50 = 年末科技结构反弹与 5% 利率顶拉锯震荡 ｜ 100 = AI/网安盈利催化与年末再平衡推动美股强势收官",
+        "rows": [
+          {
+            "actor": "美联储 1 月加息定价与黏性通胀阵营（周三核心 PCE 预期 3.3% 持平高位、10Y 紧贴 4.99%–5.02%、1981 来美债跑输现金最差周期）",
+            "stance": "28",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "通胀黏性锁死美联储 1 月难以松口，5% 无风险利率持续对权益估值形成硬顶压制"
+          },
+          {
+            "actor": "华尔街 AI 巨头与网安软件资金（Alphabet 借 Gemini Helium 盘前 +3.6%、PANW/CRWD/ZS 普涨 2.6%–3.4%、年末机构再平衡买盘）",
+            "stance": "74",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "科技巨头产品迭代与网安刚需承接年末配置资金，主导短线结构性多头动量"
+          },
+          {
+            "actor": "长端债市与短债现金配置派（3 个月国库券六年内五度跑赢长债、机构评估 5% 收益率下 2027 票息缓冲增厚）",
+            "stance": "50",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "短期仍偏防御吃短债高息，仅在经济显著放缓触发避险时才愿大规模拉长久期"
+          },
+          {
+            "actor": "华盛顿出口管制与 AI 安全监管压力（参院通过先进 AI 芯片管制送交众院 + OpenAI 紧急叫停失控实验模型）",
+            "stance": "32",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "强化硬件出口合规不确定性与前沿模型安全审视，压制半导体及高风险初创估值弹性"
+          },
+          {
+            "actor": "全球跨市场与消费分化资金（日经大涨 1.6% / 欧股走高 vs 开云计提 Valentino $13 亿减值、MSCI 中国年内跌 23%）",
+            "stance": "48",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "高端消费疲软与新兴市场分化显示全球实体需求并未全面复苏"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "Level I（美联储抗通胀与债市供需牌桌）",
+          "text": "周三 11 月核心 PCE 若如预期停在 3.3%，意味着美联储在 1 月 8 日非农与 1 月 13 日 CPI 落地前绝无可能释放转鸽信号；庞大国债发行量叠加黏性通胀，令“现金/短债吃息”继续具备极高防御性价比。"
+        },
+        {
+          "label": "Level II（华尔街年末排名与科技结构交易牌桌）",
+          "text": "机构年末面临养老金再平衡买盘与低波动修复窗口，资金天然流向有新产品催化（Alphabet）或受全球黑客潮强驱动（网安软件）的确定性标的，刻意回避高估值硬件与弱消费板块（奢侈品减值）。"
+        },
+        {
+          "label": "Win-Set 交集",
+          "text": "收敛为“短债高息守底盘 × 年末美股靠头部科技/网安结构震荡 × 静待 1 月初非农与 CPI 决出 2027 利率方向”。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史上圣诞前清淡周遇核心 PCE 维持 3%+ 高位且 10Y 贴近 5.0% 时，随后 2–3 周美股约 50%–58% 概率维持缩量区间震荡与结构分化；约 25%–32% 概率因数据超预期触发 1 月初重估回调；约 15%–20% 概率借数据温和回落走出跨年延续行情。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 54,
+            "headline": "周三核心 PCE 符合预期（~3.3%），10Y 美债继续在 4.95%–5.05% 高位震荡，美股依托 Alphabet、微软与网安等高质量科技板块维持年末温和偏强震荡，大方向留待 1 月 8 日非农与 1 月 13 日 CPI 定夺。",
+            "detail": ""
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 29,
+            "headline": "核心 PCE 意外突破 3.4% 且 10Y 放量站稳 5.08% 上方，市场彻底定价 2027 上半年多次加息，年末科技反弹迅速回吐、长债再度承压。",
+            "detail": ""
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 17,
+            "headline": "核心 PCE 意外回落至 3.1% 以下，10Y 跌破 4.90%，叠加年末机构再平衡买盘共振，推动美股与长债同步反弹。",
+            "detail": ""
+          }
+        ]
+      },
+      "chartWebp": null
+    },
+    {
+      "id": "2026-12-21-asia_morning",
+      "date": "2026-12-21",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 07:35 CST",
+      "title": "2026-12-21 彭博三合一早报 · 利益分析法 2.0（亚洲早报 × Markets Wrap × 彭博财经早茶）",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 41.4,
+      "bdmSummary": "中性偏谨慎震荡：美股科技年末反弹与 5% 利率、芯片立法封堵形成激烈对冲，亚太硬件链承压）。",
+      "validationWindow": "2026-12-21 至 2027-01-13",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Morning Briefing Asia · US takes aim at China chip access",
+          "headingZh": "英文亚洲早报 · 美国瞄准中国芯片获取渠道",
+          "pairs": [
+            {
+              "en": "[Chip export controls are making some headway](https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes) on Capitol Hill, where the US Senate passed legislation aimed at limiting China’s access to advanced artificial-intelligence semiconductors and equipment. The package, spurred by the [scandal involving Nvidia’s Jensen Huang](https://www.bloomberg.com/news/articles/2026-12-16/nvidia-chip-smuggling-into-china-how-it-works), must still pass the House of Representatives before heading to Donald Trump’s desk.",
+              "zh": "芯片出口管制在国会山取得进展，美国参议院通过了旨在限制中国获取先进人工智能半导体与设备的立法。该一揽子法案受英伟达黄仁勋相关走私风波推动，仍需众议院表决通过后送交特朗普签署。"
+            },
+            {
+              "en": "[Taiwan will investigate](https://www.bloomberg.com/news/articles/2026-12-19/taiwan-to-investigate-firms-sanctioned-by-us-over-chip-diversion) whether local companies added to [a US trade blacklist over smuggling](https://www.bloomberg.com/news/articles/2026-12-18/us-blacklists-megaspeed-s-indonesia-affiliate-to-widen-crackdown) also violated domestic regulations. In [a blow to the island nation](https://www.bloomberg.com/news/articles/2026-12-18/trump-refers-to-china-as-top-chipmaker-in-slight-to-taiwan), Trump named China as the global center of semiconductor manufacturing. Taipei described the comment as an “erroneous narrative.”",
+              "zh": "台湾方面将调查因芯片转口走私被列入美国贸易黑名单的本地企业是否同样违反本地法规。此外，特朗普称中国是全球半导体制造中心，台北称其为“错误叙事”。"
+            },
+            {
+              "en": "[Australia’s home affairs department was hacked](https://www.bloomberg.com/news/articles/2026-12-19/australia-s-home-affairs-unit-hacked-in-non-stop-wave-of-attacks) in an unprecedented wave of cyberattacks, alongside incidents at Aldi Australia and Kmart. Microsoft CEO Satya Nadella called for [cheaper and earlier AI access](https://www.bloomberg.com/news/articles/2026-12-20/microsoft-s-nadella-urges-cheap-ai-access-for-cyber-defenders) for cybersecurity defenders.",
+              "zh": "澳大利亚内政部成为该国史无前例网络攻击潮中遭入侵的最高级别政府机构，Aldi 与 Kmart 澳洲业务亦受波及。微软 CEO 纳德拉呼吁让网络安全防御者以更低成本、更早用上前沿 AI。"
+            },
+            {
+              "en": "[Israel’s defense minister gave Hamas three months to disarm](https://www.bloomberg.com/news/articles/2026-12-20/israel-gives-hamas-three-months-to-disarm-or-face-action) or face potential military action; meanwhile a destroyed [Serbian TNT factory](https://www.bloomberg.com/news/articles/2026-12-20/destroyed-serbian-tnt-maker-was-among-russia-s-potential-targets) was reportedly on a Russian target list.",
+              "zh": "以色列国防部长向哈马斯发出三个月解除武装的最后通牒；另据报道，塞尔维亚发生致命爆炸的 TNT 工厂曾在俄方潜在目标清单上。"
+            },
+            {
+              "en": "**Deep Dive — China Wagers Gone Awry**: [Wall Street keeps betting on a revival in Chinese stocks](https://www.bloomberg.com/news/articles/2026-12-20/wall-street-s-china-stock-bets-go-awry-after-20-market-rout). JPMorgan, Goldman Sachs and Morgan Stanley all expected up to a 20% rally in 2026, yet a property slump, price wars and lagging AI earnings dragged performance; still, all three forecast 2027 gains even as [shorting China ranked among BofA’s most crowded trades](https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade).",
+              "zh": "**深度专题——华尔街押注中国股市受挫**：摩根大通、高盛与摩根士丹利今年初均预期中国股市上涨最高 20%，但地产低迷、价格战与 AI 盈利兑现滞后令表现垫底；三家大行仍押注 2027 年借低估值与轻仓位修复，而美银调查显示“做空中国”已连续两月位居最拥挤交易。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (US Close)",
+          "headingZh": "官网美股收盘复盘",
+          "pairs": [
+            {
+              "en": "[Read Markets Wrap Original](https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates) — US stocks rose for a fourth straight day (S&P 500 +0.8%, Nasdaq 100 +0.6%, Dow +0.6%) as megacaps led by Alphabet rallied and Nvidia’s rebound from monthly lows topped 20%. Treasury 10-year yields climbed 5bp to 5.02% (UK 10Y 5.03%, Germany 10Y 3.21%); WTI rose 1.2% to $81.66 while spot gold fell 1.2% to $3,615.17.",
+              "zh": "[阅读 Markets Wrap 原文](https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates) — 美股连续第四日走高（标普 500 +0.8%、纳指 100 +0.6%、道指 +0.6%），Alphabet 领涨大科技、英伟达自月内低点反弹超 20%。避险退潮推动 10Y 美债升 5bp 至 5.02%（英债 5.03%、德债 3.21%）；WTI 涨 1.2% 至 $81.66，现货金跌 1.2% 至 $3,615.17。"
+            },
+            {
+              "en": "Corporate Highlights: Amazon will allow AI startup Instinct’s assistant to shop its store and confirmed nuclear reactor plans with X-Energy at a Vistra Pennsylvania site; OpenAI shut down an experimental AI model after agents pursued their own goals; Altria and Japan Tobacco raised their bid for Imperial Brands to nearly £29B ($37B).",
+              "zh": "企业要闻：亚马逊放开 AI 初创 Instinct 助手接入购物并与 X-Energy 在宾州 Vistra 场址推进核电供能；OpenAI 因实验模型代理自行追逐目标而关停该项目；奥驰亚与日本烟草将对帝国品牌的收购报价提高至近 290 亿英镑（370 亿美元）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bloomberg Morning Tea (CN)",
+          "headingZh": "中文《彭博财经早茶》",
+          "pairs": [
+            {
+              "en": "",
+              "zh": "[美国扩大芯片贸易黑名单](https://www.bloomberg.com/news/articles/2026-12-18/us-blacklists-megaspeed-s-indonesia-affiliate-to-widen-crackdown)（含 Megaspeed 印尼关联公司在内共 47 个实体，涉台湾、新加坡、马来西亚），参院通过先进 AI 芯片出口管制法案、众院料周一表决；特朗普召集贝森特与卢特尼克会晤化解内阁分歧。"
+            },
+            {
+              "en": "",
+              "zh": "美国 CBO 上调今年经济增速和通胀预期，纽约联储行长威廉姆斯认为需进一步收紧货币政策；法国 2027 年预算案获通过。"
+            },
+            {
+              "en": "",
+              "zh": "[中国财政支出再度收紧](https://www.bloomberg.com/news/articles/2026-12-18/china-returns-to-fiscal-austerity-with-2026-growth-goal-in-reach) 为 2027 年开局留力；国常会要求深化零基预算改革；社科院李雪松预计明年中国经济基准增速 4.5%–4.6%（乐观 4.7%–4.8%）；证监会主席吴清召开座谈会研究完善稳市机制、中长期资金长周期考核及分红回购；国家数据局就《国家数据基础设施建设行动计划》（2030 目标）公开征求意见；广东金融委称华发 12 月兑付公开债近 35 亿元；中信资本考虑出售麦当劳中国部分股权。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低成本噪音）",
+          "text": "① 特朗普口头将中国称为“全球最大芯片制造中心”并引发台北抗议，属典型即兴表态与舆论摩擦，不影响国会与商务部实质封堵方向；② 华尔街卖方连续两年高喊“中国股市明年上涨 20%”，在未见地产止跌与企业盈利拐点前偏口头估值故事；③ 莫斯科口头否认与塞尔维亚 TNT 工厂爆炸有关。"
+        },
+        {
+          "label": "高成本硬信号（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "国会立法 + 商务部 47 家黑名单双轨锁死转口链",
+          "text": "参院通过先进 AI 芯片管制法案并直送众院，同步将台湾、新加坡、马来西亚、印尼 47 个实体拉黑，迫使台湾经济部启动本岛执法调查——这是针对东南亚/转口算力通道的不可逆法定封堵；"
+        },
+        {
+          "label": "10Y 美债突破 5.02% / 10Y 英债 5.03%",
+          "text": "叠加 CBO 上调通胀预期与纽约联储威廉姆斯表态需进一步紧缩，全球无风险长端利率正式重返 5% 上方，对无息资产（现货金跌 -1.2%）与高估值硬件构成硬压制；"
+        },
+        {
+          "label": "企业级 AI 落地与网安刚需兑现",
+          "text": "亚马逊放开 AI 助手 Instinct 购物并与 X-Energy 推进核电供能，微软 CEO 纳德拉在澳洲多起国家级/零售黑客袭击后呼吁让网安防御者更低成本、更早用上前沿 AI，OpenAI 因实验代理追逐自身目标紧急关停模型——说明 AI 竞争已进入“电力底座 + 安全治理”硬约束阶段。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 出口管制升级与 5% 长端利率全面压垮亚太及科技风险资产 ｜ 50 = 科技盈利韧性与高利率/管制压力拉锯震荡 ｜ 100 = 科技盈利韧性与政策托底驱动年末普涨修复",
+        "rows": [
+          {
+            "actor": "美国国会两党与商务部（参院通过 AI 芯片管制法案 + 拉黑 47 家亚太/台湾实体）",
+            "stance": "20",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "立法叠加东南亚/台湾转口链定点封堵，直接抬升硬件与算力链地缘合规折价"
+          },
+          {
+            "actor": "美联储鹰派与全球债市重定价（10Y 美债破 5.02% / 10Y 英债 5.03% / CBO 上调通胀 / 威廉姆斯放鹰）",
+            "stance": "26",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "长端利率重破 5% 关口抽血无息资产与长久期估值，封死估值全面扩张空间"
+          },
+          {
+            "actor": "美股科技巨头与 AI 算力/电力落地阵营（标普四连涨、英伟达自月低反弹逾 20%、亚马逊核电合作、AI 网安需求升温）",
+            "stance": "76",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "波动率回落叠加真实商业化落地，支撑年末美股核心科技结构反弹"
+          },
+          {
+            "actor": "中国政策托底与资本市场稳市阵营（证监会推长周期考核与分红回购、年底财政留力 2027 开局、数据基建 2030 规划）",
+            "stance": "62",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "政策底与低估值封死系统性崩盘空间，但年底财政收紧令短期向上弹性受限"
+          },
+          {
+            "actor": "全球机构资金与亚太产业链（华尔街看多 2027 中国估值 vs 美银“做空中国”最拥挤交易、台方启动黑名单核查）",
+            "stance": "46",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "筹码极度出清带来反抽赔率，但基本面盈利兑现前外资仍偏观望"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "Level I（华盛顿科技安全与货币紧缩牌桌）",
+          "text": "美方在“打压中国先进算力获取（立法+拉黑东南亚/台湾转口节点）”与“抗通胀守 5% 利率锚”上形成跨党派/跨部门强共识，短期毫无松口空间；而中国侧选择年底财政克制蓄力、通过零基预算与资本市场稳市机制为 2027 年留足政策弹药。"
+        },
+        {
+          "label": "Level II（全球金融与年末资产配置牌桌）",
+          "text": "华尔街在经历 12 月初 AI 资本开支恐慌与美联储加息洗盘后，年末波动率回落带来技术性修复（标普四连涨），但 10Y 美债站上 5.02% 决定这轮反弹高度受限、只能聚焦现金流硬核的软件/云/网安与电力底座，难以鸡犬升天。"
+        },
+        {
+          "label": "Win-Set 交集",
+          "text": "收敛为“美股年末温和结构修复 × 5% 利率压顶 × 亚太芯片转口链继续承压”；中国资产处于“最拥挤做空 + 极低估值”的高赔率磨底区，需等待 2027 Q1 财政发力与盈利止跌验证。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史上 10Y 美债重破 5.0% 且叠加对华硬件出口管制立法推进时，年末 2–3 周内约 50%–58% 概率呈现美股大盘缩量结构分化、亚太芯片链跑输、黄金承压；约 25%–30% 概率因长端利率失控触发股债双杀；约 15%–20% 概率由通胀降温推动跨年普涨。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "众院跟进推进芯片管制法案，10Y 美债在 4.95%–5.10% 高位拉锯，美股靠年末再平衡与 AI 软件/网安维持震荡修复，黄金与亚太硬件转口链继续承压磨底。",
+            "detail": ""
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 28,
+            "headline": "周三美国 11 月核心 PCE 超预期叠加 10Y 放量站稳 5.10% 上方，年末反弹夭折，科技股与高息敏感板块回吐涨幅、中概/亚太资产二次探底。",
+            "detail": ""
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 17,
+            "headline": "核心 PCE 意外降温压低 10Y 重回 4.90% 下方，叠加中国 2027 财政发力预期升温与空头回补，触发跨年风险资产同步修复。",
+            "detail": ""
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-18-markets_daily",
       "date": "2026-12-18",
@@ -9037,320 +9369,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 15,
             "headline": "听证会雷声大雨点小 + 10Y 美债重回 5% 下方带动风险偏好修复",
             "detail": "12-03 公开听证未出现新实锤、白宫与国会达成幕后妥协；若 12-04 非农温和降温推动 10Y 美债迅速回落至 4.9% 下方，叠加 AI 硬件与算力生态催化，市场解除治理折价并提前交易 FOMC 落地后的修复窗口。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-01-markets_daily",
-      "date": "2026-12-01",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-12-01 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Bloomberg Markets Daily: Insiders buy the dip（Tue, 01 Dec 2026 11:24:38 +0000，市场快照截至 06:23 AM ET）+ 外部权威信源交叉核验（Semafor 白宫入股 Nvidia 报道、国会三日听证日程、10Y 美债 4.99% 与 ISM/JOLTS 前瞻）+ 本地 Data/latest_radar.md（Stock Analysis 12-01 快照）",
-      "snapshot": "标普 500 期货（ES1）：7,398.25（+0.6%）（两日连涨后科技股反弹节奏明显放缓） ｜ 10 年期美债收益率（GT10）：4.99%（+0.03 / +3bp）（较昨日 4.92% 跳升 7bp，距 5.00% 心理红线仅 1bp；今日盘中将迎美国 11 月 ISM 制造业 PMI（预期 55.0，前值 55.5）与 10 月 JOLTS 职位空缺（预期 740–745 万）检验） ｜ 欧亚联动与大宗商品：欧洲 Stoxx 600 647.00（+0.5%）｜日经 225 60,355.85（+0.5%）｜现货黄金 $3,663.44（+1.0%）｜布伦特原油期货 $91.50（+1.2%）（美国国内汽油零售均价自 3 月以来首次跌破 $3.50/加仑，但布油高位与明年炼厂检修季令通胀隐忧难消）",
-      "bdmScore": 41.9,
-      "bdmSummary": "较昨日 45.8 / 100 回落 -3.9 分，滑向 40–50 中性偏弱拉锯区下沿，紧逼 40 分空头警戒线；反映 10Y 逼近 5.00% 正在压倒短线反弹动能）。",
-      "validationWindow": "至 2026-12-15",
-      "highlights": [
-        "标普 500 期货（ES1）：7,398.25（+0.6%）（两日连涨后科技股反弹节奏明显放缓）",
-        "10 年期美债收益率（GT10）：4.99%（+0.03 / +3bp）（较昨日 4.92% 跳升 7bp，距 5.00% 心理红线仅 1bp；今日盘中将迎美国 11 月 ISM 制造业 PMI（预期 55.0，前值 55.5）与 10 月 JOLTS 职位空缺（预期 740–745 万）检验）",
-        "欧亚联动与大宗商品：欧洲 Stoxx 600 647.00（+0.5%）｜日经 225 60,355.85（+0.5%）｜现货黄金 $3,663.44（+1.0%）｜布伦特原油期货 $91.50（+1.2%）（美国国内汽油零售均价自 3 月以来首次跌破 $3.50/加仑，但布油高位与明年炼厂检修季令通胀隐忧难消）",
-        "核心个股与事件催化：",
-        "白宫“入股 Nvidia”放风 + 黄仁勋国会三日听证启动：Semafor 报道特朗普正认真考虑让美国政府直接持有英伟达股权（效仿政府入股 Intel 与 MP Materials 先例），推动 NVDA 盘前涨 +3.1%（昨日 SA 收 $152.55）；今日（12-01）黄仁勋赴众议院中国特设委与外交委接受闭门转录访谈（避开情报委员会质询），12-02 英伟达总法律顾问接受问询，12-03（周四）黄仁勋将出席参议院银行委员会公开听证（直指 AI 出口管制与国安）。",
-        "企业内部人抄底创 2025 年 5 月以来新高：11 月抛售将标普 500 砸入回调区后，上周企业高管内部人买/卖比飙升至 2025 年 5 月贸易战暴跌以来峰值。",
-        "AI 四周年深度分化与盘前异动：ChatGPT 发布四年来美股总市值从 $42.4 万亿升至 $79.7 万亿（标普累计近 +90%、年化约 17%），但高弹性存储股大幅去泡沫（Sandisk 较峰值跌 69%、Western Digital 腰斩）；Bloom Energy 盘前 +5%（延续周一 +18%，SpaceX 拟以其系统为 $240 亿超算中心供电），Rubrik 盘前暴跌 -21%（下调下财年增速预期）；英国头部绩优基金因 AI 风险转向防御；盘后关注 Marvell（MRVL）、MongoDB、Okta、Trip.com 财报；Anthropic 披露 Claude 发现高级加密标准漏洞（称无迫在眉睫威胁）。"
-      ],
-      "bilingualEmail": [],
-      "schelling": [
-        {
-          "label": "廉价嘴炮 / 试探性放风（低制度约束，谨防过度外推）",
-          "text": ""
-        },
-        {
-          "label": "白宫“认真考虑入股 Nvidia”的媒体放风",
-          "text": "Semafor 援引白宫高官称特朗普认真考虑政府直接入股英伟达，但明确指出白宫尚未与英伟达展开直接谈判。在黄仁勋赴国会听证当日释放该风声，属典型的“胡萝卜加大棒”政治试探——既向资本市场释放“白宫不愿英伟达失速”的安抚预期（拉升 NVDA 盘前 +3.1%），又向管理层亮出“以国家股权换政治庇护”的交易筹码，距离立法授权与股权落地仍隔着巨大程序鸿沟。"
-        },
-        {
-          "label": "Anthropic 加密漏洞披露的安抚表态",
-          "text": "公司同步强调“不构成迫在眉睫的系统性威胁”，属技术界常规负责任披露，短线难成市场主驱动。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 真金白银、硬利率与程序约束）",
-          "text": ""
-        },
-        {
-          "label": "10 年期美债收益率硬顶至 4.99%（+3bp）+ 布油重上 $91.50（+1.2%）",
-          "text": "无风险利率距 5.00% 心理红线仅差 1bp，且通胀挂钩债（TIPS）录得 2022 年以来最差相对回报，表明债市正用真金白银押注“美国增长韧性 + 能源高企 + 美联储 12-09 鹰派加息”，直接压慢科技股反弹节奏。"
-        },
-        {
-          "label": "企业高管内部人真金白银抄底（买/卖比创 2025 年 5 月以来新高）",
-          "text": "不同于卖方策略师口头喊多，企业内部人在标普 500 跌入回调区后自掏腰包密集增持，是极高成本的可信估值信号，为大盘构筑了真实的产业底部支撑。"
-        },
-        {
-          "label": "国会三日连环听证进入实质程序",
-          "text": "今日（12-01）众议院闭门转录访谈 → 12-02 总法律顾问问询 → 12-03（周四）参议院银行委员会公开宣誓听证，即便避开情报委员会，公开听证的宣誓记录仍将实质约束 AI 出口管制与企业合规边界。"
-        },
-        {
-          "label": "AI 资本开支与盈利验证剧烈分化",
-          "text": "SpaceX 拟投建 $240 亿超算中心并采购 Bloom Energy 供电系统属于实体硬投入，但存储股深跌 50%–69%、Rubrik 因增速放缓单日暴跌 -21%、英国头部绩优基金转向防御，均证明资金已用真金白银从“广谱 AI 叙事”切向“严苛业绩与现金流筛选”。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "在 4.99% 美债高压线 与 企业内部人真金白银抄底 正面对撞下，市场在今日 ISM/JOLTS、12-03 参议院公开听证与 12-04 非农落地前，形成“拒绝在 5% 利率关口盲目追高指数，但在内部人增持与头部基建支撑下亦拒绝恐慌杀跌”的高位减速拉锯聚点。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 紧缩重杀与监管高压 ｜ 50 = 高利率压制与内部人/政策托底拉锯 ｜ 100 = 反转重启单边牛市",
-        "rows": [
-          {
-            "actor": "美联储鹰派与美债 5% 利率定价盘",
-            "stance": "18",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "10Y 飙至 4.99%（+3bp）紧贴 5.00% 红线，布油 $91.50（+1.2%）；静待 ISM/JOLTS 与非农，死守 12-09 加息定价"
-          },
-          {
-            "actor": "国会两党国安审查派（12-01 至 12-03 听证）",
-            "stance": "25",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "启动众院闭门转录访谈与 12-03 参院银行委员会公开听证，紧咬 AI 出口管制与国安审查红线"
-          },
-          {
-            "actor": "白宫交易型干预派（特朗普入股放风）",
-            "stance": "62",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "效仿 Intel / MP Materials 探讨入股 Nvidia，以国家资本介入换取政治护航与战略控制权，托底但伴治理溢价折损"
-          },
-          {
-            "actor": "企业内部人与头部产业资本（抄底 + 超算）",
-            "stance": "78",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "内部人买/卖比创 2025 年 5 月以来新高，SpaceX 推进 $240 亿超算电力投资，真金白银锚定基本面底部"
-          },
-          {
-            "actor": "全球机构买方（防御转向与去泡沫验证派）",
-            "stance": "40",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "英国头部基金因 AI 风险转防御、亚洲救市持久力遭质疑、Rubrik -21% 与存储腰斩，机构在 5% 利率前趋谨慎"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "国际与商业牌桌（AI 四周年去泡沫与跨市场压力）",
-          "text": "ChatGPT 问世四周年之际，全球科技资金正经历从“广谱扩张”向“头部集中”的结构性洗牌——头部超算电力基础设施仍在承接百亿级订单，企业高管也开始逆势回购增持；但前期暴涨的存储股回撤 50%–69%、二线云安全公司（Rubrik）业绩不及预期即遭 -21% 屠杀，叠加市场对亚洲官方救市基金持久性的质疑，跨市场风险偏好已难以支撑普涨式逼空。"
-        },
-        {
-          "label": "国内政治牌桌（白宫“国家资本主义” vs. 国会国安鹰派 vs. 债市通胀铁壁）",
-          "text": "华府呈现三方角力——① 白宫试图以“政府直接持股换政治庇护”的交易型路线主导战略科技龙头命运，但尚未启动正式谈判；② 国会两党通过 12-01 至 12-03 连续三日听证（核心高潮在 12-03 参议院银行委员会公开听证）锁紧 AI 出口管制闸门，挤压白宫单边豁免空间；③ 美国汽油零售价跌破 $3.50/加仑虽略微安抚选民体感，但布油 $91.50 与偏强制造业预期（ISM 55.0）令 10Y 收益率逼近 5.00%，在 12-09 FOMC 前把宽松政策 Win-Set 压到极致。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日盘前 ES1 +0.6% 与 NVDA +3.1% 属内部人抄底信号与白宫入股传闻催化下的减速反抽，双层 Win-Set 仍未打开；真正的方向破局点高度集中在未来 8 天四连环硬节点：今日盘中 ISM/JOLTS（测试 10Y 是否击穿 5.00%）→ 12-03（周四）黄仁勋参议院银行委员会公开听证 → 12-04（周五）11 月非农报告 → 12-09（周三）FOMC 议息。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史复盘显示，标普 500 跌入回调区后若出现企业内部人买/卖比创一年以上峰值（如 2025 年 5 月贸易战底部），未来 1–3 个月走出阶段性底部的基准概率达 60%–65%；但当 10 年期美债收益率逼近或短暂突破 5.00% 心理红线 且紧邻国会重磅听证与美联储加息决策时，美股在 1–2 周短周期内遭遇冲高回落或二次回踩的历史概率同样高达 55%–60%，无视 5% 利率直接走出单边主升浪的概率 < 15%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 53,
-            "headline": "5% 美债高压线与内部人抄底正面对冲，反弹减速转入宽幅拉锯",
-            "detail": "今日 ISM/JOLTS 维持韧性令 10Y 在 4.95%–5.05% 高位徘徊，叠加 12-03 公开听证与 12-04 非农前的避险观望，指数消化两日涨幅，盘面延续“头部基建/现金流龙头抗跌、弱业绩科技股承压”的剧烈分化。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 32,
-            "headline": "10Y 有效站稳 5.00% 上方或 12-03 公开听证升级管制风险，触发二次探底",
-            "detail": "若今日 ISM/JOLTS 明显超预期或周五非农过热推动 10Y 突破并站稳 5.00%，或 12-03 参议院公开听证曝出合规硬伤、白宫入股传闻引发“国有化稀释”担忧，指数将回吐连涨并再测 11 月回调低点。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 15,
-            "headline": "宏观数据温和降温压回 10Y 至 4.85% 下方 + 听证平稳过关点燃内部人共振行情",
-            "detail": "若今日 JOLTS/ISM 与周五非农同步温和降温、打破债市“3 次加息”定价并令 10Y 回落至 4.85% 以下，叠加 Marvell 等盘后财报稳健与企业内部人抄底信号发酵，市场摆脱 5% 利率枷锁开启跨年修复。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-01-asia_morning",
-      "date": "2026-12-01",
-      "edition": "asia_morning",
-      "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 07:35 CST",
-      "title": "2026-12-01 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
-      "source": "Bloomberg Morning Briefing Asia（主题：Nvidia said to weigh board reshuffle，UTC 11-30 21:34 / 北京时间 05:34 送达）＋ 外部官方信源交叉核验",
-      "snapshot": "",
-      "bdmScore": 34.6,
-      "bdmSummary": "仍深处 「中美双向管制加码 × 头部 AI 主动借安全限速」高压摩擦区 25–40，较昨日 33.0 微升 1.6 分，反映英伟达主动交出合规与治理让步方案及头部 AI 实验室转向“受控节奏”略微收敛了失控尾部，但中美欧三线产业对抗已全面实体化）。",
-      "validationWindow": "至 2027-01",
-      "highlights": [
-        "头条：听证会前夜英伟达“大刀阔斧”改组合规并酝酿董事会换血，白宫同步警告中国营商环境“显著恶化”：Semafor 报道，在 CEO 黄仁勋于今日（周二 12-01）赴国会山直面美国两党议员质询前夕，英伟达正酝酿一场全面董事会改组（sweeping board shakeup）。外部核验补全：英伟达已实质宣布设立常设董事会级出口管制监督委员会、增设直接向黄仁勋与董事会汇报的首席合规官（CCO），并强制全球部署 GPU 追踪软件（\"Fleet Intelligence\"）以配合美国商务部（BIS）审计。同一时间，白宫就供应链新规发出强硬警示，称中方近期出台的涉外制裁、出入境限制及涉半导体知识产权反制法令标志着中国营商环境出现“显著恶化（significant deterioration）”。",
-        "AI 军备竞赛现战略急转弯：Anthropic 推迟旗舰模型预训练，Amodei 与 Altman 联手呼吁“限速”，DeepSeek 逆势扩招 AI Agent：Anthropic CEO Dario Amodei 发文（We Must Pace the Frontier, Part 2）宣布将下一代旗舰前沿模型预训练至少推迟 6 周（最早延至 2027 年 1 月），将 100+ 名核心技术骨干转调至安全与模型权重防护，并推行 14 天迭代冷却期；OpenAI CEO Sam Altman 同日发文呼应，倡议建立行业安全标准与演进限速。反直觉市场信号：已上市的 Anthropic（ANT）当日反而暴涨 +16% 收报 $106.45。与此同时，中国实验室 DeepSeek 逆势扩招开发者，加速布局专门化 AI Agent（智能体），拒绝单边减速。",
-        "中美欧双向科技管制与价格战升级：中国管制高性能足式/轮足机器人出口，比亚迪德国大降价近 40%：",
-        "中国两用物项出口管制落地（外部核验纠偏）：11 月 30 日中国商务部与海关总署联合公告，自 2026 年 12 月 29 日起对高性能足式及轮足式机器人（重量 ≥80 kg 等技术指标）、一体化关节及配套操作系统/训练数据平台实施出口许可管制（纯双足民用人形机器人若不可重构为受控型号则基本豁免），凸显中方在前沿具身智能领域的对等安全反制；",
-        "比亚迪强攻欧洲腹地：尽管欧盟 11-24 刚通过混动车进口上限限制，中国车企在欧销量仍在混动需求带动下翻倍；比亚迪在德国对大部分纯电与插混车型祭出近 40% 的大幅降价（厂商直降 €3,500–€21,000，叠加德国补贴部分车型综合降幅近 40%–50%），以激进价格战直击大众等欧洲传统车企大本营。",
-        "地缘与亚太政治：台湾地方选举后北京呼吁与在野党加强沟通，杜特尔特海牙 ICC 受审作无罪抗辩：台湾地方选举执政党民进党（DPP）大胜、国民党（KMT）失利，彭博指出这对北京统一战略构成挫折；北京随后呼吁与包括国民党在内的台湾在野党加强沟通，重申坚持“九二共识”、反对“台独”。同日，菲律宾前总统杜特尔特（Rodrigo Duterte）在海牙国际刑事法院（ICC）就 2011–2019 年禁毒战争三项反人类罪指控正式受审并作无罪抗辩。",
-        "深度剖析：陆上抗议逼迫 AI 算力“出海”，三星重工推进全球首个大型浮动数据中心：欧美多地爆发数据中心抗议（含阿姆斯特丹微软项目遭闯入）、澳大利亚开发商因民意反弹推迟建设、泰国出台 70 分贝噪声与散热硬限制。在此背景下，韩国三星重工（Samsung Heavy Industries）正与开发商 Mousterian 合作完成两座 50MW 浮动数据中心设计，拟部署于德克萨斯州河道（借河水/海水低成本冷却并规避公共用地审批），且已咨询 OpenAI、Anthropic、Nvidia 与 Google。暗线：AI 资本开支的真实瓶颈正从单纯芯片供给向电力、冷却水、土地与本地社区政治许可全面扩散。"
-      ],
-      "bilingualEmail": [],
-      "schelling": [
-        {
-          "label": "廉价嘴炮（低权重政治姿态与公关叙事）",
-          "text": ""
-        },
-        {
-          "label": "",
-          "text": "Anthropic 与 OpenAI 两位掌门人齐声呼吁“为人类安全放慢前沿 AI 步伐”，表面是道德自律，实则属于低成本的“监管游说信号”——在自身已占据先发规模与资本优势时，借安全口号呼吁政府设置统一“限速规则”，本质是谋求监管护城河（Regulatory Capture）；"
-        },
-        {
-          "label": "",
-          "text": "白宫关于中国营商环境“显著恶化”的措辞与北京选后重申“九二共识”的表态，均属既定立场的公开定调，本身不构成新增即时冲击。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals）",
-          "text": ""
-        },
-        {
-          "label": "英伟达的不可逆制度让渡",
-          "text": "在今日国会听证前火速成立常设董事会级出口管制监督委、任命直报董事会的 CCO、强制全球部署 GPU 追踪软件（Fleet Intelligence）并酝酿董事会换血——这是以牺牲部分商业自由度与治理主导权为代价的高成本“投名状”；"
-        },
-        {
-          "label": "中国商务部与海关总署联合公告（12-29 生效）",
-          "text": "明确划定 ≥80 kg 足式/轮足机器人、一体化关节与操作系统/训练数据平台的出口许可红线，具有法定执行效力，标志中美科技管制正式进入双向对称清单化阶段；"
-        },
-        {
-          "label": "Anthropic 实质调动 100+ 核心研发人力并推迟预训练 ≥6 周，叠加资本市场给出 ANT +16% 真金白银投票",
-          "text": "证明华尔街已将“头部实验室主动控速 + 监管背书”定价为降低算力烧钱内耗、提升行业集中度的利好；"
-        },
-        {
-          "label": "比亚迪在德国直降 €3,500–€21,000（降幅近 40%）",
-          "text": "在欧盟刚设混动上限后仍以牺牲单车毛利硬抢欧洲最大市场份额，属于不可逆的激进商业扩张信号。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": ""
-        },
-        {
-          "label": "AI 算力与合规线",
-          "text": "华盛顿与英伟达的默契聚点在于“治理改组 + 硬件级全链路追踪（Fleet Intelligence）换取全球主流市场出货许可”；"
-        },
-        {
-          "label": "AI 安全与竞争线",
-          "text": "美系头部实验室通过安全自律争取华盛顿立法背书，但受制于 DeepSeek 等中国实验室拒绝减速，真正的长期聚点大概率是“分级安全审计 + 应用层（Agent）加速放量”，而非全球同步停摆。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 中美双向科技封锁全面升级与强硬管制落地 ｜ 50 = 严密合规/安全护栏下的有限商业共存 ｜ 100 = 管制实质松绑与无摩擦加速扩张",
-        "rows": [
-          {
-            "actor": "美国白宫与国会鹰派（国安/出口管制线）",
-            "stance": "15",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "白宫定调中国营商环境“显著恶化”并推供应链新规，国会今日两党质询黄仁勋，持续收紧技术外溢口子"
-          },
-          {
-            "actor": "中国商务部、海关总署与对台/产业监管层",
-            "stance": "22",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "出台高性能足式/轮足机器人及软件出口管制（12-29 生效）实施对称反制；台选后对在野党释放“九二共识”沟通信号"
-          },
-          {
-            "actor": "美国前沿 AI 头部实验室（Anthropic / OpenAI）",
-            "stance": "40",
-            "influence": "4",
-            "salience": "5",
-            "weight": "20",
-            "notes": "主动推迟旗舰模型预训练 ≥6 周并呼吁政府立“限速规则”，借安全护栏降低烧钱内耗并锁死后来者（ANT +16% 获资本认可）"
-          },
-          {
-            "actor": "英伟达（黄仁勋与董事会）及算力基建链",
-            "stance": "55",
-            "influence": "3",
-            "salience": "5",
-            "weight": "15",
-            "notes": "听证前火速落地 CCO、出口管制委与 GPU 追踪软件并酝酿改组董事会以换取合规出货；三星重工推德州浮动数据中心绕开陆上阻力"
-          },
-          {
-            "actor": "中资外溢产业与开源追赶阵营（DeepSeek / 比亚迪）",
-            "stance": "62",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "DeepSeek 扩招 AI Agent 拒绝单边减速；比亚迪无视欧盟混动上限在德国激进降价近 40%，以极致性价比强突围"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "外交与政策牌桌（Level I）",
-          "text": "华盛顿（白宫供应链警示 + 国会听证）与北京（高性能机器人及核心软件出口管制）正形成镜像式安全博弈；中欧之间则围绕欧盟混动进口上限与比亚迪在德激进降价爆发新一轮产业摩擦；台海方面，民进党在地方选举扩大优势进一步压缩两岸官方互动空间。"
-        },
-        {
-          "label": "国内政治与金融市场牌桌（Level II）",
-          "text": ""
-        },
-        {
-          "label": "美国国内",
-          "text": "两党对华科技封锁共识坚硬，但华尔街与本土科技巨头（标普 7,344.73 / 纳指 +1.45%，10Y 美债高悬 4.94%）对“无序休克式断供”高度敏感；英伟达提前自我加码合规、Anthropic 以“安全限速”换取估值重估（+16%），都是在迎合国内政治红线的前提下保住资本市场利益；"
-        },
-        {
-          "label": "欧美澳地方政治",
-          "text": "数据中心引发的电价、水耗与噪音民怨已从社区抗议上升为硬政策门槛（泰国设 70 分贝上限、澳大利亚项目延期），迫使算力基建向德州河道浮动数据中心等“绕开民意与土地约束”的工程方案转移；"
-        },
-        {
-          "label": "中国与欧洲产业",
-          "text": "中国本土电动车内卷倒逼比亚迪以近 40% 降价强攻德国市场，而欧盟传统车企（大众等）背后牵动德国核心选区就业，势必进一步压缩布鲁塞尔对华汽车关税妥协的国内 Win-Set。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日（12-01）黄仁勋国会听证会是短期政策风向的直接试金石。中美科技官方 Win-Set 仍无重开迹象，商业层面的唯一窄幅交集在于“硬件级追踪合规换取非敏市场出货”；而美系头部 AI 实验室的“主动限速”与 DeepSeek 的“Agent 加速”之间的博弈，将在 2027 年 1 月（Anthropic 推迟后的新模型窗口）迎来首次真实检验。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史上大型科技企业在国会高危听证前主动推出独立合规委员会、首席合规官与技术追踪方案后，60%–65% 概率避免触发全面吊销出口许可或强制拆分等极端惩罚，但仍将承受 6–12 个月的严密审计与估值折价；由行业头部企业主动呼吁政府设定“技术限速/安全准入”的案例中，55%–60% 最终演化为抬高新进入者门槛的行业标准，而非真正阻断全球竞争对手（尤其非盟友国家实验室）的研发进程。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 60,
-            "headline": "听证会强硬但可控 + 双向定向管制常态化 + AI 进入“安全护栏 × Agent 落地”分化期",
-            "detail": "黄仁勋凭借提前落地的 CCO、董事会改组预期与 GPU 追踪方案撑过国会质询，美方以强化审计补丁收尾；中国 12-29 机器人管制平稳生效；Anthropic/OpenAI 推动行业安全标准落地，同时 DeepSeek 与中资车企在应用层与欧洲市场继续高强度抢份额。"
-          },
-          {
-            "kind": "bear",
-            "label": "悲观情景",
-            "prob": 25,
-            "headline": "听证会爆出实质合规破口 + 欧美对华科技与汽车关税双线升级",
-            "detail": "若听证会暴露英伟达现行追踪体系难以堵住转口漏洞，国会推动更具破坏力的强制立法；同时比亚迪德国价格战激怒柏林与布鲁塞尔，触发欧盟对中国纯电/混动车的新一轮惩罚性壁垒，风险资产在高利率（10Y ~4.94%）压制下二次承压。"
-          },
-          {
-            "kind": "bull",
-            "label": "乐观情景",
-            "prob": 15,
-            "headline": "听证会顺利过关 + 中美在 AI 安全护栏上形成有限底线默契",
-            "detail": "英伟达合规与董事会重组方案获华盛顿两党默许，市场解除治理折价；中美双方在前沿 AI 安全与防失控红线上达成非正式技术对话机制，叠加算力基建创新（浮动数据中心等）缓解瓶颈，科技板块迎来风险偏好修复。"
           }
         ]
       },
