@@ -1,5 +1,5 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-21 23:00 CST",
+  "updatedAt": "2026-12-21 23:04 CST",
   "latestDate": "2026-12-19",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
   "watchlistSnapshotDate": "2026-12-21",
@@ -89,7 +89,7 @@ window.BRASSIVO_RADAR_DATA = {
       "name": "黄金",
       "subtitle": "GLD / COMEX GC",
       "tag": "COMMODITY MACRO · GLD / COMEX GC",
-      "date": "2026-12-21",
+      "date": "2026-12-21 PM",
       "livePrice": 333.99,
       "score": null,
       "verdict": "",
@@ -260,7 +260,7 @@ window.BRASSIVO_RADAR_DATA = {
           "price": 333.99
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-21 PM",
           "bdmScore": 39.7,
           "bdmVerdict": "逆风偏空",
           "price": 333.99
@@ -440,7 +440,7 @@ window.BRASSIVO_RADAR_DATA = {
       "name": "白银",
       "subtitle": "SLV / COMEX SI",
       "tag": "COMMODITY MACRO · SLV / COMEX SI",
-      "date": "2026-12-21",
+      "date": "2026-12-21 PM",
       "livePrice": 38.51,
       "score": null,
       "verdict": "",
@@ -565,7 +565,7 @@ window.BRASSIVO_RADAR_DATA = {
           "price": 38.51
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-21 PM",
           "bdmScore": 40.8,
           "bdmVerdict": "中性震荡",
           "price": 38.51
@@ -585,7 +585,7 @@ window.BRASSIVO_RADAR_DATA = {
       "name": "铜",
       "subtitle": "CPER / COMEX HG",
       "tag": "COMMODITY MACRO · CPER / COPPER",
-      "date": "2026-12-21",
+      "date": "2026-12-21 PM",
       "livePrice": 32.37,
       "score": null,
       "verdict": "",
@@ -710,7 +710,7 @@ window.BRASSIVO_RADAR_DATA = {
           "price": 32.37
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-21 PM",
           "bdmScore": 52.7,
           "bdmVerdict": "中性震荡",
           "price": 32.37
@@ -730,7 +730,7 @@ window.BRASSIVO_RADAR_DATA = {
       "name": "原油",
       "subtitle": "USO / WTI·Brent",
       "tag": "COMMODITY MACRO · USO / CRUDE OIL",
-      "date": "2026-12-21",
+      "date": "2026-12-21 PM",
       "livePrice": 136.62,
       "score": null,
       "verdict": "",
@@ -879,7 +879,7 @@ window.BRASSIVO_RADAR_DATA = {
           "price": 136.62
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-21 PM",
           "bdmScore": 43.1,
           "bdmVerdict": "中性震荡",
           "price": 136.62
@@ -899,7 +899,7 @@ window.BRASSIVO_RADAR_DATA = {
       "name": "沪深 300 股指期货",
       "subtitle": "IF / 沪深 300 · ASHR",
       "tag": "INDEX FUTURES · IF / CSI 300 · ASHR",
-      "date": "2026-12-21",
+      "date": "2026-12-21 PM",
       "livePrice": 29.31,
       "score": null,
       "verdict": "",
@@ -1024,7 +1024,7 @@ window.BRASSIVO_RADAR_DATA = {
           "price": 29.31
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-21 PM",
           "bdmScore": 42.8,
           "bdmVerdict": "中性震荡",
           "price": 29.31
@@ -1044,7 +1044,7 @@ window.BRASSIVO_RADAR_DATA = {
       "name": "纳斯达克 100 股指期货",
       "subtitle": "NQ / 纳斯达克 100 · QQQ",
       "tag": "INDEX FUTURES · NQ / NASDAQ 100 · QQQ",
-      "date": "2026-12-21",
+      "date": "2026-12-21 PM",
       "livePrice": 677.9,
       "score": null,
       "verdict": "",
@@ -1169,7 +1169,7 @@ window.BRASSIVO_RADAR_DATA = {
           "price": 677.9
         },
         {
-          "date": "2026-12-21",
+          "date": "2026-12-21 PM",
           "bdmScore": 56.2,
           "bdmVerdict": "中性震荡",
           "price": 677.9
@@ -1192,7 +1192,7 @@ window.BRASSIVO_RADAR_DATA = {
     "name": "黄金",
     "subtitle": "GLD / COMEX GC",
     "tag": "COMMODITY MACRO · GLD / COMEX GC",
-    "date": "2026-12-21",
+    "date": "2026-12-21 PM",
     "livePrice": 333.99,
     "score": null,
     "verdict": "",
@@ -1363,7 +1363,7 @@ window.BRASSIVO_RADAR_DATA = {
         "price": 333.99
       },
       {
-        "date": "2026-12-21",
+        "date": "2026-12-21 PM",
         "bdmScore": 39.7,
         "bdmVerdict": "逆风偏空",
         "price": 333.99
@@ -1947,7 +1947,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "2. BDM 权力加权矩阵（2026-12-21 日频更新 · 均衡点 62.1 / 100 顺风偏多）",
+              "heading": "2. BDM 权力加权矩阵（2026-12-21 PM 日频更新 · 均衡点 62.1 / 100 顺风偏多）",
               "blocks": [
                 "• 企业级刚性客户（M365/Azure）：立场 80 × 权重 22 — 数字化与 AI 工作流深度锁死，续约率与提价接受度极高",
                 "• 微软管理层（Nadella / Hood）：立场 76 × 权重 20 — 严守正 FCF 与 AAA 资产负债表，在高利率环境下凸显稀缺含金量",
@@ -1957,7 +1957,7 @@ window.BRASSIVO_RADAR_DATA = {
               ]
             },
             {
-              "heading": "3. 帕特南双层博弈与三情景概率（2026-12-21 日频更新）",
+              "heading": "3. 帕特南双层博弈与三情景概率（2026-12-21 PM 日频更新）",
               "blocks": [
                 "双层 Win-Set 与外部基准率（2026-12-21 美股盘前）：上周全球央行加息周与四巫日均已平安落地，今日进入年末再平衡与 Anthropic 纳入纳指 100 的资金顺风窗口，商业与资金双牌桌同步偏暖，唯 10Y 4.979% 限制上方斜率。外部基准率显示，AAA 级云龙头在放量收复日线 MA200 且 RSI 处于中性区间时，6 个月正收益胜率 >70%。",
                 "• 依托日 MA200（$449.39）在 $450–$490 区间稳步修复，借盘前科技领涨与年末再平衡买盘逐步向 MA50（$501.83）靠拢（55%）：纯软件避风港属性与跨年被动配置支撑震荡上行。",
@@ -1975,7 +1975,7 @@ window.BRASSIVO_RADAR_DATA = {
             "fourDimScore": 71.5,
             "bdmScore": 61.7
           },
-          "dailyScoreDate": "2026-12-21",
+          "dailyScoreDate": "2026-12-21 PM",
           "dailyScoreNote": "盘前快变量刷新（四维加权 71.7 分·看多：基本面 87×40% + 治理 76×25% 锁死不动；宏观 46×15% 反映 10Y 紧贴 4.979% 与 DXY 106.15；技术 55×20% 微幅上修——前收 $452.15 站稳日 MA200 $449.39、日/周 RSI 43.2/43.6 中性，且盘前 NQ=F 大涨 +3.15% 强化科技风险偏好）。现有底仓耐心持有，防守档剩余额度按互补纪律留给 GOOG，量化推演结论仅供参考。",
           "dailyHistory": [
             {
@@ -2015,7 +2015,7 @@ window.BRASSIVO_RADAR_DATA = {
               "price": 452.15
             },
             {
-              "date": "2026-12-21",
+              "date": "2026-12-21 PM",
               "fourDimScore": 71.7,
               "bdmScore": 62.1,
               "price": 452.15
