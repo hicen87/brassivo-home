@@ -1,11 +1,11 @@
 window.BRASSIVO_PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-19 08:09 CST",
-  "asOf": "2026-12-19",
+  "updatedAt": "2026-12-22 09:21 CST",
+  "asOf": "2026-12-22",
   "regime": {
     "key": "defensive",
     "label": "防守档",
     "targetBand": "股票 20%–45% / SGOV 55%–80%",
-    "reason": "10Y 美债 5.0% 处 ≥4.80% 高压区，大环境适配防守档（SGOV 吃息守底盘）"
+    "reason": "10Y 美债 4.98% 处 ≥4.80% 高压区，大环境适配防守档（SGOV 吃息守底盘）"
   },
   "actualRegime": {
     "key": "defensive",
@@ -17,7 +17,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
     "label": "实际仓位与大环境匹配 ✓"
   },
   "macroAnchor": {
-    "us10y": "5.0%",
+    "us10y": "4.98%",
     "note": "10Y 美债基准 · 下个焦点：常规宏观跟踪期"
   },
   "summary": {
@@ -72,7 +72,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "干净通过",
       "weightPct": 32.73,
       "maxWeightPct": 45.0,
-      "radarStatus": "71.5 看多 · 高性价比击球区（隐含 13.2%）",
+      "radarStatus": "72.2 看多 · 高性价比击球区（隐含 13.2%）",
       "radarLink": "/radar/#MSFT"
     },
     {
@@ -96,7 +96,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "65.0 看多 · 合理分批配置区（隐含 12.1%）",
+      "radarStatus": "65.0 看多 · 合理分批配置区（隐含 12.2%）",
       "radarLink": "/radar/#TSM"
     },
     {
@@ -108,7 +108,7 @@ window.BRASSIVO_PORTFOLIO_DATA = {
       "gateLabel": "通过(有保留)",
       "weightPct": 0.0,
       "maxWeightPct": 45.0,
-      "radarStatus": "64.6 中性 · 合理分批配置区（隐含 12.9%）",
+      "radarStatus": "64.6 中性 · 合理分批配置区（隐含 13.0%）",
       "radarLink": "/radar/#GOOG"
     },
     {

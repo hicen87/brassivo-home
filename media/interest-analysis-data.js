@@ -1,7 +1,185 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-21 23:18 CST",
-  "latestDate": "2026-12-21",
+  "updatedAt": "2026-12-22 09:21 CST",
+  "latestDate": "2026-12-22",
   "entries": [
+    {
+      "id": "2026-12-22-asia_morning",
+      "date": "2026-12-22",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 07:35 CST",
+      "title": "2026-12-22 彭博三合一早报 · 利益分析法 2.0（亚洲早报 × Markets Wrap × 彭博财经早茶）",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 37.4,
+      "bdmSummary": "逆风偏防守：国会全票通过芯片管制法案叠加 Anthropic 首日砸盘与 5.02% 美债，令四连涨后的风险偏好显著降温）。",
+      "validationWindow": "2026-12-22 至 2026-12-24 核心 PCE 后",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Morning Briefing Asia · OpenAI to give select customers early access",
+          "headingZh": "英文亚洲早报 · OpenAI 向精选客户提前开放未发布模型",
+          "pairs": [
+            {
+              "en": "[OpenAI will offer a select group of companies and researchers use of its unreleased AI models](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models), while [Anthropic’s move to restrict its most advanced models drew criticism](https://www.bloomberg.com/news/articles/2026-12-21/anthropic-s-claude-limits-draws-critics-from-nvidia-musk-open-source) from Nvidia, Musk and open-source advocates; Anthropic shares fell 4.2% to $148.50 even as it [unveiled two new AI models](https://www.bloomberg.com/news/articles/2026-12-21/anthropic-unveils-ai-models-after-claude-restrictions-spark-criticism).",
+              "zh": "OpenAI 将向精选企业与研究机构提前开放尚未发布的前沿 AI 模型；另一方面，Anthropic 限制其最先进模型使用招致英伟达、马斯克与开源界批评，尽管推出两款新模型，股价仍跌 4.2% 至 $148.50。"
+            },
+            {
+              "en": "[The US House of Representatives unanimously passed new export control legislation](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal) on advanced AI chips and equipment targeting China, sending the measure to Donald Trump’s desk. [Jensen Huang tried to boost morale at Nvidia](https://www.bloomberg.com/news/articles/2026-12-21/jensen-huang-tries-to-boost-morale-at-nvidia-says-he-s-all-in), saying he’s “all in.”",
+              "zh": "美国众议院全票通过针对中国的先进 AI 芯片及设备新出口管制立法，法案正式送交特朗普签署。英伟达 CEO 黄仁勋试图提振内部士气，表态“全力以赴”。"
+            },
+            {
+              "en": "[Amazon teamed up with Instinct’s AI assistant](https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct) to help users shop on its platform. [Hong Kong regulators are investigating unauthorized trades](https://www.bloomberg.com/news/articles/2026-12-21/hong-kong-broker-halts-trading-over-cyber-incident-hkej-reports) across 13 brokerages (HK$35.8M) while the [HKMA ordered banks to review cybersecurity and quantum readiness](https://www.bloomberg.com/news/articles/2026-12-21/hkma-orders-banks-to-review-cybersecurity-defenses-says-report).",
+              "zh": "亚马逊与 AI 助手初创公司 Instinct 合作助力站内购物。香港监管机构正调查 13 家券商涉 3,580 万港元的未经授权交易，金管局同步要求银行审查网安与量子计算防线。"
+            },
+            {
+              "en": "**Deep Dive — Cab Curbs**: [Shanghai’s crackdown on unlicensed ride-hailing services sparked longer wait times](https://www.bloomberg.com/news/articles/2026-12-21/shanghai-ride-hailing-crackdown-sparks-long-waits-extra-charges) and raised concerns over gig-worker livelihoods amid China’s broader unemployment backdrop.",
+              "zh": "**深度专题——上海网约车整治**：上海清退无证网约车引发高峰候车时间拉长及加价抱怨，同时在宏观就业承压背景下引发对灵活就业群体生计的关注。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (Asia / US Close)",
+          "headingZh": "官网 Markets Wrap 复盘",
+          "pairs": [
+            {
+              "en": "[Read Markets Wrap Original](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates) — Asian chipmaker shares fell (MSCI Asia chip gauge -2%, Samsung and SK Hynix down >3%) after the Philadelphia Semiconductor Index snapped a 3-day gain and Anthropic tumbled up to 12% (closing -4.2%) on its Nasdaq 100 debut. S&P 500 closed +0.7% Monday (biggest 4-day rally since April 2025) on volume ~20% below its 30-day average.",
+              "zh": "[阅读 Markets Wrap 原文](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates) — 费城半导体止步三连涨且 Anthropic 纳入纳指 100 首日盘中大跌 12%（收跌 4.2%），拖累亚太芯片股走低（MSCI 亚太半导体跌 2%、三星与海力士跌超 3%）。标普 500 周一收涨 0.7%（创 2025 年 4 月来最大四日涨幅），但成交量较 30 日均值低约 20%。"
+            },
+            {
+              "en": "**Rates & Commodities**: US 10Y Treasury held at 5.01%–5.02%, Japan 10Y rose 3.5bp to 2.740%, Australia 10Y rose 3bp to 4.79%; spot gold slipped 0.3% to $3,607.39/oz while WTI held gains. Imperial Brands rejected Altria & Japan Tobacco’s £29B ($37B) 4th bid.",
+              "zh": "**利率与大宗**：10Y 美债稳居 5.01%–5.02%，10Y 日债升 3.5bp 至 2.740%，10Y 澳债升 3bp 至 4.79%；现货金跌 0.3% 至 $3,607.39，WTI 守稳涨幅。帝国品牌拒绝奥驰亚与日本烟草 290 亿英镑（370 亿美元）第四次收购要约。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bloomberg Morning Tea (CN)",
+          "headingZh": "中文《彭博财经早茶》",
+          "pairs": [
+            {
+              "en": "",
+              "zh": "[美国国会通过先进 AI 芯片出口管制法案](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal)，英伟达和阿斯麦或受冲击，[北京可能采取反制措施](https://www.bloomberg.com/news/articles/2026-12-21/how-china-can-hit-back-at-us-over-incoming-ai-chip-restrictions)；Michael Burry 清仓所持英伟达看涨期权；胡塞武装袭击沙特红海港口吉赞；美国对进口无烟煤征收 100% 关税（台湾、日韩上限 15%）；Jefferies 在美利率及机构债交易部裁员。"
+            },
+            {
+              "en": "",
+              "zh": "中国出台创新药首发价格新规（明年 1 月 1 日起施行，药企可自主确定省级采购平台首发价）；华发股份控股股东华发集团所持股份被司法冻结；中国 11 月自沙特原油进口创单月纪录（增超 50%）；明年 1 月 1 日起恢复硫酸出口且不设配额；德国央行建议欧盟对华贸易限制应有针对性；中国车企 11 月在欧销量翻倍。"
+            },
+            {
+              "en": "",
+              "zh": "市场一览：英美资源智利铜矿停产叠加美元走弱推升伦铜；小鹏据报拆分自研图灵芯片引入外部融资；今日关注英国 Q3 GDP 终值（0.7%）、台湾 11 月外销订单（预估 61.6%）与美国 12 月谘商会消费者信心指数（预估 101.7）。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "廉价嘴炮（低成本噪音）",
+          "text": "① 黄仁勋内部喊话“All In”提振士气、Anthropic 口头强调限流是为了“AI 安全”，在国会全票立法与竞争对手联合批评面前均属公关姿态；② 节前缩量 20% 环境下的标普四连涨（被动再平衡托盘）易被误读为“AI 硬件警报全面解除”。"
+        },
+        {
+          "label": "高成本硬信号（Costly Signals）",
+          "text": ""
+        },
+        {
+          "label": "美国国会两院全票通过先进 AI 芯片出口管制法案",
+          "text": "从参院到众院“全票通关”送交特朗普签字，彻底封死行政部门私下松绑的后门；叠加三星/SK 海力士今日跌超 3% 与日本芯片设备股承压，资金已用真金白银定价“硅幕”对全球半导体设备与算力链的实质摩擦；"
+        },
+        {
+          "label": "Anthropic 纳入纳指 100 首日暴跌（盘中 -12%、收跌 -4.2%）+ 10Y 美债稳居 5.01%–5.02% / 10Y 日债升破 2.74%",
+          "text": "被动指数买盘兑现即遭获利盘砸盘，暴露高估值 AI 独角兽在 5% 无风险利率环境下的筹码脆弱性；"
+        },
+        {
+          "label": "真实供给约束与大中华政策亮点",
+          "text": "胡塞武装袭击沙特吉赞港叠加中国 11 月自沙特原油进口创单月纪录（增超 50%）托住油价；英美资源智利铜矿停产强化铜供给缺口；中国创新药明年起实行首发价格自主定价，直接打开医药研发回报天花板；香港金融监管应对黑客与量子威胁升级合规防线。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 国会全票芯片立法与 5% 利率/AI 获利盘砸穿年末反弹 ｜ 50 = 节前低流动性下硬件承压与软件/大宗结构分化震荡 ｜ 100 = 科技商业化与通胀温和回落驱动跨年普涨",
+        "rows": [
+          {
+            "actor": "美国国会两院与对华芯片立法阵营（众院全票通过先进 AI 芯片及设备管制法案送交特朗普签署，冲击英伟达/ASML 与亚太芯片链）",
+            "stance": "18",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "两院全票立法锁死对华先进算力与设备封堵，迫使北京酝酿反制，直接压低半导体硬件风险偏好"
+          },
+          {
+            "actor": "全球长端债市与高利率重力阵营（10Y 美债稳居 5.01%–5.02%、10Y 日债升 3.5bp 至 2.74%、核心通胀仍在 3%+ 上方）",
+            "stance": "26",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "5% 美债与 2.74% 日债持续抽血长久期资产，在周三核心 PCE 落地前封死估值扩张上限"
+          },
+          {
+            "actor": "美股科技巨头与 AI 商业化阵营（标普创去年 4 月来最大四日涨幅、OpenAI 推 Voyager 开放前沿模型、亚马逊牵手 Instinct 购物）",
+            "stance": "72",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "云/消费平台加速把前沿 AI 转化为实际商业入口，在低波动节前窗口维系核心科技韧性"
+          },
+          {
+            "actor": "亚太芯片回调与 AI 高估值获利盘（Anthropic 纳入纳指 100 首日盘中挫 12% 收跌 4.2%、三星/海力士跌超 3%、节前缩量 20%）",
+            "stance": "32",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "被动买盘落地即逢高兑现，反映市场对高估值 AI 盈利兑现与融资成本仍高度警惕"
+          },
+          {
+            "actor": "中国产业政策与大宗供给支撑阵营（中国创新药明年起自主首发定价、11 月自沙特原油进口增超 50%、智利铜矿停产推升伦铜、FXI +0.9%）",
+            "stance": "62",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "医药定价松绑与大宗实体供给约束形成局部结构性亮色，部分对冲地产个案（华发股权冻结）拖累"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "Level I（华盛顿两党“硅幕”立法 vs 北京反制与稳内需牌桌）",
+          "text": "众院全票通过法案意味着美国对华算力封锁已上升为不可逆的法定框架，任何企业游说都难以短期扭转；北京在警告反对“硅幕”的同时，对内通过创新药首发价格自主定价释放产业激励、对外维持对沙特能源与拉美 LNG 布局，以结构性政策对冲外部脱钩压力。"
+        },
+        {
+          "label": "Level II（华尔街节前缩量与周三核心 PCE 博弈牌桌）",
+          "text": "标普四连涨伴随 20% 缩量、Anthropic 纳指 100 首日即遭砸盘、且 10Y 美债牢牢钉在 5.01%–5.02%，说明机构正在利用节前反弹窗口减持高估值/高地缘敏感芯片硬件，转而等待周三 11 月核心 PCE、耐用消费品与 Q3 GDP 修正值给出 2027 年加息节奏的新坐标。"
+        },
+        {
+          "label": "Win-Set 交集",
+          "text": "收敛为“半导体硬件与高估值 AI 独角兽承压 × 5% 利率顶锁死大盘高度 × 资金缩量等待周三核心 PCE 裁决”。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史上圣诞节前缩量周遭遇美国对华重磅出口管制立法落地且 10Y 美债站稳 5.0% 时，随后 1–2 周约 52%–58% 概率出现亚太芯片与半导体链跑输、美股大盘高位震荡回吐部分涨幅；约 25%–32% 概率因核心 PCE 黏性超预期触发二次下探；约 12%–18% 概率借通胀降温引发跨年空头回补。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "特朗普签署芯片管制法案落地，亚太半导体与设备股延续弱势消化，10Y 美债维持 4.98%–5.06% 高位，美股在周三核心 PCE 前缩量震荡、资金向低地缘敏感的软件/防御与有供给缺口的工业金属分化。",
+            "detail": ""
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 30,
+            "headline": "周三美国核心 PCE 高于预期或北京宣布实质性对等反制措施（涉关键矿产/供应链），触发 10Y 上破 5.08%、美股回吐四连涨全部涨幅并拖累亚太风险资产二次探底。",
+            "detail": ""
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 15,
+            "headline": "周三核心 PCE 明显低于预期压低 10Y 跌破 4.92%，缓解 1 月加息担忧并推动跨年风险偏好修复。",
+            "detail": ""
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-21-markets_daily",
       "date": "2026-12-21",
@@ -9048,345 +9226,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 12,
             "headline": "12-04 非农显著降温把 10Y 砸回 4.90% 下方 + 听证雷声大雨点小",
             "detail": "若今夜 Salesforce/Snowflake 财报强劲稳住软件情绪、明日公开听证未超出昨日闭门证词范围，且周五非农意外走软逆转债市恐慌、将 10Y 压回 4.90% 下方，市场才具备在 12-09 FOMC 前企稳反攻的条件。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-02-asia_morning",
-      "date": "2026-12-02",
-      "edition": "asia_morning",
-      "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 07:35 CST",
-      "title": "2026-12-02 Bloomberg《亚洲早报》深度摘要 · 利益分析法 2.0",
-      "source": "Bloomberg Morning Briefing Asia（主题：Huang denies spilling secrets，UTC 12-01 21:39 / 北京时间 05:39 送达）＋ 外部官方信源与本地 SA 雷达交叉核验",
-      "snapshot": "",
-      "bdmScore": 38.4,
-      "bdmSummary": "处于 「白宫护盘对冲鹰派追查 × 立法脱钩继续推进」高压摩擦区上沿 35–42，较昨日 34.6 上升 +3.8 分，核心驱动在于特朗普亲自下场喊话护航与商务部拒证显著对冲了英伟达极端处罚的尾部风险，但卢比奥强硬表态、12-03 公开听证、下周《联网汽车安全法案》表决及北京行政限卖，仍将大局牢牢锁在 40 分以下的摩擦区间）。",
-      "validationWindow": "至 2026-12-15",
-      "highlights": [
-        "头条：黄仁勋穿西装赴众院闭门听证否认泄密，华盛顿“白宫护盘 vs. 鹰派追查 vs. 商务部拒证”三方公开撕裂：",
-        "刚刚复职的英伟达 CEO 黄仁勋脱下标志性皮衣、身着西装于 12 月 1 日出席众议院外交委员会与对华特设委员会联合闭门笔录听证（外部核验补全）。黄仁勋承认个人生活犯下严重错误，但坚决否认向涉嫌中国情报人员（新加坡 Megaspeed 前高管 Alice Huang）泄露敏感信息，强调从未收到美方防御性安全简报，公司“完全遵守出口管制与国家安全法律”。英伟达内部同步切割，被指涉事的副总裁（VP）已停职休假。",
-        "华盛顿权力高层公开分裂：总统特朗普公开喊话国会放黄仁勋一马、让他“回去做生意（get back to business）”；国务卿卢比奥（Marco Rubio）则公开唱反调，强调高端芯片可能转口流向中国“应当接受调查”；商务部长卢特尼克（Howard Lutnick）因商务部涉嫌拖延将芯片走私网络列入实体清单遭参议员追责，竟公开拒绝出席参议院银行委员会听证。真正的公开大考将是 12 月 3 日（周四）参议院银行委员会公开宣誓听证。",
-        "中美互呛营商风险，北京幕后“窗口指导”强力限卖止血股市：",
-        "针对白宫前一日“中国营商环境显著恶化”的风险警示，北京反击称美方干涉内政，中国商务部直指华盛顿自身的商业限制扰乱全球供应链、同时伤害中美企业。",
-        "A 股幕后护盘暗线：在近期惨烈抛售使中国股市沦为全球表现最差市场之一后，北京监管层多次致电警告量化基金、保险机构及其他资管机构减少抛售（dial back their selling），否则将面临交易账户受限的硬惩罚。",
-        "全球汽车贸易法典化脱钩：比亚迪 11 月销量创两年新高，美国国会下周表决永久禁售中国车：",
-        "中国车企内外冰火两重天：比亚迪凭借海外出口激增，11 月销量创两年新高（BYDDY 收涨 +1.7%），吉利单月交付 312,237 辆；而主打国内市场的蔚来（Nio）营收指引低于预期。",
-        "美国立法硬动作（外部核验补全）：参议员 Bernie Moreno（R-OH）与 Elissa Slotkin（D-MI）主导的跨党派《联网汽车安全法案》（Connected Vehicle Security Act）在加入奔驰/沃尔沃持股豁免与日落条款后扫清障碍；Moreno 于 12-01 宣布法案获压倒性支持、下周即将在众议院表决并迅速移交参议院，旨在将“禁售中国汽车及核心软硬件”永久写入联邦法律。",
-        "南亚权力版图剧变：莫迪修宪扩编议会与女性席位配额以三分之二多数闯过下院：",
-        "印度总理莫迪推动的议会扩编（选区重划 delimitation）+ 保留 1/3 女性席位宪法修正案于 12-01 在印度下议院以必需的 2/3 多数通过（此前今年 4 月曾遭否决）。暗线：选区重划将大幅抬升人口增速更快的北方印地语带（执政党核心票仓）在联邦议会中的席位权重，削弱富裕南方邦的话语权，构成印度近年最具争议的政治洗牌。",
-        "深度剖析与宏观暗线：AI 硬件终端入口争夺战升温，10Y 美债破 5% 与传统能源反攻并存：",
-        "Meta 推出 $299 的 AI 独立终端 Muse Charm（搭载 Muse 智能体，可直接执行点餐、预约理发等跨应用指令），OpenAI 则推进 2027 年上市、售价超 $300 的金属圆盘硬件（运行 Dots 智能体），试图争夺“后智能手机时代”的 AI 入口；但前代硬件折戟与 Nothing CEO Carl Pei 的保守判断表明，AI 硬件短期仍偏小众。",
-        "宏观交叉暗线：尽管美股受白宫护航科技股情绪提振走高，但 10 年期美债收益率 12-01 单日跳涨至 5.05%–5.06%（首破 5% 关口）；同日埃克森美孚（Exxon）逆势押注石油斩获创纪录利润，日本央行面临 100 万亿日元浮盈处置博弈，显示高利率、能源紧绷与安全溢价仍是全球金融牌桌的底层硬约束。"
-      ],
-      "bilingualEmail": [
-        {
-          "headingEn": "Opening & Market Snapshot",
-          "headingZh": "导语与市场收盘快照",
-          "pairs": [
-            {
-              "en": "**Good morning.** **Jensen Huang** says his affair with an alleged Chinese spy didn’t compromise security. **Meta’s** $299 Muse Charm hints at a future beyond smartphones. And **Major League Baseball** is on the brink of a work stoppage. — Samantha Stewart",
-              "zh": "**早安。****黄仁勋**称自己与涉嫌中国间谍人员的婚外情并未危及国家安全；**Meta** 售价 $299 的 Muse Charm 预示了超越智能手机的未来；**美国职棒大联盟（MLB）**正濒临停摆。—— Samantha Stewart"
-            },
-            {
-              "en": "**Market Snapshot** (as of 04:27 PM ET): **Nvidia** $156.80 (+2.8%) | **BYD** $7.60 (+1.7%) | **S&P 500** 7,404.20 (+0.8%).",
-              "zh": "**市场收盘快照**（截至美东 16:27）：**英伟达（NVDA）**$156.80（+2.8%）｜**比亚迪（BYDDY）**$7.60（+1.7%）｜**标普 500 指数** 7,404.20（+0.8%）。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Top Stories",
-          "headingZh": "核心头条",
-          "pairs": [
-            {
-              "en": "**After a roller coaster past few weeks, Jensen Huang** — clad in a suit rather than his iconic leather jacket — finally appeared on Capitol Hill. At a closed-door hearing, the recently-reinstated **Nvidia** chief executive officer told US lawmakers that he doesn’t believe he provided sensitive information to an alleged Chinese spy and that the chipmaker “complied with all applicable export control and national security laws.”",
-              "zh": "**经历过去几周的跌宕风波后，黄仁勋**脱下标志性皮衣、身着西装终于现身国会山。在一场闭门听证会上，这位刚复职的**英伟达** CEO 向美国议员表示，自己不认为曾向涉嫌中国间谍人员提供敏感信息，并强调公司“遵守了所有适用的出口管制与国家安全法律”。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuLQ_Kpdo.0c/v37/-1x-1.jpg",
-                "caption": "Nvidia Tries to Avoid Awkwardness at GTC Event（英伟达头条配图）"
-              }
-            },
-            {
-              "en": "• **Donald Trump** urged lawmakers to let Huang “get back to business.”",
-              "zh": "• **特朗普**敦促国会议员放黄仁勋“回去做生意”。"
-            },
-            {
-              "en": "• **Secretary of State Marco Rubio** took a more hardline approach, saying the possible diversion of high-end chips to China should be investigated.",
-              "zh": "• **国务卿卢比奥**采取更强硬立场，称高端芯片可能被转口流向中国“应当接受调查”。"
-            },
-            {
-              "en": "• **Commerce Secretary Howard Lutnick** is refusing to appear for a hearing before the Senate Banking Committee, a key senator said.",
-              "zh": "• 一位关键参议员透露，**商务部长卢特尼克**正拒绝出席参议院银行委员会的听证会。"
-            },
-            {
-              "en": "• **An Nvidia executive** who reportedly had an affair with Huang is on leave, according to a person familiar.",
-              "zh": "• 据知情人士透露，被指与黄仁勋存在婚外情的**一名英伟达高管**目前已停职休假。"
-            },
-            {
-              "en": "**China hit back** at a White House advisory warning companies about the risks of doing business in the country, accusing the US of interfering in domestic affairs. China’s Ministry of Commerce also took aim at Washington’s own business restrictions, saying they disrupt global supply chains and hurt both American and Chinese firms.",
-              "zh": "**中方予以反击**，针对白宫警告企业在华营商风险的提示，指责美方干涉内政。中国商务部同时抨击华盛顿自身的商业限制措施，称其扰乱全球供应链并同时伤害中美企业。"
-            },
-            {
-              "en": "**Beijing has been** working behind the scenes to end a bruising selloff that has turned China into one of the world’s worst-performing stock markets. Officials made multiple calls warning quants, insurers and other asset managers to dial back their selling or risk having their trading accounts restricted, people familiar said.",
-              "zh": "**北京正幕后发力**，试图终结这场令中国股市沦为全球表现最差市场之一的惨烈抛售。知情人士称，监管官员多次致电警告量化基金、保险机构及其他资管机构减少抛售，否则将面临交易账户受限的风险。"
-            },
-            {
-              "en": "**Prime Minister Narendra Modi’s** efforts to expand India’s parliament and reserve a third of its seats for women are gaining steam. The amendment passed the lower house with the required two-thirds majority Tuesday, paving the way for the most sweeping change in Indian politics in recent memory. It’s a key win for Modi after a previous attempt to enact the reforms was defeated in April.",
-              "zh": "**印度总理纳伦德拉·莫迪**推动扩大议会席位并保留三分之一女性席位的举措势头渐强。该宪法修正案周二以必需的三分之二多数通过下议院，为印度近年来最具颠覆性的政治变革铺平道路。这是莫迪继今年 4 月修宪尝试受挫后的关键胜利。"
-            },
-            {
-              "en": "**Autos, autos and more autos. BYD** posted its highest monthly sales in two years in November, as overseas demand offset a struggling electric-vehicle market in China. **Nio** fared worse, forecasting revenue below estimates amid the tough local conditions, while **Geely Automobile Holdings** delivered 312,237 cars. In the US, lawmakers are seeking to enshrine a ban on Chinese vehicles into law, even as tariffs and technology restrictions already effectively block them from the country.",
-              "zh": "**汽车行业仍是焦点。比亚迪（BYD）**11 月销量创两年新高，海外出口需求抵消了中国本土疲软的电动车市场；**蔚来（Nio）**表现更弱，受本土严峻环境拖累，营收指引低于预期；**吉利汽车（Geely）**单月交付 312,237 辆。美国方面，国会议员正寻求将禁售中国汽车正式写入联邦法律，尽管关税与技术限制实际上已将其挡在门外。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Deep Dive: Rise of the AI Gadgets",
-          "headingZh": "深度聚焦：AI 独立硬件终端的兴起",
-          "pairs": [
-            {
-              "en": "**The Tamagotchi-inspired Muse Charm,** **Meta’s** $299 AI device powered by the Muse agent, can do everything from ordering food to booking a haircut. It offers an early glimpse of how dedicated AI gadgets may one day rival phones, Bloomberg’s **Mark Gurman** writes.",
-              "zh": "**灵感源自拓麻歌子的 Muse Charm** 是 **Meta** 售价 $299、搭载 Muse 智能体的 AI 设备，可包办从点餐到预约理发等任务。彭博记者 **Mark Gurman** 撰文指出，它让外界提前一窥专用 AI 硬件有朝一日挑战智能手机的雏形。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iQAmTKNHPumY/v2/-1x-1.jpg",
-                "caption": "A Meta Muse Charm（Meta AI 终端 Muse Charm 配图）"
-              }
-            },
-            {
-              "en": "• **OpenAI** is working on its own family of products, including a hockey-puck-sized metal device slated for 2027 that will run its recently launched **Dots** agent, as companies race to build a device that will do for agentic AI what the iPhone did for apps and the mobile internet.",
-              "zh": "• **OpenAI** 正在研发自有硬件家族，包括一款计划 2027 年推出、冰球大小的金属设备（运行新发布的 **Dots** 智能体）；科技公司正竞相打造一款能像 iPhone 定义移动互联网那样定义智能体 AI 的终端。"
-            },
-            {
-              "en": "• **Initial attempts at such hardware** have ranged from high-profile flops, like the **Humane AI Pin** and **Rabbit R1**, to more narrowly focused devices from **Amazon**, **Plaud** and others that record conversations throughout the day and use AI to analyze and summarize them.",
-              "zh": "• **早期硬件探索**褒贬不一：既有 **Humane AI Pin** 和 **Rabbit R1** 等高调翻车案例，也有 **Amazon**、**Plaud** 等专注全天录制对话并用 AI 分析纪要的细分设备。"
-            },
-            {
-              "en": "• **Still, some in the industry** don’t expect consumer AI to have a major breakthrough anytime soon, with **Nothing Technology** co-founder and CEO **Carl Pei** expecting such devices to have more niche appeal than become mainstream hits.",
-              "zh": "• **不过业内仍有冷静声音**认为消费级 AI 硬件短期难迎重大突破——**Nothing Technology** 联合创始人兼 CEO **Carl Pei** 预计此类设备更多面向小众人群，尚难成为主流爆款。"
-            }
-          ]
-        },
-        {
-          "headingEn": "The Big Take",
-          "headingZh": "深度特写",
-          "pairs": [
-            {
-              "en": "**Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets** — **Darren Woods** bucks his industry, environmentalists and presidents of both parties. Will it keep paying off?",
-              "zh": "**埃克森美孚（Exxon）的石油暴利回报了 CEO 的逆向押注**——**Darren Woods** 逆着同行、环保人士与两党总统的潮流押注传统能源，这种豪赌还能持续奏效吗？",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iMutUenIRg6s/v1/-1x-1.jpg",
-                "caption": "Exxon’s Windfall Oil Profits Reward Its CEO’s Contrarian Bets（埃克森美孚深度特写配图）"
-              }
-            }
-          ]
-        },
-        {
-          "headingEn": "Opinion & More Opinions",
-          "headingZh": "专栏评论",
-          "pairs": [
-            {
-              "en": "**Enduring appetite for Samyang Foods’ Buldak brand** may not be enough to recharge a stalling share rally, **Juliana Liu** writes. While consumers are still gobbling up the South Korean company’s hit product, investors have legitimate concerns about rising raw material costs, an appreciating currency and disruptions to its European business.",
-              "zh": "**消费者对三养食品（Samyang Foods）火鸡面（Buldak）的持续追捧**，可能不足以重启其停滞的股价涨势，**Juliana Liu** 撰文指出：投资者对原料成本上升、本币升值以及欧洲业务受阻存在合理担忧。"
-            },
-            {
-              "en": "**More Opinions (Gearoid Reidy):** **What to Do With the Bank of Japan’s ¥100 Trillion Windfall?**",
-              "zh": "**更多评论（Gearoid Reidy）：** **日本央行 100 万亿日元账面浮盈该如何处置？**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJcH3H.MUCiE/v1/-1x-1.jpg",
-                "caption": "What to Do With the Bank of Japan’s ¥100 Trillion Windfall?（日本央行专栏配图）"
-              }
-            },
-            {
-              "en": "**More Opinions (Parmy Olson):** **Anthropic’s Latest Breakthrough Will Make Secrets Costlier.**",
-              "zh": "**更多评论（Parmy Olson）：** **Anthropic 最新技术突破将让保守秘密的成本大幅上升。**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.fN67oVGQyw/v1/-1x-1.jpg",
-                "caption": "Anthropic’s Latest Breakthrough Will Make Secrets Costlier（Anthropic 专栏配图）"
-              }
-            }
-          ]
-        },
-        {
-          "headingEn": "Before You Go & A Few More",
-          "headingZh": "临别简讯与其他快讯",
-          "pairs": [
-            {
-              "en": "**Forget your peanuts and Cracker Jack:** **Major League Baseball** is on the brink of a lockout. Owners and players are deadlocked over a proposed salary cap, which players have rejected, arguing they deserve to negotiate contracts in an open market. High-rolling franchises like the **Dodgers** and **Mets** shell out more than $300 million a year on player payroll, while the **Marlins** spend less than $100 million.",
-              "zh": "**暂别花生与爆米花：** **美国职棒大联盟（MLB）**正濒临停摆。球队老板与球员工会围绕工资帽陷入僵局，球员拒绝设限并坚持在开放市场谈判薪资；**道奇队**与**大都会队**等豪门年薪支出超 $3 亿美元，而**马林鱼队**不足 $1 亿美元。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/isaUT3Fniu9s/v5/-1x-1.jpg",
-                "caption": "Shohei Ohtani / MLB Lockout（美国职棒大联盟配图）"
-              }
-            },
-            {
-              "en": "**A Few More:** **Michael Caine**, Cockney-Toned Star of 100-Plus Films, Dies at 93.",
-              "zh": "**其他快讯：** 出演超百部电影的英国伦敦腔传奇影星**迈克尔·凯恩**逝世，享年 93 岁。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iq_yTwZrT_ok/v1/-1x-1.jpg",
-                "caption": "Michael Caine Dies at 93（迈克尔·凯恩配图）"
-              }
-            },
-            {
-              "en": "**A Few More:** **A $10 Million Mission to Mine an Asteroid.**",
-              "zh": "**其他快讯：** **一项耗资 $1,000 万的小行星采矿任务。**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ind2M5Uu_o4w/v0/-1x-1.jpg",
-                "caption": "A $10 Million Mission to Mine an Asteroid（小行星采矿配图）"
-              }
-            },
-            {
-              "en": "**A Few More:** **Starbucks’ Latest Viral Collectible** Is Selling for Hundreds Online.",
-              "zh": "**其他快讯：** **星巴克最新爆款周边杯**在二手市场被炒至数百美元。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i9A7TXnLe1kM/v0/-1x-1.jpg",
-                "caption": "Starbucks’ Latest Viral Collectible（星巴克周边杯配图）"
-              }
-            }
-          ]
-        }
-      ],
-      "schelling": [
-        {
-          "label": "廉价嘴炮（低权重政治姿态与口头交锋）",
-          "text": ""
-        },
-        {
-          "label": "",
-          "text": "中美围绕“营商环境风险警示”与“干涉内政”的隔空互呛，属于外交辞令层面的既定立场宣示，不构成新增即时政策冲击；"
-        },
-        {
-          "label": "",
-          "text": "黄仁勋在闭门听证中强调“完全遵守法律”属于标准法务辩护话术，其本身无法直接消除国会鹰派的质疑，真正起作用的是背后的政治交易与制度切割。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals）",
-          "text": ""
-        },
-        {
-          "label": "特朗普公开施压国会“放黄仁勋回去做生意” + 商务部长卢特尼克拒赴参院作证",
-          "text": "白宫与商务部顶着“利益冲突”与“藐视国会”的政治风险公开护盘英伟达，明确划出了白宫保科技巨头与美股流动性的真实底线；"
-        },
-        {
-          "label": "国务卿卢比奥公开唱反调（要求彻查芯片转口） + 英伟达涉事 VP 停职休假",
-          "text": "表明华盛顿国安鹰派并未因白宫喊话而退让，英伟达被迫继续交出高管人事切割筹码以备战 12-03 公开听证；"
-        },
-        {
-          "label": "北京直接致电量化与险资威胁“限制交易账户”",
-          "text": "以牺牲市场化交易自由度与外资观感为代价，用行政硬约束强行冻结机构砸盘，属于极高成本的底线维稳信号；"
-        },
-        {
-          "label": "美国跨党派《联网汽车安全法案》完成条款妥协并敲定下周众院表决",
-          "text": "通过豁免盟友车企换取压倒性票数，标志着美对华汽车禁令正从“可逆行政令”升级为“不可逆联邦法律”；"
-        },
-        {
-          "label": "10 年期美债收益率突破 5.05% + 莫迪修宪案以 2/3 绝对多数过关下院",
-          "text": "前者是全球债市对通胀与美联储路径的真金白银重定价，后者是印度执政联盟强行锁定未来十年选区政治优势的硬动作。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": ""
-        },
-        {
-          "label": "华盛顿芯片线",
-          "text": "白宫与国会鹰派的现实妥协聚点正在向“保住黄仁勋掌舵与英伟达主流业务（满足白宫稳市场诉求）+ 牺牲涉事高管、加码商务部实体清单追责与硬件追踪审计（满足国会与卢比奥政治交差）”收敛；"
-        },
-        {
-          "label": "中国资产与产业线",
-          "text": "对内以行政限卖换取时间窗口，对外由比亚迪等龙头绕开美国法典化壁垒、继续向欧亚拉美等非美市场强力输出产能。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 中美双向科技/产业封锁全面法典化与监管严打落地 ｜ 50 = 严密安全护栏与行政妥协下的有限商业共存 ｜ 100 = 管制实质松绑与市场无摩擦扩张",
-        "rows": [
-          {
-            "actor": "美国国会两党鹰派与内阁国安派（卢比奥 / 参众两院委员会 / Moreno-Slotkin）",
-            "stance": "15",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "卢比奥要求彻查高端芯片转口，12-03 参院银行委公开听证蓄势待发，跨党派《联网汽车安全法案》下周表决将禁售中国车永久法典化"
-          },
-          {
-            "actor": "白宫核心与美国商务部（特朗普 / 卢特尼克）",
-            "stance": "52",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "特朗普公开要求放黄仁勋“回去做生意”以护盘美股与 AI 霸权，卢特尼克拒绝出席参院作证规避追责，在反华大框架下力保美系科技龙头运转"
-          },
-          {
-            "actor": "中国商务部与金融监管层（反制与稳市双线）",
-            "stance": "26",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "强硬反击白宫营商风险警示；金融端直接致电量化/险资威胁限制账户以强行止血 A 股，用行政硬边界守住国内金融稳定"
-          },
-          {
-            "actor": "英伟达（黄仁勋与董事会）及美系科技终端阵营（Meta / OpenAI）",
-            "stance": "60",
-            "influence": "3",
-            "salience": "5",
-            "weight": "15",
-            "notes": "黄仁勋西装赴会否认泄密、涉事 VP 停职切割、借白宫护盘力争闯关；Meta 与 OpenAI 加速布局独立 AI 硬件终端开辟新入口"
-          },
-          {
-            "actor": "中资出海产业龙头（比亚迪 / 吉利）与全球资本市场（10Y 美债 5.05%）",
-            "stance": "58",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "比亚迪借海外出口创两年销量新高绕开本土内卷与美国壁垒；美股借白宫护盘反弹，但债市将 10Y 推破 5.05% 发出高利率警示"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "外交与政策牌桌（Level I）",
-          "text": "中美在战略敏感产业的法典化脱钩不可逆转——美方正通过《联网汽车安全法案》将行政禁令永久化，同时国务卿卢比奥死咬芯片转口调查不放；中方则在外交上对等反击营商警示，在产业上放手头部车企向非美市场突围。此外，莫迪修宪扩编议会一旦最终完成立法与选区重划，将长期固化印度的强人执政格局，增强新德里在中美供应链重构中的议价底气。"
-        },
-        {
-          "label": "国内政治与金融市场牌桌（Level II）",
-          "text": ""
-        },
-        {
-          "label": "美国国内撕裂显性化",
-          "text": "特朗普的“致胜联盟”高度绑定美股表现、AI 算力霸权与华尔街资本，因此不惜公开干预国会节奏力保黄仁勋；而国会两党（尤其参院银行委 Tim Scott / Elizabeth Warren 及众院对华特设委）与卢比奥的政治生存则绑定“对华强硬与国安问责”。更严峻的约束来自债市——10 年期美债收益率突破 5.05%，意味着高利率正持续挤压金融牌桌的容错空间；"
-        },
-        {
-          "label": "中国国内稳市优先级压倒一切",
-          "text": "本土电动车需求疲软叠加股市重挫，迫使监管层直接动用“窗口指导 + 限制交易账户”的行政重手托底，短期可压制恐慌性抛压，但也会抬高机构资金对流动性锁定的风险溢价。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "当前美股反弹（NVDA +2.8%、SPX +0.8%）属于典型的“白宫护航信号触发的短期情绪脉冲”，并非华盛顿国内 Win-Set 实质打开。真正的双层牌桌压力测试将在 12 月 3 日（周四）黄仁勋参议院银行委员会公开宣誓听证、12 月 4 日美国非农数据以及 下周《联网汽车安全法案》众院表决密集落地；在 12 月 9 日美联储 FOMC 落地前，10Y 美债破 5% 的宏观紧箍咒仍将压制风险资产的持续扩张空间。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史上面临国会高危质询的大型美国战略科技企业，在同时获得在任总统公开力挺且自身提前完成高管切割与合规让步的情况下，65%–70% 概率在公开听证后避免触发吊销核心许可或强制罢免 CEO 等毁灭性后果，但国会往往会通过追责行政部门（如传唤商务部长）+ 立法封堵外围领域（如联网汽车法案）来收割政治战果；历史上央行/监管层以“限制机构卖出”干预股市后，短期 70% 概率出现数日至数周的止跌企稳，但中期走势仍取决于基本面与盈利预期是否修复。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 60,
-            "headline": "12-03 公开听证惊险过关 + 华盛顿“保龙头、杀外围”立法脱钩常态化",
-            "detail": "黄仁勋在白宫背书与合规切割下扛过参院公开质询，国会转而向商务部（卢特尼克）施压并加速在下周高票通过《联网汽车安全法案》；北京限卖窗口指导暂时稳住 A 股跌势；10Y 美债在 5% 关口附近高位震荡等待 12-04 非农与 12-09 FOMC 定调。"
-          },
-          {
-            "kind": "bear",
-            "label": "悲观情景",
-            "prob": 25,
-            "headline": "12-03 公开听证失控或商务部遭强制传票 + 10Y 美债站稳 5% 以上触发流动性收紧",
-            "detail": "若参院银行委在公开听证中抛出新的芯片转口实锤，或因卢特尼克拒证引爆行政与立法机构正面宪政冲突，叠加 10Y 美债突破 5.05% 后向 5.2% 冲高，科技股与全球风险资产将在 FOMC 前遭遇估值与政策双杀。"
-          },
-          {
-            "kind": "bull",
-            "label": "乐观情景",
-            "prob": 15,
-            "headline": "听证会雷声大雨点小 + 10Y 美债重回 5% 下方带动风险偏好修复",
-            "detail": "12-03 公开听证未出现新实锤、白宫与国会达成幕后妥协；若 12-04 非农温和降温推动 10Y 美债迅速回落至 4.9% 下方，叠加 AI 硬件与算力生态催化，市场解除治理折价并提前交易 FOMC 落地后的修复窗口。"
           }
         ]
       },
