@@ -26,6 +26,26 @@
 
   const currentList = () => entries.filter((item) => item.edition === state.edition);
 
+  const getPrevSameEdition = (entry) => {
+    const list = entries.filter((item) => item.edition === entry.edition && item.bdmScore != null);
+    const idx = list.findIndex((item) => item.id === entry.id);
+    return idx >= 0 && idx + 1 < list.length ? list[idx + 1] : null;
+  };
+
+  const getBdmDeltaInfo = (entry) => {
+    if (entry?.bdmScore == null) return null;
+    const prev = getPrevSameEdition(entry);
+    if (!prev || prev.bdmScore == null) return null;
+    const delta = Number((entry.bdmScore - prev.bdmScore).toFixed(1));
+    const cls = delta > 0 ? "is-up" : delta < 0 ? "is-down" : "is-flat";
+    const arrow = delta > 0 ? "▲" : delta < 0 ? "▼" : "•";
+    const sign = delta > 0 ? "+" : "";
+    const shortText = delta === 0 ? "• 持平" : `${arrow} ${sign}${delta.toFixed(1)}`;
+    const prevDate = String(prev.date || "").slice(5);
+    const fullText = `${shortText}（较 ${prevDate} · ${Number(prev.bdmScore).toFixed(1)}）`;
+    return { delta, cls, shortText, fullText };
+  };
+
   const pickEntry = () => {
     const list = currentList();
     return list.find((item) => item.id === state.id) || list[0] || entries[0];
@@ -242,15 +262,21 @@
             </tbody>
           </table>
         </div>
-        ${entry.bdmScore != null ? `
+        ${entry.bdmScore != null ? (() => {
+          const dInfo = getBdmDeltaInfo(entry);
+          return `
           <div class="ia-bdm-inline is-${bdmTone(entry.bdmScore)}">
             <div class="ia-bdm-inline-head">
               <span>BDM 加权博弈均衡点</span>
-              <strong>${escapeHTML(entry.bdmScore.toFixed(1))}<small> / 100</small></strong>
+              <div class="ia-bdm-score-wrap">
+                <strong>${escapeHTML(entry.bdmScore.toFixed(1))}<small> / 100</small></strong>
+                ${dInfo ? `<span class="ia-delta-pill ${dInfo.cls}">${escapeHTML(dInfo.fullText)}</span>` : ""}
+              </div>
             </div>
             <div class="ia-gauge" aria-hidden="true"><span style="width:${Math.max(0, Math.min(100, entry.bdmScore))}%"></span></div>
           </div>
-        ` : ""}
+          `;
+        })() : ""}
         ${entry.bdmSummary ? `<p class="ia-bdm-note">${escapeHTML(entry.bdmSummary)}</p>` : ""}
       </article>
 
@@ -326,7 +352,11 @@
         <label class="ia-date-picker">
           <span>历史归档</span>
           <select id="ia-date-select" aria-label="选择历史日期">
-            ${list.map((item) => `<option value="${escapeHTML(item.id)}"${item.id === entry.id ? " selected" : ""}>${escapeHTML(item.date)} · BDM ${item.bdmScore ?? "—"}</option>`).join("")}
+            ${list.map((item) => {
+              const dInfo = getBdmDeltaInfo(item);
+              const dSuffix = dInfo ? ` (${dInfo.shortText})` : "";
+              return `<option value="${escapeHTML(item.id)}"${item.id === entry.id ? " selected" : ""}>${escapeHTML(item.date)} · BDM ${item.bdmScore ?? "—"}${escapeHTML(dSuffix)}</option>`;
+            }).join("")}
           </select>
         </label>
 
@@ -342,6 +372,10 @@
           <span class="ia-pill">${escapeHTML(entry.editionLabel)}</span>
           <span class="ia-pill is-muted">${escapeHTML(entry.date)}</span>
           <span class="ia-pill is-muted">${escapeHTML(entry.scheduleLabel)}</span>
+          ${entry.bdmScore != null ? (() => {
+            const dInfo = getBdmDeltaInfo(entry);
+            return `<span class="ia-pill is-bdm-${tone}">BDM ${escapeHTML(entry.bdmScore.toFixed(1))}${dInfo ? ` · ${escapeHTML(dInfo.fullText)}` : ""}</span>`;
+          })() : ""}
         </div>
         <h3 class="ia-entry-title">${escapeHTML(entry.title)}</h3>
         ${entry.snapshot ? `<p class="ia-snapshot">${escapeHTML(entry.snapshot)}</p>` : ""}
