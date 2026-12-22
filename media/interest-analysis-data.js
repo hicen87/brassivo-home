@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-22 20:13 CST",
+  "updatedAt": "2026-12-22 23:12 CST",
   "latestDate": "2026-12-22",
   "entries": [
     {
@@ -17,23 +17,62 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "highlights": [],
       "bilingualEmail": [
         {
-          "headingEn": "来源一：Bloomberg《Markets Daily: AI debt deluge》",
-          "headingZh": "",
-          "pairs": []
+          "headingEn": "Source 1 · Markets Daily: AI debt deluge",
+          "headingZh": "源一 · 彭博 Markets Daily 晚报",
+          "pairs": [
+            {
+              "en": "[Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected) — **Five things you need to know**: [Congress passed tougher restrictions](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal) on China’s access to AI chips and advanced chipmaking equipment, and [Beijing vowed retaliation](https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty). US stock futures fell as tighter curbs fueled [a global selloff in semiconductor stocks](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates). [Commerzbank CEO Bettina Orlopp offered to step aside](https://www.bloomberg.com/news/articles/2026-12-21/commerzbank-ceo-offers-to-step-down-as-unicredit-takes-control) to avoid a showdown with UniCredit. [Russia is increasingly recruiting skilled saboteurs](https://www.bloomberg.com/news/articles/2026-12-22/poland-sees-russia-hiring-skilled-saboteurs-for-hybrid-attacks), a Polish minister said. [OpenAI is letting a select group](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models) use its powerful unreleased AI models.",
+              "zh": "[在浏览器中阅读原文](https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected) — **今日五大必知要闻**：美国国会通过更严厉的限制法案，进一步收紧中国获取 AI 芯片及先进制造设备的能力，北京方面誓言反制。芯片管制前景引发全球半导体股抛售，打断美股圣诞前反弹。德国商业银行 CEO 提出卸任以避免与新控股方裕信银行正面冲突。波兰部长称俄罗斯正招募高技能人员对关键设施发动破坏袭击。OpenAI 正向精选企业与研究机构开放未发布前沿 AI 模型。"
+            },
+            {
+              "en": "**AI’s debt binge**: Borrowing for AI infrastructure was so dominant in fixed-income markets in 2026 that some suggested it was crowding out Treasuries. [Tech firms are expected to sell almost $1 trillion of new bonds and loans](https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher) to fund the AI buildout, forcing investors to demand higher compensation and potentially pushing borrowing costs higher.",
+              "zh": "**AI 债务狂潮**：2026 年 AI 基础设施举债在固收市场占据主导，甚至被认为挤出了美债需求。科技企业预计还将发行近 1 万亿美元新债券与贷款用于 AI 建设，投资者将要求更高风险补偿，进而推升借贷成本。"
+            },
+            {
+              "en": "“2027 is going to be the most active in raising capital across all products and markets to finance AI capex,” said Anish Shah, global head of debt capital markets at Morgan Stanley. Project-level financing may lead the way across public bonds and high-grade private placements to fund chips, data centers and new power plants. A slight relief may come from net supply of G7 government debt falling to a four-year low as redemptions rise.",
+              "zh": "摩根士丹利全球债务资本市场主管 Anish Shah 表示：“2027 年将成为跨所有产品和市场为 AI 资本开支融资最活跃的一年。”项目级融资（公募债与高评级私募配售）将成为主力，覆盖芯片、数据中心与配套电厂；G7 政府债净供给因到期赎回降至四年低点，或为债市提供一丝喘息。"
+            },
+            {
+              "en": "**On the move**: [Chipmakers slumped in premarket trading](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal) — Nvidia -4.6%, Broadcom -3.7%, AMD -4.8%, Micron -3.8%. Amrize gains 4.5% after Elliott disclosed a significant stake. [Reckitt Benckiser falls 7.9% in London](https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china) after cutting its sales forecast for the second time in two months on falling China demand.",
+              "zh": "**盘前异动**：受更严厉出口管制拖累，芯片股盘前重挫（英伟达 -4.6%、博通 -3.7%、AMD -4.8%、美光 -3.8%）。埃利奥特披露重仓建材商 Amrize 推动后者涨 4.5%。利洁时因中国需求下滑两个月内第二次下调营收预期，伦敦股价暴跌 7.9%。"
+            },
+            {
+              "en": "**Word from Wall Street & One number (14)**: Radiant World founder Pinkesh Nahar argued his iron ore trading house acted on Glencore’s instructions in a [Bloomberg TV interview](https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview). Moody’s cut Dallas Metrocare Services’ debt rating by 14 notches after it decided to wind down. Further reading: [LNG Glut Fears Resurface With $300B Investment Splurge](https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge); [Investors Bet on European Diversified Mining Stocks](https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump).",
+              "zh": "**华尔街原声与每日一数（14）**：Radiant World 创始人辩称其铁矿石贸易系按嘉能可指示行事；穆迪在达拉斯 Metrocare Services 决定清盘后一次性将其评级连降 14 级。延伸阅读：3,000 亿美元投资潮重燃 LNG 过剩担忧；资金押注欧洲多元化矿业股反弹。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 2 · Markets Wrap (US Premarket · Blocked Fallback)",
+          "headingZh": "源二 · 官网 Markets Wrap（触发验证自动降级）",
+          "pairs": [
+            {
+              "en": "[Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates) — Tonight’s live web fetch triggered Bloomberg’s anti-bot verification gate; per workspace safety rules, automated scraping halted immediately without bypassing and fell back to the Markets Daily newsletter + RSS headline link above.",
+              "zh": "[点击直达官网 Markets Wrap 原文：芯片股抛售令年末反弹按下暂停键](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates) — 今晚 20:10 抓取官网盘前实时稿时触发了 Bloomberg 人机验证拦截，按安全规范已立即停止抓取（绝不绕过验证码）并自动降级为邮件主源，保留官网 RSS 原文直达链接供人工深读。"
+            }
+          ]
         }
       ],
       "schelling": [
         {
+          "label": "可信承诺（Costly Signal · 极高权重不可逆）—— 美国国会压倒性通过《2026 出口管制现代化法案》一揽子立法",
+          "text": "参议院全票、众议院 331–0 通过，打包《AI Overwatch Act》（禁止向中国出口 Blackwell 级等最先进芯片至少 18 个月，H200 等旧款纳入国会严审并削减行政豁免权）、《Chip Security Act》（强制芯片防走私与位置/库存追踪）及《MATCH Act》（限制 ASML、东京电子等盟友设备对华销售与维保）。两党零票反对意味着达到“否决权免疫（Veto-Proof）”门槛，将出口管制从行政自由裁量升级为硬性成文法，白宫难以单方面放松。"
+        },
+        {
+          "label": "可信承诺（Costly Signal · 高权重不可逆）—— 2027 年 AI 基建近 $1 万亿发债洪峰与科技债利差走阔",
+          "text": "摩根士丹利 DCM 全球主管 Anish Shah 指出，2027 年全球 AI 债务融资（公募债、高评级私募配售与项目级融资，覆盖芯片、数据中心与配套电厂）预计逼近 $1 万亿（约 $9,400 亿，较 2026 年约 $6,700 亿激增 ~40%）；科技公司债券信用利差已走阔至三年多来最宽，10Y 美债已站上 5.01%。资本开支已从自有现金流外溢至信用债市“抢钱”，真金白银的供给压力直接推升企业融资成本。"
+        },
+        {
+          "label": "可信承诺（Costly Signal · 中高权重）—— 跨国经营与欧洲金融整合硬动作",
+          "text": "利洁时（Reckitt Benckiser）因中国需求下滑两个月内第二次下调营收预期，伦敦股价大跌 -7.9%；德国商业银行 CEO Bettina Orlopp 主动提出卸任以避免与新东家裕信银行（UniCredit）正面摊牌。前者以业绩指引下修印证外资消费品在华承压，后者标志着欧洲跨境银行并购进入控制权交接实操阶段。"
+        },
+        {
+          "label": "廉价嘴炮 / 待验信号（Cheap Talk · 低至中权重）",
+          "text": "① 中国商务部 12-22 强烈谴责美方“长臂管辖”并警告采取坚决反制措施，但在具体清单（稀土/关键矿产、反垄断或不可靠实体清单）落地前仍属外交威慑；② 摩根士丹利提出 G7 政府债净供给将降至四年低点以缓解挤出效应，但 2028 年 AI 回报兑现属远期假设，短期无法对冲 2027 Q1 发债潮；③ 波兰部长指控俄方招募高技能破坏者与 OpenAI 向精选机构开放未发布模型，短期不改宏观定价主轴。"
+        },
+        {
           "label": "潜在妥协聚点（Schelling Point）",
-          "text": ""
-        },
-        {
-          "label": "中美科技与贸易分轨",
-          "text": "美方以国会成文法锁死高端 AI 芯片与设备“小院高墙”，但白宫与中方在 2027-01-10 中美贸易休战到期前仍存在“科技硬脱钩、通用贸易短周期续签”的分轨妥协聚点；"
-        },
-        {
-          "label": "AI 融资与债市定价聚点",
-          "text": "发债主体接受更高信用利差与更严格的资产抵押/项目级结构化条款（Project-Level Financing），以换取保险与私募信贷资金承接，避免公募债市流动性枯竭。"
+          "text": "① 中美科技与贸易分轨——美方以国会成文法锁死高端 AI 芯片与设备“小院高墙”，但白宫与中方在 2027-01-10 中美贸易休战到期前仍存在“科技硬脱钩、通用贸易短周期续签”的分轨妥协聚点；② AI 融资与债市定价聚点——发债主体接受更高信用利差与更严格的项目级抵押条款（Project-Level Financing），以换取保险与私募信贷承接，避免公募债市流动性枯竭。"
         }
       ],
       "bdmMatrix": {
