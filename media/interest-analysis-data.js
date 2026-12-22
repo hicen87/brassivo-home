@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-22 23:12 CST",
+  "updatedAt": "2026-12-22 23:20 CST",
   "latestDate": "2026-12-22",
   "entries": [
     {
@@ -17,34 +17,158 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "highlights": [],
       "bilingualEmail": [
         {
-          "headingEn": "Source 1 · Markets Daily: AI debt deluge",
-          "headingZh": "源一 · 彭博 Markets Daily 晚报",
+          "headingEn": "Email",
+          "headingZh": "邮件正文",
           "pairs": [
             {
-              "en": "[Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected) — **Five things you need to know**: [Congress passed tougher restrictions](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal) on China’s access to AI chips and advanced chipmaking equipment, and [Beijing vowed retaliation](https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty). US stock futures fell as tighter curbs fueled [a global selloff in semiconductor stocks](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates). [Commerzbank CEO Bettina Orlopp offered to step aside](https://www.bloomberg.com/news/articles/2026-12-21/commerzbank-ceo-offers-to-step-down-as-unicredit-takes-control) to avoid a showdown with UniCredit. [Russia is increasingly recruiting skilled saboteurs](https://www.bloomberg.com/news/articles/2026-12-22/poland-sees-russia-hiring-skilled-saboteurs-for-hybrid-attacks), a Polish minister said. [OpenAI is letting a select group](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models) use its powerful unreleased AI models.",
-              "zh": "[在浏览器中阅读原文](https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected) — **今日五大必知要闻**：美国国会通过更严厉的限制法案，进一步收紧中国获取 AI 芯片及先进制造设备的能力，北京方面誓言反制。芯片管制前景引发全球半导体股抛售，打断美股圣诞前反弹。德国商业银行 CEO 提出卸任以避免与新控股方裕信银行正面冲突。波兰部长称俄罗斯正招募高技能人员对关键设施发动破坏袭击。OpenAI 正向精选企业与研究机构开放未发布前沿 AI 模型。"
-            },
-            {
-              "en": "**AI’s debt binge**: Borrowing for AI infrastructure was so dominant in fixed-income markets in 2026 that some suggested it was crowding out Treasuries. [Tech firms are expected to sell almost $1 trillion of new bonds and loans](https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher) to fund the AI buildout, forcing investors to demand higher compensation and potentially pushing borrowing costs higher.",
-              "zh": "**AI 债务狂潮**：2026 年 AI 基础设施举债在固收市场占据主导，甚至被认为挤出了美债需求。科技企业预计还将发行近 1 万亿美元新债券与贷款用于 AI 建设，投资者将要求更高风险补偿，进而推升借贷成本。"
-            },
-            {
-              "en": "“2027 is going to be the most active in raising capital across all products and markets to finance AI capex,” said Anish Shah, global head of debt capital markets at Morgan Stanley. Project-level financing may lead the way across public bonds and high-grade private placements to fund chips, data centers and new power plants. A slight relief may come from net supply of G7 government debt falling to a four-year low as redemptions rise.",
-              "zh": "摩根士丹利全球债务资本市场主管 Anish Shah 表示：“2027 年将成为跨所有产品和市场为 AI 资本开支融资最活跃的一年。”项目级融资（公募债与高评级私募配售）将成为主力，覆盖芯片、数据中心与配套电厂；G7 政府债净供给因到期赎回降至四年低点，或为债市提供一丝喘息。"
-            },
-            {
-              "en": "**On the move**: [Chipmakers slumped in premarket trading](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal) — Nvidia -4.6%, Broadcom -3.7%, AMD -4.8%, Micron -3.8%. Amrize gains 4.5% after Elliott disclosed a significant stake. [Reckitt Benckiser falls 7.9% in London](https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china) after cutting its sales forecast for the second time in two months on falling China demand.",
-              "zh": "**盘前异动**：受更严厉出口管制拖累，芯片股盘前重挫（英伟达 -4.6%、博通 -3.7%、AMD -4.8%、美光 -3.8%）。埃利奥特披露重仓建材商 Amrize 推动后者涨 4.5%。利洁时因中国需求下滑两个月内第二次下调营收预期，伦敦股价暴跌 7.9%。"
-            },
-            {
-              "en": "**Word from Wall Street & One number (14)**: Radiant World founder Pinkesh Nahar argued his iron ore trading house acted on Glencore’s instructions in a [Bloomberg TV interview](https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview). Moody’s cut Dallas Metrocare Services’ debt rating by 14 notches after it decided to wind down. Further reading: [LNG Glut Fears Resurface With $300B Investment Splurge](https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge); [Investors Bet on European Diversified Mining Stocks](https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump).",
-              "zh": "**华尔街原声与每日一数（14）**：Radiant World 创始人辩称其铁矿石贸易系按嘉能可指示行事；穆迪在达拉斯 Metrocare Services 决定清盘后一次性将其评级连降 14 级。延伸阅读：3,000 亿美元投资潮重燃 LNG 过剩担忧；资金押注欧洲多元化矿业股反弹。"
+              "en": "[AI’s Debt Binge Goes Into Overdrive With $1 Trillion More Expected](https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected) — Also, Bitcoin ETF machine goes into reverse.",
+              "zh": "[AI 举债狂潮全面提速，预计再增发近 1 万亿美元债务](https://www.bloomberg.com/news/newsletters/2026-12-22/ai-s-debt-binge-goes-into-overdrive-with-1-trillion-more-expected)——此外，比特币 ETF 印钞机器开始逆转。"
             }
           ]
         },
         {
-          "headingEn": "Source 2 · Markets Wrap (US Premarket · Blocked Fallback)",
-          "headingZh": "源二 · 官网 Markets Wrap（触发验证自动降级）",
+          "headingEn": "Market Snapshot",
+          "headingZh": "盘前市场快照（截至美东 05:58 AM ET）",
+          "pairs": [
+            {
+              "en": "S&P 500 futures: 7,390.50 (-0.3%) | Stoxx Europe 600 Index: 651.18 (+0.6%) | South Korea Kospi Index: 5,173.41 (-2.2%) | US 10-year Treasury yield: 5.01% (-0.00) | WTI crude oil futures: $82.70 (+1.3%) | Bitcoin: $45,543.76 (+1.5%).",
+              "zh": "标普 500 期货：7,390.50（-0.3%）｜欧洲斯托克 600 指数：651.18（+0.6%）｜韩国 Kospi 指数：5,173.41（-2.2%）｜美国 10 年期国债收益率：5.01%（持平）｜WTI 原油期货：$82.70（+1.3%）｜比特币：$45,543.76（+1.5%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Five things you need to know",
+          "headingZh": "今日必知五件事",
+          "pairs": [
+            {
+              "en": "[Congress passed tougher restrictions](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal) on China’s ability to access artificial intelligence chips and advanced chipmaking equipment. Beijing vowed [retaliation](https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty).",
+              "zh": "[美国国会通过更严厉的限制法案](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal)，进一步收紧中国获取人工智能芯片及先进芯片制造设备的能力。北京方面誓言采取[反制措施](https://www.bloomberg.com/news/articles/2026-12-22/china-commerce-ministry-us-ai-overwatch-chip-curbs-countermeasures-sovereignty)。"
+            },
+            {
+              "en": "US stock futures fell as the prospect of tighter curbs on chip exports fueled [a global selloff in semiconductor stocks](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates), interrupting a recovery in the run-up to Christmas.",
+              "zh": "芯片出口管制收紧的前景引发[全球半导体股普遍抛售](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates)，拖累美股期货走低，打断了圣诞节前的市场反弹势头。"
+            },
+            {
+              "en": "[Commerzbank CEO Bettina Orlopp offered to step aside](https://www.bloomberg.com/news/articles/2026-12-21/commerzbank-ceo-offers-to-step-down-as-unicredit-takes-control) to avoid a showdown with new owner UniCredit.",
+              "zh": "[德国商业银行（Commerzbank）CEO Bettina Orlopp 主动提出卸任](https://www.bloomberg.com/news/articles/2026-12-21/commerzbank-ceo-offers-to-step-down-as-unicredit-takes-control)，以避免与新控股方意大利裕信银行（UniCredit）爆发正面冲突。"
+            },
+            {
+              "en": "Russia is increasingly recruiting skilled individuals for [complex sabotage attacks](https://www.bloomberg.com/news/articles/2026-12-22/poland-sees-russia-hiring-skilled-saboteurs-for-hybrid-attacks) on critical infrastructure, a Polish minister said.",
+              "zh": "一名波兰部长表示，俄罗斯正日益加紧招募高技能人员，以对关键基础设施发动[复杂的破坏性袭击](https://www.bloomberg.com/news/articles/2026-12-22/poland-sees-russia-hiring-skilled-saboteurs-for-hybrid-attacks)。"
+            },
+            {
+              "en": "[OpenAI is letting a select group](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models) of companies and research organizations use its powerful unreleased AI models.",
+              "zh": "[OpenAI 正向精选的一批企业与研究机构开放](https://www.bloomberg.com/news/articles/2026-12-21/openai-to-offer-select-customers-access-to-powerful-unreleased-ai-models)其尚未公开发布的强大前沿 AI 模型。"
+            }
+          ]
+        },
+        {
+          "headingEn": "AI’s debt binge",
+          "headingZh": "AI 举债狂潮：再增近 1 万亿美元融资重塑债市",
+          "pairs": [
+            {
+              "en": "Borrowing for AI infrastructure was so dominant in fixed-income markets in 2026 that some even suggested it was crowding out Treasuries. And the tech industry’s voracious appetite for debt shows no signs of easing.",
+              "zh": "2026 年，为 AI 基础设施建设而进行的举债在固定收益市场占据绝对主导地位，以至于部分人士甚至认为它正在挤出对美国国债的需求。而科技行业对债务的贪婪胃口丝毫没有放缓的迹象。"
+            },
+            {
+              "en": "[Tech firms are expected to sell almost $1 trillion of new bonds and loans](https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher) to fund the artificial intelligence buildout that’s rewriting the capital markets playbook. That means investors will be spoiled for choice and demand compensation, potentially driving borrowing costs even higher.",
+              "zh": "[科技公司预计还将发行近 1 万亿美元的新债券和贷款](https://www.bloomberg.com/news/articles/2026-12-21/ai-s-1-trillion-debt-binge-will-force-rates-to-rise-ever-higher)，为正在改写资本市场规则的人工智能建设提供资金。这意味着投资者将拥有充裕的选择空间并要求更高的风险补偿，进而可能把借贷成本推向更高水平。"
+            },
+            {
+              "en": "“2027 is going to be the most active in raising capital across all products and markets to finance AI capex,” said Anish Shah, global head of debt capital markets at Morgan Stanley.",
+              "zh": "摩根士丹利全球债务资本市场主管 Anish Shah 表示：“2027 年将成为跨所有金融产品与市场、为 AI 资本开支筹集资金最为活跃的一年。”"
+            },
+            {
+              "en": "Project-level financing may lead the way as companies look to fund the pricey chips that go inside data centers, from public bond sales to high-grade private placements. They also need to finance new power plants and related infrastructure.",
+              "zh": "随着企业寻求为数据中心内部昂贵的芯片筹资，项目级融资（从公募债发行到高评级私募配售）有望成为主力渠道。此外，企业还必须为新建发电厂及相关配套基础设施提供融资。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihPXtxwWkB50/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：2027 年全球 AI 基础设施发债规模预计逼近 1 万亿美元，推高科技信用利差与企业融资成本"
+              }
+            },
+            {
+              "en": "A slight relief for bond markets may come from net supply of government debt falling to a four-year low, according to Morgan Stanley. While Group of Seven governments will issue a record amount of debt next year, redemptions mean the net supply will fall, strategists project. —[Paula Seligson](https://www.bloomberg.com/authors/AUQCSclPOpM/paula-seligson) and [Simon Kennedy](https://www.bloomberg.com/authors/AEEn8arxhPQ/simon-kennedy)",
+              "zh": "据摩根士丹利测算，债券市场或将迎来一丝喘息：政府债券净供给预计将降至四年低点。策略师预测，尽管七国集团（G7）政府明年总发债规模将创历史新高，但庞大到期赎回量将使净供给量出现回落。——[Paula Seligson](https://www.bloomberg.com/authors/AUQCSclPOpM/paula-seligson) 与 [Simon Kennedy](https://www.bloomberg.com/authors/AEEn8arxhPQ/simon-kennedy) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "On the move",
+          "headingZh": "盘前异动股",
+          "pairs": [
+            {
+              "en": "**Chipmakers** slumped in premarket trading on [those tougher export restrictions](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal). **Nvidia** -4.6%, **Broadcom** -3.7%, **AMD** -4.8%, **Micron** -3.8%.",
+              "zh": "受[更严厉出口管制法案](https://www.bloomberg.com/news/articles/2026-12-21/ai-chip-curbs-passed-by-congress-in-backlash-to-nvidia-scandal)拖累，**芯片板块**盘前重挫：**英伟达（Nvidia）** -4.6%、**博通（Broadcom）** -3.7%、**AMD** -4.8%、**美光（Micron）** -3.8%。"
+            },
+            {
+              "en": "**Amrize** gains 4.5% after Elliott Investment Management disclosed a significant stake in the building materials supplier.",
+              "zh": "激进对冲基金埃利奥特投资管理公司（Elliott Investment Management）披露持有建材供应商 **Amrize** 的大量股份后，该公司股价上涨 4.5%。"
+            },
+            {
+              "en": "**Reckitt Benckiser** falls 7.9% in London after the personal-care company cut its [sales forecast](https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china) for the second time in as many months. —[Subrat Patnaik](https://www.bloomberg.com/authors/AVr07GqbP-I/subrat-patnaik)",
+              "zh": "个人护理巨头**利洁时（Reckitt Benckiser）**在伦敦股市大跌 7.9%，该公司在短短两个月内第二次下调[营收预期](https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china)。——[Subrat Patnaik](https://www.bloomberg.com/authors/AVr07GqbP-I/subrat-patnaik) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Bitcoin’s ETF woes",
+          "headingZh": "比特币 ETF 困境：华尔街蜜月期终结与资金逆转",
+          "pairs": [
+            {
+              "en": "Wall Street made Bitcoin a lot easier to buy. [That didn’t make it any less painful to own](https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus).",
+              "zh": "华尔街让购买比特币变得容易得多，但[这丝毫没有减轻持有它的痛苦](https://www.bloomberg.com/news/articles/2026-12-21/bitcoin-s-wall-street-honeymoon-ends-with-7-billion-etf-exodus)。"
+            },
+            {
+              "en": "It’s been almost three years since spot Bitcoin ETFs were first launched, introducing the original cryptocurrency to millions of new investors. But after the first back-to-back annual losses in Bitcoin’s history, traders have had enough and are bailing.",
+              "zh": "现货比特币 ETF 推出至今已近三年，曾将这一鼻祖级加密货币引入数百万新投资者的视野。但在经历比特币历史上首次连续两年年度亏损之后，交易员们已经忍无可忍并纷纷离场。"
+            },
+            {
+              "en": "In what amounts to one of the most painful reversals in crypto’s volatile history, Bitcoin ETFs are on track for their first year of net outflows. The machinery that printed money for issuers like BlackRock and Fidelity, in other words, has gone in reverse.",
+              "zh": "这堪称加密资产剧烈波动史上最痛苦的逆转之一——比特币 ETF 正走向成立以来的首个净流出年份。换言之，曾经为贝莱德（BlackRock）和富达（Fidelity）等发行商源源不断印钞的机器，如今已开始倒转。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iP0CWAv_q5Y4/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博新闻配图：现货比特币 ETF 面临上市以来首个年度净流出，贝莱德与富达等发行商资金流向发生逆转"
+              }
+            },
+            {
+              "en": "The selling reflects a sobering conclusion among investors: “ETFs changed who the buyers are, but not what Bitcoin is,” said David Nadig at ETF.com. —[Sidhartha Shukla](https://www.bloomberg.com/authors/AVqtJtvz_s8/sidhartha-shukla) and [Emma Haidar](https://www.bloomberg.com/authors/AXbWgRzUKcU/emma-haidar)",
+              "zh": "这轮抛售反映出投资者得出的清醒结论：ETF.com 的 David Nadig 表示，“ETF 改变了买家群体，但并没有改变比特币本身的资产属性。”——[Sidhartha Shukla](https://www.bloomberg.com/authors/AVqtJtvz_s8/sidhartha-shukla) 与 [Emma Haidar](https://www.bloomberg.com/authors/AXbWgRzUKcU/emma-haidar) 报道"
+            }
+          ]
+        },
+        {
+          "headingEn": "Word from Wall Street",
+          "headingZh": "华尔街之声",
+          "pairs": [
+            {
+              "en": "“They instructed us and we followed.” — **Pinkesh Nahar**, Founder, Radiant World. Nahar, accused of being behind one of the biggest commodity frauds since Enron, argued in a Bloomberg TV interview that his iron ore trading house’s actions didn’t constitute fraud because his companies were [acting on instructions](https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview) from trading partner Glencore.",
+              "zh": "“他们下达指示，我们照办而已。”——**Pinkesh Nahar**，Radiant World 创始人。被指控策划安然事件以来最大大宗商品欺诈案之一的 Nahar 在接受彭博电视采访时辩称，其铁矿石贸易公司的行为并不构成欺诈，因为公司是[按照贸易伙伴嘉能可（Glencore）的指示行事](https://www.bloomberg.com/news/articles/2026-12-22/radiant-world-boss-says-fake-invoices-aren-t-fraud-in-interview)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "One number to start your day",
+          "headingZh": "每日一数",
+          "pairs": [
+            {
+              "en": "**14** — The number of notches Moody’s cut the debt rating for Dallas Metrocare Services after it decided to wind down. The move triggered a plunge in the municipal bonds issued by the Texas mental-health provider.",
+              "zh": "**14**——穆迪（Moody’s）在达拉斯 Metrocare Services 决定清盘后，一次性将其债务评级连降的级数。此举引发这家得克萨斯州心理健康服务机构所发行的市政债券暴跌。"
+            }
+          ]
+        },
+        {
+          "headingEn": "What else we’re reading",
+          "headingZh": "延伸阅读",
+          "pairs": [
+            {
+              "en": "[Apollo Glory Days Provide Blueprint for Harris’s Investing Empire](https://www.bloomberg.com/news/features/2026-12-21/apollo-co-founder-josh-harris-plots-ambitious-second-act-with-new-firm-26north) · [Idled Nomura Crypto Team Plays Padel as Trades Put on Hold](https://www.bloomberg.com/news/articles/2026-12-21/idled-nomura-crypto-team-plays-padel-as-bank-puts-trades-on-hold) · [Best and Worst UK Stocks of 2026: AI Winners, Battered Builders](https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders) · [Gains for Hungary’s Sizzling Shares Seen Slowing in 2027](https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index) · [LNG Glut Fears Resurface With $300 Billion Investment Splurge](https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge) · [Investors Bet on European Diversified Mining Stocks After Slump](https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump).",
+              "zh": "[阿波罗辉煌岁月为 Josh Harris 的新投资帝国提供蓝图](https://www.bloomberg.com/news/features/2026-12-21/apollo-co-founder-josh-harris-plots-ambitious-second-act-with-new-firm-26north) · [野村加密团队交易搁置后改打板式网球消磨时间](https://www.bloomberg.com/news/articles/2026-12-21/idled-nomura-crypto-team-plays-padel-as-bank-puts-trades-on-hold) · [2026 年英国最佳与最差股票盘点：AI 赢家与受挫建筑商](https://www.bloomberg.com/news/articles/2026-12-22/best-and-worst-uk-stocks-of-2026-ai-winners-battered-builders) · [匈牙利炽热股市涨幅预计在 2027 年放缓](https://www.bloomberg.com/news/articles/2026-12-22/hungary-peter-magyar-2027-valuations-corporate-profits-bux-index) · [3,000 亿美元投资热潮令 LNG 供应过剩担忧重燃](https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge) · [大跌之后，资金押注欧洲多元化矿业股反弹](https://www.bloomberg.com/news/articles/2026-12-22/investors-bet-on-european-diversified-mining-stocks-after-slump)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap (Pre-Market · Blocked Fallback)",
+          "headingZh": "官网美股盘前复盘（触发验证自动降级）",
           "pairs": [
             {
               "en": "[Selloff in Chip Stocks Puts Year-End Rally on Hold: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-21/tock-market-today-dow-s-p-live-updates) — Tonight’s live web fetch triggered Bloomberg’s anti-bot verification gate; per workspace safety rules, automated scraping halted immediately without bypassing and fell back to the Markets Daily newsletter + RSS headline link above.",
