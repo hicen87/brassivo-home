@@ -107,7 +107,7 @@ test("macro view page is direct-file compatible and has public metadata", () => 
   assert.doesNotMatch(html, /id="(?:rotation|observations)"|href="#rotation"|商品轮动走到哪一棒|当日市场观察/);
   assert.doesNotMatch(app, /renderRotation|renderObservations|#rotation-track|#observation-grid/);
   assert.match(html, /https:\/\/brassivo\.com\/macro\//);
-  assert.match(html, /styles\.css\?v=20260925media-extracted/);
+  assert.match(html, /styles\.css\?v=20261223-mobile/);
   assert.doesNotMatch(html, /id="bloomberg-daily"|bloomberg-daily\.js\?v=/);
   assert.match(html, /dashboard-data\.js\?v=20261129/);
   const archiveStart = html.indexOf('<section class="archive-section');
