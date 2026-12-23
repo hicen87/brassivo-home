@@ -1,7 +1,363 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-23 22:07 CST",
-  "latestDate": "2026-12-23",
+  "updatedAt": "2026-12-24 07:40 CST",
+  "latestDate": "2026-12-24",
   "entries": [
+    {
+      "id": "2026-12-24-asia_morning",
+      "date": "2026-12-24",
+      "edition": "asia_morning",
+      "editionLabel": "亚洲早报",
+      "scheduleLabel": "工作日 07:35 CST",
+      "title": "2026-12-24 布隆伯格三合一早报 · 利益分析 2.0",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 46.5,
+      "bdmSummary": "中性偏鹰拉锯区间：白宫休战展期与 AI 资本开支托底短线风险偏好，但美联储 5.01% 高利率与国会芯片/稀土摩擦压制趋势高度）。",
+      "validationWindow": "2026-12-24 至 2027-01-31",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Header & Opening",
+          "headingZh": "导语与刊期说明",
+          "pairs": [
+            {
+              "en": "**US and China Agree to Extend Trade Truce by Six Months** — Bloomberg Morning Briefing Asia ([Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-23/us-and-china-agree-to-extend-trade-truce-by-six-months)). Bloomberg’s Morning Briefing newsletter will resume publication on Jan. 4, 2027. Good morning. The US and China extend their trade truce. Netflix hunts for merchandising dollars. And the latest toy fad is very squeezable. [Listen to the day’s top stories](https://link.podtrac.com/4hm900cm). — Andrew Dunn",
+              "zh": "**彭博财经早茶：中美贸易休战延长半年；美国核心PCE通胀率降温** — 贝森特称中美同意将贸易休战期延长半年至明年7月。中国据报考虑实施新的稀土出口限制措施，以回应美国芯片法案。美国11月消费支出回升，核心PCE通胀率降温。日产据报重启与本田的合并谈判。中国将进一步优化经常项目外汇管理。[点击收听中文语音播报](https://omny.fm/shows/bloomberg-audio/12-24-1/embed?media=audio&size=wide&style=artwork)。（中文语音播报12月25日起暂停，1月4日恢复，祝大家节日愉快！）",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipw9bv1OXnyE/v0/-1x-1.png",
+                "caption": "彭博财经早茶题头横幅"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Snapshot",
+          "headingZh": "市场概览",
+          "pairs": [
+            {
+              "en": "[S&P 500](https://www.bloomberg.com/quote/SPX:IND) `7,378.44 (+0.8%)` · [Nissan Motor ADRs](https://www.bloomberg.com/quote/NSANY:US) `$3.50 (+15%)` · [Netflix](https://www.bloomberg.com/quote/NFLX:US) `$64.75 (+2.5%)`. Market data as of 04:22 PM ET. Data is subject to provider delays.",
+              "zh": "[标普500指数](https://www.bloomberg.com/quote/SPX:IND) `7,378.44 (+0.8%)` · [安硕中国大盘股ETF](https://www.bloomberg.com/quote/FXI:US) `$31.52 (+1.0%)` · [彭博美元指数](https://www.bloomberg.com/quote/BBDXY:IND) `1,267.60 (+0.1%)` · [比特币](https://www.bloomberg.com/quote/XBTUSD:CUR) `$47,022.36 (+0.2%)`。市场数据截至 06:10 PM ET，数据可能存在延迟。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Top Stories",
+          "headingZh": "国际要闻",
+          "pairs": [
+            {
+              "en": "The US and China agreed to [extend their trade truce](https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says) by six months, until July 10, Treasury Secretary Scott Bessent announced on social media, saying the reprieve will avoid disrupting the economy while talks continue. Earlier, Reuters reported that Beijing was mulling broad new [rare earth export curbs](https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says) in response to Washington’s legislation limiting Chinese access to artificial-intelligence chips. Donald Trump has signaled he’s [leaning toward a veto](https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation) of the law.",
+              "zh": "美国财长贝森特表示，中美两国同意将[贸易休战期延长半年](https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says)至2027年7月10日。在美国国会通过进一步限制芯片出口的法案后，中国据报考虑实施新的稀土出口管制措施，包括有可能出台全面禁令。特朗普暗示倾向于否决国会本周通过的芯片出口管制法案。"
+            },
+            {
+              "en": "A slew of US economic data before the holiday made one thing clear: The Federal Reserve will stick to its rate-hike path as inflation continues running too hot, according to Bloomberg Economics. Higher borrowing costs spell trouble for house-hunters, with [new home sales](https://www.bloomberg.com/news/articles/2026-12-23/us-new-home-sales-slump-to-slowest-pace-since-september-2022) already slowing to the weakest pace in four years. Still, [consumer spending figures](https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2) showed resilience, boosting equity indexes.",
+              "zh": "美国11月[消费支出回升，核心PCE通胀率降温](https://www.bloomberg.com/news/articles/2026-12-23/us-consumer-spending-picks-up-core-pce-inflation-rises-0-2)，显示经济有望在2026年底保持稳健势头。受房贷利率高企影响，美国11月新屋销售大幅下滑，创逾四年来最低水平。"
+            },
+            {
+              "en": "Nissan Motor [revived talks to combine with Honda Motor](https://www.bloomberg.com/news/articles/2026-12-23/nissan-resumes-talks-to-combine-with-honda-financial-times-says), the Financial Times reported. A cash flow squeeze has forced the carmaker to turn to Honda and Toyota Motor to secure its future, the newspaper said. Toyota denied elements of an earlier Nikkei report, saying it’s not currently considering any capital alliance with Nissan, whose US-listed shares jumped.",
+              "zh": "[日产汽车据报重启与本田的合并谈判](https://www.bloomberg.com/news/articles/2026-12-23/nissan-resumes-talks-to-combine-with-honda-financial-times-says)，丰田否认媒体有关该公司正与日产磋商深化合作的报道。"
+            },
+            {
+              "en": "**Kalshi Touted Hedges That Business Owners Say They Never Made** ([Read more](https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets)).",
+              "zh": "（英文早报特写）预测市场平台 Kalshi 所宣传的部分企业对冲案例，被相关企业主否认曾实际使用其平台。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iS3h8MbNLPTk/v1/-1x-1.jpg",
+                "caption": "Kalshi 宣传企业对冲案例遭当事企业否认配图"
+              }
+            },
+            {
+              "en": "Top pension fund investment bosses in Australia — where stocks comprise the majority of fund assets — say the [surge in global cyberattacks](https://www.bloomberg.com/news/articles/2026-12-23/pension-funds-warn-cyber-spending-will-eat-into-company-profits) will eat into companies’ earnings as they ramp up outlays on digital defenses. The silver lining: The drag from higher security costs may be offset by gains in stocks benefiting from all that spending.",
+              "zh": "（英文早报要点）澳大利亚头部养老基金投资负责人警告，全球网络攻击激增迫使企业加大数字防御支出，将侵蚀企业盈利；不过网络安全支出受益股的上涨有望部分对冲拖累。"
+            },
+            {
+              "en": "Russia launched a [deadly aerial attack on Ukraine’s capital](https://www.bloomberg.com/news/articles/2026-12-23/russia-mounts-massive-attack-on-kyiv-a-day-before-holiday-truce) and several other regions before a holiday truce was due to take effect. At least 36 ballistic missiles, 40 cruise missiles and glide bombs, and more than 240 attack drones came in six waves, President Volodymyr Zelenskyy said. The [two-day ceasefire began](https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive) with peace still very much elusive.",
+              "zh": "俄罗斯在圣诞停火前夕对基辅及其他多个地区发动大规模无人机和导弹袭击。芬兰空军在本国领空击落疑似无人机或导弹，为上世纪40年代以来首次。"
+            },
+            {
+              "en": "*(Additional Global Headlines from Chinese Edition)* US DOE proposes rules banning imports of certain foreign-made transformers and critical grid components; France moves presidential election forward by one week to April 11 and 25, 2027; SK Hynix to commit $10 billion to a new AI and semiconductor investment fund; Altria and Japan Tobacco raise final offer for Imperial Brands to £30 billion; IDF Chief of Staff hints at possible \"decisive\" mission soon; Bitcoin faces test with ~$9 billion options expiring on Christmas Day; NYT reports SpaceX set to buy $250 billion of Nvidia chips next year (~1/3 of Nvidia's projected sales); BNP Paribas targets >15% ROTE under new strategy; Apollo Global Management CEO pushes to tie executive pay to share price; UN General Assembly appoints Guyanese diplomat Catherine Pollard as acting Secretary-General to succeed Antonio Guterres.",
+              "zh": "美国能源部拟出台规定，禁止进口部分外国制造的变压器及其他关键电网组件；法国宣布总统选举提前一周，两轮投票定于明年4月11日和25日举行；韩国SK海力士将向新成立的一只AI及半导体投资基金投入100亿美元，以分享AI行业的长期增长红利并提高投资回报；Altria与日本烟草将对英国烟草公司Imperial的最终收购报价提高至300亿英镑，若达成，可能成为烟草行业十年来规模最大的交易；以色列国防军总参谋长暗示近期可能执行“决定性”任务，称以军已做好挫败威胁的准备；比特币再迎考验，约90亿美元期权将于圣诞节当天到期；《纽约时报》援引知情人士报道，SpaceX明年料采购价值2,500亿美元的英伟达芯片，约占英伟达预期销售额的三分之一；法巴银行据悉制定新战略，将有形股本回报率目标定在15%以上；阿波罗全球管理公司拟告别“凭业绩论酬”模式，CEO推动高管薪酬与公司股价挂钩；联合国大会任命圭亚那外交官凯瑟琳·波拉德为代理秘书长，接替即将卸任的古特雷斯。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Chart of the Day & Greater China News",
+          "headingZh": "今日图表与大中华新闻",
+          "pairs": [
+            {
+              "en": "*(Greater China News from Chinese Edition)* China to optimize current-account FX management, rolling out high-level cross-border trade FX facilitation nationwide from Feb. 1, 2027; China publicly pursues personal income tax on offshore trusts, naming five wealthy individuals including Soho China co-founder Zhang Xin; China tightens security management for office AI agents in securities, fund and futures firms, including restrictions on sensitive data transmission (CLS); Hong Kong Futures Exchange plans to extend after-hours derivatives trading as early as March 2027; China orders tightened food safety oversight for New Year and Spring Festival holidays; China issues record fine to a Japanese-owned firm in China for violating gallium export controls, signaling stricter enforcement on critical minerals; Hong Kong's inaugural 7-day offshore yuan liquidity tender of 10 billion yuan is fully subscribed; Taiwan's Nov. M2 YoY growth falls to lowest since March amid foreign capital outflows; Far East Credit Rating downgrades Zhuhai Huafa Properties and related bonds.",
+              "zh": "中国将优化经常项目外汇管理，从明年2月1日起，在全国范围内推广跨境贸易高水平开放外汇收支便利化业务；中国公开追缴离岸信托相关个税，五名富人被点名，包括Soho中国联合创始人张欣；据财联社报道，中国强化证券基金期货业办公智能体应用安全管理，其中包括对敏感数据传输的限制；香港期货交易所拟最早2027年3月延长衍生产品市场收市后交易时段；中国要求做好元旦、春节期间的食品安全工作，加大对经营未经检疫或检疫不合格的肉类的打击力度；中国对违反镓出口管制规定的在华日资企业开出创纪录罚单，显示北京正加强对关键矿产的出口管制执法；香港首次开展7天离岸人民币流动性招标，100亿元额度全数标出，显示银行需求较强；受外资净汇出推动，台湾11月份M2年增率降至3月以来新低；远东资信下调珠海华发股份主体及相关债项信用评级。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iRbvuGe1gDLk/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博财经早茶「今日图表」"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Market Rundown & Calendar",
+          "headingZh": "市场一览与日程",
+          "pairs": [
+            {
+              "en": "*(Market Rundown & Calendar from Chinese Edition)* US Stocks: Nvidia and chipmakers lift indexes alongside US-China trade truce extension; China ADRs: Golden Dragon China Index roughly flat as Nio/XPeng fall and NetEase/Alibaba rise; US Treasuries: narrow range with yields edging higher post-PCE, solid 5Y TIPS auction; FX: dollar rises vs G10 as markets digest core PCE; Europe: bonds drop for third day while stocks rise for fifth straight day as lower oil lifts cyclicals; Energy: oil falls after Trump says no immediate plan to strike Iran; Metals: LME copper declines, gold choppy as investors assess Fed rate path. Economic Data Calendar: No major releases. Central Banks & Gov: Dec. 24 — BOJ Governor Kazuo Ueda speaks.",
+              "zh": "美国股市：英伟达等芯片股助推大盘上涨，有关中美贸易休战期延长的消息也提振了市场情绪；中概股：金龙中国指数基本持平，蔚来、小鹏等汽车股下跌，网易、阿里巴巴上涨；美国债市：国债窄幅波动，PCE数据公布后收益率小幅上涨，5年期通胀保值国债发行结果良好；外汇市场：美元兑其他G10货币走高，市场消化美国核心PCE数据；欧洲股债：欧洲债券三连跌，欧洲股市连续第五天上涨，油价下跌推动周期性板块走强；能源：油价下跌，特朗普称暂无立即打击伊朗的计划；金属：伦敦期铜下跌，金价震荡，投资者在美国最新通胀数据公布后评估美联储的利率前景。经济数据日程：无重大经济数据发布。央行和政府动态：24日，日本央行行长植田和男讲话。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Deep Dive: Merch Hunters",
+          "headingZh": "深度聚焦：Netflix 押注衍生品授权",
+          "pairs": [
+            {
+              "en": "Netflix is betting on its hit *KPop Demon Hunters* to build a lucrative [consumer product business](https://www.bloomberg.com/news/articles/2026-12-23/netflix-taps-kpop-demon-hunters-to-chase-licensing-riches), stepping up a push into a global licensing market long dominated by established players. The world’s largest streaming service is seeing strong demand for tie-in merchandise from [its biggest film ever](https://www.bloomberg.com/features/2026-maggie-kang-weekend-interview/) — ranging from singing Rumi dolls to Derpy Tiger Lego sets and HUNTR/X light sticks — a year [after largely missing out](https://www.bloomberg.com/news/articles/2025-11-05/kpop-demon-hunters-toys-will-arrive-in-2026-long-after-christmas) on the holiday shopping frenzy. The global licensing business is booming: products licensed by [Walt Disney](https://www.bloomberg.com/news/articles/2026-10-01/disney-s-walden-would-offer-a-lot-of-money-to-bluey-creator), NBCUniversal, Warner Bros. Discovery and Sony Pictures accounted for an estimated $99 billion in combined retail sales in 2025. Netflix is looking to build on that success with merchandising [programs for upcoming productions](https://www.bloomberg.com/news/articles/2026-11-18/netflix-s-sarandos-says-the-streaming-tv-wars-are-just-beginning) including *Narnia: The Magician’s Nephew*, *Charlie vs. the Chocolate Factory* and a slate of preschool programming. With a sequel not expected until 2029, the streamer is also expanding the *Demon Hunters* franchise into [live entertainment](https://www.bloomberg.com/news/articles/2026-03-18/netflix-plans-kpop-demon-hunters-global-concert-tour), [immersive experiences](https://www.bloomberg.com/news/newsletters/2026-11-15/netflix-resets-its-experiential-strategy) and gaming to keep fans engaged between movie releases.",
+              "zh": "Netflix 正押注爆款影片《KPop Demon Hunters》打造高利润的消费品业务，加速进军长期由传统巨头主导的全球 IP 授权市场。继去年错过圣诞季玩具热潮后，这家流媒体巨头今年推出 Rumi 歌唱玩偶、Derpy Tiger 乐高套装及 HUNTR/X 应援棒等周边，市场需求强劲。2025 年迪士尼、NBC环球、华纳兄弟探索与索尼影业的授权商品合计零售额估计达 990 亿美元。Netflix 正为《纳尼亚传奇》新作、《查理与巧克力工厂》及学龄前内容铺设衍生品计划；在续集预计 2029 年才上映的空窗期内，还将该 IP 拓展至全球巡演、沉浸式体验与游戏领域以维持粉丝黏性。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ihCTziNl7xlU/v3/-1x-1.png",
+                "caption": "HUNTR/X “Golden” 歌唱玩偶（图源：Netflix）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "The Big Take",
+          "headingZh": "深度特写：LVMH 与中国市场困局",
+          "pairs": [
+            {
+              "en": "**Arnault Loses Billions as Louis Vuitton Struggles With China Woes** — LVMH is shaking up operations at its biggest brand to change the trajectory of its one-time growth engine. ([Read more](https://www.bloomberg.com/news/features/2026-12-22/louis-vuitton-shakes-up-china-operations-as-bernard-arnault-loses-billions))",
+              "zh": "**路易威登深陷中国市场困局，阿尔诺身家缩水数十亿美元** — LVMH 正对其核心旗舰品牌路易威登的运营进行重组，试图扭转这一昔日增长引擎的颓势。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqBPPWR_TiLs/v1/-1x-1.jpg",
+                "caption": "阿尔诺身家缩水、路易威登调整中国业务配图"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Opinion & More Opinions",
+          "headingZh": "彭博观点专栏",
+          "pairs": [
+            {
+              "en": "The 1877-78 El Niño spurred widespread famine across India and helped sow the seeds for independence from British rule, writes Andy Mukherjee. This year’s climate event may be even harsher, and [poses as much of a test](https://www.bloomberg.com/opinion/articles/2026-12-23/the-el-nino-that-shook-british-india-vs-this-one) for the country’s democracy as it did the British Raj almost 150 years ago.",
+              "zh": "Andy Mukherjee 撰文指出，1877–78 年厄尔尼诺现象曾在印度引发大饥荒并埋下独立运动的火种；今年的极端气候冲击可能更为严峻，对当代印度治理体系构成堪比近 150 年前英属印度时期的重大考验。"
+            },
+            {
+              "en": "**Robert Burgess** — [New AI Chip Curbs Expose the Strategic Folly of Trump’s Tariffs](https://www.bloomberg.com/opinion/articles/2026-12-23/trump-tariffs-undermine-us-supply-chain-allies-on-rare-earths)",
+              "zh": "**Robert Burgess** — 新的 AI 芯片出口限制暴露了特朗普关税政策在稀土与盟友供应链协作上的战略失误。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/izdgw_QCCsHk/v2/-1x-1.jpg",
+                "caption": "Robert Burgess 专栏配图：AI 芯片新规暴露关税战略失误"
+              }
+            },
+            {
+              "en": "**Juliana Liu & Andrea Felsted** — [Luxury Needs to Shrink or Die in New China](https://www.bloomberg.com/opinion/articles/2026-12-23/luxury-needs-to-shrink-or-die-in-new-china)",
+              "zh": "**Juliana Liu & Andrea Felsted** — 在新消费周期下的中国市场，奢侈品牌要么主动收缩，要么面临淘汰。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ifBB4TFU.G6I/v1/-1x-1.jpg",
+                "caption": "Juliana Liu & Andrea Felsted 专栏配图：奢侈品在华收缩或出局"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Before You Go & A Few More",
+          "headingZh": "临别一瞥与延伸阅读",
+          "pairs": [
+            {
+              "en": "**Squeeze play.** [“Squishies” — stress balls’ more colorful cousins](https://www.bloomberg.com/news/articles/2026-12-23/squishy-toys-are-the-latest-craze-leaving-toy-giants-behind) — are the latest toy craze. They come in a range of colors, sizes and shapes, like a gigantic stick of butter or a spiky purple ball. Some even tout “slow rising” material, which collectors say makes for a better squishing experience.",
+              "zh": "**解压热潮**：“捏捏乐（Squishies）”这一色彩更丰富的解压玩具正风靡市场，涵盖巨型黄油块、紫色尖刺球等多元造型，部分“慢回弹”材质更受收藏者追捧，令传统玩具巨头措手不及。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iWhxf6aKQ7m0/v1/-1x-1.jpg",
+                "caption": "捏捏乐（Squishies）玩具热潮配图（摄影：Joao Luiz Bulcao/AFP/Getty Images）"
+              }
+            },
+            {
+              "en": "[Why the Best Vacations Sometimes Last Just 24 Hours](https://www.bloomberg.com/news/articles/2026-12-23/why-a-one-night-getaway-can-be-more-relaxing-than-a-longer-vacation)",
+              "zh": "为什么最好的假期有时只需要 24 小时（一夜短途出行往往比长假更令人放松）。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/imrSNFUCpFrs/v2/-1x-1.jpg",
+                "caption": "24 小时短途微度假配图"
+              }
+            },
+            {
+              "en": "[Holiday Shoppers Revolt Over ‘AI Slop’ Infiltrating Christmas Markets](https://www.bloomberg.com/news/articles/2026-12-23/holiday-shoppers-revolt-over-ai-slop-infiltrating-christmas-markets)",
+              "zh": "圣诞市集充斥大量“AI 劣质生成商品”，引发假日购物者强烈抵制。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i2qJgo1xqaxA/v4/-1x-1.jpg",
+                "caption": "圣诞市集充斥“AI 劣质生成物”引发消费者抵制配图"
+              }
+            },
+            {
+              "en": "[Amazon Makeshift Delivery Hubs Bring ‘Chaos’ to NYC Sidewalks](https://www.bloomberg.com/news/articles/2026-12-23/amazon-makeshift-delivery-hubs-bring-chaos-to-nyc-sidewalks)",
+              "zh": "（原文延伸链接保留）纽约市人行道临时配送点引发社区秩序争议。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iaHG6xu0Hikc/v4/-1x-1.jpg",
+                "caption": "纽约人行道临时配送点引发秩序争议配图"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Markets Wrap: Asian Stocks to Rise on Trade Truce, Tech Rebound",
+          "headingZh": "市场综述：贸易休战与科技股反弹提振亚股",
+          "pairs": [
+            {
+              "en": "**Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap** ([Full Story](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates) · Updated Dec. 24, 2026, 6:23 AM GMT+8). Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs. Equity-index futures for Japan, South Korea and Taiwan all rose, while stocks in Australia were headed for a sixth straight day of gains. US equity futures edged higher after the S&P 500 Index and the Nasdaq 100 gained 0.8% and 1.2%, respectively.",
+              "zh": "**市场综述：贸易休战与科技股反弹提振亚股** — 受美股科技股大涨及中美贸易休战期延长半年提振，亚太股市周四料迎来普涨，抵消了市场对芯片出口管制收紧的担忧。日本、韩国和台湾股指期货全线上扬，澳大利亚股市迈向六连阳；标普 500 指数和纳斯达克 100 指数周三分别收涨 0.8% 和 1.2% 后，美股期货早盘继续小幅走高。"
+            },
+            {
+              "en": "A gauge of US chipmakers jumped 1.8%, with shares of Nvidia Corp. gaining 4.4% and Anthropic PBC surging almost 11%, wiping out their losses in the first two sessions of the week. SK Hynix Inc. said it will commit 13.4 trillion won ($10 billion) to an AI and semiconductor investment fund to participate in the long-term growth of the industry and boost returns. The rebound in US stocks followed data showing resilient economic growth and easing underlying inflation and the trade truce announcement by Treasury Secretary Scott Bessent just before the close of cash trading.",
+              "zh": "美国芯片股指数跃升 1.8%，英伟达上涨 4.4%，Anthropic 大涨近 11%，抹平了本周前两个交易日的跌幅。SK 海力士宣布将向一只 AI 及半导体投资基金投入 13.4 万亿韩元（100 亿美元），以分享行业长期增长并提升回报。美股反弹紧随强劲经济增长与核心通胀放缓数据，以及财长贝森特在美股现货收盘前宣布贸易休战延期的消息。"
+            },
+            {
+              "en": "“The stock market has struggled the past few months — to a large extent because of doubts about the persistence of the AI boom, but also because the Federal Reserve is now a headwind,” said Chris Zaccarelli, CIO for Northlight Asset Management. “The stock market will follow earnings higher, so this pullback will likely prove to be a buying opportunity — but only if the Fed doesn’t slam too hard on the brakes.”",
+              "zh": "Northlight 资产管理首席投资官 Chris Zaccarelli 表示，过去几个月股市承压，很大程度上是因为市场质疑 AI 热潮的持续性，且美联储如今已构成逆风；股市终将跟随盈利走高，只要美联储不过度猛踩刹车，此轮回调大概率会成为买入机会。"
+            },
+            {
+              "en": "Data released early Wednesday showed the US economy is set to finish 2026 on sturdy footing as consumers continue to power ahead, helped by a decline in gasoline prices. Inflation-adjusted personal spending increased 0.3% from a month earlier, according to BEA data. The core PCE price index rose 0.2% from October. Treasuries were largely steady on Wednesday following the release of PCE; the benchmark 10-year yield ended at 5.01%, as traders maintained bets that the Fed will hike rates again next month, with at least one more increase to follow by mid-2027.",
+              "zh": "周三早间公布的美国商务部经济分析局数据显示，在汽油价格回落助力下，11 月经通胀调整的个人消费支出环比增长 0.3%，剔除食品和能源的核心 PCE 物价指数环比上涨 0.2%。PCE 数据公布后美债整体企稳，10 年期基准国债收益率收报 5.01%，交易员维持对美联储下月再度加息、且 2027 年中前至少再加息一次的押注。"
+            },
+            {
+              "en": "US oil held losses near $81 a barrel in early Asia trading after President Trump told reporters there was no “immediate plan” for an attack against Iran. On Wednesday, the dollar rose 0.1%, while Bitcoin fell 2.2% to close below $47,000. Elsewhere, Japan Tobacco and Altria raised their offer for Imperial Brands to about £30 billion ($38.3 billion), and US-listed shares of Nissan jumped 15% on reports of revived merger talks with Honda. Despite Wednesday’s rally, investors remain wary of US chip curbs; Jacopo Ceccatelli at Banca Finanziaria Internazionale noted the proposed curbs will likely be the biggest factor affecting the sector over the next one to two months as a new Congress takes office in January.",
+              "zh": "特朗普向记者表示暂无立即打击伊朗的计划后，美油在亚洲早盘维持在 81 美元/桶附近。周三美元微涨 0.1%。个股方面，日本烟草与 Altria 将对帝国品牌的收购报价提至约 300 亿英镑（383 亿美元），日产美股因重启与本田合并谈判传闻飙升 15%。尽管科技股反弹，投资者仍警惕美国对华芯片管制；Banca Finanziaria Internazionale 指出，随着明年 1 月新一届国会履新，芯片限令料在未来一两个月内成为影响科技板块的最大变量。"
+            },
+            {
+              "en": "**Key Market Moves (as of 8:08 a.m. Tokyo time)**: S&P 500 futures +0.2%; Hang Seng futures -0.3%; Australia’s S&P/ASX 200 +0.6%; Bloomberg Dollar Spot Index +0.1%; EUR/USD 1.0673; USD/JPY 161.86; USD/CNH 6.7087; AUD/USD 0.6501; WTI crude $81.20/bbl (-0.1%); Spot gold little changed.",
+              "zh": "**早盘关键资产报价（东京时间 08:08）**：标普 500 期货 +0.2%；恒生指数期货 -0.3%；澳洲 S&P/ASX 200 +0.6%；彭博美元即期指数 +0.1%；欧元/美元 1.0673；美元/日元 161.86；离岸人民币 6.7087；澳元/美元 0.6501；WTI 原油 81.20 美元/桶（-0.1%）；现货黄金基本持平。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "高成本不可逆硬承诺（贸易休战展期）",
+          "text": "中美官宣将贸易休战期延长半年至 2027 年 7 月 10 日。由美国财长贝森特公开背书，直接锁定未来半年的关税与经贸缓冲底线，实质性降低短期系统性经贸脱钩的尾部风险。"
+        },
+        {
+          "label": "高成本不可逆硬承诺（高利率实体挤压）",
+          "text": "美国 10 年期国债收益率稳居 5.01%，11 月新屋销售创逾四年新低。尽管核心 PCE 环比 0.2% 温和降温，但消费支出经通胀调整后环比增长 0.3%，债市定价美联储下月及 2027 年中继续加息，高利率对利率敏感部门的挤压已进入不可逆验证期。"
+        },
+        {
+          "label": "高成本不可逆硬承诺（战略矿产与电网硬脱钩）",
+          "text": "中国对违反镓出口管制规定的在华日资企业开出创纪录罚单，同时美国能源部拟出台规定禁止进口部分外国制造变压器及关键电网组件。双方在战略矿产执法与能源基础设施去风险上均已落子法治铁锚。"
+        },
+        {
+          "label": "高成本不可逆硬承诺（AI 算力资本开支）",
+          "text": "SK 海力士注资 100 亿美元成立 AI/半导体投资基金，《纽约时报》披露 SpaceX 明年料采购 2,500 亿美元英伟达芯片，在 5% 无风险利率环境下为科技股盈利提供了真实基本面托底。"
+        },
+        {
+          "label": "高成本不可逆硬承诺（俄乌与北欧防务升级）",
+          "text": "俄军在圣诞停火前夕发动六波大规模导弹与无人机袭击，芬兰空军自上世纪 40 年代以来首次在本国领空击落疑似无人机/导弹，表明俄乌两天假期停火仅为战术喘息，距实质和平仍极远。"
+        },
+        {
+          "label": "低成本战术表态与试探（芯片法案 vs 稀土威慑）",
+          "text": "特朗普暗示“倾向于否决”国会芯片法案但仍未作最终承诺，路透社披露中国“正在考虑”全面稀土出口禁令。两者构成典型边缘威慑——白宫借否决权保留谈判筹码，北京借稀土管制预期对冲国会立法压力，在正式签署/否决或发文前均属可逆信号。"
+        },
+        {
+          "label": "低成本战术表态与试探（美以中东温差）",
+          "text": "特朗普称“暂无立即打击伊朗计划”压低油价至 81 美元，但以色列国防军总参谋长暗示近期可能执行“决定性”任务，中东尾部风险并未出清。"
+        },
+        {
+          "label": "噪声过滤（剔除）",
+          "text": "日产与本田合并传闻引发的单日 15% 脉冲（丰田已否认资本联盟，主因日产现金流告急而非行业反转），以及假日消费花边（捏捏乐玩具、流媒体衍生品授权）对宏观流动性与利率锚无系统性影响。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0=最鹰派/最利空 ｜ 50=中性 ｜ 100=最鸽派/最利多",
+        "rows": [
+          {
+            "actor": "美联储（FOMC 紧缩阵营）",
+            "stance": "20",
+            "influence": "0.95",
+            "salience": "0.90",
+            "weight": "0.855",
+            "notes": "核心通胀仍偏热且消费具韧性，坚持下月及 2027 年中加息路径，10Y 美债锚定 5.01% 压制估值"
+          },
+          {
+            "actor": "美国白宫与财政部（特朗普 / 贝森特）",
+            "stance": "75",
+            "influence": "0.90",
+            "salience": "0.85",
+            "weight": "0.765",
+            "notes": "延长中美贸易休战半年、淡化立即打击伊朗预期、释放倾向否决芯片法案信号以稳经济与市场"
+          },
+          {
+            "actor": "中国决策与经贸层（商务部 / 外管局）",
+            "stance": "55",
+            "influence": "0.85",
+            "salience": "0.80",
+            "weight": "0.680",
+            "notes": "配合贸易休战展期并推广经常项目外汇便利化稳外贸，同时以稀土管制预案与镓执法维持对等威慑"
+          },
+          {
+            "actor": "美国国会与能源安全鹰派（芯片法案 / DOE）",
+            "stance": "15",
+            "influence": "0.75",
+            "salience": "0.80",
+            "weight": "0.600",
+            "notes": "通过更严厉对华 AI 芯片出口限令，并拟禁止进口部分外国变压器与电网组件，推进硬脱钩"
+          },
+          {
+            "actor": "AI 算力与全球科技资本（英伟达 / SK 海力士等）",
+            "stance": "82",
+            "influence": "0.70",
+            "salience": "0.75",
+            "weight": "0.525",
+            "notes": "持续加大 AI 芯片与半导体资本开支，以盈利高增速对冲 5% 无风险利率与监管扰动"
+          },
+          {
+            "actor": "日本央行与亚太外围央行（植田和男）",
+            "stance": "35",
+            "influence": "0.60",
+            "salience": "0.70",
+            "weight": "0.420",
+            "notes": "日元跌至 161.86 承压，须在防贬值通胀与防债市失速间走钢丝，偏鹰预期升温"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "美国侧（Level I 谈判 vs Level II 国内约束）",
+          "text": "在 Level I 层面，贝森特与特朗普希望通过延长中美贸易休战 6 个月、避免油价飙升来换取经济增长与通胀受控的谈判窗口；但在 Level II 层面，国会刚通过更严厉的对华 AI 芯片出口限制法案，若特朗普直接否决，将在 2027 年 1 月新国会履新前面临两党安全鹰派反噬，若签署则可能触发北京全面稀土出口管制反噬美国本土供应链。白宫 Win-Set 极窄，最优解是拖延或以行政缓冲软化冲击。"
+        },
+        {
+          "label": "中国侧（Level I 对等反制 vs Level II 稳增长与开放）",
+          "text": "在 Level II 层面，稳外贸、稳预期与吸引跨境资金仍是硬约束（外管局宣布明年 2 月 1 日起全国推广经常项目外汇便利化，香港 100 亿元 7 天离岸人民币流动性招标全额标出）；在 Level I 层面，北京通过对日企违反镓管制开出创纪录罚单并释放稀土全面管制预案，既形成可信威慑，又未在特朗普正式表态前提前掀桌。"
+        },
+        {
+          "label": "中美双边 Win-Set 交集判定",
+          "text": "双方在“常规商品关税休战（至 2027 年 7 月）”上存在明确交集，但在“高端 AI 芯片 vs 关键矿产（稀土/镓）”战略科技领域交集极窄，呈现“经贸底盘暂稳、科技与能源供应链持续摩擦”的分裂均衡。"
+        },
+        {
+          "label": "日本央行侧（Level I 美日利差 vs Level II 国内通胀与汇率）",
+          "text": "10Y 美债稳居 5.01% 令美日利差再度扩张，日元跌至 161.86。植田和男今日讲话面临双层约束：偏鸽则日元可能失守心理关口推升输入性通胀，过鹰则可能引发日债与亚太套息交易剧烈平仓。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "在美联储仍处于紧缩/高利率周期（10Y 美债 ≥ 5%）的背景下，单次地缘或贸易休战展期通常带来 1–2 周的情绪修复，但 1–3 个月维度的资产中枢仍由实际利率走势与科技/能源制裁是否升级决定；单纯依靠休战展期打破高利率估值压制的历史胜率不足 30%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "贸易休战托底与科技限令软化，高利率压制下高位震荡",
+            "detail": "特朗普最终否决或以行政缓冲/推迟生效方式化解国会芯片法案的最极端条款，中国暂缓落地全面稀土禁令；美联储维持鹰派基调（10Y 美债在 4.85%–5.15% 区间拉锯），美股与亚太科技股在 AI 资本开支支撑下维持结构性分化。关键观察指标：特朗普在 2027 年 1 月新国会履新前对芯片法案的正式动作、10Y 美债是否有效突破 4.90%–5.15% 区间。"
+          },
+          {
+            "kind": "bull",
+            "label": "乐观情景",
+            "prob": 25,
+            "headline": "通胀超预期降温叠加白宫正式否决芯片法案，风险偏好全面扩张",
+            "detail": "特朗普明确否决芯片法案且中美经贸谈判释放实质进展，后续美国消费/就业温和放缓迫使市场下修 2027 年加息次数，10Y 美债回落至 4.75% 下方，植田和男措辞温和稳住套息盘，科技成长与亚太资产迎来戴维斯双击。关键观察指标：白宫正式否决声明、联邦基金利率期货对 2027 年加息定价下修至少 25bp。"
+          },
+          {
+            "kind": "bear",
+            "label": "悲观情景",
+            "prob": 20,
+            "headline": "芯片法案落地触发稀土反制叠加利率破位或地缘升级",
+            "detail": "特朗普迫于国会压力签署芯片法案或新国会强推更严立法，中国正式出台全面稀土出口限制；叠加 10Y 美债突破 5.20% 或中东/俄乌突发升级推高油价重回 90 美元上方，半导体供应链与全球风险资产面临盈利与估值双杀。关键观察指标：中国商务部发布正式稀土出口禁令公告、美元/日元急贬触发日本强力干预或日银意外转鹰、WTI 原油重返 88–90 美元上方。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-23-markets_daily",
       "date": "2026-12-23",
@@ -9057,341 +9413,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 14,
             "headline": "12-09 FOMC 因本次非农转负释放“加息见顶 / 2027 转宽松”信号，配合 WTI 跌破 $83 压低 10Y 跌破 4.95%",
             "detail": "无风险利率骤降叠加 Anthropic 纳入纳指 100 等被动买盘催化，美股提前展开全面修复。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-04-asia_morning",
-      "date": "2026-12-04",
-      "edition": "asia_morning",
-      "editionLabel": "亚洲早报",
-      "scheduleLabel": "工作日 07:35 CST",
-      "title": "2026-12-04 Bloomberg 三合一早报深度摘要 · 利益分析法 2.0",
-      "source": "英文 Bloomberg Morning Briefing Asia（Jensen Huang in the hot seat，05:37 送达）＋ Bloomberg 官网 Markets Wrap（S&P 500 Churns on Bitcoin Selloff as Nvidia Falls，06:03 GMT+8）＋ 中文 彭博财经早茶（黄仁勋听证会；DeepSeek 或限开源模型发布，07:22 送达）＋ 本地 SA 雷达（12-04 快照）",
-      "snapshot": "",
-      "bdmScore": 31.9,
-      "bdmSummary": "稳居 「传票升级 × 初请创 1969 新低 × 5.09% 利率顶 × 管制限融外溢」高压偏空分化区 30–38，较二合一版 32.3 微调 -0.4 分、较昨日 33.4 续降 -1.5 分；新增下修来自《彭博财经早茶》补齐的“初请失业金创 1969 年以来最低 + 美元创 20 个月新高 + 字节巴西数据中心融资遇阻”）。",
-      "validationWindow": "至 2026-12-18",
-      "highlights": [
-        "头条升级：黄仁勋参院公开听证遭两党围攻，委员会正式投票授权传票逼出卢特尼克 12-17 公开听证：",
-        "黄仁勋在参议院银行委员会接受长达 3–4 小时的公开宣誓质询，频频被打断并陷入防守；参议员 Elizabeth Warren 直指英伟达行为构成“持续威胁”、参院民主党领袖舒默（Schumer）明言“周四听证只是开始”。黄仁勋首次在宣誓下承认与新加坡客户 Megaspeed 高管 Alice Huang 的婚外情自 2024 年持续至 2026 年初（甚至在公司将 Megaspeed 列入内部禁售清单数月之后），且实地核查时对方拒绝开放机柜；他同时宣誓否认事先知晓特朗普或政府高官持有英伟达股票。",
-        "行政力挺 vs. 国会制度反制：特朗普再次公开力挺黄仁勋并敦促国会“查无实据就终止调查”，但参议院银行委员会在听证结束后压倒性投票通过正式授权对商务部长卢特尼克（Howard Lutnick）签发传票；卢特尼克在两党高压下放弃“闭门面谈”退路，公开改口将于 12 月 17 日出席公开听证会。",
-        "宏观利率、初请失业金破纪录与大宗收盘闭环（Markets Wrap × 财经早茶补全）：",
-        "美国上周初请失业金人数降至 1969 年以来最低水平（《彭博财经早茶》关键补漏！），直接印证劳动力市场异常稳健；叠加 10Y 美债收益率续涨 3bp 至 5.09%、彭博美元指数升至 1,254.80 创 20 个月新高，12-09 FOMC 紧缩预期进一步锁死。同日 特朗普正式签署联邦能源与基建审批改革法案（BAAJA），长期利好供给扩张；WTI 原油回调 -3.2% 至 $84.23/桶，现货黄金逆势大涨 +2.3% 至 $3,743.75/盎司。",
-        "日元 160.88 防线触发美日财长协调：美国财长 Scott Bessent 与日本财务大臣 Satsuki Katayama 12-03 举行线上会谈，就日元跌破 160 后的汇市动向达成“保持高度警惕与密切协调”共识（日方称贝森特未在财政问题上批评日本）。",
-        "大中华科技、芯片管制外溢与央行政策专线（《彭博财经早茶》独有增量）：",
-        "国产 AI 路线与算力突围分化：DeepSeek 表示出于对网络攻击等安全风险担忧，未来可能不再将所有 AI 模型开源，并建立三层防控机制；MiniMax 推出新一代 AI 模型，重点优化架构以充分发挥国产芯片算力。",
-        "美芯片管制向中资海外基建外溢：受美国芯片出口管制新规影响，字节跳动在巴西的数据中心融资据悉遭遇障碍，部分此前已内部批准贷款的银行暂缓作出贷款承诺；同日美国两党就立法永久禁售与中国关联汽车及软硬件达成协议。",
-        "中概承压与国内流动性托底：安硕中国大盘股 ETF（FXI）跌 -1.7%、金龙中国指数下跌（百胜中国/腾讯音乐领跌）；中国央行 4 日开展 3 个月 8,000 亿元买断式逆回购操作；法巴预计中国明年 Q2 后有 10bp 降息空间；港交所正式就延长股票交易时间（增设早晚时段）征询意见。",
-        "美国情报机构联合科技巨头预警加密底座风险，网络安全板块大涨、传统银行股承压：",
-        "美国情报官员联合 Apple、Anthropic 等科技巨头呼吁全面升级现行公钥加密体系，防范 AI 漏洞挖掘与未来量子破解威胁，触发网络安全板块走强与银行股承压。",
-        "AI 产业链深度分化 & 亚非中东逆周期定力：",
-        "纳指 100 逆势收涨 +0.9%；CoreWeave 压低 $43 亿投资级贷款融资成本；GE Vernova 预计明年底在手订单增至 $2,500 亿；Meta 因 $299 的 AI 硬件 Muse Charm 销量超预期重启硬件矩阵；反面则是英国新云 Nscale 将 IPO 推迟至 2027 年、Salesforce（CRM）持续承压。印度莫迪推动议会扩容改革过关两院，阿联酋/沙特在战时风险下逆势加码 $350 亿机场与管道基建。",
-        "今日（12-04）精确经济数据与央行关键日程（《彭博财经早茶》补齐）：",
-        "12:30：印度央行利率决议（预估 5.75%，现值 5.5%）｜18:00：欧元区 10 月零售销售环比（预估 +0.3%，前值 -0.7%）",
-        "21:30（核心重磅）：美国 11 月非农就业人数变动（预估 +9 万，前值 +16.5 万）｜美国 11 月失业率（预估 4.1%，前值 4.1%）",
-        "23:00：美国 12 月密歇根大学消费者信心初值（预估 53.1，前值 51.5）｜央行：中国央行开展 8,000 亿 3 个月买断式逆回购；欧央行副行长 Vujcic（16:20）与首席经济学家 Lane（21:00）讲话。"
-      ],
-      "bilingualEmail": [
-        {
-          "headingEn": "Opening & Market Snapshot",
-          "headingZh": "导语与市场收盘快照",
-          "pairs": [
-            {
-              "en": "**Good morning.** **Jensen Huang** faces angry senators on Capitol Hill. **Narendra Modi** closes out the year on firmer ground. And **Bombardier’s** newest business jet sets a speed record. — Samantha Stewart",
-              "zh": "**早安。****黄仁勋**在国会山面对愤怒的参议员；**纳伦德拉·莫迪**在更稳固的局面中步入年末；**庞巴迪**最新公务机创下速度纪录。—— Samantha Stewart"
-            },
-            {
-              "en": "**Market Snapshot** (as of 04:07 PM ET): **Nvidia** $150.03 (-1.1%) | **Yen Spot** ¥160.87 (+0.0%) | **Bitcoin** $52,182.15 (-12%).",
-              "zh": "**市场收盘快照**（截至美东 16:07）：**英伟达（Nvidia）**$150.03（-1.1%）｜**日元即期汇率（Yen Spot）**¥160.87（+0.0%）｜**比特币（Bitcoin）**$52,182.15（-12%）。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Top Stories",
-          "headingZh": "核心头条",
-          "pairs": [
-            {
-              "en": "**Jensen Huang’s three hours** of public testimony before US senators laid bare bipartisan frustration over **Nvidia’s** security practices and signaled his leadership of the world’s leading artificial intelligence-chip company will remain under scrutiny. The executive was frequently cut off and put on the defensive during sharp questioning, with **Elizabeth Warren** calling **Nvidia’s** actions an “ongoing threat” and saying Huang showed he “cannot be trusted.”",
-              "zh": "**黄仁勋长达三小时的**参议院公开听证会，彻底暴露了两党议员对**英伟达**安全合规做法的强烈不满，并释放出其对这家全球领先人工智能芯片公司领导权将持续接受审查的信号。这位高管在犀利质询中频频被打断并陷入防守，**伊丽莎白·沃伦（Elizabeth Warren）**称**英伟达**的行为构成“持续威胁”，并表示黄仁勋的表现证明他“不可信任”。"
-            },
-            {
-              "en": "**Huang received yet another** vote of confidence from **Donald Trump**, however, who urged Congress to curtail its investigation. The move deepened his forceful defense of the **Nvidia** chief, who testified under oath that he was unaware the US president or other senior administration officials were invested in his company and stood to benefit from his return to the C-suite. The **Senate Banking Committee** also agreed to subpoena Commerce Secretary **Howard Lutnick** if he backs out of his promise to testify later this month.",
-              "zh": "不过，**黄仁勋再次获得了****唐纳德·特朗普**的信任背书，后者敦促国会缩减调查规模。此举进一步强化了特朗普对这位**英伟达**掌门人的强力辩护；黄仁勋在宣誓作证时否认自己知晓美国总统或其他政府高官投资了英伟达并可能从其重返高管层中受益。与此同时，**参议院银行委员会**同意，如果商务部长**霍华德·卢特尼克（Howard Lutnick）**反悔本月晚些时候作证的承诺，将向其签发传票。"
-            },
-            {
-              "en": "**Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances**",
-              "zh": "**Nscale 将 IPO 计划推迟至 2027 年，加剧财务压力**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iKNDT2DJKIO0/v0/-1x-1.jpg",
-                "caption": "Nscale Pushes IPO Plans to 2027, Piling Pressure on Finances（Nscale 推迟 IPO 至 2027 年配图）"
-              }
-            },
-            {
-              "en": "**Bitcoin plunged** to a two-year low after US intelligence officials and major tech companies including **Apple** and **Anthropic** called to overhaul encryption — which makes cryptocurrencies possible — due to rapidly evolving threats from AI. It’s a development that pits two of **Trump’s** biggest ambitions against each other: making America the crypto capital of the world and keeping the US the global leader in AI.",
-              "zh": "在美国情报官员以及**苹果（Apple）**、**Anthropic** 等主要科技公司因人工智能带来的快速演变威胁而呼吁全面改革加密技术（加密货币赖以运作的基础）后，**比特币暴跌**至两年低点。这一进展令**特朗普**的两大核心雄心正面相撞：将美国打造成全球加密货币之都，同时保持美国在人工智能领域的全球领先地位。"
-            },
-            {
-              "en": "**Also facing ructions: the yen.** US Treasury Secretary **Scott Bessent** and Japanese Finance Minister **Satsuki Katayama** discussed foreign-exchange developments following the currency’s latest decline against the dollar, agreeing to continue to coordinate closely. In Hong Kong, officials issued a discussion paper to gauge market views on extending equity trading, an initial step toward considering a longer market day.",
-              "zh": "**同样面临震荡的还有日元。**在日元兑美元最新一轮贬值后，美国财政部长**斯科特·贝森特（Scott Bessent）**与日本财务大臣**片山皋月（Satsuki Katayama）**讨论了外汇市场动态，并同意继续保持密切协调。在香港，官方发布了一份讨论文件以征询市场对延长股票交易时段的意见，迈出评估更长交易日的第一步。"
-            },
-            {
-              "en": "**With the so-far successful release** of its dedicated AI gadget, the $299 **Muse Charm** now under its belt, **Meta Platforms** is reviving previously shelved hardware projects as part of an overhaul centered on its **Muse** AI agent. The tech titan is even open to developing a smartphone-like device, Chief Technology Officer **Andrew Bosworth** told Bloomberg’s *Power On* podcast. The executive also said his company’s historically chilly relationship with **Apple** is “thawing day by day” as the iPhone maker struggles with AI.",
-              "zh": "**凭借迄今为止颇为成功的** 299 美元专用 AI 硬件 **Muse Charm** 的发布，**Meta Platforms** 正重启此前搁置的硬件项目，作为以 **Muse** AI 智能体为核心的战略重构的一部分。该公司首席技术官**安德鲁·博斯沃思（Andrew Bosworth）**在彭博 *Power On* 播客中表示，这家科技巨头甚至对开发类智能手机设备持开放态度。这位高管还称，随着这家 iPhone 制造商在 AI 领域陷入困境，Meta 与**苹果**历来冰冷的关系正在“日渐解冻”。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Deep Dive: Modi’s Comeback",
-          "headingZh": "深度聚焦：莫迪的强势回归",
-          "pairs": [
-            {
-              "en": "**After months of discontent** that saw thousands of young Indians take to the streets over jobs and schooling, Prime Minister **Narendra Modi** is entering the final weeks of the year on firmer ground.",
-              "zh": "**在经历了数月不满情绪**——数千名印度年轻人因就业与教育问题走上街头抗议——之后，印度总理**纳伦德拉·莫迪（Narendra Modi）**正以更稳固的姿态步入今年最后几周。"
-            },
-            {
-              "en": "**India’s economy is** expanding at a world-beating pace, its financial markets are among the best-performing globally and the rupee is Asia’s top-performing currency against the dollar this quarter.",
-              "zh": "**印度经济正**以领跑全球的速度扩张，其金融市场跻身全球表现最佳行列，卢比也是本季度亚洲兑美元表现最强劲的货币。"
-            },
-            {
-              "en": "**These developments have** coincided with a major political victory for the prime minister, who secured enough opposition support to push a contentious overhaul of Parliament through both legislative houses this week.",
-              "zh": "**这些进展恰好**与莫迪赢得的一项重大政治胜利重合：他成功争取到足够的反对派支持，本周推动一项颇具争议的议会改革方案在立法两院获得通过。"
-            },
-            {
-              "en": "**It’s a huge comeback for Modi,** who earlier this year came under pressure to reform India’s education system after a series of exam scandals compounded mounting concerns about jobs, uneven growth and waning foreign investment.",
-              "zh": "**这对莫迪而言是一次巨大的翻盘，**今年早些时候，一系列考试丑闻叠加对就业、发展不均及外资减弱的日益担忧，曾令他在改革印度教育体系方面承受巨大压力。"
-            },
-            {
-              "en": "**Still, the improved financial picture** isn’t necessarily making life better for ordinary Indians, one economist said: “For it to translate into real employment and income growth, it will take some time.”",
-              "zh": "**尽管如此，金融图景的改善**并不必然让普通印度人的生活变得更好，一位经济学家表示：“要将其转化为真正的就业和收入增长，还需要一些时间。”"
-            }
-          ]
-        },
-        {
-          "headingEn": "The Big Take",
-          "headingZh": "深度特写",
-          "pairs": [
-            {
-              "en": "**Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines** — A $35 billion airport in Dubai, Abu Dhabi’s Harry Potter theme park and infrastructure projects show how governments are investing rather than retrenching to shield their economies from war.",
-              "zh": "**海湾国家庞大的战时开支横跨主题公园、机场与油气管道**——迪拜耗资 350 亿美元的机场、阿布扎比哈利波特主题公园及多项基建工程表明，当地政府正通过扩大投资而非收缩开支来保护本国经济免受战事冲击。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ioS4_ETUBfig/v0/-1x-1.jpg",
-                "caption": "Gulf’s Vast Wartime Spending Spans Theme Parks, Airports and Pipelines（海湾国家战时巨额基建支出配图）"
-              }
-            }
-          ]
-        },
-        {
-          "headingEn": "Opinion & More Opinions",
-          "headingZh": "专栏评论",
-          "pairs": [
-            {
-              "en": "**Grand Theft Auto VI** **coverage has** mostly focused on its historic financial success in a changing entertainment landscape, **Scott Lincicome** writes. But the game is also part of a bigger story that’s rarely discussed: the immense value and growth of global trade in digital services — and America’s dominant role therein.",
-              "zh": "**《侠盗猎车手 VI》（Grand Theft Auto VI）****的媒体报道**大多聚焦于其在不断变化的娱乐格局中取得的历史性商业成功，**Scott Lincicome** 撰文指出：但这款游戏同时也是一个很少被讨论的更宏大叙事的一部分——全球数字服务贸易的巨大价值与增长，以及美国在其中的主导地位。"
-            },
-            {
-              "en": "**More Opinions (Gearoid Reidy):** **Why Buffett Changed His Mind on Japan, His Last Big Bet**",
-              "zh": "**更多评论（Gearoid Reidy）：** **为何巴菲特改变了对日本的看法——他人生中最后一次大赌注**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iJkeu61Ft4ak/v1/-1x-1.jpg",
-                "caption": "Why Buffett Changed His Mind on Japan, His Last Big Bet（巴菲特与日本最后大赌注专栏配图）"
-              }
-            },
-            {
-              "en": "**More Opinions (Daniel Moss):** **Put Your iPhone Away to Slow the Baby Bust**",
-              "zh": "**更多评论（Daniel Moss）：** **放下你的 iPhone，以减缓生育率下滑**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iFphfpHZ3eY0/v1/-1x-1.jpg",
-                "caption": "Put Your iPhone Away to Slow the Baby Bust（放下 iPhone 缓解生育率下滑专栏配图）"
-              }
-            }
-          ]
-        },
-        {
-          "headingEn": "Before You Go & A Few More",
-          "headingZh": "临别简讯与其他快讯",
-          "pairs": [
-            {
-              "en": "**Full throttle.** After trumpeting its newest business jet as the fastest in the world, **Bombardier** now boasts two Guinness World Records to back up its claim. The company’s ultra-long-range **Global 8000** hit a maximum speed of Mach 0.95, unmatched since the famous Concorde, which could fly at around Mach 2, or twice the speed of sound.",
-              "zh": "**全速前进。**在宣称其最新公务机为全球最快之后，**庞巴迪（Bombardier）**如今手握两项吉尼斯世界纪录作为佐证。该公司的超远程 **Global 8000** 公务机最高时速达到 0.95 马赫，创下自著名的协和式客机（飞行速度约 2 马赫，即两倍音速）以来的最快纪录。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iy2FPwAB6nFE/v4/-1x-1.jpg",
-                "caption": "A Bombardier Global 8000 jet. Source: Bond（庞巴迪 Global 8000 公务机配图）"
-              }
-            },
-            {
-              "en": "**A Few More:** **Warren Buffett Biographer Recounts Billionaire’s Humble Moments**",
-              "zh": "**其他快讯：** **沃伦·巴菲特传记作者追忆这位亿万富翁的谦逊时刻**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iXgUL0yhgji4/v1/-1x-1.jpg",
-                "caption": "Warren Buffett Biographer Recounts Billionaire’s Humble Moments（巴菲特传记作者回忆录配图）"
-              }
-            },
-            {
-              "en": "**A Few More:** **Kalshi’s ‘Kenobi’ Reveals Identity After a $928,000 Nvidia Win**",
-              "zh": "**其他快讯：** **预测市场 Kalshi 交易员“Kenobi”在押注英伟达斩获 92.8 万美元后公开身份**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i0mKCU351Bw0/v0/-1x-1.jpg",
-                "caption": "Kalshi’s ‘Kenobi’ Reveals Identity After a $928,000 Nvidia Win（预测市场交易员押注英伟达盈利配图）"
-              }
-            },
-            {
-              "en": "**A Few More:** **GameStop Lists Vintage Items on Ebay, Bidding Hits $100 Million**",
-              "zh": "**其他快讯：** **GameStop 在 eBay 挂牌拍卖复古藏品，竞拍总额突破 1 亿美元**",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ivnZ_c.0P2gs/v0/-1x-1.jpg",
-                "caption": "GameStop Lists Vintage Items on Ebay, Bidding Hits $100 Million（GameStop 在 eBay 拍卖复古藏品配图）"
-              }
-            }
-          ]
-        }
-      ],
-      "schelling": [
-        {
-          "label": "廉价嘴炮（低权重噪音与公关表态）",
-          "text": ""
-        },
-        {
-          "label": "",
-          "text": "特朗普公开喊话“查无实据就结束调查”、黄仁勋称“此前未清晰意识到地缘政治位置”以及卢特尼克社媒表态“没什么好隐瞒的”，均属传票压力下的政治公关；"
-        },
-        {
-          "label": "",
-          "text": "市场对“量子/AI 破解加密仍属远期风险”的口头安抚，未阻止资金转向网安与黄金（+2.3%）。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals）",
-          "text": ""
-        },
-        {
-          "label": "参议院银行委压倒性投票正式授权对商务部长卢特尼克签发传票（逼出 12-17 公开听证）+ 银行暂缓字节跳动巴西数据中心贷款",
-          "text": "标志着美国芯片出口管制追责已从“敲打英伟达”同步外溢至“行政执法部门公开过堂 + 跨国银行合规冻结中资海外算力融资”，具有极高制度约束力。"
-        },
-        {
-          "label": "美国上周初请失业金降至 1969 年以来最低 + 10Y 美债站上 5.09% + 彭博美元指数创 20 个月新高（1,254.80）",
-          "text": "三组硬宏观数据共振，证明美国就业韧性极强，今晚 21:30 非农（预估 +9 万）容错率极低；同日特朗普正式签署 BAAJA 审批改革法案属中长期供给硬动作。"
-        },
-        {
-          "label": "DeepSeek 考虑收紧开源 + MiniMax 深度适配国产芯片 + 中国央行 8,000 亿买断式逆回购",
-          "text": "中资 AI 生态正从“纯开源追赶”转向“安全防控 + 国产算力闭环”，国内政策端继续用流动性工具托底。"
-        },
-        {
-          "label": "美日财长（Bessent × Katayama）正式线上协调日元 160.88 + CoreWeave 降融资成本 / GE Vernova $2,500 亿订单 vs. Nscale 推迟 IPO",
-          "text": "信用与外汇市场真金白银划出政策与产业分水岭。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": ""
-        },
-        {
-          "label": "华盛顿监管线",
-          "text": "国会通过 12-03 公开拷问黄仁勋 + 12-17 公开质询卢特尼克完成制度问责，白宫力保英伟达不致停摆，但出口合规与中资海外算力融资审查将实质趋严；"
-        },
-        {
-          "label": "金融市场线",
-          "text": "在今晚 21:30 非农（预估 +9 万 / 失业率 4.1%）与 12-09 FOMC 落地前，资金收敛至“弃二线新云、中概高敏资产与高估值软件，守能源电力/一线科技/网安/黄金避险”的杠铃聚点。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 监管重杀与 5.1%+ 利率紧缩主导 ｜ 50 = 高利率与监管压制下的结构分化 ｜ 100 = 监管撤火与宏观宽松重启普涨",
-        "rows": [
-          {
-            "actor": "美国参议院银行委两党鹰派（Tim Scott / Warren / 舒默等）",
-            "stance": "12",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "投票正式授权传票逼出卢特尼克 12-17 公开听证，舒默放话“只是开始”；叠加两党达成中国关联汽车禁令立法协议与银行暂缓字节巴西贷款，封堵全面升级"
-          },
-          {
-            "actor": "美联储鹰派与 5.09% 美债利率盘（初请创 1969 新低 + 美元 20 月新高）",
-            "stance": "18",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "上周初请失业金创 1969 年以来最低、10Y 美债 5.09%、美元创 20 个月新高，在今晚 21:30 非农（预估 +9 万）前牢牢锁死 12-09 鹰派预期"
-          },
-          {
-            "actor": "白宫行政层、美日财长协调线与中国央行托底（Trump / Bessent / PBOC）",
-            "stance": "48",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "特朗普签 BAAJA 审批改革法案并力挺黄仁勋，美日财长协调稳住日元 160.88，中国央行 8,000 亿逆回购托底流动性，但难抵国会与利率双压"
-          },
-          {
-            "actor": "美国情报机构与科技巨头安全联盟 + 国产 AI 安全转向（Apple / Anthropic / DeepSeek）",
-            "stance": "32",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "美方呼吁全面升级加密底座冲击银行与加密资产；DeepSeek 考虑限制开源、MiniMax 押注国产芯片，全球 AI 安全与生态脱钩同步加深"
-          },
-          {
-            "actor": "AI 硬件/电力基建多头与跨市场避险资金（纳指 100 +0.9% / CoreWeave / GE Vernova / 黄金 +2.3%）",
-            "stance": "62",
-            "influence": "3",
-            "salience": "5",
-            "weight": "15",
-            "notes": "纳指 100 反弹 +0.9%、CoreWeave 降融资成本、GE Vernova 订单剑指 $2,500 亿、Meta AI 硬件超预期、黄金大涨 +2.3%，托住市场底盘"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "外交与政策牌桌（Level I）",
-          "text": ""
-        },
-        {
-          "label": "科技脱钩向第三方国家金融端外溢",
-          "text": "字节跳动在巴西的数据中心贷款因美芯片新规被银行暂缓，叠加美国两党达成中国关联汽车禁令立法，说明美方管制已从单一企业延伸至“全球金融合规长臂管辖”，直接压制中概风险偏好（FXI -1.7%）；"
-        },
-        {
-          "label": "汇率防线与新兴市场定力",
-          "text": "美元创 20 个月新高与 10Y 美债 5.09% 迫使美日财长在线协调日元 160.88；中东海湾与印度莫迪则以财政基建与政治集权逆周期对冲外部紧缩。"
-        },
-        {
-          "label": "国内政治与金融市场牌桌（Level II）",
-          "text": ""
-        },
-        {
-          "label": "华盛顿府院拉锯扩大化 + 就业过热挤压鸽派空间",
-          "text": "参院传票把 12-17 卢特尼克公开听证锁死，而初请失业金降至 1969 年最低进一步压缩了美联储下周 12-09 转鸽的 Win-Set；特朗普正式签署 BAAJA 虽利好 2027 能源供给，但远水难解 12 月利率近渴。"
-        },
-        {
-          "label": "中国国内“流动性托底 × 算力自主”",
-          "text": "央行 8,000 亿买断式逆回购稳住年底资金面，DeepSeek 强化安全防控与 MiniMax 适配国产芯片标志着国内 AI 产业加速进入自主可控深水区。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "隔夜纳指 100（+0.9%）反弹属于“非农前的结构性轮动修复”，双层博弈缓和窗口仍未打开。今晚 21:30 美国 11 月非农（预估 +9 万 / 失业率 4.1%）将是第一道即刻大考，随后依次迎来 12-09 FOMC → 12-11 停摆截止日 → 12-14～15 迈阿密 G20 → 12-17 卢特尼克公开听证。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史统计显示，当美国初请失业金创数十年新低且 10Y 美债站稳 5.05%–5.10% 进入非农与 FOMC 窗口，同时叠加国会正式传票升级时，大盘在议息落地前维持高波动箱体或二次下探的基准概率约 65%–70%，而提前走出单边深 V 反转的概率不足 15%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 55,
-            "headline": "今晚 21:30 非农略高于 +9 万预估锁死 12-09 鹰派定调 + 12-17 公开听证强化合规补丁但未失控，市场延续杠铃分化",
-            "detail": "10Y 美债在 5.0%–5.15% 高位拉锯，纳指内部维持“能源电力/一线科技/网安/黄金抗跌，二线新云、中概高敏资产与受监管风眼股承压”的分化格局。"
-          },
-          {
-            "kind": "bear",
-            "label": "悲观情景",
-            "prob": 33,
-            "headline": "今晚非农呼应初请新低大幅超预期（如 >+15 万）推升 10Y 破 5.20%，叠加 12-11 停摆与芯片长臂管制升级",
-            "detail": "就业过热点燃 2027 继续加息恐慌，叠加中资海外融资受阻与 12-17 公开听证外溢，美股与中概同步承压深踩。"
-          },
-          {
-            "kind": "bull",
-            "label": "乐观情景",
-            "prob": 12,
-            "headline": "今晚非农意外低于 +6 万降温且未触发衰退恐慌，把 10Y 砸回 4.95% 下方",
-            "detail": "就业温和降温与 WTI 回落（$84.23）共振缓解通胀担忧，为 12-09 FOMC 后修复打开窗口。"
           }
         ]
       },
