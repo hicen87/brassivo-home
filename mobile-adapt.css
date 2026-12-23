@@ -1,0 +1,272 @@
+/*
+ * Brassivo Research — Unified Intelligent Mobile Adaptation Layer
+ * Covers: Portrait & Landscape orientations, Fluid Readable Typography,
+ * iOS Safe-Area Insets (Dynamic Island / Notch), Zero Auto-Zoom Inputs,
+ * and Touch-First Ergonomics (40–44px tap targets) across all 10 pages.
+ */
+
+/* 1. Global Mobile Engine Baseline */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+a, button, summary, select, input, label, [role="button"], [role="tab"] {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: rgba(168, 98, 29, 0.14);
+}
+
+/* Safe-area bottom padding so footer/last card clears iPhone Home Indicator */
+@supports (padding: max(0px)) {
+  body {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
+
+/* 2. Touch Devices & Narrow Screens (Portrait & Small Tablets <= 900px) */
+@media (max-width: 900px) {
+  /* Prevent iOS Safari auto-zoom on form controls (requires >= 16px) */
+  input[type="text"],
+  input[type="search"],
+  input[type="email"],
+  input[type="password"],
+  select,
+  textarea {
+    font-size: 16px !important;
+    min-height: 42px;
+  }
+
+  /* Touch-friendly interactive targets */
+  .research-nav {
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x proximity;
+    padding-bottom: 2px;
+  }
+  .research-nav a {
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+    font-size: 13px;
+    padding: 8px 11px;
+    scroll-snap-align: start;
+  }
+
+  button,
+  .tab-btn,
+  .filter-btn,
+  .filter-button,
+  .tag-chip,
+  .ia-tab,
+  .ia-source-summary,
+  .event-summary,
+  .flow-links a {
+    min-height: 40px;
+  }
+
+  /* Smooth momentum scrolling for all wide data tables */
+  .table-wrap,
+  .ia-table-wrap,
+  .ranking-wrap,
+  .asset-table-wrap {
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior-x: contain;
+  }
+
+  /* Fluid readable typography for headings and prose */
+  .page-intro h1,
+  .dashboard-hero h1,
+  .hero h1 {
+    font-size: clamp(26px, 7vw, 36px) !important;
+    line-height: 1.2;
+  }
+  .page-intro .lead,
+  .dashboard-hero p,
+  .hero-note {
+    font-size: clamp(14.5px, 3.8vw, 16px);
+    line-height: 1.72;
+  }
+}
+
+/* 3. Mobile Portrait Optimization (<= 640px) */
+@media (max-width: 640px) and (orientation: portrait) {
+  body {
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* Lift tiny captions/table text so reading doesn't require squinting */
+  .ia-list,
+  .ia-list li,
+  .bullet-list,
+  .bullet-list li,
+  .ia-bilingual-en,
+  .ia-bilingual-zh,
+  .scenario-detail,
+  .ia-scenario-detail,
+  .review-box p,
+  .stage-desc,
+  .never-card p {
+    font-size: 14.5px;
+    line-height: 1.76;
+  }
+
+  .ia-table,
+  .data-table,
+  .port-table,
+  .ranking-table {
+    font-size: 12.5px;
+  }
+  .ia-table th,
+  .ia-table td,
+  .data-table th,
+  .data-table td {
+    padding: 9px 8px;
+    line-height: 1.55;
+  }
+
+  /* Comfortable reading margins for homepage cards */
+  .grid,
+  .board-grid,
+  .cards {
+    gap: 12px;
+  }
+
+  /* Give tap targets breathing room on accordion headers & controls */
+  .ia-source-summary,
+  .event-summary {
+    padding: 13px 14px;
+  }
+  .ia-entry-title,
+  .event-title {
+    font-size: clamp(18px, 5vw, 22px);
+    line-height: 1.38;
+  }
+  .ia-module-head h3,
+  .module-head h3,
+  .section-heading h2 {
+    font-size: clamp(17px, 4.6vw, 20px);
+  }
+}
+
+/* 4. Mobile Landscape Smart Adaptation (short viewport height <= 520px in landscape) */
+@media (orientation: landscape) and (max-height: 520px) {
+  /* Respect iPhone Dynamic Island / Notch on left & right edges */
+  @supports (padding: max(0px)) {
+    .page-shell,
+    .shell,
+    .wrap,
+    main {
+      padding-left: max(16px, env(safe-area-inset-left)) !important;
+      padding-right: max(16px, env(safe-area-inset-right)) !important;
+    }
+  }
+
+  /* Unstick tall headers in landscape so content gets maximum vertical reading space */
+  .site-header,
+  header.topbar {
+    position: static !important;
+    min-height: 48px !important;
+    padding: 10px 0 8px !important;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    gap: 14px !important;
+  }
+  .site-header > .brassivo-language-toggle {
+    position: static !important;
+    margin-left: 8px;
+    flex: none;
+  }
+  .research-nav {
+    margin: 0 0 0 auto !important;
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: flex-end;
+  }
+  .research-nav a {
+    min-height: 36px;
+    padding: 6px 9px;
+    font-size: 12.5px;
+  }
+
+  /* Tighten vertical intro padding in landscape */
+  .page-intro,
+  .dashboard-hero,
+  .hero {
+    padding-top: 18px !important;
+    padding-bottom: 16px !important;
+    min-height: auto !important;
+  }
+  .page-intro h1,
+  .dashboard-hero h1,
+  .hero h1 {
+    font-size: clamp(22px, 4vw, 30px) !important;
+  }
+
+  /* Smart 2-column layouts in landscape for wider horizontal real estate */
+  .intro-grid,
+  .dashboard-hero {
+    grid-template-columns: minmax(0, 1.35fr) minmax(240px, 0.85fr) !important;
+    gap: 20px !important;
+    align-items: start !important;
+  }
+
+  /* Bilingual English/Chinese returns to clean 2-column side-by-side in landscape! */
+  .ia-bilingual-colhead,
+  .ia-bilingual-sec-head,
+  .ia-bilingual-row {
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 16px !important;
+  }
+  .ia-bilingual-row.is-zh-only {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  /* KPI strips & summary grids use 4 columns in landscape */
+  .kpi-strip,
+  .summary-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: 10px !important;
+  }
+
+  /* 2-column cards in landscape on Radar / Portfolio / Events / Commerce / EPS */
+  .zones-grid,
+  .scenario-grid,
+  .two-col,
+  .factor-grid,
+  .coord-grid,
+  .never-grid,
+  .stock-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 12px !important;
+  }
+
+  /* Keep full-width tables & charts comfortable in landscape */
+  .ia-module-grid,
+  .module-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  .ov-svg {
+    min-width: 0;
+    width: 100%;
+    max-height: 260px;
+  }
+  .ia-bilingual-fig img {
+    max-height: 210px;
+  }
+}
+
+/* 5. High-DPI & Tablet Bridge (641px – 900px Portrait, e.g. iPad Mini / Foldables) */
+@media (min-width: 641px) and (max-width: 900px) and (orientation: portrait) {
+  body {
+    font-size: 15px;
+    line-height: 1.72;
+  }
+  .ia-bilingual-row,
+  .ia-bilingual-sec-head,
+  .ia-bilingual-colhead {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
