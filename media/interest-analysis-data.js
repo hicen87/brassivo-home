@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-23 07:39 CST",
+  "updatedAt": "2026-12-23 08:12 CST",
   "latestDate": "2026-12-23",
   "entries": [
     {
@@ -11,8 +11,8 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "title": "2026-12-23 彭博三合一早报 · 利益分析法 2.0（亚洲早报 × Markets Wrap × 彭博财经早茶）",
       "source": "",
       "snapshot": "",
-      "bdmScore": 56.4,
-      "bdmSummary": "法定硬框架确立但执行节奏软着陆与盟友豁免博弈：国会两党与中方对等威慑拉高对抗烈度，而白宫休战诉求、欧日反弹与 5%+ 美债约束阻止事态一步滑向全面脱钩）。",
+      "bdmScore": 43.6,
+      "bdmSummary": "偏鹰/偏空高压分化区间：国会两党与中方对等威慑拉低风险偏好、确立硬法框架，而白宫休战诉求、欧日反弹与 5%+ 美债约束阻止事态一步滑向全面脱钩）。",
       "validationWindow": "2026-12-23 至 2027-01-05",
       "highlights": [],
       "bilingualEmail": [
@@ -398,11 +398,11 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
         }
       ],
       "bdmMatrix": {
-        "scale": "0 = 彻底否决 S.6088、维持行政弹性与中美贸易休战 ｜ 50 = 法案形式过关但行政端拉长合规与盟友豁免缓冲期、中方克制点状回应 ｜ 100 = 无折扣强制执行法定封锁、150 天惩罚欧日盟友并触发中美全面关税与稀土脱钩战",
+        "scale": "0 = 无折扣强制执行法定封锁、150 天惩罚欧日盟友并触发中美全面关税与稀土脱钩战（最鹰派 / 最利空） ｜ 50 = 法案形式过关但行政端拉长合规与盟友豁免缓冲期、中方克制点状回应（中性拉锯） ｜ 100 = 彻底否决 S.6088、维持行政弹性与中美贸易休战（最鸽派 / 最利多）",
         "rows": [
           {
             "actor": "美国国会两党鹰派联盟（参院全票 / 众院 331–0 通过 S.6088）",
-            "stance": "92",
+            "stance": "8",
             "influence": "5",
             "salience": "5",
             "weight": "25",
@@ -410,7 +410,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           },
           {
             "actor": "特朗普白宫与贸易团队（总统 / 财政与商务幕僚）",
-            "stance": "48",
+            "stance": "52",
             "influence": "5",
             "salience": "4",
             "weight": "20",
@@ -418,7 +418,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           },
           {
             "actor": "中国商务部与半导体产业反制阵营（CSIA 倡议重审关税 / 稀土杠杆）",
-            "stance": "82",
+            "stance": "18",
             "influence": "4",
             "salience": "5",
             "weight": "20",
@@ -426,7 +426,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           },
           {
             "actor": "欧盟与荷兰/日本盟友（ASML 警告短缺 / 欧盟誓言寻求豁免）",
-            "stance": "25",
+            "stance": "75",
             "influence": "4",
             "salience": "4",
             "weight": "16",
@@ -434,7 +434,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           },
           {
             "actor": "美国半导体与 AI 巨头游说集团（英伟达 / 云厂商 / AI 实验室）",
-            "stance": "30",
+            "stance": "70",
             "influence": "3",
             "salience": "5",
             "weight": "15",
@@ -442,7 +442,7 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           },
           {
             "actor": "华尔街买方与长端美债市场（10Y 美债 >5% / 机构资金）",
-            "stance": "28",
+            "stance": "72",
             "influence": "4",
             "salience": "3",
             "weight": "12",
