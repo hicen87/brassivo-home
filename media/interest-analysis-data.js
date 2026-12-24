@@ -1,7 +1,339 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-24 15:07 CST",
+  "updatedAt": "2026-12-24 20:13 CST",
   "latestDate": "2026-12-24",
   "entries": [
+    {
+      "id": "2026-12-24-markets_daily",
+      "date": "2026-12-24",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-24 彭博 Markets Daily 二合一晚报 · 利益分析 2.0",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 48.5,
+      "bdmSummary": "中性偏谨慎区间，仍受 5.04% 利率天花板压制于 50 下方，较 2026-12-23 晚报 34.1 回升 +14.4 分｜上行加分项：① 美中贸易休战延长 6 个月正式消化，缓解跨年关税脱钩恐慌并推动离岸人民币走强与标普 500 迈向周线两连阳；② 全美零售柴油跌破 $5/加仑至 $4.99、霍尔木兹航运稳健，显著缓解能源端输入性通胀压力；③ AI 科技龙头修复叠加 SK 海力士 100 亿美元基金与多宗重磅跨国并购提振产业信心｜压制/减分项：① 10Y 美债收益率续升至 5.03%–5.04%、货币市场仍锁定 2027 年至少两次加息，估值扩张受阻；② 北京就最新芯片管制发出严厉反制警告，科技战尾部风险未除；③ 平安夜及圣诞假期薄流动性导致市场吸震能力下降，叠加 2027 年 AI 盈利兑现审视趋严）。",
+      "validationWindow": "2026-12-24 至 2027-01-10",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Source 1 · Markets Daily — Market Snapshot",
+          "headingZh": "源一 · 彭博 Markets Daily · 盘前市场快照",
+          "pairs": [
+            {
+              "en": "[S&P 500 futures](https://www.bloomberg.com/quote/ES1:IND): 7,457.25 (+0.2%) | [Stoxx Europe 600 Index](https://www.bloomberg.com/quote/SXXP:IND): 658.70 (+0.2%) | [Bitcoin](https://www.bloomberg.com/quote/XBTUSD:CUR): $48,084.12 (+2.5%) | [WTI crude oil futures](https://www.bloomberg.com/quote/CL1:COM): $81.12 (-0.2%) | [US 10-year Treasury yield](https://www.bloomberg.com/quote/GT10:GOV): 5.03% (+0.01). Market data as of 06:03 AM ET. Data is subject to provider delays. ([Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge))",
+              "zh": "标普 500 期货报 7,457.25（+0.2%）｜欧洲斯托克 600 指数报 658.70（+0.2%）｜比特币报 $48,084.12（+2.5%）｜WTI 原油期货报 $81.12（-0.2%）｜美国 10 年期国债收益率报 5.03%（+0.01）。数据截至美东时间早 06:03，可能存在供应商延迟。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Five things you need to know",
+          "headingZh": "源一 · 彭博 Markets Daily · 今日必知五件事",
+          "pairs": [
+            {
+              "en": "The US and China agreed to [extend their trade truce](https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says) by six more months, helping put the S&P 500 on track for its first [back-to-back weekly gains](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates) since early September.",
+              "zh": "美中两国同意将贸易休战协议再延长六个月，助推标普 500 指数有望录得自 9 月初以来的首次周线两连阳。"
+            },
+            {
+              "en": "[Imperial Brands](https://www.bloomberg.com/news/articles/2026-12-24/imperial-board-minded-to-back-takeover-by-altria-japan-tobacco) said it is inclined to agree to a £30 billion ($38.3 billion) takeover by rivals Altria Group and Japan Tobacco.",
+              "zh": "帝国品牌（Imperial Brands）表示，董事会倾向于同意竞争对手奥驰亚集团（Altria Group）与日本烟草（Japan Tobacco）提出的 300 亿英镑（约合 383 亿美元）联合收购要约。"
+            },
+            {
+              "en": "[A powerful winter storm](https://www.bloomberg.com/news/articles/2026-12-23/winter-storm-snarls-us-holiday-travel-as-east-braces-for-floods) is disrupting holiday travel across the US, with forecasters warning of torrential rain, flooding and strong winds along the East Coast.",
+              "zh": "一场强冬季风暴正在扰乱全美假期出行，气象部门警告美国东海岸将面临强降雨、洪水和大风天气。"
+            },
+            {
+              "en": "[Nissan Motor](https://www.bloomberg.com/news/articles/2026-12-23/nissan-resumes-talks-to-combine-with-honda-financial-times-says) jumps 13% in Tokyo on reports that the struggling carmaker revived talks to combine with Honda Motor.",
+              "zh": "受报道称这家陷入困境的汽车制造商已重启与本田汽车（Honda Motor）合并谈判的提振，日产汽车（Nissan Motor）在东京股市大涨 13%。"
+            },
+            {
+              "en": "Anglo American said production at its Los Bronces copper mine in Chile will [remain suspended](https://www.bloomberg.com/news/articles/2026-12-24/anglo-says-chile-copper-mine-will-be-halted-for-15-more-days) for another 15 business days.",
+              "zh": "英美资源集团（Anglo American）表示，其位于智利的 Los Bronces 铜矿将继续停产 15 个工作日。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Christmas Crunch",
+          "headingZh": "源一 · 彭博 Markets Daily · 圣诞流动性大考",
+          "pairs": [
+            {
+              "en": "[A last bout of turbulence](https://www.bloomberg.com/news/articles/2026-12-23/battered-bitcoin-braces-for-9-billion-christmas-options-expiry) is brewing for Bitcoin traders after a bruising year.",
+              "zh": "在经历了惨淡的一年之后，比特币交易员正面临年底前最后一轮剧烈动荡的酝酿。"
+            },
+            {
+              "en": "About $9 billion of options are set to expire on Christmas Day when liquidity will be thin with Wall Street closed, leaving the around-the-clock crypto market particularly vulnerable to sharp price swings.",
+              "zh": "约 90 亿美元的期权将于圣诞节当天到期，届时华尔街休市、市场流动性稀薄，使得 24 小时运转的加密市场极易出现剧烈价格波动。"
+            },
+            {
+              "en": "Contracts accounting for about 41% of outstanding Bitcoin options on Deribit are due to expire at 3 a.m. New York time on Friday.",
+              "zh": "占 Deribit 平台未平仓比特币期权总量约 41% 的合约将于美东时间周五凌晨 3 点到期。"
+            },
+            {
+              "en": "It’s been a brutal year for the original cryptocurrency: the selloff that gathered pace in November [intensified this month](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears) after warnings from US intelligence officials and major tech firms about artificial intelligence advances that could threaten the cryptography underpinning digital assets.",
+              "zh": "对这一初代加密货币而言，今年堪称惨烈：11 月加速的抛售潮在本月进一步加剧，原因是美国情报官员及大型科技公司警告称，人工智能的进展可能威胁支撑数字资产的密码学安全。"
+            },
+            {
+              "en": "While Bitcoin jumped more than 7% on Dec. 22 after Anthropic published research on how digital wallets could withstand the threat, it’s fluctuated since then and remains down nearly 50% this year.",
+              "zh": "尽管 12 月 22 日 Anthropic 发布有关数字钱包如何抵御该威胁的研究后比特币大涨逾 7%，但此后走势反复震荡，今年以来累计跌幅仍接近 50%。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i8GHb95zxQV8/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博《Markets Daily》专题图表：比特币年内走势与 90 亿美元圣诞期权到期窗口"
+              }
+            },
+            {
+              "en": "“Until real spot buying shows up, rallies like this are likely to fade,” said Trang Nguyen, head of research at Birdeye, pointing to continued outflows from US spot Bitcoin exchange-traded funds.",
+              "zh": "Birdeye 研究主管 Trang Nguyen 指出美国现货比特币 ETF 资金仍在持续流出，并表示：“在真正的现货买盘现身之前，这类反弹很可能是昙花一现。”"
+            },
+            {
+              "en": "The Christmas options expiry could exacerbate price swings as traders adjust or unwind hedges tied to expiring contracts. With fewer market participants around to absorb those trades, even relatively modest flows could have an outsized impact on prices.",
+              "zh": "随着交易员调整或平仓与到期合约挂钩的对冲头寸，圣诞节期权到期可能进一步放大价格波动。由于假期承接交易的市场参与者寥寥，即便相对温和的资金流也可能对价格产生不成比例的冲击。"
+            },
+            {
+              "en": "But the bigger test for Bitcoin may come in January. As investors return from the holidays, they’ll need to decide just how much exposure they want to an asset that has spent much of the past year testing their conviction. —[Sidhartha Shukla](https://www.bloomberg.com/authors/AVqtJtvz_s8/sidhartha-shukla)",
+              "zh": "但对比特币而言，更大的考验或许将在明年 1 月到来。当投资者结束假期回归市场时，他们将不得不决定：对于一项在过去一年大部分时间里都在考验其信仰的资产，究竟还愿意保留多少敞口。——Sidhartha Shukla"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — On the move",
+          "headingZh": "源一 · 彭博 Markets Daily · 盘前异动股",
+          "pairs": [
+            {
+              "en": "Anthropic rises 2.2% in premarket trading, set to extend Wednesday’s 11% rally as the stock rebounds after recent weakness.",
+              "zh": "Anthropic 盘前上涨 2.2%，继周三大涨 11% 后有望延续反弹势头，逐步收复近期失地。"
+            },
+            {
+              "en": "Rare earth-related stocks fall after the US and China agreed to [extend](https://www.bloomberg.com/news/articles/2026-12-24/china-threatens-to-retaliate-against-us-over-latest-tech-curbs) a trade truce, easing the threat of supply disruptions. MP Materials falls around 5% and USA Rare Earth slides more than 8%.",
+              "zh": "受美中同意延长贸易休战、供应中断威胁缓和的影响，稀土概念股集体下挫。MP Materials 下跌约 5%，USA Rare Earth 跌幅超过 8%。"
+            },
+            {
+              "en": "EssilorLuxottica edges higher in Paris as the world’s biggest eyewear maker [agreed to buy](https://www.bloomberg.com/news/articles/2026-12-24/essilorluxottica-agrees-to-buy-canadian-retailer-new-look-vision) New Look Vision Group to further expand its optical retail presence in North America. —[Subrat Patnaik](https://www.bloomberg.com/authors/AVr07GqbP-I/subrat-patnaik)",
+              "zh": "全球最大眼镜制造商依视路陆逊梯卡（EssilorLuxottica）在巴黎股市小幅走高，该公司已同意收购加拿大零售商 New Look Vision Group，进一步扩大其在北美的光学零售版图。——Subrat Patnaik"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Word from Wall Street",
+          "headingZh": "源一 · 彭博 Markets Daily · 华尔街之声",
+          "pairs": [
+            {
+              "en": "“In face of GLP-1s and people taking more care about what they eat, I don’t think people are choosing not to eat biscuits” — Tom Athron, Fortnum & Mason Chief Executive Officer.",
+              "zh": "“即便面对 GLP-1 减肥药的普及以及人们更加关注饮食健康，我也不认为大家会选择不吃饼干。”——福南梅森（Fortnum & Mason）首席执行官 Tom Athron。"
+            },
+            {
+              "en": "[Athron discusses sales and consumer trends in the lead up to Christmas.](https://www.bloomberg.com/news/videos/2026-12-24/fortnum-mason-ceo-on-festive-sales-biscuits-food-video) ([Test Your Knowledge](https://www.bloomberg.com/games/think-twice))",
+              "zh": "Athron 在视频专访中探讨了圣诞节前的销售表现与消费趋势。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuquhjMLDeIY/v0/-1x-1.png",
+                "caption": "彭博视频播放角标（Watch now）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — One number to start your day",
+          "headingZh": "源一 · 彭博 Markets Daily · 每日一数",
+          "pairs": [
+            {
+              "en": "**$4.99** — That’s the [nationwide average retail price for diesel](https://www.bloomberg.com/news/articles/2026-12-24/us-diesel-falls-below-5-a-gallon-for-first-time-since-july), according to figures from the American Automobile Association. It’s dropped below $5 a gallon for the first time since July, offering significant inflation relief.",
+              "zh": "**$4.99** —— 根据美国汽车协会（AAA）的数据，这是当前全美柴油零售均价。这是自今年 7 月以来首次跌破每加仑 5 美元，带来了显著的通胀缓解效应。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — What else we're reading",
+          "headingZh": "源一 · 彭博 Markets Daily · 延伸阅读",
+          "pairs": [
+            {
+              "en": "[Big Short’s Michael Burry Places a Bet on British Housing Market](https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market)",
+              "zh": "《大空头》原型 Michael Burry 押注英国房地产市场。"
+            },
+            {
+              "en": "[UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover](https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover)",
+              "zh": "阿联酋在民主党接管前退出与特朗普关联的加密资产股权。"
+            },
+            {
+              "en": "[Icahn Is Down $25 Billion, Deep in Debt and Spoiling for a Fight](https://www.bloomberg.com/news/articles/2026-12-23/carl-icahn-s-net-worth-collapse-has-distressed-debt-funds-circling)",
+              "zh": "激进投资者卡尔·伊坎身家缩水 250 亿美元、债台高筑却仍跃跃欲试准备反击。"
+            },
+            {
+              "en": "[OpenAI Resumes Use of Experimental AI Under Better Controls](https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls)",
+              "zh": "OpenAI 在加强安全管控措施后恢复使用实验性人工智能模型。"
+            },
+            {
+              "en": "[Kalshi Touted Hedges That Business Owners Say They Never Made](https://www.bloomberg.com/news/features/2026-12-23/kalshi-touted-businesses-that-say-they-never-used-its-prediction-markets)",
+              "zh": "预测市场平台 Kalshi 宣称的对冲案例遭多名企业主否认，称其从未参与交易。"
+            },
+            {
+              "en": "[Russia and Ukraine Begin Rare Holiday Truce as Peace Remains Elusive](https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive)",
+              "zh": "俄乌开启罕见假期停火，但实现持久和平仍遥不可及。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 2 · Markets Wrap — S&P 500 Set for Second Weekly Gain on AI Recovery",
+          "headingZh": "源二 · 官网 Markets Wrap · AI 板块复苏助标普 500 迈向周线两连阳",
+          "pairs": [
+            {
+              "en": "[S&P 500 Set for Second Weekly Gain on AI Recovery: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates) (Updated December 24, 2026 at 6:23 AM GMT+8) — The S&P 500 is on track for its first back-to-back weekly gains since early September as a recovery in artificial intelligence stocks builds further in the run-up to Christmas.",
+              "zh": "《AI 板块复苏助标普 500 迈向周线两连阳：Markets Wrap》（2026-12-24 06:23 GMT+8 更新）——随着人工智能股票在圣诞节前进一步延续复苏势头，标普 500 指数有望录得自 9 月初以来的首次连续两周上涨。"
+            },
+            {
+              "en": "Futures on the benchmark rose 0.2% after the index closed at its highest since Dec. 3. Bitcoin rallied ahead of a $9 billion options expiry. Brent crude held steady near $90 a barrel. Treasuries edged lower while the dollar barely budged. US stock markets will close at 1 p.m. New York time.",
+              "zh": "继周三收于 12 月 3 日以来新高后，标普 500 指数期货上涨 0.2%。比特币在 90 亿美元期权到期前反弹。布伦特原油持稳于每桶 90 美元附近。美债小幅走弱，美元基本持平。美国股市将于纽约时间下午 1 点提前收盘。"
+            },
+            {
+              "en": "Chipmakers were little changed in early trading after Wednesday’s advance, while megacaps such as Microsoft Corp. and Amazon.com Inc. extended gains. Anthropic PBC rose 1.7% after a week of swings.",
+              "zh": "芯片股在周三上涨后早盘变动不大，而微软（Microsoft Corp.）和亚马逊（Amazon.com Inc.）等超大盘科技股延续涨势。经历一周剧烈震荡后，Anthropic PBC 盘前上涨 1.7%。"
+            },
+            {
+              "en": "A technology-led rebound has driven a strong turnaround for stocks after the S&P 500 came close to erasing its gains for 2026 earlier this month. Investors have bought the dip in equities battered by doubts over the sustainability of AI investments in the face of higher borrowing costs and regulatory worries.",
+              "zh": "本月初标普 500 指数一度险些抹平 2026 年全年涨幅，随后在科技股领涨下实现了强劲反转。面对融资成本走高与监管担忧，投资者逢低吸纳了此前因 AI 投资可持续性受质疑而遭重挫的股票。"
+            },
+            {
+              "en": "Traders have drawn encouragement in recent days from strong US growth and an extension of the trade truce between the US and China. Pressure from oil prices has also eased as shipments through the Strait of Hormuz stay robust, with US diesel prices falling below $5 a gallon for the first time since July.",
+              "zh": "近日，强劲的美国经济增长与美中贸易休战延期令交易员倍感鼓舞。随着霍尔木兹海峡航运保持稳健，油价压力亦有所缓解，美国柴油价格自 7 月以来首次跌破每加仑 5 美元。"
+            },
+            {
+              "en": "“Investors are now buying into the idea that the macro and geopolitical backdrop could improve in 2027,” said Mabrouk Chetouane at Natixis Investment Managers.",
+              "zh": "法国外贸银行投资管理公司（Natixis Investment Managers）的 Mabrouk Chetouane 表示：“投资者现在开始相信，2027 年的宏观与地缘政治环境可能会有所改善。”"
+            },
+            {
+              "en": "Traders remain wary of new setbacks. While the US-China trade truce has steadied ties for now, a stern warning from Beijing over chip controls leaves the prospect of renewed tensions open. Meanwhile, money markets continue to price in at least two more US interest-rate hikes in 2027.",
+              "zh": "不过交易员仍警惕新的挫折。虽然美中贸易休战暂时稳住了双边关系，但北京就芯片管制发出的严厉警告令紧张局势重燃的风险依然敞口。与此同时，货币市场继续计入 2027 年美联储至少再加息两次的预期。"
+            },
+            {
+              "en": "Next year “will be less about the potential of AI and more about the profitability of AI,” said Ipek Ozkardeskaya at Swissquote. “Investors will increasingly want to see the revenues, the profits and the returns on the hundreds of billions of dollars that are being poured into AI infrastructure.”",
+              "zh": "瑞讯银行（Swissquote）的 Ipek Ozkardeskaya 指出，明年“将不再关乎 AI 的潜力，而更多关乎 AI 的盈利能力。投资者将越来越迫切地希望看到投入 AI 基础设施的数千亿美元带来实实在在的营收、利润和投资回报。”"
+            },
+            {
+              "en": "“It’s worth remembering that while the holiday period offers fewer potential catalysts for a shock, thin liquidity can amplify the market reaction if one does occur. With fewer market participants and lower trading volumes, markets have less capacity to absorb shocks.” — Skylar Montgomery Koning, Macro Strategist.",
+              "zh": "宏观策略师 Skylar Montgomery Koning 提示：“值得铭记的是，尽管假期期间引发冲击的潜在催化剂较少，但一旦意外发生，稀薄的流动性会放大市场反应。在参与者减少、成交量萎缩的情况下，市场消化冲击的能力会显著下降。”"
+            },
+            {
+              "en": "In Europe, UK and French stocks are trading higher, with most bourses in the region closed ahead of the Christmas break. Trading volumes are below average for the time of day and both markets will close early.",
+              "zh": "欧洲市场方面，受圣诞假期临近影响，欧洲多数交易所休市，英国与法国股市走高，当前时段成交量低于均值且两地市场均将提前收盘。"
+            },
+            {
+              "en": "The MSCI Asia Pacific Index climbed 0.8%, with chip heavyweight Taiwan Semiconductor Manufacturing Co. the biggest contributor. South Korea’s SK Hynix Inc. said it would commit 13.4 trillion won ($10 billion) to an AI and semiconductor investment fund.",
+              "zh": "MSCI 亚太指数攀升 0.8%，芯片巨头台积电（TSMC）成为最大涨幅贡献者。韩国 SK 海力士（SK Hynix Inc.）宣布将向一只 AI 与半导体投资基金投入 13.4 万亿韩元（约合 100 亿美元）。"
+            },
+            {
+              "en": "“The AI trade is not broken,” said Louis Gargour, global chief investment officer at Market Securities Wealth. “It is more about backing the hyperscalers, chip manufacturers and less about the data centers.” (This story was produced with the assistance of Bloomberg Automation. — With assistance from Farah Elbahrawy)",
+              "zh": "Market Securities Wealth 全球首席投资官 Louis Gargour 表示：“AI 交易并未破裂，现在更应该押注超大规模云厂商和芯片制造商，而不是数据中心。”（本文由彭博自动化辅助生成，Farah Elbahrawy 协助报道。）"
+            },
+            {
+              "en": "**Markets Wrap Cross-Asset Dashboard** — **Stocks**: Stoxx Europe 600 +0.2% (11:18 a.m. London); S&P 500 futures +0.2%; Nasdaq 100 futures +0.3%; Dow futures +0.3%; MSCI Asia Pacific +0.8%; MSCI Emerging Markets +0.8%. **Currencies**: Bloomberg Dollar Spot Index little changed; EUR $1.0684 (flat); JPY 161.97 (flat); CNH +0.4% to 6.6828; GBP +0.2% to $1.2774. **Bonds**: US 10Y Treasury yield +2bp to 5.04%; Germany 10Y +3bp to 3.26%; UK 10Y -2bp to 5.03%. **Commodities**: Brent crude little changed; Spot gold +0.6% to $3,646.96/oz.",
+              "zh": "**Markets Wrap 跨资产行情速览** —— **股市**：欧洲斯托克 600 指数涨 0.2%（伦敦时间 11:18）、标普 500 期货涨 0.2%、纳指 100 期货涨 0.3%、道指期货涨 0.3%、MSCI 亚太指数涨 0.8%、MSCI 新兴市场指数涨 0.8%。**外汇**：彭博美元即期指数基本持平、欧元报 $1.0684（持平）、日元报 161.97（持平）、离岸人民币升 0.4% 至 6.6828、英镑升 0.2% 至 $1.2774。**债市**：美国 10 年期国债收益率升 2bp 至 5.04%、德国 10 年期国债收益率升 3bp 至 3.26%、英国 10 年期国债收益率降 2bp 至 5.03%。**大宗商品**：布伦特原油基本持平、现货黄金涨 0.6% 至 $3,646.96/盎司。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "可信承诺（Costly Signal）—— 贸易休战展期与产业链真金白银下注",
+          "text": "美中双方正式将贸易休战延长 6 个月，离岸人民币应声走强 0.4% 至 6.6828、美国稀土替代概念股（MP Materials -5%、USA Rare Earth -8%+）显著回吐地缘风险溢价，证明市场将“关税端暂缓脱钩”视为可信底线；同时，韩国 SK 海力士宣布出资 13.4 万亿韩元（约 100 亿美元）投入 AI 与半导体基金，帝国品牌（Imperial Brands）表态倾向接受奥驰亚与日本烟草 300 亿英镑（383 亿美元）联合收购，依视路陆逊梯卡签约收购加拿大光学零售商 New Look Vision，均属于绑定真金白银与股权结构的硬承诺。"
+        },
+        {
+          "label": "可信承诺（Costly Signal）—— 10Y 美债 5.04% 与全美柴油破 $5 的双向硬定价",
+          "text": "利率端，10Y 美债收益率继续小升至 5.03%–5.04%、德债 10Y 升至 3.26%，货币市场仍坚定计入 2027 年美联储至少再加息两次，说明债券交易员并未因圣诞反弹放弃高利率定价；实物端，霍尔木兹海峡航运稳健叠加全美零售柴油均价自 7 月以来首次跌破 $5/加仑至 $4.99，为终端物流与商品通胀提供了实打实的边际缓释。"
+        },
+        {
+          "label": "廉价嘴炮 / 待验信号（Cheap Talk）—— “2027 年宏观与地缘全面好转”的乐观叙事与日产本田重启合并传闻",
+          "text": "部分买方机构借年底反弹宣称“投资者正在买入 2027 年宏观与地缘环境改善的预期”，但北京同步就美国最新芯片管制发出严厉反制警告，且华尔街策略师明确点出 2027 年 AI 交易的核心考题将从“潜力叙事”切换为“百亿美元基础设施投入的真实营收与利润率兑现”；此外，日产汽车虽因《金融时报》报道与本田重启合并谈判在东京暴涨 13%，但在双方治理权与产能出清条款落纸前，仍属高度不确定的试探性信号。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "“贸易关税休战换时间 + 芯片与尖端科技继续精准博弈 + 高利率下 AI 资金向超大规模云厂商与核心芯片制造商集中”成为跨年阶段的隐性均衡聚点——在 10Y 美债明确跌破 4.85% 或 2027 年 AI 盈利财报证伪之前，市场既不愿定价系统性崩盘，也无力突破 5% 利率天花板开启全面估值扩张。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 最鹰派 / 最强硬压制 / 对市场最利空 ｜ 50 = 中性拉锯 ｜ 100 = 最鸽派 / 最全面缓和 / 对市场最利多",
+        "rows": [
+          {
+            "actor": "美联储与全球债市定价者（利率与通胀锚）",
+            "stance": "22",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "货币市场维持 2027 年至少再加息两次定价，10Y 美债升至 5.03%–5.04%、德债 10Y 升至 3.26%；尽管柴油跌破 $5/加仑略缓通胀焦虑，但高利率硬约束仍牢牢封顶权益估值"
+          },
+          {
+            "actor": "美中经贸谈判与科技管制双轨决策层",
+            "stance": "52",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "达成贸易休战延长 6 个月稳住汇率与传统供应链（离岸人民币升 0.4%、稀土股大跌反映断供恐慌降温），但北京对美最新芯片管制发出严厉警告，维持“经贸缓和、科技分轨”拉锯"
+          },
+          {
+            "actor": "全球科技巨头与 AI 产业链资本开支阵营",
+            "stance": "72",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "微软、亚马逊盘前续涨，Anthropic 延展反弹，SK 海力士承诺投 100 亿美元设立 AI 半导体基金，台积电领涨亚太；市场聚焦超大规模云厂商与芯片龙头，倒逼 2027 年盈利兑现"
+          },
+          {
+            "actor": "全球能源供给与大宗商品实物端",
+            "stance": "62",
+            "influence": "4",
+            "salience": "3",
+            "weight": "12",
+            "notes": "霍尔木兹海峡航运保持稳健，布油稳于 $90 附近、WTI 报 $81.12，全美柴油均价跌至 $4.99/加仑缓解输入性通胀；但智利 Los Bronces 铜矿再停产 15 个工作日及美东风暴构成局部供给扰动"
+          },
+          {
+            "actor": "跨国并购资本与节前薄流动性交易资金",
+            "stance": "55",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "帝国品牌 £300 亿并购意向、日产本田重启谈判及依视路收购提振风险偏好，标普 500 迈向周线两连阳；但平安夜美股提前 13:00 收盘、欧陆休市，低成交量放大突发冲击风险"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（Level I）",
+          "text": "华盛顿与北京在关税贸易层面达成了 6 个月休战展期的清晰交集，避免了 2027 年初全面关税升级的硬碰撞；在跨国产业层，烟草（帝国品牌/奥驰亚/日本烟草）、汽车（日产/本田）与光学零售（依视路/New Look Vision）巨头趁年底窗口加速并购整合，试图通过规模效应对冲 5% 无风险利率带来的融资成本抬升。"
+        },
+        {
+          "label": "国内政治牌桌（Level II）",
+          "text": "美国国内层面，柴油跌破 $5/加仑直接缓解居民出行与物流民生痛点，为白宫在通胀黏性（核心 PCE 3.4%）背景下赢得短期舆论喘息，但国会与安全部门对华高科技与芯片管制的强硬共识并未松动；中国国内层面，在稳住外部贸易休战窗口的同时，对美方最新科技封锁必须展现对等反制姿态以维护战略底线；金融市场内部，机构投资者则面临从“押注 AI 基建故事”向“交代 2027 年资本回报率（ROI）”的委托人考核压力。"
+        },
+        {
+          "label": "Win-Set 交集判定",
+          "text": "当前双层博弈的 Win-Set 呈现“宽经贸、窄科技、紧利率”的结构性交集——只要霍尔木兹航运不中断且美中关税休战维持，风险资产具备向下托底的政策安全垫；但只要美国通胀黏性迫使 10Y 美债固守 5.0% 上方且中美芯片管制继续拉锯，全面牛市的 Win-Set 仍未打开，结构性分化将高度向具备真实自由现金流的超大规模云厂商与核心芯片龙头收敛。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，美股在圣诞前夕至元旦后的跨年窗口（Santa Claus Rally 周期）上涨基准率约 70%–75%，但在 10Y 美债收益率站上 5.0% 且美联储处于加息周期的历史样本中，跨年反弹的持续性显著衰减，节后首周（1 月初机构资金重新配置期）出现收益率脉冲回踩或风格切换的概率超过 55%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "高利率封顶下的温和跨年整理与 AI 结构分化",
+            "detail": "平安夜及圣诞周美股在薄流动性下维持窄幅偏强震荡，标普 500 顺利锁定周线两连阳，10Y 美债在 4.95%–5.10% 区间高位拉锯；元旦后机构回归重新审视 2027 年 1 月加息定价与科技股盈利兑现能力，资金继续向超大规模云厂商与核心芯片制造商集中，高负债与纯概念板块承压。"
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 30,
+            "headline": "薄流动性冲击叠加科技反制升级或美债破位上行",
+            "detail": "若假期低成交量期间突发北京针对美国芯片管制的实质性反制清单，或 10Y 美债受 2027 年初主权债供给与加息预期推动强势突破 5.15%，叠加东海岸冬季风暴或地缘扰动推升油价反弹，将触发节后机构风险平价减仓，标普 500 回吐 12 月下旬反弹涨幅。"
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 15,
+            "headline": "能源通缩传导超预期叠加利率回落打开估值空间",
+            "detail": "若柴油跌破 $5/加仑与油价回稳迅速传导至 1 月初通胀预期降温，叠加美中休战后科技对话出现意外缓和信号，推动 10Y 美债有效回落至 4.85% 下方，跨国并购热潮与年末配置买盘共振，带动权益市场由科技龙头向更广泛板块扩散。"
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-24-asia_morning",
       "date": "2026-12-24",
@@ -9076,357 +9408,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 15,
             "headline": "12-09 FOMC 意外按兵不动或明确释放加息周期彻底终结信号，叠加以色列和平更迭缓和中东风险及 12-14 迈阿密 G20 释放中美缓和信号",
             "detail": "10Y 跌破 4.85%，风险偏好全面回暖。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-04-markets_daily",
-      "date": "2026-12-04",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-12-04 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "BLS 11 月非农就业官方实值（21:30 CST）＋ Yahoo 实时期货/债汇（21:43 CST）＋ Bloomberg Markets Daily: Crypto collapse（06:15 AM ET）＋ Bloomberg 官网 Markets Wrap（08:17 AM ET）＋ 本地 Data/latest_radar.md",
-      "snapshot": "【21:30 CST 非农落地实值 · 大幅爆冷但结构分化】：美国劳工统计局（BLS）公布 2026 年 11 月新增非农就业 -6,000 人（意外转负，大幅低于一致预期 +9.0 万人）；前两月大幅下修（10 月由 +16.5 万下修至 +14.4 万、9 月由 +6.0 万下修至 +0.3 万，合计下修 -7.8 万人）；但失业率反而微降至 4.0%（前值 4.1%），平均时薪同比 +3.0%（符合预期，较 10 月 3.2% 温和放缓）。 ｜ 【21:43 CST 非农后跨资产即时反应（vs 盘前 20:10）】：道指期货（YM=F）由持平直接拉升翻红至 +0.21%（51,346）；标普 500 期货（ES=F）跌幅由 -0.6% 收窄至 -0.42%（7,384.25）；纳指 100 期货（NQ=F）跌幅由 -1.8% 收窄至 -1.39%（27,271.75）——非农爆冷给估值端松了口气，但 OpenAI 营收失速仍是科技股头号压制。10 年期美债期货（ZN=F）拉升 +0.24% 至 105.75（对应美债收益率回落）；美元指数（DXY）由 +0.2% 掉头翻绿至 104.78（-0.25%）；COMEX 黄金（GC=F）跌幅由 -2.6% 快速收窄至 -1.36%（$3,719.6）；WTI 原油（CL=F）续跌 -2.50% 至 $82.25/桶。 ｜ 盘前亚欧与加密背景：亚洲科技市场先遭血洗（韩国 KOSPI 暴跌 -5.0% 至 5,241.55，日经 225 跌约 -2.7%）；欧股 Stoxx 600 微涨 +0.2%（657.22）；德债 10Y 下行至 3.25%、英债 10Y 下行至 5.21%；加密资产总市值跌破 $2 万亿美元（比特币跌破 $52,000）。",
-      "bdmScore": 35.5,
-      "bdmSummary": "非农落地后较 20:10 盘前 30.5 上修 +5.0 分，脱离 30 分极端恐慌线但仍处偏防御区间——利率紧缩风险明显缓释、道指翻红，但科技权重端仍受 AI 商业化证伪与 TSM 外资撤离压制）。",
-      "validationWindow": "至 2026-12-15",
-      "highlights": [
-        "【21:30 CST 非农落地实值 · 大幅爆冷但结构分化】：美国劳工统计局（BLS）公布 2026 年 11 月新增非农就业 -6,000 人（意外转负，大幅低于一致预期 +9.0 万人）；前两月大幅下修（10 月由 +16.5 万下修至 +14.4 万、9 月由 +6.0 万下修至 +0.3 万，合计下修 -7.8 万人）；但失业率反而微降至 4.0%（前值 4.1%），平均时薪同比 +3.0%（符合预期，较 10 月 3.2% 温和放缓）。",
-        "【21:43 CST 非农后跨资产即时反应（vs 盘前 20:10）】：道指期货（YM=F）由持平直接拉升翻红至 +0.21%（51,346）；标普 500 期货（ES=F）跌幅由 -0.6% 收窄至 -0.42%（7,384.25）；纳指 100 期货（NQ=F）跌幅由 -1.8% 收窄至 -1.39%（27,271.75）——非农爆冷给估值端松了口气，但 OpenAI 营收失速仍是科技股头号压制。10 年期美债期货（ZN=F）拉升 +0.24% 至 105.75（对应美债收益率回落）；美元指数（DXY）由 +0.2% 掉头翻绿至 104.78（-0.25%）；COMEX 黄金（GC=F）跌幅由 -2.6% 快速收窄至 -1.36%（$3,719.6）；WTI 原油（CL=F）续跌 -2.50% 至 $82.25/桶。",
-        "盘前亚欧与加密背景：亚洲科技市场先遭血洗（韩国 KOSPI 暴跌 -5.0% 至 5,241.55，日经 225 跌约 -2.7%）；欧股 Stoxx 600 微涨 +0.2%（657.22）；德债 10Y 下行至 3.25%、英债 10Y 下行至 5.21%；加密资产总市值跌破 $2 万亿美元（比特币跌破 $52,000）。",
-        "核心基本面、宏观与结构性催化：",
-        "WSJ 曝 OpenAI Q4 营收较内部目标落后近 20%，引爆全球 AI 回报焦虑：华尔街日报披露 OpenAI 年化营收停滞在约 $500 亿美元（与两个月前持平），因 11 月中旬发布的 GPT-6.2 反响平淡及 Anthropic 竞争加剧，营收落后内部目标近 20%，且近期融资目标缩水至 $200 亿。消息重创全球 AI 硬件链：Nvidia 盘前 -4.0%（叠加黄仁勋参院 3 小时公开听证暴露两党持续追责不满）、Marvell -6.4%、AMD -5.7%、Intel -5.4%、Applied Materials -4.9%、Micron -4.0%、Broadcom -3.9%；Anthropic 盘前亦跌 -1.7%（尽管其将于 12 月常规调整纳入纳指 100 指数、预计带来数十亿美元被动买盘）。",
-        "台积电（TSM）外资持股跌至 20 年新低 68%：受美国芯片出口管制及全球 AI 交易退潮夹击，外资持续减持台积电（本地 SA 12-04 快照：TSM 昨收 $376.05 / +1.47%，仍处空头排列；MSFT $467.11 / -1.98%，RSI 31.8 中性偏超卖；GOOG $287.74 / -0.26% 空头排列）。",
-        "11 月非农前瞻与美联储 2027 路径博弈（今晚 21:30 CST 公布）：市场预期 11 月新增非农约 9.0 万人（前值 16.5 万）、失业率持平 4.1%。下周 12-09 FOMC 加息 25bp（至 4.00%–4.25%）已 100% 定价，焦点直指 2027 年点阵图——互换市场已定价 2027 年至少再加息两次（且倾向 1 月继续加息），而美联储 9 月点阵图中值为 2027 年按兵不动；与此同时，特朗普公开宣称美联储主席 Kevin Warsh 致电赞扬美国经济强劲，并反手喊话“经济强反而应该降息”，再度挑动央行独立性博弈。",
-        "局部亮点与交易制度剧变：网络安全股延续强势（SentinelOne Q3 业绩超预期并上调指引盘前飙升 +13%）；Ulta Beauty 上调全年展望涨 +1.2%；日本存储商 Kioxia 宣布高达 $137 亿美元（2.2 万亿日元） 回购以对冲赴美上市稀释。此外，美股交易所将于本周日（12-06）起正式开启 23 小时隔夜交易，华尔街普遍警示低流动性时段波动放大风险。"
-      ],
-      "bilingualEmail": [
-        {
-          "headingEn": "Headline & Preheader",
-          "headingZh": "邮件标题与导语",
-          "pairs": [
-            {
-              "en": "Crypto Is Melting Down in the Face of an Existential Threat — Plus, a Fed roadmap.",
-              "zh": "面对生存级威胁，加密货币正在崩盘——此外，美联储政策路线图前瞻。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Market Snapshot",
-          "headingZh": "盘前市场快照（截至美东 06:15 AM ET）",
-          "pairs": [
-            {
-              "en": "Bitcoin: $51,208.47 (-4.6%) | Spot gold: $3,648.84 (-2.3%) | Nasdaq 100 futures: 27,106.75 (-2.0%) | Stoxx Europe 600 Index: 657.22 (+0.1%) | US 10-year Treasury yield: 5.08% (-0.01) | South Korea Kospi Index: 5,241.55 (-5.0%).",
-              "zh": "比特币：$51,208.47（-4.6%）｜现货黄金：$3,648.84（-2.3%）｜纳斯达克 100 期货：27,106.75（-2.0%）｜欧洲斯托克 600 指数：657.22（+0.1%）｜美国 10 年期国债收益率：5.08%（-0.01）｜韩国 KOSPI 指数：5,241.55（-5.0%）。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Five things you need to know",
-          "headingZh": "今日必知五件事",
-          "pairs": [
-            {
-              "en": "Bitcoin plunged again on the threat posed by AI and quantum computing to digital asset security, intensifying a broader cryptocurrency rout.",
-              "zh": "受人工智能与量子计算对数字资产安全构成的威胁拖累，比特币再度暴跌，加剧了整个加密货币市场的抛售潮。"
-            },
-            {
-              "en": "OpenAI’s revenue is below the company’s target this quarter, the Wall Street Journal reported, sparking a global slump in AI stocks.",
-              "zh": "据《华尔街日报》报道，OpenAI 本季度营收低于公司内部目标，引发全球人工智能概念股普跌。"
-            },
-            {
-              "en": "Jensen Huang’s three hours of public testimony laid bare the bipartisan frustration over Nvidia’s security practices and signaled his leadership of the world’s leading AI-chip company will remain under scrutiny.",
-              "zh": "黄仁勋长达三小时的公开听证会彻底暴露了美国两党对英伟达安全合规做法的强烈不满，也预示着他作为全球头号 AI 芯片巨头掌门人的领导力将继续处于严格审视之下。"
-            },
-            {
-              "en": "Japanese memory-chip maker Kioxia will buy back up to $13.7 billion of stock to offset possible dilution from its planned US listing.",
-              "zh": "日本存储芯片制造商铠侠（Kioxia）将回购至多 137 亿美元股票，以对冲其计划赴美上市可能带来的股权稀释。"
-            },
-            {
-              "en": "Today’s US employment report could provide a roadmap to the Fed’s policy decisions in 2027. See below for more.",
-              "zh": "今日公布的美国就业报告或将为美联储 2027 年的政策决策提供路线图。详见下文。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Existential threat to crypto",
-          "headingZh": "加密货币面临的生存级威胁",
-          "pairs": [
-            {
-              "en": "The crypto industry has spent much of the past year watching its grandest promises misfire. Bitcoin has failed to offer refuge from market turmoil. An industry that might have democratized finance has been tarnished by pump-and-dump schemes and insider enrichment. The AI revolution has supplanted crypto as the defining technology trade of the era.",
-              "zh": "过去一年的大部分时间里，加密货币行业只能眼睁睁看着自己最宏大的承诺接连落空。比特币未能成为市场动荡中的避风港；这个本可能推动金融民主化的行业，却因拉高出货骗局与内部人牟利而声名狼藉；人工智能革命也已取代加密货币，成为这个时代最具代表性的科技交易主线。"
-            },
-            {
-              "en": "Now comes a more existential threat: that advances in AI could undermine the very mathematics on which the industry rests. For all the crashes and scandals that have periodically brought crypto to its knees, that math has held up. The fear now is that even that assurance may not endure.",
-              "zh": "如今，一场更具生存威胁的危机降临：人工智能的进步可能会动摇整个行业赖以立足的数学底层基础。尽管过去周期性的崩盘与丑闻屡次令加密行业重创，但那套密码学数学根基一直屹立不倒；而现在的恐惧在于，就连这道最后的保障也可能不再牢不可破。"
-            },
-            {
-              "en": "Bitcoin is down about 60% from its all-time high. The selloff has pushed the combined value of cryptocurrencies below $2 trillion for the first time since 2024.",
-              "zh": "比特币较历史最高点已下跌约 60%，这轮抛售推动加密货币总市值自 2024 年以来首次跌破 2 万亿美元大关。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iv.io8mepSdw/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博数据图表：比特币自历史高点回撤约 60%，加密货币总市值自 2024 年以来首次跌破 2 万亿美元"
-              }
-            },
-            {
-              "en": "More on the meltdown: An explainer on why even some Bitcoin diehards are bailing on crypto.",
-              "zh": "崩盘延伸阅读：深度解析为何连部分比特币死忠也开始撤离加密市场。"
-            },
-            {
-              "en": "A look at how Michael Saylor’s Strategy Inc., the corporate bellwether of the crypto boom, is buckling under the rout, deepening losses across a universe of investment products.",
-              "zh": "聚焦加密货币热潮的企业风向标——迈克尔·塞勒（Michael Saylor）旗下 Strategy Inc. 如何在暴跌中承压屈服，并加剧各类关联投资产品的亏损。"
-            },
-            {
-              "en": "While Bitcoin is holding above $50,000, demand for protection against further losses intensified in the derivatives market, with $40,000 emerging as a focal point in options positioning.",
-              "zh": "尽管比特币目前仍守在 50,000 美元上方，但衍生品市场对冲进一步下跌风险的需求急剧升温，40,000 美元正成为期权仓位布局的焦点关口。"
-            },
-            {
-              "en": "Not everyone’s bailing. Andrew Webley, who runs London-listed Bitcoin accumulator Smarter Web Co., bought more tokens for his own personal stash yesterday.",
-              "zh": "不过并非所有人都在逃离。掌管伦敦上市比特币囤积公司 Smarter Web Co. 的 Andrew Webley 昨日仍为个人账户增持了更多代币。"
-            },
-            {
-              "en": "“Everyone’s acting as if this afternoon, no Bitcoin wallet’s going to be safe,” he said. “And that’s what markets do, right? Markets overreact.” —Sidhartha Shukla and Justina Lee, with Phil Serafino, Ryan Weeks and Anna Irrera",
-              "zh": "他表示：“现在所有人的表现都好像今天下午起所有比特币钱包都不再安全了一样。但市场不就是这样吗？市场总是反应过度。”——Sidhartha Shukla、Justina Lee，Phil Serafino、Ryan Weeks 及 Anna Irrera 联合报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "On the move",
-          "headingZh": "盘前异动股",
-          "pairs": [
-            {
-              "en": "AI stocks weaken in premarket trading on the OpenAI revenue report. **Nvidia** -3.9%, **Broadcom** -3.9%, **AMD** -5.7%, **Micron** -4.0%, **Intel** -5.4%, **Applied Materials** -4.9% and **Marvell** -6.4%.",
-              "zh": "受 OpenAI 营收未达标报道拖累，AI 概念股盘前集体走弱：**英伟达（Nvidia）** -3.9%、**博通（Broadcom）** -3.9%、**AMD** -5.7%、**美光（Micron）** -4.0%、**英特尔（Intel）** -5.4%、**应用材料（Applied Materials）** -4.9% 以及 **迈威尔科技（Marvell）** -6.4%。"
-            },
-            {
-              "en": "**SentinelOne** rises 13% after the security software company reported third-quarter results that beat expectations and raised its forecast.",
-              "zh": "网络安全软件公司 **SentinelOne** 公布超预期的第三季度业绩并上调业绩指引，盘前大涨 13%。"
-            },
-            {
-              "en": "**Ulta Beauty** rises 1.2% after the retailer’s improved full-year sales outlook exceeded the consensus estimate.",
-              "zh": "零售商 **Ulta Beauty** 上调后的全年销售展望高于市场一致预期，盘前上涨 1.2%。"
-            },
-            {
-              "en": "**National Bank of Canada** reports before the opening bell. —Subrat Patnaik",
-              "zh": "**加拿大国民银行（National Bank of Canada）** 定于盘前公布财报。——Subrat Patnaik"
-            }
-          ]
-        },
-        {
-          "headingEn": "Fed watch",
-          "headingZh": "美联储观察",
-          "pairs": [
-            {
-              "en": "As far as the bond market is concerned, a quarter-point interest rate increase from the Fed next week is a done deal. It’s what happens in 2027 that has traders on edge.",
-              "zh": "在债券市场看来，美联储下周加息 25 个基点已成定局；真正令交易员如坐针毡的是 2027 年的政策走向。"
-            },
-            {
-              "en": "Currently, swaps show at least two more quarter-point hikes in 2027, in contrast to Fed officials’ projections from September, which indicated a median expectation of steady policy for next year.",
-              "zh": "目前利率互换市场定价显示，2027 年还将至少再加息两次（每次 25 个基点），这与美联储官员在 9 月点阵图中给出的“明年政策维持稳定”的中值预测形成鲜明反差。"
-            },
-            {
-              "en": "At the same time, traders have been increasingly hedging for an eventual pivot by the central bank to rate cuts. (Wall Street’s biggest banks expect the US Treasury market to stage a recovery in 2027 after yields surged to multi-decade highs this year.)",
-              "zh": "与此同时，交易员也在不断加大对美联储最终转向降息的对冲押注。（在美债收益率今年飙升至数十年高位后，华尔街大型银行普遍预计美国国债市场将在 2027 年迎来反弹。）",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iuI4qmUv7rDo/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博利率图表：互换市场对 2027 年美联储利率路径的定价与官员预测分化"
-              }
-            },
-            {
-              "en": "Given all that, evidence of a weaker-than-expected labor market in today’s jobs report has scope to bolster rate-cut sentiment. The $32 trillion Treasury market also will get an update on those Fed projections, which include the so-called dot plot of officials’ rate-path forecasts.",
-              "zh": "鉴于上述背景，若今日就业报告显示劳动力市场弱于预期，将有望提振降息预期。规模高达 32 万亿美元的美债市场下周也将迎来美联储最新经济预测，其中包括反映官员利率路径预期的所谓“点阵图”。"
-            },
-            {
-              "en": "Economists predict the US created about 90,000 jobs last month, down from a prior read of 165,000, with the unemployment rate steady at 4.1%.",
-              "zh": "经济学家预测美国上月新增就业约 90,000 人，低于前值 165,000 人，失业率则维持在 4.1% 不变。"
-            },
-            {
-              "en": "While a strong jobs report could easily push rate expectations higher for 2027, it’s “only one report and the Fed next week — and the dots — will be more instructive,” said John Briggs at Natixis North America. —Michael MacKenzie",
-              "zh": "法国外贸银行北美（Natixis North America）的 John Briggs 表示，尽管一份强劲的就业报告很容易推高 2027 年的加息预期，但这“终究只是一份报告，下周美联储的决议以及点阵图才更具指导意义”。——Michael MacKenzie"
-            }
-          ]
-        },
-        {
-          "headingEn": "Word from Wall Street",
-          "headingZh": "华尔街声音",
-          "pairs": [
-            {
-              "en": "“This overnight session fills in a giant gap. It makes it easier for several billion people in Asia to trade US stocks.” — Steve Sosnick, Chief strategist, Interactive Brokers",
-              "zh": "“隔夜交易时段填补了一个巨大的空白，让亚洲数十亿人交易美股变得更加便捷。”——盈透证券（Interactive Brokers）首席策略师 Steve Sosnick"
-            },
-            {
-              "en": "The US stock market moves to overnight operations starting Sunday. The biggest beneficiaries of the 23-hour trading day will be Asian investors, even if there are serious questions about poor liquidity, staffing constraints and the potential for increased volatility.",
-              "zh": "美国股市将自本周日起正式启动隔夜交易运作。这一 23 小时交易日的最大受益者将是亚洲投资者，尽管市场仍对流动性不足、人员配置受限以及波动率可能加剧等问题存在严重担忧。"
-            }
-          ]
-        },
-        {
-          "headingEn": "One number to start your day",
-          "headingZh": "每日一数",
-          "pairs": [
-            {
-              "en": "**68%** — Foreign ownership of Taiwan Semiconductor Manufacturing shares. It’s fallen to the lowest in two decades, as US chip restrictions and an unwinding of the global AI trade dampen the stock’s appeal.",
-              "zh": "**68%** —— 台积电（TSMC）股票的外资持股比例。受美国芯片出口限制及全球 AI 交易退潮削弱该股吸引力影响，这一比例已跌至二十年来最低水平。"
-            }
-          ]
-        },
-        {
-          "headingEn": "What else we’re reading",
-          "headingZh": "延伸阅读精选",
-          "pairs": [
-            {
-              "en": "Nvidia Investors Ignore Senate Drama With Earnings Booming",
-              "zh": "业绩高歌猛进，英伟达投资者淡看参议院听证风波"
-            },
-            {
-              "en": "Anthropic to Join Nasdaq 100, Paving Way for Passive Buying",
-              "zh": "Anthropic 将纳入纳斯达克 100 指数，为数十亿美元被动买盘铺路"
-            },
-            {
-              "en": "Tesla’s Pricey Stock Means SpaceX Risks Overpaying in Merger",
-              "zh": "特斯拉股价高企，SpaceX 在潜在合并中面临出价过高的风险"
-            },
-            {
-              "en": "Tycoon Dangote Set for $1.24 Billion Payout After Refinery IPO",
-              "zh": "炼油厂 IPO 后，大亨 Dangote 有望获得 12.4 亿美元派息回报"
-            },
-            {
-              "en": "Europe’s Autos Stocks Near Turning Point After €220 Billion Rout",
-              "zh": "经历 2,200 亿欧元市值蒸发后，欧洲汽车股接近拐点"
-            },
-            {
-              "en": "Trump Says Warsh Called Him to Praise Strong US Economy",
-              "zh": "特朗普称沃什致电赞扬美国经济强劲"
-            }
-          ]
-        }
-      ],
-      "schelling": [
-        {
-          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
-          "text": ""
-        },
-        {
-          "label": "OpenAI 管理层对 WSJ 的公关辩护",
-          "text": "宣称“仍处于商业化早期、广告与网安等新业务扩张迅速”，属于典型的危机公关话术，无法对冲年化营收停滞 $500 亿、较 Q4 目标差 20% 与融资目标下调至 $200 亿的硬现实。"
-        },
-        {
-          "label": "特朗普借沃什致电反手喊话“经济强就该降息”",
-          "text": "属于白宫惯常的口头政治施压，对已 100% 定价 12-09 加息 25bp、且以“迅速回归 2% 通胀目标”立威的沃什美联储缺乏即期制度约束力，反而容易激起央行维护独立性的鹰派反弹。"
-        },
-        {
-          "label": "加密圈抄底安抚与马斯克股东会愿景演讲",
-          "text": "Smarter Web Co. CEO 宣称“市场反应过度”并加仓个人持仓、以及马斯克在特斯拉股东大会上用一小时描绘电动车愿景却回避 SpaceX 合并估值争议，均为利益相关方的表层表态，无法阻挡跨资产去杠杆。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 不可逆硬数据、筹码投票与制度变革）",
-          "text": ""
-        },
-        {
-          "label": "OpenAI 营收失速 + 融资缩水（WSJ 披露）引发全球 AI 硬件真金白银抛售",
-          "text": "从韩国 KOSPI 暴跌 -5.0%、软银大跌近 10% 到美股盘前芯片股普跌 -4% 至 -6.4%，资本市场正实质性重估“高利率环境下 AI 巨额 CapEx 的商业化回报率”。"
-        },
-        {
-          "label": "台积电外资持股跌至 20 年新低 68% + 黄仁勋 3 小时参院听证暴露两党持续追责",
-          "text": "长线外资用脚投票撤离最核心的 AI 代工龙头，配合国会两党在出口管制安全问题上的高度一致，意味着半导体硬件端的估值与筹码压制绝非一日情绪波动。"
-        },
-        {
-          "label": "BLS 11 月非农意外转负（-6,000）+ 两月下修 -7.8 万 + 时薪放缓至 3.0%（同时失业率反降至 4.0%）",
-          "text": "这是今晚最重要的硬信号转折——彻底打破了市场原本“就业过热、2027 年 1 月继续加息”的单边鹰派定价（美债期货 ZN=F 立刻翻红 +0.24%、美元转跌 -0.25%），同时失业率未升反降暂时堵住了硬着陆恐慌，促成“道指翻红、纳指仍承压”的典型分化定价。"
-        },
-        {
-          "label": "油价两日深跌（WTI $82.25 / 布油破 $91）+ 网安硬景气（SentinelOne +13%）+ 23 小时隔夜交易本周日落地",
-          "text": "能源价格快速回落叠加非农降温，为 2027 年通胀见顶与美债修复留出实质缓冲；网安业绩连续兑现确立“AI 安全基建”独立景气；而 23 小时交易上线是不可逆的微观结构变革，短期将放大非美时段薄流动下的跳空波动。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "非农落地后，华尔街迅速切换至新的分化聚点——“借非农爆冷解除‘2027 激进加息’警报、回补道指防御价值股与黄金，但继续对高 CapEx 依赖、商业化遭证伪的 AI 算力硬件保持防御，静候下周 12-09 FOMC 2027 点阵图与 12-10 TSM 营收定音”。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = AI 估值证伪与美联储鹰派紧缩共振深杀 ｜ 50 = 科技硬件出清与防御/油价回落承接拉锯 ｜ 100 = 流动性宽松与 AI 商业化共振重启牛市",
-        "rows": [
-          {
-            "actor": "美联储鹰派与债市紧缩定价派（沃什 + 12-09 FOMC 博弈）",
-            "stance": "30",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "11 月非农转负（-6,000）+ 前值下修 7.8 万狠砸 2027 年 1 月续加息预期，12-09 原本 100% 定价的加息出现松动（即便维护独立性小幅加息，2027 点阵图鹰派空间也已被大幅锁死）"
-          },
-          {
-            "actor": "AI 商业化证伪与硬件外资撤离派（OpenAI 失速 + TSM 外资 68%）",
-            "stance": "15",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "OpenAI 营收低于目标近 20% 动摇万亿级 CapEx 闭环信仰，KOSPI -5%、芯片盘前重挫、TSM 外资持股创 20 年新低，即便非农松绑利率，纳指期货仍跌 -1.39%"
-          },
-          {
-            "actor": "华盛顿两党国安审查与财政博弈派（参院听证余波 + 12-11 停摆）",
-            "stance": "26",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "黄仁勋 3 小时听证后两党仍深度质疑芯片安全与出口合规，12-11 政府拨款截止日与 12-17 卢特尼克听证悬顶；特朗普口头喊降息难改政策紧绷"
-          },
-          {
-            "actor": "油价回落与债市反转押注派（非农爆冷 + WTI $82.25 + ZN=F 拉升）",
-            "stance": "68",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "非农转负叠加 WTI 跌至 $82.25 形成“通胀+就业双降温”缓冲，10Y 美债期货翻红 +0.24%、美元转跌 -0.25%、黄金跌幅收窄，大行押注 2027 年加息终结"
-          },
-          {
-            "actor": "防御轮动与局部结构多头（道指翻红 + 网安 + Anthropic 入纳指 100）",
-            "stance": "70",
-            "influence": "3",
-            "salience": "3",
-            "weight": "9",
-            "notes": "非农落地后道指期货由持平拉升翻红至 +0.21%，SentinelOne +13% 延续网安景气，Anthropic 纳入纳指 100 带来被动买盘，Kioxia $137 亿回购局部托底"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "国际与商业牌桌（AI 叙事松动 + 跨市场流动性重构）",
-          "text": "商业牌桌今日迎来标志性转折——过去两年支撑美股与亚太科技股的核心引擎（AI 基础设施 CapEx 扩张）首次遭遇“龙头应用层营收失速（OpenAI 停滞 $500 亿）+ 无风险利率破 5%（10Y 5.07%）+ 外资筹码松动（TSM 外资持股降至 68%）”的三重夹击，导致纳指期货（-1.8%）与道指期货（持平）撕裂加剧。与此同时，美股周日起启动 23 小时隔夜交易，在当前高不确定性周期内，薄流动的亚洲盘时段更易放大跳空与程序化踩踏。唯一实质性利好来自大宗端——布油跌破 $91、WTI 跌至 $82.60，正在拆解前期中东冲突引发的“能源二次通胀”定时炸弹。"
-        },
-        {
-          "label": "国内政治牌桌（独立性摩擦 + 国安追责双线收窄 Win-Set）",
-          "text": "华府国内政治牌桌的妥协空间依然极窄。一方面，特朗普公开转述沃什致电并施压降息，在 12-09 FOMC 前夕反而加大了沃什必须用“坚定加息 + 偏鹰措辞”来捍卫美联储独立性的政治成本；另一方面，黄仁勋 3 小时参院公开听证未能平息两党对芯片转运漏洞的愤怒，叠加 12-11 联邦拨款截止日与下周《联网汽车安全法案》表决，美国国内对科技硬件与财政妥协的 Win-Set 均处于紧缩态。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今晚（12-04 21:30 CST）的 11 月非农以 -6,000 人 + 两月下修 -7.8 万 + 失业率 4.0% 落地，彻底排除了“非农过热逼升 10Y 破 5.15%”的右侧鹰派尾部风险，把焦点推向下周三大硬门槛：12-09 FOMC 决议与 2027 点阵图（检验沃什是否因就业转负而转向鸽派指引）→ 12-10 台积电 11 月营收（检验 AI 晶圆订单是否真实受 OpenAI 放缓波及）→ 12-11 联邦政府拨款法案落地。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史统计表明，当领涨核心主线遭遇标杆客户商业化证伪（营收明显落后目标）、但重磅就业数据爆冷缓释加息预期且失业率未跳升时，美股在随后 5–10 个交易日内呈现“道指/价值股止跌企稳、科技成长股延续结构分化寻底”的历史基准概率约为 50%–55%；若后续触发盈利/CapEx 下修与衰退交易共振击穿前低的概率约 30%–35%；央行顺势鸽派转向触发全面修复的概率约 15%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 51,
-            "headline": "利率松绑托底道指与价值股，但 AI 硬件杀估值延续，大盘结构分化等待 12-09 FOMC 与 12-10 TSM 营收",
-            "detail": "非农爆冷打压 2027 鹰派加息预期，10Y 回落至 4.95%–5.05% 区间震荡，道指抗跌跑赢纳指，科技股继续消化 OpenAI 叙事松动与 TSM 外资撤离。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 35,
-            "headline": "就业转负在后续发酵为衰退交易，叠加 AI 资本开支下修、23 小时隔夜薄流动踩踏与 12-11 停摆僵局，击穿 11 月前低",
-            "detail": "“非农过热逼升 10Y 破 5.15%”路径已排除，但若 12-10 TSM 营收失速或停摆失控，半导体仍可能带崩大盘。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 14,
-            "headline": "12-09 FOMC 因本次非农转负释放“加息见顶 / 2027 转宽松”信号，配合 WTI 跌破 $83 压低 10Y 跌破 4.95%",
-            "detail": "无风险利率骤降叠加 Anthropic 纳入纳指 100 等被动买盘催化，美股提前展开全面修复。"
           }
         ]
       },
