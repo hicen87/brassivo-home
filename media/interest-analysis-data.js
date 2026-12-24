@@ -1,5 +1,5 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-24 07:40 CST",
+  "updatedAt": "2026-12-24 14:17 CST",
   "latestDate": "2026-12-24",
   "entries": [
     {
@@ -17,32 +17,28 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
       "highlights": [],
       "bilingualEmail": [
         {
-          "headingEn": "Header & Opening",
-          "headingZh": "导语与刊期说明",
+          "headingEn": "Source 1 · Morning Briefing Asia — Header & Opening",
+          "headingZh": "源一 · 英文亚洲早报 · 导语与刊期说明",
           "pairs": [
             {
               "en": "**US and China Agree to Extend Trade Truce by Six Months** — Bloomberg Morning Briefing Asia ([Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-23/us-and-china-agree-to-extend-trade-truce-by-six-months)). Bloomberg’s Morning Briefing newsletter will resume publication on Jan. 4, 2027. Good morning. The US and China extend their trade truce. Netflix hunts for merchandising dollars. And the latest toy fad is very squeezable. [Listen to the day’s top stories](https://link.podtrac.com/4hm900cm). — Andrew Dunn",
-              "zh": "**彭博财经早茶：中美贸易休战延长半年；美国核心PCE通胀率降温** — 贝森特称中美同意将贸易休战期延长半年至明年7月。中国据报考虑实施新的稀土出口限制措施，以回应美国芯片法案。美国11月消费支出回升，核心PCE通胀率降温。日产据报重启与本田的合并谈判。中国将进一步优化经常项目外汇管理。[点击收听中文语音播报](https://omny.fm/shows/bloomberg-audio/12-24-1/embed?media=audio&size=wide&style=artwork)。（中文语音播报12月25日起暂停，1月4日恢复，祝大家节日愉快！）",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipw9bv1OXnyE/v0/-1x-1.png",
-                "caption": "彭博财经早茶题头横幅"
-              }
+              "zh": "**中美同意将贸易休战期延长半年** — 彭博英文亚洲早报（12 月 25 日起休刊，2027 年 1 月 4 日恢复）。早安：中美延长贸易休战期；Netflix 掘金衍生品授权市场；最新爆款解压玩具风靡全球。"
             }
           ]
         },
         {
-          "headingEn": "Market Snapshot",
-          "headingZh": "市场概览",
+          "headingEn": "Source 1 · Morning Briefing Asia — Market Snapshot",
+          "headingZh": "源一 · 英文亚洲早报 · 市场概览",
           "pairs": [
             {
               "en": "[S&P 500](https://www.bloomberg.com/quote/SPX:IND) `7,378.44 (+0.8%)` · [Nissan Motor ADRs](https://www.bloomberg.com/quote/NSANY:US) `$3.50 (+15%)` · [Netflix](https://www.bloomberg.com/quote/NFLX:US) `$64.75 (+2.5%)`. Market data as of 04:22 PM ET. Data is subject to provider delays.",
-              "zh": "[标普500指数](https://www.bloomberg.com/quote/SPX:IND) `7,378.44 (+0.8%)` · [安硕中国大盘股ETF](https://www.bloomberg.com/quote/FXI:US) `$31.52 (+1.0%)` · [彭博美元指数](https://www.bloomberg.com/quote/BBDXY:IND) `1,267.60 (+0.1%)` · [比特币](https://www.bloomberg.com/quote/XBTUSD:CUR) `$47,022.36 (+0.2%)`。市场数据截至 06:10 PM ET，数据可能存在延迟。"
+              "zh": "[标普500指数](https://www.bloomberg.com/quote/SPX:IND) `7,378.44 (+0.8%)` · [日产汽车 ADR](https://www.bloomberg.com/quote/NSANY:US) `$3.50 (+15%)` · [Netflix](https://www.bloomberg.com/quote/NFLX:US) `$64.75 (+2.5%)`（截至美东 04:22 PM ET）。"
             }
           ]
         },
         {
-          "headingEn": "Top Stories",
-          "headingZh": "国际要闻",
+          "headingEn": "Source 1 · Morning Briefing Asia — Top Stories",
+          "headingZh": "源一 · 英文亚洲早报 · 国际要闻",
           "pairs": [
             {
               "en": "The US and China agreed to [extend their trade truce](https://www.bloomberg.com/news/articles/2026-12-23/us-china-to-extend-trade-truce-by-six-months-bessent-says) by six months, until July 10, Treasury Secretary Scott Bessent announced on social media, saying the reprieve will avoid disrupting the economy while talks continue. Earlier, Reuters reported that Beijing was mulling broad new [rare earth export curbs](https://www.bloomberg.com/news/articles/2026-12-23/china-weighs-rare-earth-curbs-over-us-chip-bill-reuters-says) in response to Washington’s legislation limiting Chinese access to artificial-intelligence chips. Donald Trump has signaled he’s [leaning toward a veto](https://www.bloomberg.com/news/articles/2026-12-23/trump-signals-doubts-over-chip-curbs-as-china-weighs-retaliation) of the law.",
@@ -71,6 +67,20 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             {
               "en": "Russia launched a [deadly aerial attack on Ukraine’s capital](https://www.bloomberg.com/news/articles/2026-12-23/russia-mounts-massive-attack-on-kyiv-a-day-before-holiday-truce) and several other regions before a holiday truce was due to take effect. At least 36 ballistic missiles, 40 cruise missiles and glide bombs, and more than 240 attack drones came in six waves, President Volodymyr Zelenskyy said. The [two-day ceasefire began](https://www.bloomberg.com/news/articles/2026-12-23/russia-and-ukraine-begin-rare-holiday-truce-as-peace-remains-elusive) with peace still very much elusive.",
               "zh": "俄罗斯在圣诞停火前夕对基辅及其他多个地区发动大规模无人机和导弹袭击。芬兰空军在本国领空击落疑似无人机或导弹，为上世纪40年代以来首次。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 3 · 彭博财经早茶（中文版） — 头条摘要、国际与大中华要闻",
+          "headingZh": "源三 · 彭博财经早茶 · 今日图表与全览",
+          "pairs": [
+            {
+              "en": "*(Bloomberg Chinese Morning Tea — Lead & Market Snapshot)* US-China agree to extend trade truce by 6 months to July 2027; China weighs new rare earth export curbs; US Nov. consumer spending rebounds & core PCE cools; Nissan reportedly revives Honda merger talks; China to further optimize current-account FX management. Snapshot (06:10 PM ET): S&P 500 `7,378.44 (+0.8%)` · FXI `$31.52 (+1.0%)` · BBDXY `1,267.60 (+0.1%)` · Bitcoin `$47,022.36 (+0.2%)`.",
+              "zh": "**彭博财经早茶：中美贸易休战延长半年；美国核心PCE通胀率降温** — 贝森特称中美同意将贸易休战期延长半年至明年7月；中国据报考虑实施新的稀土出口限制措施以回应美国芯片法案；美国11月消费支出回升，核心PCE通胀率降温；日产据报重启与本田的合并谈判；中国将进一步优化经常项目外汇管理。[点击收听中文语音播报](https://omny.fm/shows/bloomberg-audio/12-24-1/embed?media=audio&size=wide&style=artwork)（12月25日起暂停，1月4日恢复）。市场概览（06:10 PM ET）：[标普500指数](https://www.bloomberg.com/quote/SPX:IND) `7,378.44 (+0.8%)` · [安硕中国大盘股ETF](https://www.bloomberg.com/quote/FXI:US) `$31.52 (+1.0%)` · [彭博美元指数](https://www.bloomberg.com/quote/BBDXY:IND) `1,267.60 (+0.1%)` · [比特币](https://www.bloomberg.com/quote/XBTUSD:CUR) `$47,022.36 (+0.2%)`。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipw9bv1OXnyE/v0/-1x-1.png",
+                "caption": "彭博财经早茶题头横幅"
+              }
             },
             {
               "en": "*(Additional Global Headlines from Chinese Edition)* US DOE proposes rules banning imports of certain foreign-made transformers and critical grid components; France moves presidential election forward by one week to April 11 and 25, 2027; SK Hynix to commit $10 billion to a new AI and semiconductor investment fund; Altria and Japan Tobacco raise final offer for Imperial Brands to £30 billion; IDF Chief of Staff hints at possible \"decisive\" mission soon; Bitcoin faces test with ~$9 billion options expiring on Christmas Day; NYT reports SpaceX set to buy $250 billion of Nvidia chips next year (~1/3 of Nvidia's projected sales); BNP Paribas targets >15% ROTE under new strategy; Apollo Global Management CEO pushes to tie executive pay to share price; UN General Assembly appoints Guyanese diplomat Catherine Pollard as acting Secretary-General to succeed Antonio Guterres.",
@@ -79,8 +89,8 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "Chart of the Day & Greater China News",
-          "headingZh": "今日图表与大中华新闻",
+          "headingEn": "Source 3 · 彭博财经早茶 — Chart of the Day & Greater China News",
+          "headingZh": "源三 · 彭博财经早茶 · 今日图表与大中华新闻",
           "pairs": [
             {
               "en": "*(Greater China News from Chinese Edition)* China to optimize current-account FX management, rolling out high-level cross-border trade FX facilitation nationwide from Feb. 1, 2027; China publicly pursues personal income tax on offshore trusts, naming five wealthy individuals including Soho China co-founder Zhang Xin; China tightens security management for office AI agents in securities, fund and futures firms, including restrictions on sensitive data transmission (CLS); Hong Kong Futures Exchange plans to extend after-hours derivatives trading as early as March 2027; China orders tightened food safety oversight for New Year and Spring Festival holidays; China issues record fine to a Japanese-owned firm in China for violating gallium export controls, signaling stricter enforcement on critical minerals; Hong Kong's inaugural 7-day offshore yuan liquidity tender of 10 billion yuan is fully subscribed; Taiwan's Nov. M2 YoY growth falls to lowest since March amid foreign capital outflows; Far East Credit Rating downgrades Zhuhai Huafa Properties and related bonds.",
@@ -93,8 +103,8 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "Market Rundown & Calendar",
-          "headingZh": "市场一览与日程",
+          "headingEn": "Source 3 · 彭博财经早茶 — Market Rundown & Calendar",
+          "headingZh": "源三 · 彭博财经早茶 · 市场一览与日程",
           "pairs": [
             {
               "en": "*(Market Rundown & Calendar from Chinese Edition)* US Stocks: Nvidia and chipmakers lift indexes alongside US-China trade truce extension; China ADRs: Golden Dragon China Index roughly flat as Nio/XPeng fall and NetEase/Alibaba rise; US Treasuries: narrow range with yields edging higher post-PCE, solid 5Y TIPS auction; FX: dollar rises vs G10 as markets digest core PCE; Europe: bonds drop for third day while stocks rise for fifth straight day as lower oil lifts cyclicals; Energy: oil falls after Trump says no immediate plan to strike Iran; Metals: LME copper declines, gold choppy as investors assess Fed rate path. Economic Data Calendar: No major releases. Central Banks & Gov: Dec. 24 — BOJ Governor Kazuo Ueda speaks.",
@@ -195,8 +205,8 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
           ]
         },
         {
-          "headingEn": "Markets Wrap: Asian Stocks to Rise on Trade Truce, Tech Rebound",
-          "headingZh": "市场综述：贸易休战与科技股反弹提振亚股",
+          "headingEn": "Source 2 · Markets Wrap — Asian Stocks to Rise on Trade Truce, Tech Rebound",
+          "headingZh": "源二 · 官网 Markets Wrap · 贸易休战与科技股反弹提振亚股",
           "pairs": [
             {
               "en": "**Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap** ([Full Story](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates) · Updated Dec. 24, 2026, 6:23 AM GMT+8). Asian stocks were poised for broad gains on Thursday after a rally in US tech shares and a six-month extension of the US-China trade truce outweighed concerns over tighter chip export curbs. Equity-index futures for Japan, South Korea and Taiwan all rose, while stocks in Australia were headed for a sixth straight day of gains. US equity futures edged higher after the S&P 500 Index and the Nasdaq 100 gained 0.8% and 1.2%, respectively.",
