@@ -1,8 +1,8 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2026-12-25 20:33 CST",
+  "updatedAt": "2026-12-26 06:15 CST",
   "latestDate": "2026-12-19",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
-  "watchlistSnapshotDate": "2026-12-25",
+  "watchlistSnapshotDate": "2026-12-26",
   "activeWatchlist": [
     "SHA:600519",
     "TSM",
@@ -33,7 +33,7 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "ticker": "SPY",
         "name": "标普 500 基准 · S&P 500 ETF",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": "$740.23",
         "changePct": "+0.79%",
         "pe": "TTM 22.4x / Fwd 18.2x",
@@ -51,7 +51,7 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "ticker": "MCHI",
         "name": "MSCI 中国基准 · 含港股/中概",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": "$47.60",
         "changePct": "+0.66%",
         "pe": "TTM 10.8x / Fwd 9.8x",
@@ -67,13 +67,13 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "ticker": "ASHR",
         "name": "沪深 300 基准 · 纯 A 股 ETF",
-        "date": "2026-12-25",
+        "date": "2026-12-26",
         "price": "$28.86",
         "changePct": "+0.14%",
-        "pe": "TTM 14.2x / Fwd 11.5x",
+        "pe": "TTM 14.1x / Fwd 11.4x",
         "val5y": {
           "top": "5Y PE 12.8x",
-          "sub": "+11% 溢价",
+          "sub": "+10% 溢价",
           "tone": "premium"
         },
         "trend": "空头排列",
@@ -293,29 +293,22 @@ window.BRASSIVO_RADAR_DATA = {
       },
       "gldFlows": {
         "source": "SSGA SPDR Gold Shares (GLD) 官方日频申赎数据",
-        "updatedAt": "2026-12-25 06:15 CST",
-        "latestDate": "2026-12-23",
-        "nav": 328.05,
+        "updatedAt": "2026-12-26 06:15 CST",
+        "latestDate": "2026-12-24",
+        "nav": 333.71,
         "sharesM": 363.9,
-        "aumB": 119.38,
-        "flow1dM": -98.4,
-        "flow5dM": 995.2,
-        "flow20dM": 1168.6,
-        "flow60dM": -2410.2,
-        "inflowDays20d": 6,
+        "aumB": 121.44,
+        "flow1dM": 0.0,
+        "flow5dM": 1397.6,
+        "flow20dM": 1105.1,
+        "flow60dM": -2180.5,
+        "inflowDays20d": 5,
         "outflowDays20d": 8,
-        "flatDays20d": 6,
-        "streakText": "最新单日净流出",
+        "flatDays20d": 7,
+        "streakText": "最新单日份额持平",
         "signal": "✅ 西方资金共振流入",
         "signalKind": "bull",
         "recent20": [
-          {
-            "date": "2026-11-25",
-            "flowM": 63.5,
-            "deltaSharesK": 200.0,
-            "aumB": 114.52,
-            "nav": 317.58
-          },
           {
             "date": "2026-11-27",
             "flowM": 0.0,
@@ -448,6 +441,13 @@ window.BRASSIVO_RADAR_DATA = {
             "deltaSharesK": -300.0,
             "aumB": 119.38,
             "nav": 328.05
+          },
+          {
+            "date": "2026-12-24",
+            "flowM": 0.0,
+            "deltaSharesK": 0.0,
+            "aumB": 121.44,
+            "nav": 333.71
           }
         ]
       }
@@ -1640,29 +1640,22 @@ window.BRASSIVO_RADAR_DATA = {
     },
     "gldFlows": {
       "source": "SSGA SPDR Gold Shares (GLD) 官方日频申赎数据",
-      "updatedAt": "2026-12-25 06:15 CST",
-      "latestDate": "2026-12-23",
-      "nav": 328.05,
+      "updatedAt": "2026-12-26 06:15 CST",
+      "latestDate": "2026-12-24",
+      "nav": 333.71,
       "sharesM": 363.9,
-      "aumB": 119.38,
-      "flow1dM": -98.4,
-      "flow5dM": 995.2,
-      "flow20dM": 1168.6,
-      "flow60dM": -2410.2,
-      "inflowDays20d": 6,
+      "aumB": 121.44,
+      "flow1dM": 0.0,
+      "flow5dM": 1397.6,
+      "flow20dM": 1105.1,
+      "flow60dM": -2180.5,
+      "inflowDays20d": 5,
       "outflowDays20d": 8,
-      "flatDays20d": 6,
-      "streakText": "最新单日净流出",
+      "flatDays20d": 7,
+      "streakText": "最新单日份额持平",
       "signal": "✅ 西方资金共振流入",
       "signalKind": "bull",
       "recent20": [
-        {
-          "date": "2026-11-25",
-          "flowM": 63.5,
-          "deltaSharesK": 200.0,
-          "aumB": 114.52,
-          "nav": 317.58
-        },
         {
           "date": "2026-11-27",
           "flowM": 0.0,
@@ -1795,6 +1788,13 @@ window.BRASSIVO_RADAR_DATA = {
           "deltaSharesK": -300.0,
           "aumB": 119.38,
           "nav": 328.05
+        },
+        {
+          "date": "2026-12-24",
+          "flowM": 0.0,
+          "deltaSharesK": 0.0,
+          "aumB": 121.44,
+          "nav": 333.71
         }
       ]
     }
@@ -2993,7 +2993,7 @@ window.BRASSIVO_RADAR_DATA = {
           "roicDetail": "93.29%（毛利率 48.79% · 营业利润率 33.01%）",
           "debtFcf": "0.69（P/FCF 36.08x · 股息率 0.32% · PB 42.62x）",
           "rsi": "日 53.0 中性 / 周 58.0 中性 / 月 70.4 超买",
-          "overboughtWarning": "⚠️ 超买显性警示（2026-12-25 SA 实盘）：月 RSI 70.4 超买，严禁追高！",
+          "overboughtWarning": "⚠️ 超买显性警示（2026-12-26 SA 实盘）：月 RSI 70.4 超买，严禁追高！",
           "impliedReturn": "8.7%",
           "currentZone": "透支高估区（隐含 8.6%）",
           "fourDimScore": 60.5,
@@ -3201,7 +3201,7 @@ window.BRASSIVO_RADAR_DATA = {
           "benchmark10Y": "4.98%",
           "price": "¥95.70",
           "priceDetail": "¥93.30（市值 ¥690.50B · +0.83%）",
-          "pe": "TTM 15.3x / Fwd 14.8x",
+          "pe": "TTM 15.3x / Fwd 15.0x",
           "peDetail": "14.89x（Fwd 14.59x · 稳居击球区）",
           "roic": "19.11%",
           "roicDetail": "19.11%（毛利率 25.92% · 营业利润率 9.66%）",
