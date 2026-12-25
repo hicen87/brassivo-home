@@ -1,7 +1,313 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-25 07:37 CST",
+  "updatedAt": "2026-12-25 20:12 CST",
   "latestDate": "2026-12-25",
   "entries": [
+    {
+      "id": "2026-12-25-markets_daily",
+      "date": "2026-12-25",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-25 彭博 Markets Daily 二合一晚报 · 利益分析 2.0",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 41.8,
+      "bdmSummary": "中性偏谨慎区间，较 2026-12-24 晚报 48.5 回落 −6.7 分｜压制/减分项：① 特朗普推翻此前“倾向否决”暗示、确认签署国会压倒性通过的《2026 出口管制现代化法案》，引发中方“坚决反制”警告，将中美科技战升级为不可逆法定约束；② 圣诞前美债长端领跌、曲线趋陡，且东京 12 月核心 CPI 加速至 3.1% 创 18 个月新高，锁死全球长端利率天花板；③ 中国央行连续第三个月 MLF 净回笼、万科票据调整遭否仅获 30 日宽限期，叠加美方古巴军事表态增添地缘尾险｜上行加分项：① 欧央行管委 Stournaras 释放下次会议暂停加息信号，缓解欧洲紧缩焦虑；② 全美柴油价格跌破 $5/加仑且油价企稳，实质缓和能源端通胀；③ LME 第四次强力干预压降铝市逼仓风险，人行与证监会明确强化汇金“类平准基金”流动性托底）。",
+      "validationWindow": "2026-12-26 至 2027-01-08",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Source 1 · Markets Daily China — Market Snapshot & Lead",
+          "headingZh": "源一 · 彭博财经早茶 · 市场概览与导语",
+          "pairs": [
+            {
+              "en": "Bloomberg Markets Daily China: Trump to sign chip export controls bill; LME intervenes in aluminum market for the fourth time. Trump said he will sign the chip export controls legislation. The LME further lowered a key spread cap on aluminum contracts to ease a historic squeeze. U.S. diesel prices fell below $5 a gallon for the first time since July, poised to significantly ease inflation. The Pentagon released a new cyber strategy. PBOC will conduct 200 billion yuan in MLF operations on Friday. Huafa Properties completed converting an 11 billion yuan loan from its controlling shareholder into perpetual debt.",
+              "zh": "彭博财经早茶: 特朗普将签署芯片出口管制法案；LME第四次干预铝市。特朗普表示将签署 [芯片出口管制法案](https://www.bloomberg.com/news/articles/2026-12-24/trump-to-sign-new-export-controls-legislation-soon-nbc-reports)。LME进一步下调铝合约 [关键价差上限](https://www.bloomberg.com/news/articles/2026-12-24/lme-caps-key-aluminum-spread-further-to-ease-historic-squeeze)，以缓解历史性逼仓。美国柴油价格7月以来首次跌破每加仑5美元，有望显著缓解通胀。美国国防部发布 [新网络战略](https://www.bloomberg.com/news/articles/2026-12-24/new-pentagon-cyber-strategy-calls-for-closer-private-sector-ties)。中国央行周五将开展2000亿元MLF操作。华发股份完成将控股股东提供的110亿元借款转为永续债权。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipw9bv1OXnyE/v0/-1x-1.png",
+                "caption": "彭博财经早茶（Markets Daily China 中文版）2026-12-25 题头横幅"
+              }
+            },
+            {
+              "en": "Market Snapshot (as of 06:13 PM ET): S&P 500 Index 7,430.93 (+0.7%); iShares China Large-Cap ETF (FXI) $31.77 (+0.8%); Bloomberg Dollar Spot Index (BBDXY) 1,265.07 (-0.2%).",
+              "zh": "市场概览（数据截至 06:13 PM ET）：[标普500指数](https://www.bloomberg.com/quote/SPX:IND) 7,430.93（+0.7%）；[安硕中国大盘股ETF](https://www.bloomberg.com/quote/FXI:US) $31.77（+0.8%）；[彭博美元指数](https://www.bloomberg.com/quote/BBDXY:IND) 1,265.07（-0.2%）。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily China — International News",
+          "headingZh": "源一 · 彭博财经早茶 · 国际要闻",
+          "pairs": [
+            {
+              "en": "After the U.S. and China agreed to extend their trade truce by six months, Trump said he will sign the chip export controls bill and believes U.S.-China relations will be fine.",
+              "zh": "在中美同意将贸易休战延长六个月后，特朗普称他将签署芯片出口管制法案，相信美中情况将会良好。"
+            },
+            {
+              "en": "The London Metal Exchange (LME) further lowered the key spread cap on aluminum contracts to 0.25% of the cash price to ease a historic squeeze.",
+              "zh": "伦敦金属交易所(LME)进一步下调铝合约关键价差上限至现货价格的0.25%，以缓解历史性逼仓。"
+            },
+            {
+              "en": "U.S. retail diesel prices fell below $5 per gallon for the first time since July, poised to significantly ease inflationary pressures.",
+              "zh": "美国柴油零售价格自7月以来首次跌破每加仑5美元，有望显著缓和通胀压力。"
+            },
+            {
+              "en": "Russia and Ukraine largely observed the Christmas ceasefire agreement, though the Kremlin downplayed the likelihood of extending the truce.",
+              "zh": "俄罗斯和乌克兰基本遵守圣诞节停火协议，克里姆林宫淡化延长停火的可能性。"
+            },
+            {
+              "en": "NBC reported that Trump said he will determine within the coming weeks whether military action against Cuba is necessary.",
+              "zh": "NBC报道，特朗普称将在未来几周内确定有无必要对古巴采取军事行动。"
+            },
+            {
+              "en": "A severe storm in the U.S. Northeast disrupted Christmas holiday travel, with more than 500 flights canceled and many others delayed.",
+              "zh": "美国东北部强风暴扰乱圣诞假期出行，逾500架次航班取消，另有大量航班延误。"
+            },
+            {
+              "en": "Reuters reported that ECB Governing Council member Yannis Stournaras said the economy is not yet in stagflation and the central bank is likely to pause rate hikes at its next meeting.",
+              "zh": "路透报道，欧洲央行管委Stournaras称经济尚未出现滞胀，下次会议很可能暂停加息。"
+            },
+            {
+              "en": "The board of U.K. tobacco company Imperial Brands is minded to back a £30 billion takeover offer from Altria and Japan Tobacco.",
+              "zh": "英国烟草公司Imperial Brands董事会有意支持Altria与日本烟草提出的300亿英镑收购提议。"
+            },
+            {
+              "en": "The U.S. Department of Defense released a new cyber strategy planning to enlist private-sector firms to assist military cyber operations, elevating cyber warfare's role in U.S. military operations.",
+              "zh": "美国国防部发布新网络战略，计划借助私营企业的力量协助军方开展网络行动，提升网络战在美国军事行动中的地位。"
+            },
+            {
+              "en": "The Japanese government estimates Prime Minister Sanae Takaichi's pro-growth plan will generate an incremental ¥2 trillion in corporate capital expenditure.",
+              "zh": "日本政府预计，首相高市早苗的促增长计划将为企业资本支出带来2万亿日元增量。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily China — Chart of the Day",
+          "headingZh": "源一 · 彭博财经早茶 · 今日图表",
+          "pairs": [
+            {
+              "en": "Chart of the Day (see embedded Bloomberg chart above).",
+              "zh": "今日图表（见上方彭博原配图表）。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iISCuC6KEeb8/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博财经早茶今日图表（2026-12-25）"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily China — Greater China News",
+          "headingZh": "源一 · 彭博财经早茶 · 大中华新闻",
+          "pairs": [
+            {
+              "en": "China's central bank governor and CSRC chairman met to discuss optimizing Central Huijin's quasi-stabilization fund function and providing ample liquidity backing.",
+              "zh": "中国央行行长与证监会主席会谈，讨论优化中央汇金的类“平准基金”功能，提供充足流动性保障。"
+            },
+            {
+              "en": "The People's Bank of China will conduct 200 billion yuan in Medium-term Lending Facility (MLF) operations on Dec. 25; according to Bloomberg calculations, this marks the third straight month of net MLF liquidity drain, leaving December net medium-to-long-term liquidity injection at zero.",
+              "zh": "中国央行将于12月25日开展2000亿元中期借贷便利(MLF)操作，据彭博计算，此次是央行连续第三个月通过MLF净回笼资金，12月中长期流动性净投放为零。"
+            },
+            {
+              "en": "The Shanghai Stock Exchange said it will push to include REITs in Stock Connect and study launching REITs exchange-traded funds (ETFs).",
+              "zh": "上交所表示，将推动REITs纳入沪深港通，并研究推出REITs交易型开放式基金产品。"
+            },
+            {
+              "en": "Huafa Properties completed converting an 11 billion yuan loan from controlling shareholder Huafa Group into perpetual debt; China Lianhe Credit Rating terminated its credit ratings on Huafa Group and related bonds.",
+              "zh": "华发股份已完成将控股股东华发集团对公司享有的110亿元人民币借款转为永续债权的交易。联合资信终止对华发集团主体及相关债项信用评级。"
+            },
+            {
+              "en": "China Vanke said bondholders rejected a proposal to adjust principal and interest repayment terms for its 22 Vanke MTN005 note, while approving a proposal to add a 30-business-day grace period.",
+              "zh": "万科称，债券持有人反对22万科MTN005本息兑付安排调整议案，为该票据增加30个工作日宽限期的议案获得批准。"
+            },
+            {
+              "en": "China's National Association of Financial Market Institutional Investors (NAFMII) pledged to strengthen self-regulatory oversight of bond issuance and continuously enhance market-oriented and rule-of-law standards in bond issuance and underwriting.",
+              "zh": "中国银行间市场交易商协会承诺将强化债券发行自律管理，持续提升债券发行与承销业务的市场化、法治化水平。"
+            },
+            {
+              "en": "Moonshot AI has reportedly formed an embodied intelligence research team, staffed largely by members from the former multimodal pre-training team of its chatbot Kimi.",
+              "zh": "月之暗面据报已组建具身智能研究团队，人员多来自旗下聊天机器人Kimi的原多模态预训练团队。"
+            },
+            {
+              "en": "According to The Information, former ByteDance AI chief Wu Yonghui will leave the company for \"personal reasons.\"",
+              "zh": "据The Information报道，字节跳动前AI负责人吴永辉因“个人原因”将离开公司。"
+            },
+            {
+              "en": "Taiwan's Central News Agency reported that Tesla has been approved to conduct road tests of its advanced driver-assistance system in Taiwan, expected to begin next week.",
+              "zh": "中央社报道，特斯拉获准在台湾开展智能辅助驾驶系统道路测试，预计下周启动。"
+            },
+            {
+              "en": "Taiwan's central bank will suspend 2-year certificate of deposit issuance in January and reduce 364-day CD issuance to NT$80 billion.",
+              "zh": "台湾央行1月将暂停发行2年期存单，减发364天期存单金额至800亿元台币。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily China — Market Rundown",
+          "headingZh": "源一 · 彭博财经早茶 · 市场一览",
+          "pairs": [
+            {
+              "en": "U.S. Equities: The S&P 500 rose for a second consecutive week as technology stocks extended their rebound.",
+              "zh": "美国股市：标普500指数连续两周上涨，科技股延续反弹势头。"
+            },
+            {
+              "en": "Chinese ADRs: The Nasdaq Golden Dragon China Index closed at an over one-month high, led by gains in NetEase and JD.com.",
+              "zh": "中概股：金龙中国指数收于逾一个月高位，网易和京东对指数涨幅贡献居前。"
+            },
+            {
+              "en": "U.S. Treasuries: Long-dated Treasuries led losses ahead of Christmas, steepening the yield curve, with Treasury futures volume far below average.",
+              "zh": "美国债市：圣诞节前长期国债领跌，收益率曲线趋陡，国债期货成交量远低于平均水平。"
+            },
+            {
+              "en": "FX: The U.S. dollar slipped in thin trading as market liquidity gradually dried up heading into the Christmas holiday.",
+              "zh": "外汇市场：美元在清淡交投中走低，随着圣诞假期临近，市场流动性逐渐枯竭。"
+            },
+            {
+              "en": "European Stocks & Bonds: U.K. gilts rose, French and U.K. equities advanced for a sixth straight day, and Imperial Brands shares climbed.",
+              "zh": "欧洲股债：英国国债上涨，法国和英国股市连续第六日走高，Imperial Brands股价上涨。"
+            },
+            {
+              "en": "Energy: Oil prices held steady as Iranian attacks had limited impact on crude shipments through the Strait of Hormuz.",
+              "zh": "能源：油价持稳，伊朗袭击对霍尔木兹海峡原油运输影响有限。"
+            },
+            {
+              "en": "Metals: LME copper advanced while aluminum fell after the LME intervened in the aluminum market for the fourth time.",
+              "zh": "金属：伦敦期铜上涨，LME第四次出手干预铝市场，期铝下跌。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily China — Economic Data & Central Banks",
+          "headingZh": "源一 · 彭博财经早茶 · 经济数据日程与央行动态",
+          "pairs": [
+            {
+              "en": "07:30 CST: Tokyo December CPI ex-fresh food YoY (est. 3.2%; actual 3.1%). 07:30 CST: Japan November unemployment rate (est. 2.4%, prior 2.4%; actual 2.5%). Dec. 25: People's Bank of China conducts 1-year 200 billion yuan MLF operation. (Correction note: The Dec. 24 newsletter headline misstated PCE; corrected to \"U.S.-China trade truce extended six months; U.S. core PCE inflation cools.\")",
+              "zh": "07:30：东京12月不含生鲜食品的消费者价格同比涨幅（预估为3.2%，实值3.1%）；07:30：日本11月失业率（预估为2.4%，前值为2.4%，实值2.5%）。25日：中国人民银行开展1年期2000亿元MLF操作。（12月24日电子报标题对PCE表述有误，更正为：中美贸易休战延长半年；美国核心PCE通胀率降温。）"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 2 · Markets Wrap (Pre-Market) — Fallback",
+          "headingZh": "源二 · 官网 Markets Wrap · 盘前复盘（自动降级）",
+          "pairs": [
+            {
+              "en": "Bloomberg Markets Wrap live pre-market page triggered anti-bot verification / access block (and U.S. markets are closed on Dec. 25 for Christmas). Automatically fell back to email-only mode per workspace policy. Latest RSS entry: [US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates) (Published: Wed, 23 Dec 2026 22:23:07 GMT).",
+              "zh": "官网实时盘前版 Markets Wrap 触发人机验证/访问拦截（且 12 月 25 日美股因圣诞节休市），已按规范立即停止抓取并自动降级回纯邮件模式。最近一期官网 RSS 原文直达：[US Stocks Close Higher as Tech Recovery Rolls On: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates)（发布时间：2026-12-23 22:23:07 GMT）。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "可信承诺（Costly Signal）—— 特朗普确认签署芯片出口管制法案（S.6088）",
+          "text": "该法案在国会以参院全票、众院 331–0 的压倒性优势通过，特朗普在接受 NBC 采访时明确表态“尽管可能引发诸多问题，但我将签署、不会否决”。这意味美国对华高端 AI 芯片与半导体制造设备的封锁从行政令升级为不可逆的法定硬约束（纳入芯片安全、远程访问限制等多项条款），极大抬升中美科技脱钩的制度成本，也是今日市场情绪较昨日明显降温的核心实质变量。"
+        },
+        {
+          "label": "可信承诺（Costly Signal）—— LME 第四次出手压降铝合约价差上限至 0.25%",
+          "text": "面对 1988 年以来最剧烈的历史性铝市逼仓与极低库存，伦敦金属交易所将现货至次日价差上限与空头交割递延机制再度腰斩至现货价的 0.25%，以牺牲部分做市自由度为代价强行切断极端展期成本，属于具有直接价格锚定效力的制度干预。"
+        },
+        {
+          "label": "可信承诺（Costly Signal）—— 中国央行 MLF 连续三月净回笼叠加汇金“类平准基金”定调",
+          "text": "人行 12 月 25 日仅开展 2,000 亿元 MLF 操作，实现 12 月中长期流动性净投放为零，表明货币当局无意在年末大水漫灌；但与此同时，人行行长与证监会主席会谈明确优化中央汇金“类平准基金”流动性保障，清晰划出“克制总量放水、严守股市底线”的双轨政策信号。"
+        },
+        {
+          "label": "廉价嘴炮 / 待验信号（Cheap Talk）—— 特朗普安抚“相信美中情况将会良好”与古巴军事评估",
+          "text": "在确认签署严苛芯片法案的同时，特朗普口头安抚中美关系“将会良好”，并对 NBC 称“将在未来几周内确定有无必要对古巴采取军事行动”。前者缺乏对冲中方稀土与科技反制的具体交换条件，后者尚未伴随实际军事部署调动，均属典型的谈判期试探与舆论施压，需待 1 月实操落子验证。"
+        },
+        {
+          "label": "廉价嘴炮 / 待验信号（Cheap Talk）—— 俄乌圣诞短暂停火",
+          "text": "尽管双方基本遵守圣诞节停火协议，但克里姆林宫已迅速淡化延长停火的可能性，表明前线停火仅为节日战术休整而非实质和谈拐点，对欧洲能源与地缘风险溢价的持续缓释效力有限。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "中美在“传统商品关税休战至 2027-07-10（稳通胀、保消费）”与“高科技芯片法定封锁 + 战略资源对等反制（守安全、控底线）”之间形成结构性分轨均衡；全球央行则在“美联储/日央行偏鹰抗通胀 vs. 欧央行暂停观望”的分化格局中寻找 10Y 美债 5.0% 附近的脆弱平衡。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 最鹰派 / 最强硬压制 / 对市场最利空 ｜ 50 = 中性拉锯 ｜ 100 = 最鸽派 / 最全面缓和 / 对市场最利多",
+        "rows": [
+          {
+            "actor": "美国白宫与国会两党（芯片立法与科技分轨）",
+            "stance": "25",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "国会两党压倒性通过《2026 出口管制现代化法案》，特朗普推翻否决预期确认签署，将 AI 芯片封锁法典化，并释出古巴军事选项评估；仅靠口头安抚难以抵消科技战升级对估值与供应链的压制。"
+          },
+          {
+            "actor": "全球长端债市与日央行通胀约束",
+            "stance": "28",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "圣诞前长端美债领跌、收益率曲线趋陡，10Y 仍紧锁 5% 上方高压区；叠加东京 12 月核心 CPI 升至 3.1%（18 个月新高），强化日央行 1 月再加息评估与全球长端期限溢价上行压力。"
+          },
+          {
+            "actor": "中国政策当局与金融监管层",
+            "stance": "48",
+            "influence": "4",
+            "salience": "5",
+            "weight": "20",
+            "notes": "驻美使馆就芯片法案发出“坚决反制”警告，人行 2,000 亿 MLF 连续三月净回笼且万科展期议案遭否（仅批 30 工作日宽限期）；但人行与证监会联手优化汇金类“平准基金”流动性保障，叠加贸易休战半年，呈现“对外硬底线、对内托底稳市”的中性偏谨慎格局。"
+          },
+          {
+            "actor": "欧美货币缓和派与能源通胀下行力量",
+            "stance": "72",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "欧央行管委 Stournaras 称欧洲未现滞胀、下次会议很可能暂停加息；全美零售柴油 7 月以来首次跌破 $5/加仑且霍尔木兹油运平稳，支撑英法股市六连阳与标普两周连涨，提供明确鸽派缓冲。"
+          },
+          {
+            "actor": "大宗商品交易所与地缘局部摩擦",
+            "stance": "52",
+            "influence": "3",
+            "salience": "3",
+            "weight": "9",
+            "notes": "LME 第四次干预将铝价差上限砍至 0.25%，有效遏制历史性逼仓与工业成本失控；但俄乌圣诞停火难延、古巴地缘噪音再起，多空基本抵消。"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（Level I）",
+          "text": "华盛顿试图在“传统贸易休战半年（稳住通胀与消费者）”与“AI 算力/芯片立法封锁（锁死技术优势）”之间实现精准切割；但北京明确将科技打压与稀土/关键矿产反制挂钩，跨国半导体与硬件供应链面临合规与断供双杀。与此同时，欧洲央行借助“未现滞胀”窗口尝试与美联储/日央行的鹰派路径脱钩，LME 则在国际现货商与金融多头逼仓之间强行行政居中调停。"
+        },
+        {
+          "label": "国内政治牌桌（Level II）",
+          "text": "在美国国内，国会参众两院以全票/331–0 通过芯片法案，意味着特朗普即便担忧经济摩擦也毫无否决的政治空间（强行否决将被两党轻松推翻并招致对华软弱的政治反噬），因此被迫签署成为唯一理性选择；在日本国内，高市早苗政府力推促增长计划（预计带来 2 万亿日元企业资本支出增量），却撞上东京核心 CPI 升至 3.1% 的民生通胀压力，迫使日央行维持鹰派警惕；在中国国内，政策层既需守住外部科技反制底线，又需通过汇金平准机制与房企展期宽限期守住年末金融与地产信用底线。"
+        },
+        {
+          "label": "Win-Set 交集判定",
+          "text": "经贸端存在窄幅交集，科技端交集已收窄至近零。中美双方在“避免全面关税战重燃、维持 2027-07-10 前商品贸易稳定”上仍有共识，但在高端 AI 芯片与稀土反制领域已进入法定硬碰撞阶段；市场短线将在“能源通胀缓和 + 欧央行暂歇”与“5% 美债天花板 + 科技战法典化”之间维持结构性分化，难以形成普涨式单边行情。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史经验表明，在圣诞—新年极低流动性窗口内，当美债 10Y 维持在 5.0% 临界高位且美国落地重大对华科技立法时，标普 500 指数在随后 10 个交易日内呈现“高波震荡、科技硬件跑输软件/防御板块”的概率约为 55%，单边大涨突破的概率不足 20%，而出现 3%–5% 阶段性回撤的概率约为 25%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "“关税休战托底 + 芯片立法压制”下的结构性分化震荡。圣诞复市后年末再平衡资金与柴油跌破 $5/加仑的通胀缓和托住标普 500 在 7,250–7,500 区间拉锯，但 10Y 美债继续徘徊在 4.95%–5.10% 压制高估值弹性；硬件与受出口管制敞口拖累的芯片链承压，软件/低相关防御资产及获得汇金流动性背书的中概头部资产相对抗跌。",
+            "detail": ""
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 30,
+            "headline": "中方稀土/科技实质反制落地 + 长端美债突破 5.15% 引发回撤。若特朗普正式签字后北京迅速祭出稀土出口管制或对美企定向反制清单，叠加东京 3.1% CPI 催化日元套息交易再度平仓、美债收益率冲破 5.15%，标普 500 在薄流动性下回踩 7,050–7,200 支撑区，半导体与高贝塔资产领跌。",
+            "detail": ""
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 15,
+            "headline": "能源通缩超预期拉低美债 + 欧央行/美联储鹰派定价软化。若节后美债长端卖压迅速衰竭、10Y 有效回落至 4.85% 下方，同时特朗普签字时附带宽泛的行政豁免/过渡期条款弱化芯片法案短期冲击，标普 500 借年末资金惯性上攻 7,550–7,650 区间。",
+            "detail": ""
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-25-asia_morning",
       "date": "2026-12-25",
@@ -9078,361 +9384,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 13,
             "headline": "12-09 沃什明确暗示本轮加息接近尾声、周四 CPI 显著低于预期、12-11 拨款顺利通关且 12-14 迈阿密 G20 释放中美缓和信号",
             "detail": "10Y 有效跌破 4.85%，风险偏好全面回暖。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-07-markets_daily",
-      "date": "2026-12-07",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-12-07 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Markets Daily: Wall Street’s new sleepless era（06:26 AM ET）＋ Bloomberg 官网 Markets Wrap（06:59 AM ET 盘前跨资产实测）＋ 外部宏观/SEC 公开披露核验 ＋ 本地 Data/latest_radar.md",
-      "snapshot": "【美股盘前与 23 小时隔夜首秀 · 指数分化】：美股周日（美东 21:00）正式启动 23 小时隔夜交易，首秀运转平稳但交投清淡，科技股成为主要承压区。截至 06:59 AM ET，标普 500 期货基本持平（早盘 06:26 AM 报 7,296.75 / -0.1%），纳指 100 期货跌 -0.4%（早盘一度跌 -0.6% 至 26,789.00），道指期货逆势涨 +0.3%；欧股 Stoxx 600 微涨 +0.1%，MSCI 全球指数基本持平。 ｜ 【亚太与跨资产联动】：韩国 KOSPI 续跌 -0.3%（5,223.94），亚洲科技股由台积电（TSM）领跌（受英伟达重评对台湾出货合规拖累；本地 SA 12-07 快照显示 TSM 上周五收 $358.41 / -4.69%，空头排列，日 RSI 44.2 中性）；中国股市受高层重申稳股市与稳就业提振反弹。10 年期美债收益率基本持平于 5.02%（德债 10Y 持平 3.22%，英债 10Y 下行 3bp 至 5.15%）；彭博美元现货指数跌 -0.2%（欧元 +0.4% 至 1.0870，日元 +0.2% 至 160.36）；WTI 原油持平，布油回吐最多 2% 涨幅至 $92/桶下方；现货黄金跌 -0.9% 至 $3,760.98/盎司；比特币周末企稳反弹至 $47,500–$47,700（+2.5%）。 ｜ 【今日核心增量催化】：",
-      "bdmScore": 40.8,
-      "bdmSummary": "较 12-04 非农后 35.5 上修 +5.3 分，进入 40–45 弱震荡偏防御区间——利率单边恐慌明显退潮、道指与网安提供结构支撑，但英伟达内控危机、Neoclouds 资本开支下修 40% 与全球央行加息周压制了大盘全面反攻的动能）。",
-      "validationWindow": "至 2026-12-18",
-      "highlights": [
-        "【美股盘前与 23 小时隔夜首秀 · 指数分化】：美股周日（美东 21:00）正式启动 23 小时隔夜交易，首秀运转平稳但交投清淡，科技股成为主要承压区。截至 06:59 AM ET，标普 500 期货基本持平（早盘 06:26 AM 报 7,296.75 / -0.1%），纳指 100 期货跌 -0.4%（早盘一度跌 -0.6% 至 26,789.00），道指期货逆势涨 +0.3%；欧股 Stoxx 600 微涨 +0.1%，MSCI 全球指数基本持平。",
-        "【亚太与跨资产联动】：韩国 KOSPI 续跌 -0.3%（5,223.94），亚洲科技股由台积电（TSM）领跌（受英伟达重评对台湾出货合规拖累；本地 SA 12-07 快照显示 TSM 上周五收 $358.41 / -4.69%，空头排列，日 RSI 44.2 中性）；中国股市受高层重申稳股市与稳就业提振反弹。10 年期美债收益率基本持平于 5.02%（德债 10Y 持平 3.22%，英债 10Y 下行 3bp 至 5.15%）；彭博美元现货指数跌 -0.2%（欧元 +0.4% 至 1.0870，日元 +0.2% 至 160.36）；WTI 原油持平，布油回吐最多 2% 涨幅至 $92/桶下方；现货黄金跌 -0.9% 至 $3,760.98/盎司；比特币周末企稳反弹至 $47,500–$47,700（+2.5%）。",
-        "【今日核心增量催化】：",
-        "英伟达治理危机升级 + 算力资本开支预期下修：英伟达向 SEC 提交 Form 12b-25 推迟季报（10-Q 新截止日为本周三 12-09），承认存在财务报告“内部控制重大缺陷（material weaknesses）”（涉高管“高层基调”缺失、利益冲突未报备及举报热线未上传披露委员会），此前 FY2026 10-K 内控结论与普华永道内控审计意见均不再可依赖，且正在重评台湾地区受控芯片出货合规；黄仁勋本周将重返国会接受进一步质询。英伟达在隔夜首秀跌 -3.7%（盘前约 -2.3%），美光、闪迪早盘均跌超 2%。更关键的是，Bloomberg Intelligence 测算为微软、Meta 等提供算力的 Neoclouds 至 2030 年资本开支将比此前预期骤降约 40%（受融资、审批与建厂瓶颈制约），软银信用违约风险升至 2009 年以来新高。",
-        "全球央行“加息周”开启与 2027 利率极度分歧：本周三（12-09）美联储预计在沃什（Kevin Warsh）任内第二次加息 25bp 至 4.00%–4.25%（加拿大央行同日议息），周四（12-10）紧接公布美国 11 月 CPI（一致预期约 3.7% YoY）；下周 12-17 欧央行/英央行与 12-18 日央行预计接力加息。利率市场对 2027 年走向出现 2023 年以来最大分歧——期货仍定价未来数月累计再加息三次，而期权端同时重仓对冲“进一步加息”与“被迫转向降息”（汇丰给出 2027 年 10Y 美债 3.5% 至 5.7% 的极端宽幅情景）。",
-        "个股与结构性异动：特斯拉（Tesla）因终止与 SpaceX 的合并谈判而下挫；网络安全与量子计算大爆发（Anthropic 与 OpenAI 宣布加速应对前沿密码学突破带来的系统防护：Palo Alto Networks +6.4%、IonQ +6.4%、Quantinuum +4.9%、D-Wave Quantum +3.5%、CrowdStrike +2.5%）；Modexus Solutions 暴涨 +55%（传三星电子接近以约 $150 亿收购该液冷制造商）；LG Energy Solution 因遭网络攻击暂停全球多地生产在首尔跌 -2.7%。"
-      ],
-      "bilingualEmail": [
-        {
-          "headingEn": "Headline & Preheader",
-          "headingZh": "邮件标题与导语",
-          "pairs": [
-            {
-              "en": "Wall Street Enters a New Sleepless Era — Plus, bond traders face a murky outlook.",
-              "zh": "华尔街迈入全新不眠时代——此外，债市交易员面临迷雾重重的前景。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Market Snapshot",
-          "headingZh": "盘前市场快照（截至美东 06:26 AM ET）",
-          "pairs": [
-            {
-              "en": "S&P 500 futures: 7,296.75 (-0.1%) | Nasdaq 100 futures: 26,789.00 (-0.6%) | Korea's Kospi Index: 5,223.94 (-0.3%) | US 10-year Treasury yield: 5.02% (+0.01) | Bitcoin: $47,695.69 (+2.5%).",
-              "zh": "标普 500 期货：7,296.75（-0.1%）｜纳斯达克 100 期货：26,789.00（-0.6%）｜韩国 KOSPI 指数：5,223.94（-0.3%）｜美国 10 年期国债收益率：5.02%（+0.01）｜比特币：$47,695.69（+2.5%）。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Five things you need to know",
-          "headingZh": "今日必知五件事",
-          "pairs": [
-            {
-              "en": "Investors are still on edge over AI. Nasdaq 100 futures fell 0.2%, with Nvidia dropping 2.3%. Ten-year Treasury yields inched higher to 5.03%.",
-              "zh": "投资者对人工智能板块依然神经紧绷。纳斯达克 100 期货下跌 0.2%，英伟达下跌 2.3%。10 年期美债收益率小幅走高至 5.03%。"
-            },
-            {
-              "en": "Jensen Huang heads back to Washington for more questions on his role in a widening scandal. Nvidia also delayed the release of a financial statement because of concerns about “material weaknesses” in internal controls. The new deadline is Wednesday.",
-              "zh": "黄仁勋将重返华盛顿，就其在不断发酵的丑闻中所扮演的角色接受进一步质询。此外，由于担忧内部控制存在“重大缺陷”，英伟达推迟了一份财务报表的发布，新的截止日期为本周三。"
-            },
-            {
-              "en": "Bitcoin stabilized over the weekend as crypto executives sought to reassure investors about their readiness to counter potential threats from AI and quantum computing.",
-              "zh": "比特币在周末企稳，加密货币行业高管试图安抚投资者，强调其已做好准备应对人工智能和量子计算带来的潜在威胁。"
-            },
-            {
-              "en": "Chinese stocks rebounded after leaders doubled down on a pledge to support the stock market and vowed to prioritize stabilizing employment. Xi Jinping signaled caution about the outlook for next year.",
-              "zh": "中国股市迎来反弹，此前中国领导层进一步强化支持股市的承诺，并誓言将稳定就业置于优先位置。习近平同时对明年的经济前景释放了审慎信号。"
-            },
-            {
-              "en": "Anthropic CEO Dario Amodei said AI firms should not pause development unless there’s a verifiable global slowdown that includes China.",
-              "zh": "Anthropic 首席执行官达里奥·阿莫代伊（Dario Amodei）表示，除非出现包含中国在内、可核查的全球性放缓，否则人工智能公司不应暂停研发。"
-            }
-          ]
-        },
-        {
-          "headingEn": "A market that never sleeps",
-          "headingZh": "永不眠的市场",
-          "pairs": [
-            {
-              "en": "The US stock market’s first overnight session is in the books. And while the inaugural session appears to have gone smoothly, Wall Street might find the move to 23-hour, five days a week trading to be disorientating. Gone are the days of going to sleep secure in the knowledge that shares won’t be moving until you’re back in the office. The new session starts at 9:00 p.m. in New York or 6:00 p.m. if you’re on the west coast.",
-              "zh": "美股市场首个隔夜交易时段已正式落下帷幕。尽管首秀看似运转平稳，但华尔街可能会觉得每周五天、每天 23 小时的交易机制令人无所适从。过去那种可以安心入睡、笃定在回到办公室前股价不会波动的日子已一去不复返。新的隔夜交易时段于纽约时间晚上 9:00（美国西海岸时间下午 6:00）开启。"
-            },
-            {
-              "en": "The change gives retail investors in Asia the chance to respond in real time to earnings, economic data and geopolitical events. But it’s also pretty clear that nobody on Wall Street wants to be on duty during Sunday Night Football.",
-              "zh": "这一变革让亚洲散户投资者得以对企业财报、经济数据及地缘政治事件做出实时反应。但同样显而易见的是，华尔街没人愿意在周日晚间橄榄球赛期间留守值班。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i.Qeox3g0xoo/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博新闻配图：美股正式启动每周五天 23 小时隔夜交易机制"
-              }
-            },
-            {
-              "en": "“Zero people, no matter their age, want to work overnight from an office in New York, which is dark, by themselves,” Ryan O’Sullivan of BNP Paribas said at a Securities and Exchange Commission roundtable in September. In the first session, technology stocks saw the most action, though the moves were small and volumes light. Nvidia, Micron and Sandisk slipped at least 2% in early hours on Monday.",
-              "zh": "法国巴黎银行（BNP Paribas）的 Ryan O’Sullivan 在 9 月美国证券交易委员会（SEC）的圆桌会议上表示：“无论什么年龄，都没有人愿意独自待在漆黑的纽约办公室里通宵加班。”在首个隔夜时段中，科技股交投最为活跃，不过整体涨跌幅较小且成交清淡。周一早间，英伟达、美光科技与闪迪（Sandisk）均下跌至少 2%。"
-            },
-            {
-              "en": "Volumes are expected to build gradually, with attention also focusing on which stocks attract the most interest, how pricing and liquidity compare with those during regular US trading hours, and whether institutional investors are stepping in.",
-              "zh": "预计隔夜成交量将逐步攀升，市场焦点也将集中在哪些个股最受青睐、隔夜定价与流动性相较美股常规交易时段表现如何，以及机构投资者是否会入场参与。"
-            },
-            {
-              "en": "“Ultimately, this move gets rid of a major barrier to access, which is time zones,” said Yaki Razmovich of eToro Group. “The change may also encourage investors to think more globally and respond more quickly to developments across markets.” —Abhishek Vishnoi and Yiqin Shen",
-              "zh": "eToro 集团的 Yaki Razmovich 表示：“归根结底，这一举措消除了市场准入的一大障碍——时区限制。这一变化也可能促使投资者更具全球视野，并对跨市场动态做出更迅速的响应。”——Abhishek Vishnoi、Yiqin Shen 联合报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "On the move",
-          "headingZh": "盘前异动股",
-          "pairs": [
-            {
-              "en": "Security software and quantum-computing stocks rise as Anthropic and OpenAI said they will accelerate efforts to protect systems after recent cryptography advances. **IonQ** +6.4%, **Quantinuum** +4.9%, **D-Wave Quantum** +3.5%, **Palo Alto Networks** +6.4%, **CrowdStrike** +2.5%.",
-              "zh": "在 Anthropic 与 OpenAI 表示将在近期密码学突破后加快系统安全防护部署之后，安全软件与量子计算板块走高：**IonQ** +6.4%、**Quantinuum** +4.9%、**D-Wave Quantum** +3.5%、**派拓网络（Palo Alto Networks）** +6.4%、**CrowdStrike** +2.5%。"
-            },
-            {
-              "en": "**Modexus Solutions** rallies 55% as Samsung Electronics is said to be in advanced talks to acquire the cooling-systems maker.",
-              "zh": "据悉三星电子正就收购冷却系统制造商 **Modexus Solutions** 进行深入谈判，该公司股价盘前大涨 55%。"
-            },
-            {
-              "en": "**AMC Entertainment** rises 5.5%. The movie theater chain said it has no involvement with a meme coin using its name.",
-              "zh": "**AMC 院线（AMC Entertainment）** 上涨 5.5%；这家连锁影院表示与一款使用其名称的模因币（meme coin）没有任何关联。"
-            },
-            {
-              "en": "**LG Energy Solution** falls 2.7% in Seoul after the battery maker suspended output at global production sites due to a cyberattack.",
-              "zh": "电池制造商 **LG 新能源（LG Energy Solution）** 因遭网络攻击暂停全球多地生产基地的产出，在首尔市场下跌 2.7%。"
-            },
-            {
-              "en": "Homebuilder **Toll Brothers** reports after the close. —Subrat Patnaik",
-              "zh": "住宅建筑商 **托尔兄弟（Toll Brothers）** 定于盘后公布财报。——Subrat Patnaik"
-            }
-          ]
-        },
-        {
-          "headingEn": "The week ahead",
-          "headingZh": "本周重磅日程前瞻",
-          "pairs": [
-            {
-              "en": "Here come the interest-rate hikes. The Fed is expected to kick off a round of tightening by global central banks on Wednesday with a quarter-point increase. With the move already priced in, attention will be on the 2027 outlook.",
-              "zh": "加息潮即将来袭。预计美联储将于本周三加息 25 个基点，由此拉开全球央行新一轮紧缩序幕。由于本次加息已被市场充分定价，焦点将转向 2027 年的利率展望。"
-            },
-            {
-              "en": "The ECB and Bank of England are expected to raise borrowing costs on Dec. 17. The Bank of Japan could make it a straight flush on Dec. 18. Here’s the full rundown of the week ahead.",
-              "zh": "欧洲央行与英国央行预计将于 12 月 17 日上调借贷成本，日本央行则可能于 12 月 18 日跟进，凑齐全球主要央行加息的“同花顺”。以下为本周核心日程一览。"
-            },
-            {
-              "en": "**Tuesday:** US trade balance, Australia rate decision; German industrial production | **Wednesday:** US, Canada rate decisions; US existing home sales; China CPI | **Thursday:** US CPI, jobless claims.",
-              "zh": "**周二**：美国贸易帐、澳大利亚央行利率决议、德国工业产出；**周三**：美国与加拿大央行利率决议、美国成屋销售、中国 CPI；**周四**：美国 CPI、初请失业金人数。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Bond traders cast wide net for 2027",
-          "headingZh": "债市交易员为 2027 年广撒对冲网",
-          "pairs": [
-            {
-              "en": "When it comes to interest rates, investors are suffering from nearsightedness.",
-              "zh": "在利率走势问题上，投资者正陷入“近视”困境。"
-            },
-            {
-              "en": "Traders see it as virtually assured that the Fed will raise its benchmark rate by a quarter percentage point on Wednesday, the second hike since Kevin Warsh took over in May. What happens after that is murky, with investors the most divided over the direction of rate policy going into a new year since 2023.",
-              "zh": "交易员几乎笃定美联储将在本周三把基准利率上调 25 个基点，这也将是凯文·沃什（Kevin Warsh）自 5 月执掌美联储以来的第二次加息。但此后走向迷雾重重——临近新年之际，投资者对利率政策方向的分歧程度已创下 2023 年以来新高。"
-            },
-            {
-              "en": "While futures traders are pricing in a total of three rate hikes over the next several months, investors have also piled into options to hedge the risk that the Fed hikes even more — or winds up pivoting back to cutting.",
-              "zh": "尽管利率期货交易员目前定价未来几个月将累计加息三次，但投资者也大举涌入期权市场，同时对冲美联储加息幅度更大、或是最终被迫掉头降息的双向风险。"
-            },
-            {
-              "en": "“It’s crazy that the market is pricing in such different moves,” said John Luke Tyner of Aptus Capital Advisors, who expects this week’s potential hike to be the last of the cycle. “People have to think for themselves instead of getting spoonfed from the Fed, which makes a lot of our jobs a lot harder.”",
-              "zh": "Aptus Capital Advisors 的 John Luke Tyner 预计本周的潜在加息将是本轮周期的最后一次，他表示：“市场同时定价截然相反的走向实在疯狂。人们现在必须独立思考，而不能再靠美联储手把手喂饭，这让我们的工作难度大增。”"
-            },
-            {
-              "en": "Strategists at HSBC are among those who have gamed out a range of outcomes for 2027, including a slowdown that pulls 10-year Treasury yields down to 3.5% or a persistent inflation trend that pushes them up to 5.7%.",
-              "zh": "汇丰（HSBC）策略师推演了 2027 年的多种极端情景，既包括经济放缓将 10 年期美债收益率拉低至 3.5%，也包括通胀居高不下将其推升至 5.7%。"
-            },
-            {
-              "en": "“The range of these outcomes underscores the two-sided nature of risks for US rates,” said Dhiraj Narula of HSBC. —Greg Ritchie and Catarina Saraiva",
-              "zh": "汇丰的 Dhiraj Narula 表示：“这些预测结果的巨大跨度，凸显了美债利率面临的双向风险特征。”——Greg Ritchie、Catarina Saraiva 联合报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "Word from Europe",
-          "headingZh": "欧洲视点",
-          "pairs": [
-            {
-              "en": "“Many asset managers sold Europe at the worst point.” — Aneeka Gupta, Director of research at WisdomTree UK",
-              "zh": "“许多资产管理机构在最糟糕的时点抛售了欧洲资产。”——WisdomTree 英国研究主管 Aneeka Gupta"
-            },
-            {
-              "en": "In the weeks following the start of the Iran war, investors yanked billions of dollars from European funds. That proved to be a mistake.",
-              "zh": "在伊朗战争爆发后的几周内，投资者从欧洲基金中撤出了数十亿美元资金，而事后证明这是一个错误决定。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/idZzvRAxfWRc/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博数据图表：伊朗战争爆发后投资者大举撤离欧洲基金却踏空后续反弹"
-              }
-            }
-          ]
-        },
-        {
-          "headingEn": "One number to start your day",
-          "headingZh": "每日一数",
-          "pairs": [
-            {
-              "en": "**40%** — Neoclouds that supply AI computing power to technology giants such as Microsoft and Meta are set to spend roughly 40% less than previously forecast through 2030 because of challenges in financing, permitting and building data centers, according to Bloomberg Intelligence.",
-              "zh": "**40%** —— 据彭博行业研究（Bloomberg Intelligence）测算，受数据中心在融资、审批及建设环节面临的挑战拖累，向微软和 Meta 等科技巨头提供人工智能算力的新兴云服务商（Neoclouds）截至 2030 年的资本开支预计将比此前预测减少约 40%。"
-            }
-          ]
-        },
-        {
-          "headingEn": "What else we’re reading",
-          "headingZh": "延伸阅读精选",
-          "pairs": [
-            {
-              "en": "India Quants Pay New Grads $200,000 in Talent War With Banks",
-              "zh": "印度量化机构在同投行的抢人大战中，向应届毕业生开出 20 万美元年薪"
-            },
-            {
-              "en": "Macro Hedge Funds Just Couldn’t Resist the AI Stock Boom",
-              "zh": "宏观对冲基金终究难抵 AI 股票热潮的诱惑"
-            },
-            {
-              "en": "Emerging-Market Investors Getting Less Afraid of the Dollar",
-              "zh": "新兴市场投资者对美元走强的畏惧感正在消退"
-            },
-            {
-              "en": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Worries",
-              "zh": "受对 OpenAI 前景的担忧拖累，软银信用违约风险升至 2009 年以来最高水平"
-            },
-            {
-              "en": "Clean-Tech Bets Backfire as Investors Navigate AI ‘Recalibration’",
-              "zh": "投资者应对人工智能“再校准”之际，清洁技术押注适得其反"
-            }
-          ]
-        }
-      ],
-      "schelling": [
-        {
-          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
-          "text": ""
-        },
-        {
-          "label": "加密行业高管周末的“抗量子/抗 AI 准备就绪”安抚表态",
-          "text": "推动比特币短线反弹至 $47,500 上方（+2.5%），但仅停留在口头公关层面，并未拿出底层协议升级时间表或机构资金实质回流证据，属于暴跌后的脆弱技术反抽。"
-        },
-        {
-          "label": "Anthropic CEO Dario Amodei 关于“除非中国同步放缓，否则美国不应暂停 AI 研发”的公开喊话",
-          "text": "本质是头部模型商借地缘安全叙事对冲美欧监管压力的游说辞令，无法改变当前资本市场对 AI 商业化回报与融资瓶颈的硬定价。"
-        },
-        {
-          "label": "华尔街对 23 小时隔夜交易的“情绪吐槽”（如不愿在周日晚看球时值班）",
-          "text": "属于从业者惯性抱怨，无法逆转交易所全天候化、亚洲散户实时定价权上升的既成制度事实。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 不可逆监管/财务动作与真金白银投票）",
-          "text": ""
-        },
-        {
-          "label": "英伟达 Form 12b-25 正式承认“内控重大缺陷”并宣告此前 10-K 内控结论不可依赖",
-          "text": "这是具有严格法律责任的 SEC 法定披露，而非媒体传闻；叠加上周六披露的台湾出货合规重评、12-09 10-Q 最终死线与黄仁勋本周再赴国会，已将英伟达从“业绩成长股”拖入“公司治理与国家安全合规审查”深水区，直接波及台积电领跌亚太科技股。"
-        },
-        {
-          "label": "Bloomberg Intelligence 测算 Neoclouds 至 2030 年支出削减约 40% + 软银信用风险创 2009 年新高",
-          "text": "融资成本高企（10Y 锚定 5.02%）与电力/审批物理瓶颈正在从资产负债表端硬性压缩二线 AI 算力投资，与上周五 OpenAI Q4 营收落后目标 20% 形成“应用回报放缓 → 算力融资收紧”的双重闭环验证。"
-        },
-        {
-          "label": "网安/量子计算大涨（PANW/IonQ +6.4%）+ 三星拟 $150 亿并购液冷商 Modexus（+55%）+ LG 新能源遭网攻停产",
-          "text": "真金白银与物理停产事件共同确认了 AI 时代的硬刚需正在从“泛算力炒作”向网络安全防护、后量子密码基建与数据中心液冷散热等确定性环节迁移。"
-        },
-        {
-          "label": "中国高层政治局会议重申“稳股市机制 + 稳就业优先”（同时对明年展望保持谨慎）",
-          "text": "属顶层政策定调，直接托底中概与 A/H 股风险偏好，对全球新兴市场形成局部对冲。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "在 12-09 FOMC 与 12-10 CPI 落地前的 48 小时窗口内，机构资金迅速收敛至“做多道指防御 + 网安/并购确定性，回避/减配受治理与 CapEx 双重压制的 AI 算力硬件，债市保持中性观望 5.02% 关口”的过渡性均衡。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = AI 治理危机与全球央行加息潮共振深杀 ｜ 50 = 算力治理出清与政策/结构亮点拉锯震荡 ｜ 100 = 沃什鸽派指引与风险资产全面反转",
-        "rows": [
-          {
-            "actor": "美联储与全球央行紧缩阵营（12-09 FOMC + ECB/BoE/BoJ）",
-            "stance": "32",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "12-09 加息 25bp 至 4.00%–4.25% 几成定局，叠加下周欧英日央行接力加息与 12-10 CPI（预期 3.7%）悬顶；但 12-04 非农转负限制了沃什 2027 激进鹰派空间"
-          },
-          {
-            "actor": "AI 算力治理危机与 CapEx 降温空头（NVDA 内控缺陷 + Neoclouds -40%）",
-            "stance": "14",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "英伟达 Form 12b-25 承认内控重大缺陷、重评台湾出货并面临周三 10-Q 死线；Neoclouds 削减 40% 支出、软银信用风险创 2009 年新高、特斯拉终止 SpaceX 合并谈判"
-          },
-          {
-            "actor": "债市双向极端对冲与 23 小时隔夜流动性观察派（HSBC 3.5%–5.7% 分歧）",
-            "stance": "46",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "2027 利率路径现 2023 年以来最大分歧，期权双向对冲加息与降息，10Y 暂稳 5.02%；美股 23 小时隔夜首秀量能偏薄，机构等待常规盘与 FOMC 定音"
-          },
-          {
-            "actor": "“非农后 FOMC 见顶”鸽派博弈多头（大摩 Wilson + 德银 Reid + 道指）",
-            "stance": "72",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "摩根士丹利押注 12-09 FOMC 为 2026“最终出清事件”并看多反转，德银预期沃什强调委员会内部分歧；道指期货逆势 +0.3%、美元转跌 -0.2%"
-          },
-          {
-            "actor": "结构性景气与非美政策托底多头（网安/量子 + 三星并购 + 中国稳股市）",
-            "stance": "74",
-            "influence": "3",
-            "salience": "3",
-            "weight": "9",
-            "notes": "网安与量子计算受 AI 加密防护催化大涨（PANW/IonQ +6.4%），三星 $150 亿液冷并购激活局部题材，中国政治局稳股市表态提振亚太与中概情绪"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "国际与商业牌桌（全球央行同步收紧 vs. AI 产业链深度再平衡）",
-          "text": "商业牌桌呈现鲜明的“总估值受压、内部剧烈洗牌”特征。一方面，下周起美联储（12-09）、欧央行/英央行（12-17）与日央行（12-18）可能罕见上演主要发达经济体“四连加息”，在全球无风险利率中枢居高不下（美债 10Y 5.02%、英债 5.15%）的背景下，依赖高杠杆融资的二线 AI 算力（Neoclouds）与高估值科技股（软银、特斯拉）首当其冲遭遇出清。另一方面，产业资本并未放弃 AI 基础设施的真实物理瓶颈——三星重金洽购液冷商 Modexus、网安/量子计算因 AI 密码学突破而暴涨，说明商业牌桌正在从“盲目扩张算力”转向“安全+散热+确定性现金流”的精细化交集。"
-        },
-        {
-          "label": "国内政治牌桌（沃什独立性考验 + 国会芯片追责双重挤压）",
-          "text": "华盛顿国内政治牌桌的 Win-Set 仍偏窄。货币端，12-04 非农意外转负（-6,000）给了鸽派筹码，但 3.7%–3.8% 的顽固通胀叠加白宫施压，迫使沃什在 12-09 必须先兑现 25bp 加息以立威，只能在记者会与点阵图分布中谨慎释放“政策已具限制性、委员存在分歧”的折中信号；科技治理端，英伟达内控重大缺陷叠加台湾出货合规重评，让国会两党在国家安全与资本市场追责上拥有极高共识，黄仁勋本周重返国会难以获得政治豁免，硬件链短期仍难摆脱政策逆风。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日盘前道指微涨（+0.3%）与比特币反弹属于 12-09/12-10 双核落地前的仓位再平衡，尚非趋势性反转。真正的 Win-Set 重启窗口锁定在 12-09（FOMC 点阵图 + 英伟达 10-Q 最终披露）→ 12-10（美国 11 月 CPI + 台积电 11 月营收）→ 12-11（美国联邦政府临时拨款到期） 三日连环靴子落地之后；随后还需接受 12-17/18 欧英日央行联合加息的二次流动性检验。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史统计表明，当领涨核心龙头突发 SEC 内控重大缺陷与国会审查、同时全球主要央行步入同步加息窗口、但前一交易日重磅就业数据已提前降温以限制央行过度鹰派时，美股在随后 1–2 周内呈现“指数宽幅拉锯分化（道指/防御跑赢纳指/算力硬件）”的历史基准概率约为 50%–55%；触发通胀超预期或龙头财务/合规失控引发二次破位下杀的概率约 30%–35%；央行释放明确“加息周期终结”信号带动跨年全面反转的概率约 15%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 53,
-            "headline": "FOMC 温和加息 + CPI 贴近预期，大盘结构分化震荡，算力治理出清与道指/网安托底并存",
-            "detail": "12-09 沃什加息 25bp 但强调委员会分歧与条件收紧，12-10 CPI 符合 ~3.7% 预期，10Y 维持 4.90%–5.10% 区间；英伟达 10-Q 压线提交但无历史财务重述，半导体弱势震荡，道指与高质量现金流/网安板块相对抗跌。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 32,
-            "headline": "英伟达 10-Q/出口审查爆雷，或 12-10 CPI 超预期反弹（≥3.9%）叠加全球央行鹰派共振，引爆隔夜薄流动踩踏",
-            "detail": "若 10Y 重破 5.15% 或台湾出货审查升级冲击台积电 11 月营收指引，纳指将领跌击穿 11 月前低。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 15,
-            "headline": "12-09 FOMC 成为大摩所预期的“2026 最终出清事件”，配合 CPI 意外回落至 ≤3.5% 与 TSM 营收超预期",
-            "detail": "市场迅速定价本轮加息周期见顶、10Y 跌破 4.90%，叠加空头回补与防御资金回流，美股提前开启跨年修复行情。"
           }
         ]
       },
