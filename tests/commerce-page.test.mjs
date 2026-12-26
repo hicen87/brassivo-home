@@ -10,21 +10,28 @@ function read(rel) {
   return fs.readFileSync(path.join(ROOT, rel), "utf8");
 }
 
-test("commerce page shell, nav links, and public indexes are wired cleanly", () => {
+test("commerce page shell, homepage header link, and public indexes are wired cleanly", () => {
   const html = read("commerce/index.html");
   assert.match(html, /<link rel="canonical" href="https:\/\/brassivo\.com\/commerce\/">/);
   assert.match(html, /id="commerce-root"/);
-  assert.match(html, /href="\/commerce\/" aria-current="page"/);
+
+  const homepage = read("index.html");
+  const header = homepage.match(/<header>[\s\S]*?<\/header>/)?.[0] || "";
+  assert.match(header, /href="\/commerce\/"/, "homepage header must link to /commerce/");
+  assert.match(header, /href="\/game\/"/, "homepage header must keep /game/ next to /commerce/");
+  assert.doesNotMatch(homepage, /<a class="card" href="\/commerce\/">/, "homepage must not render /commerce/ as a primary card");
 
   for (const page of [
-    "index.html",
+    "commerce/index.html",
     "media/index.html",
     "events/index.html",
     "eps/index.html",
     "radar/index.html",
     "portfolio/index.html",
+    "futures/index.html",
   ]) {
-    assert.match(read(page), /\/commerce\//, `${page} must link to /commerce/`);
+    const nav = read(page).match(/<nav class="research-nav"[\s\S]*?<\/nav>/)?.[0] || "";
+    assert.doesNotMatch(nav, /\/commerce\//, `${page} top nav must not link to /commerce/`);
   }
   assert.match(read("sitemap.xml"), /https:\/\/brassivo\.com\/commerce\//);
   assert.match(read("llms.txt"), /https:\/\/brassivo\.com\/commerce\//);
