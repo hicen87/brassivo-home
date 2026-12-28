@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-28 11:15:14",
+  "generatedAtBjt": "2026-12-28 11:20:04",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -25,27 +25,10 @@ window.BRASSIVO_FUTURES_DATA = {
     }
   },
   "positions": [],
-  "workingOrders": [
-    {
-      "order_id": "20261228-IF-03",
-      "date_bjt": "2026-12-28",
-      "created_at": "2026-12-28 11:15:01",
-      "instrument": "hs300_if",
-      "contract": "IF2703",
-      "direction": "short",
-      "bdm_score": "45.0",
-      "price": 3849.6,
-      "stop_price": 3861.0,
-      "target_price": 3826.8,
-      "contracts": 1,
-      "initial_risk_local": 3420.0,
-      "initial_risk_pts": 11.4,
-      "notes": "auto_s10 Δ=-0.7 BDM=45.0 EMA20=3849.6682 VWAP=3838.0402 ATR=14.3461"
-    }
-  ],
+  "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-26 08:10 CST",
-    "fetchedAtBjt": "2026-12-28 11:15:14",
+    "fetchedAtBjt": "2026-12-28 11:20:04",
     "cards": [
       {
         "instrument": "hs300_if",
