@@ -18,7 +18,7 @@ test("commerce page shell, homepage header link, and public indexes are wired cl
   const homepage = read("index.html");
   const header = homepage.match(/<header>[\s\S]*?<\/header>/)?.[0] || "";
   assert.match(header, /href="\/commerce\/"/, "homepage header must link to /commerce/");
-  assert.match(header, /href="\/game\/"/, "homepage header must keep /game/ next to /commerce/");
+  assert.doesNotMatch(header, /href="\/game\/"/, "homepage header must not render /game/ button");
   assert.doesNotMatch(homepage, /<a class="card" href="\/commerce\/">/, "homepage must not render /commerce/ as a primary card");
 
   for (const page of [
