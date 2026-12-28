@@ -73,6 +73,10 @@
       entry.bdmSummary,
       entry.falsification,
       entry.review?.notes,
+      entry.review?.actual,
+      entry.review?.attribution,
+      entry.review?.lesson,
+      entry.review?.outcome,
       ...(entry.tags || []),
       ...(entry.sections || []).flatMap((s) => [s.title, s.note, ...(s.items || []).map((i) => `${i.label || ""} ${i.text || ""}`)])
     ]
@@ -319,15 +323,20 @@
               : ""
           }
           ${
-            entry.review?.notes
+            entry.review && (entry.review.notes || entry.review.actual || entry.review.lesson)
               ? `
-            <div class="review-box">
+            <div class="review-box${entry.status === "falsified" ? " is-falsified" : ""}">
               <div class="review-head">
                 <span>事后复盘</span>
                 ${entry.review.date ? `<span>${escapeHTML(entry.review.date)}</span>` : ""}
-                ${entry.review.outcome ? `<span>· ${escapeHTML(entry.review.outcome)}</span>` : ""}
+                ${entry.review.outcome ? `<span class="review-pill">${escapeHTML(entry.review.outcome)}</span>` : ""}
+                ${entry.review.brierScore != null ? `<span class="review-pill is-brier">Brier ${escapeHTML(Number(entry.review.brierScore).toFixed(4))}</span>` : ""}
+                ${entry.review.attributionType ? `<span class="review-pill is-attr">${escapeHTML(entry.review.attributionType)}</span>` : ""}
               </div>
-              <p>${escapeHTML(entry.review.notes)}</p>
+              ${entry.review.actual ? `<p class="review-row"><strong>客观实际结果：</strong>${escapeHTML(entry.review.actual)}</p>` : ""}
+              ${entry.review.attribution ? `<p class="review-row"><strong>偏差与逻辑归因：</strong>${escapeHTML(entry.review.attribution)}</p>` : ""}
+              ${entry.review.lesson ? `<p class="review-row review-lesson"><strong>方法论修正条：</strong>${escapeHTML(entry.review.lesson)}</p>` : ""}
+              ${entry.review.notes ? `<p class="review-row">${escapeHTML(entry.review.notes)}</p>` : ""}
             </div>
           `
               : ""
@@ -360,8 +369,15 @@
     const interestCount = entries.filter((e) => e.category === "interest").length;
     const businessCount = entries.filter((e) => e.category === "business").length;
     const otherCount = entries.filter((e) => !["interest", "business"].includes(e.category)).length;
-    const reviewedCount = entries.filter((e) => e.status === "verified" || e.status === "falsified" || e.review?.notes).length;
+    const reviewedEntries = entries.filter((e) => e.status === "verified" || e.status === "falsified" || e.review?.notes || e.review?.actual);
+    const reviewedCount = reviewedEntries.length;
     const trackingCount = entries.filter((e) => (e.status || "tracking") === "tracking").length;
+    const brierVals = reviewedEntries
+      .map((e) => (e.review && e.review.brierScore != null ? Number(e.review.brierScore) : NaN))
+      .filter((v) => Number.isFinite(v));
+    const avgBrier = brierVals.length ? (brierVals.reduce((a, b) => a + b, 0) / brierVals.length).toFixed(4) : "—";
+    const verifiedCount = reviewedEntries.filter((e) => e.status === "verified").length;
+    const hitRate = reviewedCount ? `${Math.round((verifiedCount / reviewedCount) * 100)}%` : "—";
     const tags = collectTags();
     const visible = filteredEntries();
 
@@ -369,6 +385,11 @@
       ${
         entries.length
           ? `
+        <div class="calibration-bar" role="region" aria-label="事后复盘校准记分板">
+          <div class="cal-item"><span>已复盘 / 总条目</span><strong>${reviewedCount} / ${entries.length}</strong><small>追踪中 ${trackingCount} 条</small></div>
+          <div class="cal-item"><span>基准命中率</span><strong>${hitRate}</strong><small>已验证 ${verifiedCount} · 已证伪 ${reviewedEntries.filter((e) => e.status === "falsified").length}</small></div>
+          <div class="cal-item"><span>平均 Brier Score</span><strong>${avgBrier}</strong><small>越低越准（瞎猜基准 0.6667）</small></div>
+        </div>
         <div class="toolbar" role="region" aria-label="筛选与检索">
           <div class="cat-tabs" role="tablist" aria-label="按分析类型筛选">
             <button type="button" class="cat-tab${state.category === "all" ? " is-active" : ""}" data-cat="all">全部<small>${entries.length}</small></button>
