@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-28 14:30:10",
+  "generatedAtBjt": "2026-12-28 14:35:12",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -41,27 +41,11 @@ window.BRASSIVO_FUTURES_DATA = {
       "initial_risk_local": 3480.0,
       "initial_risk_pts": 11.6,
       "notes": "auto_s10 Δ=-0.7 BDM=45.0 EMA20=3849.0776 VWAP=3837.6414 ATR=14.3887"
-    },
-    {
-      "order_id": "20261228-MNQ-01",
-      "date_bjt": "2026-12-28",
-      "created_at": "2026-12-28 14:30:05",
-      "instrument": "nasdaq100",
-      "contract": "MNQH7",
-      "direction": "short",
-      "bdm_score": "50.4",
-      "price": 28123.5,
-      "stop_price": 28177.5,
-      "target_price": 28015.5,
-      "contracts": 2,
-      "initial_risk_local": 216.0,
-      "initial_risk_pts": 54.0,
-      "notes": "auto_s10 Δ=-0.8 BDM=50.4 EMA20=28123.4805 VWAP=28101.0326 ATR=67.4951"
     }
   ],
   "signals": {
     "updatedAt": "2026-12-26 08:10 CST",
-    "fetchedAtBjt": "2026-12-28 14:30:10",
+    "fetchedAtBjt": "2026-12-28 14:35:12",
     "cards": [
       {
         "instrument": "hs300_if",
