@@ -1,17 +1,17 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-28 21:45:20",
+  "generatedAtBjt": "2026-12-28 22:00:10",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
     "cme": {
       "currency": "USD",
       "initial": 100000.0,
-      "equity": 99891.0,
+      "equity": 99278.5,
       "peak": 101096.0,
-      "cumPnl": -109.0,
-      "drawdownPct": -1.19,
+      "cumPnl": -721.5,
+      "drawdownPct": -1.8,
       "lastDate": "2026-12-24",
-      "consecLosses": 0
+      "consecLosses": 2
     },
     "if": {
       "currency": "CNY",
@@ -24,50 +24,11 @@ window.BRASSIVO_FUTURES_DATA = {
       "consecLosses": 0
     }
   },
-  "positions": [
-    {
-      "trade_id": "20261228-MCL-01",
-      "date_bjt": "2026-12-28",
-      "instrument": "crude_oil",
-      "contract": "MCLG7",
-      "direction": "long",
-      "bdm_score": "46.4",
-      "entry_time_bjt": "2026-12-28 21:20:05",
-      "entry_price": 80.98,
-      "stop_price": 80.69,
-      "target_price": 81.56,
-      "contracts": 10,
-      "initial_contracts": 10,
-      "initial_risk_local": 290.0,
-      "initial_risk_pts": 0.29,
-      "max_r": 0.483,
-      "partial_done": false,
-      "notes": "auto_s10 Δ=+3.0 BDM=46.4 EMA20=81.0506 VWAP=80.9830 ATR=0.3602"
-    },
-    {
-      "trade_id": "20261228-MNQ-07",
-      "date_bjt": "2026-12-28",
-      "instrument": "nasdaq100",
-      "contract": "MNQH7",
-      "direction": "short",
-      "bdm_score": "39.7",
-      "entry_time_bjt": "2026-12-28 21:45:05",
-      "entry_price": 28050.75,
-      "stop_price": 28095.25,
-      "target_price": 27961.75,
-      "contracts": 5,
-      "initial_contracts": 5,
-      "initial_risk_local": 445.0,
-      "initial_risk_pts": 44.5,
-      "max_r": 0.0,
-      "partial_done": false,
-      "notes": "auto_s10 Δ=-10.5 BDM=39.7 EMA20=28014.2304 VWAP=28050.7524 ATR=55.5342"
-    }
-  ],
+  "positions": [],
   "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-28 20:34 CST",
-    "fetchedAtBjt": "2026-12-28 21:45:20",
+    "fetchedAtBjt": "2026-12-28 22:00:10",
     "cards": [
       {
         "instrument": "hs300_if",
@@ -231,7 +192,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "中性震荡",
         "allowedDirection": "short_only",
         "riskTierPct": 0.25,
-        "budgetText": "单笔风险预算 0.25% · ≤$250",
+        "budgetText": "单笔风险预算 0.25% · ≤$248",
         "series": [
           {
             "date": "2026-12-15",
@@ -378,7 +339,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "中性震荡",
         "allowedDirection": "long_only",
         "riskTierPct": 0.35,
-        "budgetText": "单笔风险预算 0.35% · ≤$350",
+        "budgetText": "单笔风险预算 0.35% · ≤$347",
         "series": [
           {
             "date": "2026-12-15",
@@ -525,7 +486,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "中性震荡",
         "allowedDirection": "short_only",
         "riskTierPct": 0.35,
-        "budgetText": "单笔风险预算 0.35% · ≤$350",
+        "budgetText": "单笔风险预算 0.35% · ≤$347",
         "series": [
           {
             "date": "2026-12-16",
@@ -660,7 +621,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.5,
-        "budgetText": "单笔风险预算 0.50% · ≤$499",
+        "budgetText": "单笔风险预算 0.50% · ≤$496",
         "series": [
           {
             "date": "2026-12-16",
@@ -795,7 +756,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.25,
-        "budgetText": "单笔风险预算 0.25% · ≤$250",
+        "budgetText": "单笔风险预算 0.25% · ≤$248",
         "series": [
           {
             "date": "2026-12-16",
@@ -1126,6 +1087,46 @@ window.BRASSIVO_FUTURES_DATA = {
     ]
   },
   "trades": [
+    {
+      "tradeId": "20261228-MNQ-07",
+      "date": "2026-12-28",
+      "instrument": "nasdaq100",
+      "contract": "MNQH7",
+      "direction": "short",
+      "bdmScore": "39.7",
+      "entryTime": "2026-12-28 21:45:05",
+      "entryPrice": "28050.75",
+      "stopPrice": "28095.25",
+      "targetPrice": "27961.75",
+      "contracts": "5",
+      "exitTime": "2026-12-28 22:00:06",
+      "exitPrice": "28095.5",
+      "exitReason": "stop_loss",
+      "netPnlUsd": -472.5,
+      "rMultiple": -1.06,
+      "isFilled": true,
+      "notes": "[paper_ledger] auto_s10 Δ=-10.5 BDM=39.7 EMA20=28014.2304 VWAP=28050.7524 ATR=55.5342 | 平仓:stop_loss (-472.50USD)"
+    },
+    {
+      "tradeId": "20261228-MCL-01",
+      "date": "2026-12-28",
+      "instrument": "crude_oil",
+      "contract": "MCLG7",
+      "direction": "long",
+      "bdmScore": "46.4",
+      "entryTime": "2026-12-28 21:20:05",
+      "entryPrice": "80.98",
+      "stopPrice": "80.69",
+      "targetPrice": "81.56",
+      "contracts": "10",
+      "exitTime": "2026-12-28 22:00:06",
+      "exitPrice": "80.89",
+      "exitReason": "protect_0.3R",
+      "netPnlUsd": -140.0,
+      "rMultiple": -0.48,
+      "isFilled": true,
+      "notes": "[paper_ledger] auto_s10 Δ=+3.0 BDM=46.4 EMA20=81.0506 VWAP=80.9830 ATR=0.3602 | 平仓:protect_0.3R (-140.00USD)"
+    },
     {
       "tradeId": "20261225-IF-01",
       "date": "2026-12-25",
