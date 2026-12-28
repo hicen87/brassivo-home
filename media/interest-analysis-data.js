@@ -1,7 +1,377 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-28 07:38 CST",
+  "updatedAt": "2026-12-28 20:13 CST",
   "latestDate": "2026-12-28",
   "entries": [
+    {
+      "id": "2026-12-28-markets_daily",
+      "date": "2026-12-28",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-28 彭博 Markets Daily 二合一晚报 · 利益分析 2.0",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 38.7,
+      "bdmSummary": "偏空/鹰派压制区间，较 2026-12-25 晚报 41.8 回落 −3.1 分｜压制/减分项：① 美军突袭古巴军事目标（年内第三次对外动武）叠加以色列击毙真主党军事首脑与胡塞袭击利雅得，地缘风险溢价骤升；② 特朗普确认放行对华芯片出口管制法案生效且新加坡刑事起诉 Megaspeed 走私英伟达芯片，将算力封锁从立法推进至跨境司法实锤并激发稀土反制担忧；③ 日元跌破 162.73/163 创 7 月以来新低、美元走强叠加市场押注周三美联储纪要强化 1 月加息预期，压制风险资产估值｜上行/缓冲加分项：① 特朗普向 WSJ 称预计不会对古巴追加打击，原油（布伦特约 $91 / WTI 持平）与欧洲股市反应平稳，暂未触发能源通胀二次失控；② 特朗普采取“不签字但放行”姿态避免外交正面撕破脸，机构预期中方反制相对克制；③ 年末低流动性下美股大盘跌幅受控，标普 500 期货仅回落 0.5%）。",
+      "validationWindow": "2026-12-28 至 2027-01-04",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Source 1 · Markets Daily — Market Snapshot",
+          "headingZh": "源一 · 彭博 Markets Daily · 盘前市场快照",
+          "pairs": [
+            {
+              "en": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower. Plus, a look into the best and worst trades of 2026. ([Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower))",
+              "zh": "美国空袭古巴推升美元、压低股指期货。此外，盘点 2026 年表现最好与最差的交易。（[浏览器阅读](https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower)）"
+            },
+            {
+              "en": "[S&P 500 futures](https://www.bloomberg.com/quote/ES1:IND): 7,455.75 (-0.5%) | [Nasdaq 100 futures](https://www.bloomberg.com/quote/NQ1:IND): 28,004.00 (-0.9%) | [Bloomberg Dollar Spot Index](https://www.bloomberg.com/quote/BBDXY:IND): 1,268.68 (+0.3%) | [Hang Seng Index](https://www.bloomberg.com/quote/HSI:IND): 22,383.55 (-1.4%) | [Bitcoin](https://www.bloomberg.com/quote/XBTUSD:CUR): $48,295.60 (-2.7%) | [Spot gold](https://www.bloomberg.com/quote/XAUUSD:CUR): $3,598.31 (-1.1%) | [US 10-year Treasury yield](https://www.bloomberg.com/quote/GT10:GOV): 5.03% (-0.00). Market data as of 06:26 AM ET. Data is subject to provider delays.",
+              "zh": "[标普 500 期货](https://www.bloomberg.com/quote/ES1:IND)：7,455.75（-0.5%）｜[纳斯达克 100 期货](https://www.bloomberg.com/quote/NQ1:IND)：28,004.00（-0.9%）｜[彭博美元现货指数](https://www.bloomberg.com/quote/BBDXY:IND)：1,268.68（+0.3%）｜[恒生指数](https://www.bloomberg.com/quote/HSI:IND)：22,383.55（-1.4%）｜[比特币](https://www.bloomberg.com/quote/XBTUSD:CUR)：$48,295.60（-2.7%）｜[现货黄金](https://www.bloomberg.com/quote/XAUUSD:CUR)：$3,598.31（-1.1%）｜[美国 10 年期国债收益率](https://www.bloomberg.com/quote/GT10:GOV)：5.03%（持平）。行情数据截至美东时间 06:26，数据可能存在供应商延迟。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Five things you need to know",
+          "headingZh": "源一 · 彭博 Markets Daily · 今日必知五件事",
+          "pairs": [
+            {
+              "en": "The US [launched an airstrike](https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba) on military sites in Cuba to neutralize a perceived threat to national security.",
+              "zh": "美国对古巴境内的军事设施[发动空袭](https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba)，以消除其认定的国家安全威胁。"
+            },
+            {
+              "en": "[Stock futures dropped and the dollar gained](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap) after the attacks.",
+              "zh": "袭击发生后，[美股期货下跌、美元走强](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap)。"
+            },
+            {
+              "en": "Singapore [brought criminal charges](https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges) against Megaspeed, accusing it of conspiring to smuggle Nvidia chips.",
+              "zh": "新加坡对 Megaspeed [提起刑事指控](https://www.bloomberg.com/news/articles/2026-12-28/megaspeed-granted-until-february-to-process-criminal-charges)，指控其共谋走私英伟达芯片。"
+            },
+            {
+              "en": "[Middle East tensions escalated](https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare) over the weekend after Israel killed Hezbollah’s military chief and the Houthis struck Riyadh.",
+              "zh": "周末以色列击毙真主党军事指挥官且胡塞武装袭击利雅得，导致[中东紧张局势升级](https://www.bloomberg.com/news/articles/2026-12-27/israel-kills-hezbollah-military-chief-as-mideast-tensions-flare)。"
+            },
+            {
+              "en": "A chemistry professor [won Serbia’s presidential election](https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election), ending more than a decade of Aleksandar Vucic’s rule.",
+              "zh": "一名化学教授[赢得塞尔维亚总统大选](https://www.bloomberg.com/news/articles/2026-12-27/serbian-academic-saicic-claims-win-in-presidential-election)，结束了武契奇长达十余年的执政。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Strike on Cuba",
+          "headingZh": "源一 · 彭博 Markets Daily · 美军空袭古巴",
+          "pairs": [
+            {
+              "en": "US stock futures dropped and the dollar gained after the US launched a [“precision strike” against Cuba](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap), ratcheting up geopolitical tensions at the start of the last trading week of the year.",
+              "zh": "在美国对古巴发动[“精确打击”](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap)后，美股期货下跌、美元走高，在年内最后一个交易周伊始加剧了地缘政治紧张局势。"
+            },
+            {
+              "en": "Bitcoin also declined, while commodities markets showed a muted reaction to the attack, with oil prices little changed and gold falling slightly. The Bloomberg Dollar Spot Index rose as much as 0.3% and the yen slipped to its weakest level since July.",
+              "zh": "比特币同步走低，而大宗商品市场对此次袭击反应相对平淡，油价基本持平、金价小幅下跌。彭博美元现货指数一度上涨 0.3%，日元则滑落至 7 月以来最弱水平。"
+            },
+            {
+              "en": "President Donald Trump said the US launched an airstrike on military sites in Cuba to neutralize a perceived threat to national security and warned of further action if the island nation retaliates. The attack came as tensions flared in the Middle East and concerns over US chip exports damped sentiment.",
+              "zh": "美国总统唐纳德·特朗普表示，美军对古巴军事设施发动空袭是为了消除其认定的国家安全威胁，并警告若古巴实施报复，美方将采取进一步行动。此次袭击发生之际，中东局势骤然升温，且市场对美国芯片出口管制的担忧也压制了风险情绪。"
+            },
+            {
+              "en": "Trump told the Wall Street Journal that additional strikes on Cuba weren’t expected. Emerging-market stocks fell more than 1% at one point, while a gauge of developing-nation currencies dropped, led by South Africa’s rand. — [Anand Krishnamoorthy](https://www.bloomberg.com/authors/AEsaLanyGl4/anand-krishnamoorthy) and [Robert Brand](https://www.bloomberg.com/authors/ADu5LKnhdJs/robert-brand)",
+              "zh": "特朗普向《华尔街日报》表示，预计不会对古巴发动进一步打击。新兴市场股市一度下跌逾 1%，发展中国家货币指数同步走低，其中南非兰特领跌。—— [Anand Krishnamoorthy](https://www.bloomberg.com/authors/AEsaLanyGl4/anand-krishnamoorthy)、[Robert Brand](https://www.bloomberg.com/authors/ADu5LKnhdJs/robert-brand)",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i3ORl0Fwt7T4/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博图表：美军空袭古巴及年末低流动性下的跨市场资产表现"
+              }
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — On the move",
+          "headingZh": "源一 · 彭博 Markets Daily · 盘前异动股",
+          "pairs": [
+            {
+              "en": "US semiconductor manufacturers, hyperscalers and neoclouds declined in premarket trading after Trump signaled he won’t block [proposed curbs](https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect) on Chinese access to chips.",
+              "zh": "在特朗普暗示不会阻止针对中国获取芯片的[拟议限制措施](https://www.bloomberg.com/news/articles/2026-12-27/trump-signals-he-ll-allow-china-chip-restrictions-to-take-effect)生效后，美国半导体制造商、超大规模云服务商及新兴算力云（neoclouds）股票在盘前交易中普跌。"
+            },
+            {
+              "en": "USA Rare Earth and MP Materials jumped on speculation China might respond by restricting rare-earth exports.",
+              "zh": "受市场猜测中国可能通过限制稀土出口作出回应的推动，USA Rare Earth 和 MP Materials 股价盘前大涨。"
+            },
+            {
+              "en": "Coinbase shares dropped in premarket trading after the crypto exchange was [hacked](https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash). — [Levin Stamm](https://www.bloomberg.com/authors/AW6xnzP2dmo/levin-stamm)",
+              "zh": "在遭遇[黑客攻击](https://www.bloomberg.com/news/articles/2026-12-26/coinbase-hit-as-hackers-take-small-amount-of-corporate-cash)后，加密交易所 Coinbase 股价在盘前交易中下跌。—— [Levin Stamm](https://www.bloomberg.com/authors/AW6xnzP2dmo/levin-stamm)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Good, bad & ugly",
+          "headingZh": "源一 · 彭博 Markets Daily · 2026 市场交易盘点：成王败寇",
+          "pairs": [
+            {
+              "en": "It was the year when two power centers bent markets to their will, leaving [spectacular profits and ruinous losses](https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit) in their wake.",
+              "zh": "这一年，两大权力中心让全球市场屈服于其意志，在身后留下了[惊人的暴利与毁灭性的亏损](https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit)。"
+            },
+            {
+              "en": "Donald Trump launched military interventions in Venezuela and Iran — and now, [Cuba](https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba). His Iran campaign sent oil prices soaring, leaving central banks scrambling to contain inflation. For tanker owners willing to take extreme risks, that meant [windfall profits](https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz). For US soldier Gannon Ken Van Dyke, the removal of Venezuela’s leader meant some very timely prediction-market trades and a [conviction](https://www.bloomberg.com/news/articles/2026-04-23/us-soldier-charged-with-using-classified-data-to-bet-on-maduro) for wire fraud.",
+              "zh": "唐纳德·特朗普先后在委内瑞拉和伊朗发动军事干预，如今又轮到了[古巴](https://www.bloomberg.com/news/articles/2026-12-28/trump-says-us-launched-precision-strike-against-sites-in-cuba)。他对伊朗的军事行动导致油价飙升，令各国央行手忙脚乱地遏制通胀。对于敢冒极高风险的油轮船东而言，这意味着[天降横财](https://www.bloomberg.com/news/articles/2026-12-15/iraq-s-oil-discounts-keep-crude-flowing-through-strait-of-hormuz)。而对美国士兵 Gannon Ken Van Dyke 来说，委内瑞拉领导人下台带来的则是几笔时机精准的预测市场交易，以及一项电信欺诈[定罪](https://www.bloomberg.com/news/articles/2026-04-23/us-soldier-charged-with-using-classified-data-to-bet-on-maduro)。"
+            },
+            {
+              "en": "Treasury Secretary Scott Bessent [tried, and failed](https://www.bloomberg.com/news/articles/2026-08-01/bessent-and-the-fed-help-japan-reverse-months-of-yen-losses), to prop up the yen. Efforts to drive down US yields likewise proved fruitless.",
+              "zh": "美国财政部长斯科特·贝森特曾[试图托举日元但以失败告终](https://www.bloomberg.com/news/articles/2026-08-01/bessent-and-the-fed-help-japan-reverse-months-of-yen-losses)；压低美债收益率的努力同样无功而返。"
+            },
+            {
+              "en": "If Trump’s Washington was one major driver of markets, the AI complex was the other. Hyperscalers and neoclouds tested Wall Street’s generosity, causing the AI trade to stumble. A [German-born wunderkind](https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit)’s bet on a machine-driven future soared, then blew up. South Korea became a cautionary tale on what happens when a retail frenzy meets leveraged instruments enabling turbocharged tech wagers.",
+              "zh": "如果说特朗普领导的华盛顿是市场的一大核心推手，那么 AI 产业综合体便是另一极。超大规模云厂商和新兴算力云不断试探华尔街的宽容底线，导致 AI 交易一度受挫。一位德国出生的天才少年对机器驱动未来的押注先是一飞冲天，随后彻底爆仓。韩国则沦为反面教材，展示了散户狂热遇上杠杆工具放大科技股豪赌的惨痛后果。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/ipmBRm7NvZvw/v1/-1x-1.jpg",
+                "caption": "彭博年度特写插画（Illustration: Shiwen Sven Wang）：2026 两大权力中心主导下的市场成败"
+              }
+            },
+            {
+              "en": "Yet just like for Wall Street writ large, Trump loomed over AI. Less than two weeks after Jensen Huang’s stunning ouster from Nvidia amid revelations of extramarital affairs, Trump helped get him reinstated. — [Sid Verma](https://www.bloomberg.com/authors/AS5FQL9RmV8/sid-verma)",
+              "zh": "然而，正如笼罩整个华尔街一样，特朗普的身影同样覆盖了 AI 领域。在黄仁勋因婚外情曝光而令人震惊地遭英伟达罢免不到两周后，特朗普出手促成了他的复职。—— [Sid Verma](https://www.bloomberg.com/authors/AS5FQL9RmV8/sid-verma)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Word from Wall Street",
+          "headingZh": "源一 · 彭博 Markets Daily · 华尔街之声",
+          "pairs": [
+            {
+              "en": "“They went and bought the wrong stuff, or they overpaid for it, or both. Then suddenly the music stopped.” — Mustafa Siddiqui, Founder and CEO of SQ Capital, on why PE funds are stuck with a [backlog of companies](https://www.bloomberg.com/news/articles/2026-12-27/goldman-sachs-ceo-david-solomon-urges-private-equity-firms-to-sell-assets) they can’t, or won’t, sell, leading to longer holding times and shrinking distributions to investors.",
+              "zh": "“他们要么买错了资产，要么出价过高，抑或两者兼有。然后，音乐突然停了。”—— SQ Capital 创始人兼首席执行官 Mustafa Siddiqui，谈为何私募股权（PE）基金积压了大量卖不掉或不愿卖的[被投企业](https://www.bloomberg.com/news/articles/2026-12-27/goldman-sachs-ceo-david-solomon-urges-private-equity-firms-to-sell-assets)，导致持有周期拉长、对投资者的现金分红持续萎缩。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — One number to start your day",
+          "headingZh": "源一 · 彭博 Markets Daily · 每日一数",
+          "pairs": [
+            {
+              "en": "**163** — The yen’s exchange rate to the dollar, after the Japanese currency slipped to its [weakest level](https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading) since July.",
+              "zh": "**163** —— 美元兑日元汇率所触及的关口，日元已跌至今年 7 月以来的[最弱水平](https://www.bloomberg.com/news/articles/2026-12-28/japanese-yen-slides-to-weakest-since-july-thin-holiday-trading)。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — What else we're reading",
+          "headingZh": "源一 · 彭博 Markets Daily · 延伸阅读",
+          "pairs": [
+            {
+              "en": "[Asia Nations Face New Cyber Attacks as Hackers Expand Targets](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin)",
+              "zh": "[黑客扩大攻击目标，亚洲多国面临新一轮网络攻击](https://www.bloomberg.com/news/articles/2026-12-27/china-payment-accounts-hit-in-christmas-eve-cyberattacks-caixin)"
+            },
+            {
+              "en": "[Trump Cites Cuban Drones, Missiles as Threat in Fox Comments](https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war)",
+              "zh": "[特朗普接受福克斯采访时称古巴无人机与导弹构成威胁](https://www.bloomberg.com/news/articles/2026-12-27/gop-senator-schmitt-makes-case-for-sanctions-on-cuba-not-war)"
+            },
+            {
+              "en": "[Sumitomo Mitsui Set to Acquire Controlling Stake in Yes Bank](https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank)",
+              "zh": "[三井住友金融集团拟收购印度 Yes Bank 控股权](https://www.bloomberg.com/news/articles/2026-12-27/sumitomo-mitsui-set-to-acquire-controlling-stake-in-yes-bank)"
+            },
+            {
+              "en": "[AI Memory Race Heats Up as SK Hynix Starts HBM4E Output](https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early)",
+              "zh": "[SK 海力士提前启动 HBM4E 量产，AI 存储芯片竞赛升温](https://www.bloomberg.com/news/articles/2026-12-27/ai-memory-race-heats-up-as-sk-hynix-starts-hbm4e-output-early)"
+            },
+            {
+              "en": "[US Bond Market Focus Turns to Fed Minutes in Last Week of Year](https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year)",
+              "zh": "[年内最后一周，美债市场焦点转向美联储会议纪要](https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year)"
+            },
+            {
+              "en": "[Israel Protest Violence Escalates, Putting Eisenkot to Test](https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured)",
+              "zh": "[以色列抗议暴力升级致 120 人受伤，埃森科特面临严峻考验](https://www.bloomberg.com/news/articles/2026-12-27/israel-s-eisenkot-vows-crackdown-after-protests-leave-120-injured)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 2 · Markets Wrap — Dollar Gains, Equity Futures Fall as US Hits Cuba",
+          "headingZh": "源二 · 官网美股盘前复盘 · 美军打击古巴推升美元、美股期货走低",
+          "pairs": [
+            {
+              "en": "[Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap) (Updated December 28, 2026 at 6:04 AM GMT+8)",
+              "zh": "[美军打击古巴推升美元、美股期货走低：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap)（更新于北京时间 2026 年 12 月 28 日 06:04）"
+            },
+            {
+              "en": "US equity futures declined and the dollar gained after the US launched a “precision strike” against Cuba, ratcheting up geo-political tensions at the start of the last trading week of the year.",
+              "zh": "在美国对古巴发动“精确打击”后，美股期货下跌、美元走高，在年内最后一个交易周开局加剧了地缘政治紧张局势。"
+            },
+            {
+              "en": "President Donald Trump said the US launched an airstrike on military sites in Cuba, and warned of further action if the island nation retaliates, though he told the Wall Street Journal he didn’t anticipate that. The attack came as tensions flared in the Middle East and concerns over US chip exports damped sentiment. Market reaction was relatively muted in thin holiday trading.",
+              "zh": "美国总统唐纳德·特朗普表示，美军对古巴军事设施发动了空袭，并警告若古巴报复将采取进一步行动，不过他向《华尔街日报》称预计古巴不会报复。此次空袭正值中东紧张局势升温、美国芯片出口担忧压制市场情绪之际。在清淡的假日交投中，市场反应相对克制。"
+            },
+            {
+              "en": "Futures on the S&P 500 fell 0.5%, while contracts on the Nasdaq 100 were down 1%. The Bloomberg Dollar Spot Index jumped 0.2% and gold held a decline of more than 1%. Bitcoin slipped as much as 3.2%.",
+              "zh": "标普 500 指数期货下跌 0.5%，纳斯达克 100 指数期货下跌 1%。彭博美元现货指数上涨 0.2%，黄金维持逾 1% 的跌幅，比特币一度下挫 3.2%。"
+            },
+            {
+              "en": "“The Cuba attack could turn markets very messy this week if hostilities increase. Volatility in equities, risk-sensitive emerging markets may rise especially in thin liquidity,” said Nick Twidale, chief global markets analyst at AT Global Markets Australia Ltd. “This has to be negative for sentiment overall as it makes you wonder what Trump will do next.”",
+              "zh": "AT Global Markets Australia Ltd. 首席全球市场分析师 Nick Twidale 表示：“若冲突升级，对古巴的袭击可能会让本周市场变得非常混乱。股市和对风险敏感的新兴市场波动率可能飙升，尤其是在流动性稀薄的情况下。这总体上必然利空市场情绪，因为它会让人不断猜测特朗普下一步还会做什么。”"
+            },
+            {
+              "en": "European stocks were little changed amid low trading volumes with UK markets shut for a holiday. Emerging-market equities fell more than 1%, while a gauge of developing-nation currencies dropped, led by South Africa’s rand. Brent crude hovered around $91 a barrel.",
+              "zh": "英国市场因假期休市，欧洲股市在清淡交投中基本持平。新兴市场股市下跌逾 1%，发展中国家货币指数走低，南非兰特领跌。布伦特原油在每桶 91 美元附近徘徊。"
+            },
+            {
+              "en": "The yen slid to its weakest level since July, when Japanese and US authorities stepped in to support the currency. The Japanese currency extended losses after Trump revealed the US airstrike on Cuba.",
+              "zh": "日元跌至今年 7 月（美日当局联手入市支撑日元）以来的最弱水平；在特朗普披露美军空袭古巴后，日元跌幅进一步扩大。"
+            },
+            {
+              "en": "“There was reportedly considerable opposition within the Trump administration to military action against Cuba, so market participants had not expected the US to go that far,” said Hiroshi Namioka, chief strategist and fund manager at T&D Asset Management Co. “We need to be mindful of the risk of a sudden spike in volatility,” he said, adding that safe-haven assets such as bonds may attract buying interest.",
+              "zh": "T&D Asset Management Co. 首席策略师兼基金经理浪冈宏（Hiroshi Namioka）表示：“据报道特朗普政府内部对针对古巴采取军事行动存在相当大的反对意见，因此市场参与者原本没有预料到美国会走到这一步。我们需要警惕波动率突然飙升的风险。”他还补充称，债券等避险资产可能会吸引买盘。"
+            },
+            {
+              "en": "“The relatively muted reaction so far to the US military strike on Cuba is only due to the timing: It’s the middle of the US night (even for those on West Coast), it’s a UK holiday, and it’s toward the end of a very low-participation Asia session. And it’s precisely that same holiday low-liquidity dynamic that will result in a potential over-reaction as this news gets slowly spread to traders on a delayed basis.” — Mark Cudmore, Markets Live Executive Editor.",
+              "zh": "“迄今为止市场对美军打击古巴的反应相对平淡，纯粹是因为时间点：正值美国深夜（即便西海岸也是如此）、英国休市，且处于参与度极低的亚洲盘尾声。而恰恰是这种假日低流动性特征，可能会随着消息滞后地逐步传导给交易员，反而引发潜在的过度反应。”—— 彭博 Markets Live 执行主编 Mark Cudmore。"
+            },
+            {
+              "en": "MSCI Inc.’s Asia Pacific equities benchmark fell 0.8%, led by a 2% drop in South Korea, after Trump said he would allow legislation tightening restrictions on US chip exports to China to become law. US semiconductor manufacturers and most hyperscalers declined in overnight trading, with Nvidia Corp. losing 2.9% and Anthropic PBC 2.4%. Europe’s information technology sector slipped 0.6%.",
+              "zh": "在特朗普表示将允许收紧美国对华芯片出口限制的法案成为法律后，MSCI 亚太股指下跌 0.8%，韩国股市大跌 2% 领跌区域市场。美国半导体制造商与多数超大规模云厂商在夜盘交易中走低，其中英伟达下跌 2.9%，Anthropic 下跌 2.4%；欧洲信息技术板块下滑 0.6%。"
+            },
+            {
+              "en": "Trump signaled he’ll allow legislation to move forward and become law but won’t sign it, saying it’s “hostile and insulting” to China.",
+              "zh": "特朗普暗示他将允许该法案推进并自动成为法律，但不会亲自签字，称其对中国“充满敌意且具有侮辱性”。"
+            },
+            {
+              "en": "Shares of chipmakers have been volatile in recent sessions on concerns that the US bill would impose new controls on advanced semiconductors and broaden export restrictions. Global equities fell for three consecutive months through November as investors increasingly questioned whether the massive spending on AI would generate sufficient returns.",
+              "zh": "由于市场担忧该美国法案将对先进半导体施加新管制并扩大出口限制，芯片股近期交易日持续波动。截至 11 月，全球股市已连续三个月下跌，因投资者愈发质疑庞大的 AI 资本开支能否产生足够回报。"
+            },
+            {
+              "en": "“While China is unlikely to retaliate aggressively, any countermeasures, including restrictions on rare earth exports, would pose a fresh risk to markets,” said Kazuyuki Muramatsu, head of investment management at Nagomi Capital. “Any renewed flare-up in tensions would weigh on sentiment.”",
+              "zh": "Nagomi Capital 投资管理主管村松和幸（Kazuyuki Muramatsu）表示：“尽管中国不太可能采取激进报复，但任何反制措施——包括限制稀土出口——都将给市场带来新的风险。任何紧张局势的再度升温都会压制情绪。”"
+            },
+            {
+              "en": "Elsewhere, the US Treasury market is set to focus this week on the minutes of the Federal Reserve’s latest policy meeting due Wednesday. The readout may provide additional insight into the Fed’s thinking, with traders betting on another rate increase next month.",
+              "zh": "其他方面，美国国债市场本周的焦点将集中在周三公布的美联储最新政策会议纪要。在交易员押注下月将再度加息之际，该纪要可能为外界洞察美联储的政策思路提供更多线索。"
+            },
+            {
+              "en": "Cash trading in Treasuries resumed Monday following last week’s Christmas holiday. With London closed for a holiday, trading will halt at the end of the Asian session and resume when US markets open. (With assistance from Ruth Carson and Anand Krishnamoorthy / Bloomberg Automation.)",
+              "zh": "经历上周圣诞假期后，美债现券交易于周一恢复。由于伦敦假期休市，现券交易将在亚盘结束后暂停，并于美股开盘时恢复。（Ruth Carson、Anand Krishnamoorthy 协助报道 / 彭博自动化辅助生成。）"
+            },
+            {
+              "en": "**Stocks**: S&P 500 futures fell 0.5% as of 6 a.m. New York time; Nasdaq 100 futures fell 1%; Futures on the Dow Jones Industrial Average fell 0.3%; The Stoxx Europe 600 was little changed; The MSCI World Index was little changed.",
+              "zh": "**股市**：截至纽约时间早 6 点，标普 500 期货跌 0.5%；纳斯达克 100 期货跌 1%；道指期货跌 0.3%；欧洲斯托克 600 指数基本持平；MSCI 全球指数基本持平。"
+            },
+            {
+              "en": "**Currencies**: The Bloomberg Dollar Spot Index rose 0.2%; The euro fell 0.3% to $1.0683; The British pound was little changed at $1.2772; The Japanese yen fell 0.5% to 162.73 per dollar.",
+              "zh": "**外汇**：彭博美元现货指数涨 0.2%；欧元跌 0.3% 至 $1.0683；英镑基本持平于 $1.2772；日元跌 0.5% 至 1 美元兑 162.73 日元。"
+            },
+            {
+              "en": "**Bonds**: The yield on 10-year Treasuries was little changed at 5.02%; Germany’s 10-year yield advanced one basis point to 3.27%; Britain’s 10-year yield was little changed at 5.03%.",
+              "zh": "**债市**：美国 10 年期国债收益率基本持平于 5.02%；德国 10 年期国债收益率上升 1 个基点至 3.27%；英国 10 年期国债收益率基本持平于 5.03%。"
+            },
+            {
+              "en": "**Commodities**: West Texas Intermediate crude was little changed; Spot gold fell 1.1% to $3,600.41 an ounce.",
+              "zh": "**大宗商品**：WTI 原油基本持平；现货黄金下跌 1.1% 至每盎司 $3,600.41。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "可信承诺（Costly Signal）—— 美军对古巴实施“精确空袭”叠加中东战火外溢",
+          "text": "美国总统特朗普证实美军已对古巴军事目标发动空袭（称旨在消除无人机与导弹构成的国家安全威胁），这是美方继委内瑞拉、伊朗之后年内第三次直接动武；与此同时，以色列周末击毙真主党军事指挥官、胡塞武装袭击利雅得，中东与西半球双线动武均属不可逆的实体军事行动，显著推高年末跨资产地缘风险溢价。"
+        },
+        {
+          "label": "可信承诺（Costly Signal）—— 特朗普放行芯片出口管制立法生效 + 新加坡刑事起诉 Megaspeed",
+          "text": "尽管特朗普表示“不会签字”，但已明确放行国会通过的对华芯片出口管制升级法案自动成为法律，将行政裁量转化为难以逆转的法定约束；与此同时，新加坡正式对 Megaspeed 提起共谋走私英伟达（Nvidia）芯片的刑事指控（获准至明年 2 月处理指控），标志美国对华高端算力封锁已由本土立法向东南亚转口司法执法闭环实质落地，直接触发英伟达盘前跌 2.9%、稀土股（USA Rare Earth、MP Materials）跳涨定价反制预期。"
+        },
+        {
+          "label": "可信承诺（Costly Signal）—— 利率与汇率市场的真金白银重定价",
+          "text": "美债 10 年期收益率稳钉 5.02%–5.03% 高位，交易员押注美联储下月再度加息；彭博美元现货指数上涨 0.2%–0.3%，日元跌破 162.73 并逼近 163 关口，创今年 7 月美日当局联合干预以来新低，反映高利率差与避险资金回流美元的硬逻辑未被假日休市削弱。"
+        },
+        {
+          "label": "廉价嘴炮 / 待验信号（Cheap Talk）—— 特朗普口头淡化后续动武与拒签法案的姿态缓冲",
+          "text": "特朗普向《华尔街日报》称“预计不会对古巴发动进一步打击”，并称芯片管制法案“对华充满敌意和侮辱性”故不亲自签字。在空袭已成事实、法案仍自动生效的前提下，此类措辞属于零成本的政治减震表态，既无法消除市场对白宫行动不可预测性的担忧，也不能逆转半导体产业链的合规收缩。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "在英国休市、全球年末流动性极度稀薄的窗口下，各方存在短期“控制烈度、避免失控”的默契聚点——白宫倾向将古巴打击定性为“一次性有限清除”，防止触发类似此前伊朗冲突引发的油价失控与通胀反噬；北京在刚与美方将贸易休战延长半年至 2027-07-10 的大框架下，短期内更可能以稀土等精准威慑回应芯片立法，而非引发全面关税脱钩；市场整体暂以温和去风险应对，静待周三美联储纪要定调 1 月加息路径。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 最鹰派 / 最强硬压制 / 对市场最利空 ｜ 50 = 中性拉锯 ｜ 100 = 最鸽派 / 最全面缓和 / 对市场最利多",
+        "rows": [
+          {
+            "actor": "白宫（特朗普团队）",
+            "stance": "25",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "接连动用军事手段打击古巴并警告报复后果，同时放行国会芯片出口管制法案自动生效；虽口头安抚不再追加打击，但政策不可预测性与硬约束显著压制风险偏好。"
+          },
+          {
+            "actor": "美联储（FOMC 鹰派共识）",
+            "stance": "28",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "面对油价居高（布伦特约 $91）与年内通胀反复，10Y 美债稳钉 5.03%，市场押注 1 月继续加息，周三公布的会议纪要大概率维持紧缩基调，封死估值扩张空间。"
+          },
+          {
+            "actor": "中国政策与贸易反制层",
+            "stance": "42",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "遭遇美方放行芯片法案与新加坡算力走私执法双重施压，市场已提前交易稀土出口反制预期；但在中美贸易休战延至 2027-07-10 的约束下，主流机构预计反制偏向精准克制而非全面升级。"
+          },
+          {
+            "actor": "美国科技与半导体产业",
+            "stance": "65",
+            "influence": "3",
+            "salience": "5",
+            "weight": "15",
+            "notes": "核心诉求为维护全球供应链与 AI 资本开支商业回报，但受对华芯片禁令法定化、走私案执法及市场质疑 AI 投资回报率三重夹击，盘前英伟达跌 2.9%、纳指期货跌 1%，议价能力被动受限。"
+          },
+          {
+            "actor": "日本货币当局与全球避险资金",
+            "stance": "48",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "日元跌至 162.73–163 逼近 7 月美日联合干预防线，存在随时口头或实盘稳汇动机；同时年末低流动性下，资金流向美元与美债而非恐慌性抛售，布伦特原油与欧股维持平稳。"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（Level I）",
+          "text": "华盛顿正同时在三条外线施压——在西半球以低烈度精确打击震慑古巴并警告勿报复，在中东默许或伴随高烈度定点清除，在科技贸易线通过放行国会立法与盟友（新加坡）司法执法收紧高端芯片外流。但在金融暗线上，财政部与美联储仍受制于 5.03% 的 10 年期美债收益率与逼近 163 的日元汇率：此前财长贝森特试图联手压低美债收益率与托举日元的努力均告受挫，若地缘冲突升级导致油价突破 $100 或美债失控，将直接反噬美国自身的融资成本与通胀目标。"
+        },
+        {
+          "label": "国内政治牌桌（Level II）",
+          "text": "报道显示特朗普政府内部对军事打击古巴原本存在相当大的反对声音，且国会共和党参议员（如 Eric Schmitt）亦公开主张对古巴采取制裁而非战争，说明白宫动武面临内部鹰鸽拉锯，这正是特朗普在空袭后迅速向媒体释放“不预期进一步打击”的国内约束根源。而在对华科技议题上，国会两党压倒性共识锁死了白宫的否决空间，迫使特朗普即便口头批评法案“具敌意”，也只能以“不签字但放行”方式向国会鹰派与国内选民交账。"
+        },
+        {
+          "label": "Win-Set 交集判定",
+          "text": "当前短期军事控烈度的 Win-Set 存在交集（白宫内部反战阻力 + 高油价/高美债约束，使古巴事件大概率止步于有限打击），但中美科技博弈与货币政策紧缩的 Win-Set 交集显著收窄——芯片管制已成刚性法律且伴随跨境执法，而 5% 美债与周三美联储纪要牢牢压制风险资产的估值弹性，导致市场虽无系统性崩盘之虞，却极易在年末薄流动性下出现脉冲式剧烈波动。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，美国在岁末年初低流动性窗口发动有限、单一目标的海外军事打击（且未直接阻断核心原油航道时），标普 500 在随后 5 个交易日内消化冲击并维持 ±2% 窄幅震荡的概率约为 60%–65%，但若叠加美联储加息预期强化（10Y 美债站稳 5% 上方）与针对性科技出口管制落地，纳斯达克 100 跑输标普 500 且出现 2%–5% 阶段性回撤的概率升至 30%–35%，而仅靠口头安抚引发风险资产单周强势反转的概率不足 15%。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "地缘有限可控 + 科技承压分化 + 纪要维持鹰派高利率震荡。古巴未采取实质性军事报复，布伦特原油稳于 $88–$95 区间；周三美联储会议纪要强化 1 月加息预期，10Y 美债维持在 4.95%–5.15% 高位，日元在 162–165 区间引发日本财务省口头警告；美股在薄流动性下呈“大盘窄幅承压、半导体/AI 硬件与新兴市场相对跑输”的结构性震荡。",
+            "detail": ""
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 30,
+            "headline": "薄流动性放大滞后抛压 + 稀土反制或美古升级冲击。随欧美交易员跨年归来、流动性格局放大滞后反应（如 Markets Live 预警的延迟过度反应），叠加中方公布具体稀土出口限制清单或古巴/中东冲突引发油价急涨，导致 10Y 美债冲破 5.15% 或避险情绪失控，纳指 100 跌破关键支撑并带动全球风险资产出现 3% 以上深调。",
+            "detail": ""
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 15,
+            "headline": "纪要意外偏鸽 + 地缘迅速降温触发年末空头回补。周三美联储纪要对 1 月加息的表态较市场定价更为谨慎，推动 10Y 美债回落至 4.90% 下方、美元回吐涨幅，叠加美古局势迅速平息且中方对芯片法案反应温和，触发跨年空头回补，标普 500 与科技股收复全部盘前跌幅。",
+            "detail": ""
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-28-asia_morning",
       "date": "2026-12-28",
@@ -9026,349 +9396,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 12,
             "headline": "沃什援引 Q3 生产率新高与 11 月非农转负释放本轮加息接近尾声信号、周四 CPI 显著低于预期、12-11 拨款顺利通关且 12-14 迈阿密 G20 释放中美缓和信号",
             "detail": "10Y 有效回落至 4.85% 下方，跨资产风险偏好全面回暖。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-08-markets_daily",
-      "date": "2026-12-08",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-12-08 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Markets Daily: Cybersecurity stocks take off（06:07 AM ET）＋ Bloomberg 官网 Markets Wrap（06:42 AM ET 盘前跨资产实测）＋ 外部国会听证/白宫预算/财报排期核验 ＋ 本地 Data/latest_radar.md",
-      "snapshot": "【美股盘前 · 英伟达超卖反抽带动科技股修复，成交偏淡】：在连续四个交易日暴跌并蒸发逾 6,200 亿美元市值后，英伟达（Nvidia）盘前反弹 +2.4%（早盘涨超 2%），带动芯片 ETF 上涨 +2.0%。截至美东 06:42 AM，标普 500 期货涨 +0.4%（06:07 AM 报 7,247.75 / +0.2%），纳指 100 期货涨 +0.7%，道指期货基本持平；但整体交投清淡，花旗策略师指出尽管空头回补改善了三大指数仓位，标普 500、纳指 100 与罗素 2000 的整体持仓结构仍偏空。 ｜ 【亚欧股市与跨资产联动】：韩国 KOSPI 大涨 +2.0%（5,328.41）领跑亚太；欧股 Stoxx 600 在科技股带动下涨 +0.3%（早盘报 656.31 / +0.2%）；MSCI 全球指数基本持平。避险需求回落令美债承压，迈向三日来首次下跌，10 年期美债收益率上行 2bp 重返 5.01%（德债 10Y 下行 1bp 至 3.21%，英债 10Y 持平 5.15%）；彭博美元现货指数涨 +0.2%（欧元跌 0.2% 至 1.0845，日元跌 0.2% 至 160.60）；WTI 原油涨 +1.1% 至 $82.51/桶，布伦特原油涨 +0.8% 至 $90.58/桶；现货黄金基本持平；比特币小幅震荡于 $47,661.72（-0.1%）。 ｜ 【今日核心增量催化】：",
-      "bdmScore": 41.6,
-      "bdmSummary": "较 12-07 40.8 微幅上修 +0.8 分，仍处于 40–45 弱震荡偏防御区间——英伟达四连跌后的空头回补与网安板块强势带来局部喘息，但 10Y 重返 5.01%、Teter 证词激化国会追责、Toll Brothers 暴跌与清淡量能决定了今日反弹尚不具备趋势反转基础）。",
-      "validationWindow": "至 2026-12-18",
-      "highlights": [
-        "【美股盘前 · 英伟达超卖反抽带动科技股修复，成交偏淡】：在连续四个交易日暴跌并蒸发逾 6,200 亿美元市值后，英伟达（Nvidia）盘前反弹 +2.4%（早盘涨超 2%），带动芯片 ETF 上涨 +2.0%。截至美东 06:42 AM，标普 500 期货涨 +0.4%（06:07 AM 报 7,247.75 / +0.2%），纳指 100 期货涨 +0.7%，道指期货基本持平；但整体交投清淡，花旗策略师指出尽管空头回补改善了三大指数仓位，标普 500、纳指 100 与罗素 2000 的整体持仓结构仍偏空。",
-        "【亚欧股市与跨资产联动】：韩国 KOSPI 大涨 +2.0%（5,328.41）领跑亚太；欧股 Stoxx 600 在科技股带动下涨 +0.3%（早盘报 656.31 / +0.2%）；MSCI 全球指数基本持平。避险需求回落令美债承压，迈向三日来首次下跌，10 年期美债收益率上行 2bp 重返 5.01%（德债 10Y 下行 1bp 至 3.21%，英债 10Y 持平 5.15%）；彭博美元现货指数涨 +0.2%（欧元跌 0.2% 至 1.0845，日元跌 0.2% 至 160.60）；WTI 原油涨 +1.1% 至 $82.51/桶，布伦特原油涨 +0.8% 至 $90.58/桶；现货黄金基本持平；比特币小幅震荡于 $47,661.72（-0.1%）。",
-        "【今日核心增量催化】：",
-        "英伟达国会证词出现内部裂痕 + 48 小时决战窗口临近：众议院外交与对华特设委员会 12-07 公开英伟达总法律顾问 Tim Teter（12-02 宣誓闭门问询）笔录——Teter 证实黄仁勋对公司信息拥有“惊人掌控力”，与黄仁勋前一日在国会面对质询时累计说出 260 次“不知道/不记得” 形成正面矛盾；此外，特斯拉与 SpaceX 合并计划因收购溢价谈崩而流产。市场正迎来决定年末方向的关键 48 小时：明日（12-09 周三）将同步迎来美联储 FOMC 议息决议、英伟达延期 10-Q 最终截止日，以及盘后博通（AVGO）与 Adobe（ADBE）重磅财报（分别检验定制 AI 算力需求与软件 AI 变现）；周四（12-10）紧接美国 11 月 CPI。",
-        "特朗普就联邦停摆极限施压 + 纽约市加税风暴：面对 12-11（周五）联邦政府临时拨款（CR）到期，民主党试图借预算案限制对伊朗军事行动与海上封锁拨款，特朗普公开威胁：若国会放任政府停摆，白宫将被迫从亚洲、欧洲（含乌克兰与北约）及非洲撤回/重新部署美军并削减援乌。地方财政端，Zohran Mamdani 呼吁对纽约市最高收入者及最盈利企业每年新增逾 80 亿美元税收（前一日纽约州长 Kathy Hochul 刚提议征税资助全民托育）。",
-        "结构性主线与财报警讯：网络安全板块成为科技股抛售潮中罕见避风港——Global X 网安 ETF（BUG）上周暴涨 18%、年内累涨 82%，Palo Alto Networks、CrowdStrike、Fortinet 跻身 2026 年纳指 100 涨幅前六；Anthropic 最新研究揭示 AI 智能体可破解部分现有数字加密数学难题，正在催生多年度抗量子加密升级周期。另一方面，高利率对实体经济与高杠杆投机的挤压同步显现：豪宅商 Toll Brothers 因 2027 财年交付指引不及预期盘前大跌 -9.8%，AT&T 跌 -2.6%（无线与光纤净增双双不及预期），英美烟草在伦敦跌 -4%；而华尔街正密集推出个股永续期货、KPI 二元期权与抗量子/太空杠杆 ETF，凸显资金短线博弈化与尾部脆弱性。"
-      ],
-      "bilingualEmail": [
-        {
-          "headingEn": "Headline & Preheader",
-          "headingZh": "邮件标题与导语",
-          "pairs": [
-            {
-              "en": "Cybersecurity Stocks Are a Rare Haven in Tech Selloff — Plus, building a new casino.",
-              "zh": "网络安全股成为科技股抛售潮中的罕见避风港——此外，华尔街正在打造一座新赌场。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Market Snapshot",
-          "headingZh": "盘前市场快照（截至美东 06:07 AM ET）",
-          "pairs": [
-            {
-              "en": "S&P 500 futures: 7,247.75 (+0.2%) | Stoxx Europe 600 Index: 656.31 (+0.2%) | Bitcoin: $47,661.72 (-0.1%) | US 10-year Treasury yield: 5.01% (+0.02) | Brent crude oil futures: $90.58 (+0.8%) | South Korea Kospi Index: 5,328.41 (+2.0%).",
-              "zh": "标普 500 期货：7,247.75（+0.2%）｜欧洲斯托克 600 指数：656.31（+0.2%）｜比特币：$47,661.72（-0.1%）｜美国 10 年期国债收益率：5.01%（+0.02）｜布伦特原油期货：$90.58（+0.8%）｜韩国 KOSPI 指数：5,328.41（+2.0%）。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Five things you need to know",
-          "headingZh": "今日必知五件事",
-          "pairs": [
-            {
-              "en": "Stocks rose as a rebound in Nvidia offered a reprieve for the AI trade. Treasuries declined.",
-              "zh": "随着英伟达反弹为人工智能交易带来喘息，股市走高；美国国债下跌。"
-            },
-            {
-              "en": "Elon Musk’s plan to merge Tesla and SpaceX foundered after the companies couldn’t agree on a takeover premium.",
-              "zh": "埃隆·马斯克合并特斯拉（Tesla）与 SpaceX 的计划因双方未能就收购溢价达成一致而搁浅。"
-            },
-            {
-              "en": "Nvidia’s top lawyer told lawmakers Jensen Huang has command over an “amazing” range of information, a day after the billionaire CEO said “I don’t know” or “I don’t recall” 260 times in response to questions.",
-              "zh": "英伟达首席法务官向国会议员表示，黄仁勋掌控着“惊人”范围的公司信息；而就在一天前，这位亿万富翁首席执行官在回答质询时累计说了 260 次“我不知道”或“我不记得”。"
-            },
-            {
-              "en": "Zohran Mamdani is calling for more than $8 billion a year in new taxes on New York City’s highest earners and most profitable companies, a day after Governor Kathy Hochul proposed levies to fund universal childcare.",
-              "zh": "Zohran Mamdani 呼吁对纽约市最高收入群体及最盈利企业每年征收逾 80 亿美元的新税；就在前一天，纽约州州长凯西·霍楚尔（Kathy Hochul）刚提议征税以资助全民托育计划。"
-            },
-            {
-              "en": "Donald Trump threatened to relocate US troops from Asia, Europe and Africa and curb aid for Ukraine if lawmakers let government funding lapse.",
-              "zh": "唐纳德·特朗普威胁称，如果国会议员放任联邦政府拨款到期停摆，他将把美军从亚洲、欧洲和非洲撤离重新部署，并削减对乌克兰的援助。"
-            }
-          ]
-        },
-        {
-          "headingEn": "New momentum favorites",
-          "headingZh": "市场新动量宠儿",
-          "pairs": [
-            {
-              "en": "With tech stocks broadly getting thumped over the past couple of months, one haven has emerged: cybersecurity companies.",
-              "zh": "在过去几个月科技股普遍遭受重创之际，一个避风港脱颖而出：网络安全公司。"
-            },
-            {
-              "en": "The Global X Cybersecurity ETF, ticker BUG, is up 82% this year including last week’s 18% gain. Among its top performers are shares of Palo Alto Networks, CrowdStrike and Fortinet, which are also among the top six gainers in the technology-heavy Nasdaq 100 Index for 2026.",
-              "zh": "Global X 网络安全 ETF（代码 BUG）今年迄今已大涨 82%，其中包括上周 18% 的涨幅。其领涨成分股包括派拓网络（Palo Alto Networks）、CrowdStrike 与飞塔（Fortinet），这三家公司同时跻身 2026 年以科技股为主的纳斯达克 100 指数涨幅前六名。"
-            },
-            {
-              "en": "“They’re kind of momentum stocks here,” said John Belton at Gabelli Funds.",
-              "zh": "Gabelli Funds 的 John Belton 表示：“它们在这里已经有点像动量股了。”"
-            },
-            {
-              "en": "A series of computer system hacks by AI agents and tools is raising concerns about the safety of the emerging technology, and the cybersecurity group stands out as a potential beneficiary from the chaos.",
-              "zh": "一系列由人工智能智能体及工具发动的计算机系统黑客攻击，正引发市场对这项新兴技术安全性的担忧，而网络安全板块则作为这场混乱中的潜在受益者脱颖而出。"
-            },
-            {
-              "en": "They’ve been on a tear since May, when key risks around AI agents were exposed. The latest leg of gains are coming as recent research from Anthropic raises the possibility that sensitive data is at risk because the math problems underpinning some digital encryption can be solved by AI agents.",
-              "zh": "自 5 月围绕人工智能智能体的关键风险暴露以来，网安股便一路高歌猛进。最新一轮上涨的催化剂是 Anthropic 近期发布的一项研究——该研究指出，由于支撑部分数字加密的数学难题可能被人工智能智能体破解，敏感数据正面临泄露风险。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iqJnq5677H9k/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博新闻配图：网络安全板块成为科技股抛售潮中的罕见避风港"
-              }
-            },
-            {
-              "en": "“The push toward quantum-resistant encryption is set to drive a multiyear cybersecurity upgrade cycle,” Bloomberg Intelligence analyst Rahul Chopra wrote in a research note. —Carmen Reinicke",
-              "zh": "彭博行业研究（Bloomberg Intelligence）分析师 Rahul Chopra 在研报中写道：“向抗量子加密迈进的趋势，势必将推动一场持续多年的网络安全升级周期。”——Carmen Reinicke 报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "On the move",
-          "headingZh": "盘前异动股",
-          "pairs": [
-            {
-              "en": "**Nvidia** gains 2.4% in premarket trading, rebounding after four days of losses that erased more than $620 billion in market value.",
-              "zh": "**英伟达（Nvidia）**盘前上涨 2.4%，在连续四个交易日下跌并蒸发逾 6,200 亿美元市值后迎来反弹。"
-            },
-            {
-              "en": "**AT&T** slips 2.6% after a key metric on new wireless subscribers came in below estimates and fiber additions also disappointed.",
-              "zh": "**AT&T** 下跌 2.6%，此前该公司一项新增无线用户的关键指标低于预期，且光纤用户净增同样令人失望。"
-            },
-            {
-              "en": "**Toll Brothers** falls 9.8% after the homebuilder forecast fewer deliveries in fiscal 2027 than analysts expected.",
-              "zh": "住宅建筑商 **托尔兄弟（Toll Brothers）**大跌 9.8%，此前该公司对 2027 财年的房屋交付量指引低于分析师预期。"
-            },
-            {
-              "en": "**BKV** surges 20% after the oil driller withdrew a proposed $475 million stock offering. The deal, to help finance an acquisition, helped trigger a 36% plunge in the shares Monday.",
-              "zh": "石油钻探商 **BKV** 飙升 20%，此前该公司撤回了一项拟议中的 4.75 亿美元股票增发计划；该增发原拟用于收购融资，并在周一引发了该股 36% 的暴跌。"
-            },
-            {
-              "en": "**British American Tobacco** drops 4% in London after the company said profit growth will remain at the low end of its target range.",
-              "zh": "**英美烟草（British American Tobacco）**在伦敦市场下跌 4%，此前该公司表示其利润增速将维持在目标区间的下限。"
-            },
-            {
-              "en": "**AutoZone** reports before the opening bell. **Synopsys** and **Lululemon Athletica** follow after the close. —Subrat Patnaik",
-              "zh": "**AutoZone** 将于盘前公布财报；**新思科技（Synopsys）**与 **Lululemon Athletica** 将于盘后紧随其后发布业绩。——Subrat Patnaik 报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "‘Legalized gambling’",
-          "headingZh": "“合法化的赌博”",
-          "pairs": [
-            {
-              "en": "Wall Street is building an increasingly elaborate market for short-term bets on some of the most volatile assets in finance.",
-              "zh": "华尔街正在围绕金融领域部分波动最剧烈的资产，打造一个愈发精密的短线押注市场。"
-            },
-            {
-              "en": "A few examples:",
-              "zh": "以下为几个典型案例："
-            },
-            {
-              "en": "Fund issuer Tradr ETFs last week rolled out **fresh leveraged ETFs**, including products designed to amplify the daily price swings of stocks in quantum computing and space exploration.",
-              "zh": "基金发行商 Tradr ETFs 上周推出了**全新杠杆 ETF**，其中包括旨在放大量子计算与太空探索概念股单日价格波动的产品。"
-            },
-            {
-              "en": "Days earlier, Cboe Global Markets launched so-called **KPI binary options** tied to corporate performance measures such as earnings or sales at individual business units, rather than stock prices.",
-              "zh": "就在几天前，芝加哥期权交易所全球市场（Cboe Global Markets）推出了所谓的**关键绩效指标（KPI）二元期权**，其挂钩标的并非股价，而是企业盈利或单一业务部门销售额等经营指标。"
-            },
-            {
-              "en": "Meanwhile, traditional and upstart exchanges are looking to launch a fresh suite of **perpetual futures**, a type of derivative popularized by crypto traders, tied to individual stocks.",
-              "zh": "与此同时，传统交易所与新兴交易平台均在筹划推出一批挂钩个股的**永续期货**——这是一种最初由加密货币交易员带火的衍生品。"
-            },
-            {
-              "en": "At least three ETF issuers are capitalizing on the crypto scare to launch **funds focused on post-quantum cryptography**.",
-              "zh": "至少有三家 ETF 发行商正借加密货币恐慌潮之机，推出**聚焦后量子密码学的主题基金**。"
-            },
-            {
-              "en": "As upstart prediction market and crypto firms rush to get a share of stock and commodity trading, traditional financial firms are defending their positions with new products. Exchanges have rolled out event contracts while ETF issuers such as Volatility Shares are lining up to offer funds on sports betting.",
-              "zh": "随着新兴预测市场和加密货币公司争相抢夺股票与大宗商品交易份额，传统金融机构正通过推出新产品捍卫自身阵地。各大交易所纷纷上线事件合约，而 Volatility Shares 等 ETF 发行商则排队申报与体育博彩挂钩的基金产品。"
-            },
-            {
-              "en": "Some of the assets generate little or no income today, with their valuations resting on expectations of technological breakthroughs or future riches. The vulnerability of such trades has been on display in recent days, from Bitcoin’s plunge to the renewed selloff in tech shares.",
-              "zh": "其中部分资产目前几乎不产生或完全不产生现金流，其估值完全建立在对技术突破或未来暴富的预期之上。此类交易的脆弱性近几日暴露无遗——从比特币暴跌到科技股再度遭遇抛售皆是明证。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iZK2O_dbGyjg/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博新闻配图：华尔街密集推出高杠杆衍生品与短线投机工具"
-              }
-            },
-            {
-              "en": "“Legalized gambling is very appealing to the crowd so long as people believe they can make money in the casino,” said Peter Atwater of advisory firm Financial Insyghts. “The question is, at what point do they realize that the house always wins?” —Lu Wang",
-              "zh": "咨询机构 Financial Insyghts 的 Peter Atwater 表示：“只要人们相信自己能在赌场里赚到钱，合法化的赌博对大众就极具吸引力。问题在于，他们究竟会在何时意识到庄家永远是赢家？”——Lu Wang 报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "One number to start your day",
-          "headingZh": "今日开盘核心数字",
-          "pairs": [
-            {
-              "en": "**$24 billion** — The unrealized losses that Michael Saylor’s Strategy is sitting on from its Bitcoin investments. The company paid an average of $75,409 per Bitcoin, which is trading below $48,000.",
-              "zh": "**240 亿美元**——迈克尔·塞勒（Michael Saylor）旗下 Strategy 公司在比特币投资上背负的账面浮亏。该公司购入比特币的平均成本为每枚 75,409 美元，而目前比特币交易价格已跌破 48,000 美元。"
-            }
-          ]
-        },
-        {
-          "headingEn": "What else we’re reading",
-          "headingZh": "延伸阅读",
-          "pairs": [
-            {
-              "en": "AI Shakes the Technology That Protects the World’s Secrets",
-              "zh": "人工智能撼动守护全球机密的加密技术"
-            },
-            {
-              "en": "Japan’s Repatriation Trade Was Taking Off. Then Came the Fed",
-              "zh": "日本资金回流交易原本蓄势待发，直到美联储出手打乱节奏"
-            },
-            {
-              "en": "Anthropic Makes Lab Firm Tecan a Top Stock on AI Drug Bets",
-              "zh": "Anthropic 合作协议助推实验室设备商 Tecan 成为 AI 制药押注领涨股"
-            },
-            {
-              "en": "Wall Street’s Longer Trading Hours Show Early Promise in Asia",
-              "zh": "华尔街延长交易时段在亚洲市场展现早期潜力"
-            },
-            {
-              "en": "French Debt Has Lost More Than Any Other Major Bond Market",
-              "zh": "法国国债跌幅居全球主要债券市场之首"
-            }
-          ]
-        }
-      ],
-      "schelling": [
-        {
-          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
-          "text": ""
-        },
-        {
-          "label": "特朗普“若政府停摆就从亚欧非撤军并断供乌克兰”的社交媒体极限施压",
-          "text": "属于典型的边缘博弈（Brinkmanship）筹码抬价，旨在逼迫国会民主党在 12-11 临时拨款案（CR）中放弃“限制伊朗战事拨款”的附加条款，而非实际国防部署指令；历史上此类撤军威慑极难在停摆瞬间落地，但会阶段性扰动地缘与防务风险溢价。"
-        },
-        {
-          "label": "纽约市长 Zohran Mamdani 提出每年逾 80 亿美元富人与企业加税呼吁",
-          "text": "属于地方选举与议会博弈的政治表态，距纽约州立法通过尚有漫长议会与商界博弈流程，短期对标普 500 整体盈利影响有限。"
-        },
-        {
-          "label": "英伟达四连跌后的盘前 +2.4% 反抽与华尔街新型“合法赌博”衍生品热潮",
-          "text": "花旗持仓数据与清淡成交量表明，今日科技股反弹主要来自空头回补而非长线机构重新加仓；交易所与 ETF 发行商竞相上线 KPI 二元期权、个股永续期货与双倍杠杆量子/太空 ETF，本质是争夺散户赌性流量，无法替代真实盈利支撑。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 不可逆监管/法律证据与实体景气硬指标）",
-          "text": ""
-        },
-        {
-          "label": "英伟达总法务 Tim Teter 7 小时宣誓证词笔录公开，正面反驳黄仁勋 260 次“不记得”",
-          "text": "宣誓笔录具有伪证罪法律约束力，已为国会两党升级出口合规追责（涉及 H200 对华谈判与新加坡云商 Megaspeed 黑名单时间线）提供硬弹药；明日（12-09）10-Q 最终死线与周四（12-10）黄仁勋机密听证的风险并未因今日盘前反弹而解除。"
-        },
-        {
-          "label": "网安 ETF（BUG）年内 +82%（单周 +18%）+ Anthropic 加密破解风险研究落地",
-          "text": "不同于纯题材炒作，AI 智能体引发的系统入侵与加密破解威胁已迫使企业 IT 预算刚性向网络安全与后量子加密倾斜，形成真金白银的多年度资本开支转移。"
-        },
-        {
-          "label": "Toll Brothers 2027 交付指引不及预期暴跌 -9.8% + AT&T 无线/光纤双失手（-2.6%）+ 10Y 重回 5.01%",
-          "text": "利率维持 5% 高位对美国地产交付与消费通信需求的滞后反噬正在财报指引端坐实，这正是明天 FOMC 与周四 CPI 之间最核心的宏观矛盾。"
-        },
-        {
-          "label": "特斯拉与 SpaceX 合并计划因收购溢价谈崩正式搁浅",
-          "text": "证明在融资成本高企与估值分歧扩大的环境下，即便马斯克系核心资产也无法靠叙事强行撮合高溢价资本运作。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "在未来 48 小时（12-09 FOMC + NVDA 10-Q + AVGO/ADBE 财报 → 12-10 CPI → 12-11 CR 截止日）连环靴子落地前，市场收敛于“低量超卖技术修复 + 抱团网安刚需确定性，但拒绝在 5.01% 美债收益率与合规迷雾下大举追高”的脆弱观望均衡。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 美联储鹰派加息 + 英伟达合规/财报与停摆冲击引爆二次深杀 ｜ 50 = 超卖技术反弹与宏观/治理硬约束拉锯震荡 ｜ 100 = 沃什鸽派转向 + AI 业绩证伪担忧出清带动全面反转",
-        "rows": [
-          {
-            "actor": "美联储与美债利率定价阵营（12-09 FOMC + 10Y 5.01% + 12-10 CPI）",
-            "stance": "34",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "明日加息 25bp 几成定局，10Y 重返 5.01%（+2bp）、美元涨 0.2% 压制估值；但 12-04 非农转负与地产指引走弱限制沃什 2027 无限鹰派空间"
-          },
-          {
-            "actor": "华盛顿国会芯片追责与白宫停摆博弈阵营（Teter 证词 + 特朗普撤军施压 CR）",
-            "stance": "22",
-            "influence": "4",
-            "salience": "5",
-            "weight": "20",
-            "notes": "Tim Teter 宣誓证词打脸黄仁勋 260 次“不记得”，强化国会出口合规追责；特朗普以撤军威慑反制民主党 CR 伊朗条款，抬升 12-11 停摆博弈温度"
-          },
-          {
-            "actor": "机构观望与空头回补阵营（花旗净偏空 + 成交清淡 + Toll/AT&T 承压）",
-            "stance": "44",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "花旗证实三大指数仓位虽现回补但仍偏空、新资金拒在 48 小时决战前入场；Toll Brothers 跌 9.8%、AT&T 跌 2.6% 验证 5% 利率对实体盈利的侵蚀"
-          },
-          {
-            "actor": "AI 算力超卖反抽与亚欧科技联动阵营（NVDA +2.4% + KOSPI +2.0% + AVGO/ADBE）",
-            "stance": "64",
-            "influence": "4",
-            "salience": "3",
-            "weight": "12",
-            "notes": "英伟达四日蒸发 $6,200 亿后技术修复 +2.4%，带动纳指期货 +0.7%、芯片 ETF +2% 与韩国 KOSPI +2.0%；但持续性完全系于明日 10-Q 与 AVGO/ADBE 财报"
-          },
-          {
-            "actor": "网安/后量子避险动量与短线衍生品阵营（BUG +82% + 永续期货/二元期权）",
-            "stance": "72",
-            "influence": "3",
-            "salience": "3",
-            "weight": "9",
-            "notes": "AI 破解加密风险驱动多年度网安升级周期（BUG 上周 +18%，PANW/CRWD/FTNT 领涨纳指）；新型高杠杆衍生品吸引短线资金，但也放大后续反转波动"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "国际与商业牌桌（48 小时基本面压力测试 vs. AI 内部资金再分配）",
-          "text": "商业牌桌正站在 2026 年底最密集的真伪检验路口。过去四天英伟达市值蒸发逾 6,200 亿美元后，亚欧科技股（KOSPI +2.0%、欧股科技领涨）与芯片 ETF 出现自然的超卖修复，但正如 Janus Henderson 基金经理所指出的，核心问题在于“盈利增速与需求在 5% 利率下是否可持续”——明天盘后博通（AVGO）的定制 AI 芯片订单与 Adobe（ADBE）的 AI 软件变现，将直接裁决市场资金是重回核心 AI 算力/软件，还是继续单边拥抱网络安全（BUG）这一“从 AI 混乱中确定性受益”的避风港。同时，美债 10Y 重返 5.01% 已开始在豪宅商（Toll Brothers -9.8%）和电信运营商（AT&T -2.6%）的指引中显露杀伤力。"
-        },
-        {
-          "label": "国内政治牌桌（CR 停摆倒计时 72 小时 + 国会芯片调查升级）",
-          "text": "华盛顿国内政治牌桌的 Win-Set 今日进一步收紧。财政拨款端，距离 12-11 政府停摆仅剩 3 天，民主党坚持借 CR 限制对伊朗军事行动与海上封锁授权，特朗普则祭出“停摆即从亚欧非撤军并削减援乌”的极限施压；尽管大概率仍会在最后一刻以短期 CR 拖延至 2027 年初（3–4 月）收场，但僵局本身足以在周五前压制机构加仓意愿。芯片监管端，Tim Teter 宣誓笔录曝光令黄仁勋的国会辩护防线出现重大缺口，两党在“严查出口合规与高层问责”上的政治共识高度一致，短线难以释放豁免信号。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日盘前纳指期货 +0.7% 与英伟达 +2.4% 属于“四日急跌后的低量空头回补”，绝非利空出尽。真正的方向性 Win-Set 开启必须等待 12-09（FOMC 决议 + NVDA 10-Q + AVGO/ADBE 财报）→ 12-10（美国 11 月 CPI + TSM 11 月营收 + 黄仁勋机密听证）→ 12-11（美国联邦政府 CR 最终表决） 三日连环靴子全部落地。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史统计表明，当领涨科技龙头在连续四日急跌后于重大央行决议前 24 小时出现低量空头回补、同时伴随国会监管证词升级与联邦政府停摆倒计时，美股在随后 1–2 周内呈现“事件落地后宽幅分化拉锯（防御与结构性主线跑赢大盘）”的历史基准概率约为 50%–55%；因财报/通胀/合规任一环节爆雷引发二次破位下杀的概率约 30%–35%；央行鸽派定调叠加重磅科技财报全面超预期触发空头回补大反转的概率约 15%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 52,
-            "headline": "48 小时决战喜忧参半，大盘维持宽幅结构分化震荡",
-            "detail": "12-09 沃什加息 25bp 但释放审慎分歧信号，12-10 CPI 贴近 ~3.7% 预期，12-11 国会压线通过短期 CR 延至 2027 年初；英伟达 10-Q 按期落地但国会追责持续，AVGO/ADBE 业绩分化，10Y 维持 4.90%–5.10% 区间，网络安全与高质量现金流标的继续跑赢高杠杆题材。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 34,
-            "headline": "治理/通胀/停摆三重共振砸盘，高杠杆衍生品放大踩踏",
-            "detail": "若英伟达 10-Q 延期/出现重述或 Teter 证词触发司法升级，或 12-09 AVGO/ADBE 指引失手、12-10 CPI ≥3.9%、12-11 联邦停摆兑现，10Y 将冲破 5.15%，引发当前净偏空仓位与散户高杠杆衍生品（永续期货/杠杆 ETF）的连锁去杠杆下杀。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 14,
-            "headline": "FOMC 确认加息周期见顶 + 财报与 CPI 双重惊喜，触发大规模空头回补",
-            "detail": "若沃什明确暗示本轮加息见顶、11 月 CPI 回落至 ≤3.5%、博通定制芯片与台积电 11 月营收强势证伪需求降温，配合 12-11 CR 顺利通关，10Y 回落至 4.90% 下方，花旗监测的偏空机构仓位将转为年末轧空反弹燃料。"
           }
         ]
       },
