@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-28 21:15:23",
+  "generatedAtBjt": "2026-12-28 21:20:25",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -24,7 +24,27 @@ window.BRASSIVO_FUTURES_DATA = {
       "consecLosses": 0
     }
   },
-  "positions": [],
+  "positions": [
+    {
+      "trade_id": "20261228-MCL-01",
+      "date_bjt": "2026-12-28",
+      "instrument": "crude_oil",
+      "contract": "MCLG7",
+      "direction": "long",
+      "bdm_score": "46.4",
+      "entry_time_bjt": "2026-12-28 21:20:05",
+      "entry_price": 80.98,
+      "stop_price": 80.69,
+      "target_price": 81.56,
+      "contracts": 10,
+      "initial_contracts": 10,
+      "initial_risk_local": 290.0,
+      "initial_risk_pts": 0.29,
+      "max_r": 0.483,
+      "partial_done": false,
+      "notes": "auto_s10 Δ=+3.0 BDM=46.4 EMA20=81.0506 VWAP=80.9830 ATR=0.3602"
+    }
+  ],
   "workingOrders": [
     {
       "order_id": "20261228-MNQ-07",
@@ -41,27 +61,11 @@ window.BRASSIVO_FUTURES_DATA = {
       "initial_risk_local": 445.0,
       "initial_risk_pts": 44.5,
       "notes": "auto_s10 Δ=-10.5 BDM=39.7 EMA20=28014.2304 VWAP=28050.7524 ATR=55.5342"
-    },
-    {
-      "order_id": "20261228-MCL-01",
-      "date_bjt": "2026-12-28",
-      "created_at": "2026-12-28 21:15:18",
-      "instrument": "crude_oil",
-      "contract": "MCLG7",
-      "direction": "long",
-      "bdm_score": "46.4",
-      "price": 80.98,
-      "stop_price": 80.69,
-      "target_price": 81.56,
-      "contracts": 10,
-      "initial_risk_local": 290.0,
-      "initial_risk_pts": 0.29,
-      "notes": "auto_s10 Δ=+3.0 BDM=46.4 EMA20=81.0506 VWAP=80.9830 ATR=0.3602"
     }
   ],
   "signals": {
     "updatedAt": "2026-12-28 20:34 CST",
-    "fetchedAtBjt": "2026-12-28 21:15:23",
+    "fetchedAtBjt": "2026-12-28 21:20:25",
     "cards": [
       {
         "instrument": "hs300_if",
