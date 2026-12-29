@@ -1,7 +1,321 @@
 window.BRASSIVO_INTEREST_ANALYSIS = {
-  "updatedAt": "2026-12-29 07:38 CST",
+  "updatedAt": "2026-12-29 20:13 CST",
   "latestDate": "2026-12-29",
   "entries": [
+    {
+      "id": "2026-12-29-markets_daily",
+      "date": "2026-12-29",
+      "edition": "markets_daily",
+      "editionLabel": "Markets Daily",
+      "scheduleLabel": "工作日 20:10 CST",
+      "title": "2026-12-29 彭博 Markets Daily 二合一晚报 · 利益分析 2.0",
+      "source": "",
+      "snapshot": "",
+      "bdmScore": 35.7,
+      "bdmSummary": "偏空/鹰派压制区间，较 2026-12-28 晚报 38.7 回落 −3.0 分｜压制/减分项：① 美 10Y 收益率单日飙升 +7 bps 突破 5.09%–5.10% 带动德债 3.32% 与英债 5.11% 齐涨，且 $4.6 万亿美市政债创 1981 年以来最差 12 月并遭 $40 亿赎回，利率压制显著恶化；② 中东局势推升 WTI 原油至 $80.34/桶（+0.6%），强化美联储 1 月及 2027 年连续加息预期；③ 美东北部至北卡风暴致超 70 万户断电，叠加沙特瓦利德王子减持花旗、Meta 等 $20 亿股票，加剧年末薄流动性下美股盘前承压（纳指期货 -0.3%、标普期货 -0.2%）｜上行/托底加分项：① 五角大楼将长鑫存储（CXMT）移出涉军黑名单，叠加中美半年贸易休战底盘，明显缓和 S.6088 芯片法案放行引发的全面贸易战恐慌；② 市场实质性淡化美军空袭古巴的尾部外溢，日经 225 逆势大涨 +1.3%、铜期货 +0.7%、美元微跌 -0.1%）。",
+      "validationWindow": "2026-12-29 至 2027-01-05",
+      "highlights": [],
+      "bilingualEmail": [
+        {
+          "headingEn": "Source 1 · Markets Daily — Market Snapshot",
+          "headingZh": "源一 · 彭博 Markets Daily · 盘前市场快照",
+          "pairs": [
+            {
+              "en": "Global Warming Has Lombard Odier Urging Clients to Look at Water. Plus, a very bad December for munis. ([Read in browser](https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water))",
+              "zh": "全球变暖促使瑞士隆奥（Lombard Odier）敦促客户关注水资源投资机会。此外，美国市政债正经历极为惨淡的 12 月。（[浏览器阅读原文](https://www.bloomberg.com/news/newsletters/2026-12-29/global-warming-has-lombard-odier-urging-clients-to-look-at-water)）"
+            },
+            {
+              "en": "[Nasdaq 100 futures](https://www.bloomberg.com/quote/NQ1:IND): 28,092.75 (-0.3%) | [Stoxx Europe 600 Index](https://www.bloomberg.com/quote/SXXP:IND): 661.51 (-0.0%) | [Spot gold](https://www.bloomberg.com/quote/XAUUSD:CUR): $3,591.08 (-0.1%) | [Dollar-yen](https://www.bloomberg.com/quote/USDJPY:CUR): ¥162.72 (-0.0%) | [US 10-year Treasury yield](https://www.bloomberg.com/quote/GT10:GOV): 5.09% (+0.07) | [Copper futures](https://www.bloomberg.com/quote/HG1:COM): $549.40 (+0.7%) | [Nikkei 225](https://www.bloomberg.com/quote/NKY:IND): 60,755.81 (+1.3%). Market data as of 06:20 AM ET. Data is subject to provider delays.",
+              "zh": "[纳斯达克 100 期货](https://www.bloomberg.com/quote/NQ1:IND)：28,092.75（-0.3%）｜[欧洲斯托克 600 指数](https://www.bloomberg.com/quote/SXXP:IND)：661.51（-0.0%）｜[现货黄金](https://www.bloomberg.com/quote/XAUUSD:CUR)：$3,591.08（-0.1%）｜[美元兑日元](https://www.bloomberg.com/quote/USDJPY:CUR)：¥162.72（-0.0%）｜[美国 10 年期国债收益率](https://www.bloomberg.com/quote/GT10:GOV)：5.09%（+0.07）｜[铜期货](https://www.bloomberg.com/quote/HG1:COM)：$549.40（+0.7%）｜[日经 225 指数](https://www.bloomberg.com/quote/NKY:IND)：60,755.81（+1.3%）。行情截至美东时间早 06:20，数据可能存在供应商延迟。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Five things you need to know",
+          "headingZh": "源一 · 彭博 Markets Daily · 今日必知五件事",
+          "pairs": [
+            {
+              "en": "For now, investors are looking past the geopolitical risks of the [first direct US strike on Cuba](https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps) since the 1961 Bay of Pigs invasion. US equity futures fluctuated and [Treasuries fell](https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates).",
+              "zh": "目前，投资者正淡化自 1961 年猪湾事件以来[美军首次直接空袭古巴](https://www.bloomberg.com/news/articles/2026-12-28/trump-bets-on-cuba-strike-as-questions-swirl-about-next-steps)所带来的地缘政治风险。美股期货窄幅震荡，[美国国债价格下挫](https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates)。"
+            },
+            {
+              "en": "Cuban President Miguel Díaz-Canel [accused](https://www.bloomberg.com/news/articles/2026-12-28/cuban-president-denies-us-talks-warns-of-being-dragged-into-war) Washington politicians of trying to drag their reluctant nation into a war that will lead to a “large loss of life.”",
+              "zh": "古巴总统米格尔·迪亚斯-卡内尔[指责](https://www.bloomberg.com/news/articles/2026-12-28/cuban-president-denies-us-talks-warns-of-being-dragged-into-war)华盛顿政客试图将不情愿的美国民众拖入一场将导致“重大生命损失”的战争。"
+            },
+            {
+              "en": "The Pentagon has removed [Chinese memory firm CXMT](https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist) from a blacklist of companies accused of aiding the nation’s military.",
+              "zh": "美国五角大楼已将[中国存储芯片核心企业长鑫存储（CXMT）](https://www.bloomberg.com/news/articles/2026-12-29/us-removes-chinese-memory-linchpin-cxmt-from-pentagon-blacklist)移出被指协助中国军方的企业黑名单。"
+            },
+            {
+              "en": "More than 700,000 homes and businesses lost power from Maine to North Carolina in the wake of a [sprawling winter storm](https://www.bloomberg.com/news/articles/2026-12-28/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights) that packed destructive winds and flooding rains.",
+              "zh": "一场伴随破坏性大风和暴雨洪涝的[大范围冬季风暴](https://www.bloomberg.com/news/articles/2026-12-28/storm-set-to-batter-us-northeast-canceling-hundreds-of-flights)过后，从缅因州到北卡罗来纳州共有超过 70 万户家庭和企业断电。"
+            },
+            {
+              "en": "Saudi Prince Alwaleed bin Talal’s firm [sold part of its stakes](https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks) in more than ten of its international investments, including Citigroup and Meta Platforms, for about $2 billion.",
+              "zh": "沙特王子瓦利德·本·塔拉勒旗下公司[出售了其持有的十余项国际投资的部分股份](https://www.bloomberg.com/news/articles/2026-12-29/saudi-prince-alwaleed-s-firm-sells-2-billion-of-global-stocks)（包括花旗集团与 Meta Platforms），合计套现约 20 亿美元。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Seek the water",
+          "headingZh": "源一 · 彭博 Markets Daily · 寻找水资源投资机会",
+          "pairs": [
+            {
+              "en": "In a world of ever-rising temperatures, seek out investments that will benefit from water scarcity.",
+              "zh": "在全球气温不断攀升的世界里，去寻找能够从水资源短缺中受益的投资标的。"
+            },
+            {
+              "en": "That’s [Lombard Odier’s advice to wealthy clients](https://www.bloomberg.com/news/articles/2026-12-29/lombard-odier-urges-clients-to-look-closer-at-water-loss-risk), noting that markets for water treatment, recycling, monitoring, leak detection, storage and distribution infrastructure are poised to do well in a hotter climate.",
+              "zh": "这是[瑞士隆奥（Lombard Odier）向富裕客户给出的建议](https://www.bloomberg.com/news/articles/2026-12-29/lombard-odier-urges-clients-to-look-closer-at-water-loss-risk)，该行指出，在更炎热的气候下，水处理、循环利用、监测、漏损检测以及储水与输配水基础设施市场有望表现出色。"
+            },
+            {
+              "en": "Water is “one of the most strategic and underappreciated economic inputs with implications for farming, industry, mining, energy generation and logistics,” said Sophie Chardon, head of sustainable investments at Lombard Odier’s private banking division.",
+              "zh": "瑞士隆奥私人银行部可持续投资主管索菲·沙尔东（Sophie Chardon）表示，水资源是“最具战略意义却最被低估的经济投入要素之一，对农业、工业、采矿、发电及物流均有深远影响”。"
+            },
+            {
+              "en": "One potential beneficiary as the need to finance adaptation to extreme heat increases: renewable energy, which in a twist of irony underperformed badly in 2026. Instead of getting a boost from the vast AI data center buildout, clean tech [got dragged down](https://www.bloomberg.com/news/articles/2026-12-06/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration) by the faltering AI trade.",
+              "zh": "随着为适应极端高温提供融资的需求上升，一个潜在受益领域是可再生能源——颇具讽刺意味的是，该板块在 2026 年表现极为低迷。清洁科技不仅未能从庞大的 AI 数据中心建设潮中获得提振，反而被摇摇欲坠的 AI 交易[拖累下挫](https://www.bloomberg.com/news/articles/2026-12-06/clean-tech-bets-backfire-as-investors-navigate-ai-recalibration)。"
+            },
+            {
+              "en": "Managers at Deutsche Bank, Mirova and Ninety One say the selloff has gone too far, leaving valuations attractive. “There is, if you look selectively, a lot of value in this space now,” said Deirdre Cooper, head of sustainable equity at Ninety One.",
+              "zh": "德意志银行、Mirova 和 Ninety One 的基金经理表示，这轮抛售已经过度，令板块估值颇具吸引力。Ninety One 可持续股票主管迪尔德丽·库珀（Deirdre Cooper）称：“如果你精选个股，这个领域现在存在大量价值机会。”",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i6mhE5mkcDY4/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博图表：清洁科技随 AI 交易回调及水资源气候适配投资背景"
+              }
+            },
+            {
+              "en": "In addition to renewable energy, AI infrastructure will drive demand for technologies that address water scarcity. An analysis by Bloomberg Intelligence suggests that 40% of current and planned data-center capacity is located in areas expected to see high or extremely high water stress by 2030.",
+              "zh": "除可再生能源外，AI 基础设施也将拉动应对水资源短缺相关技术的需求。彭博行业研究（Bloomberg Intelligence）的分析显示，目前已有及规划中的数据中心产能中，有 40% 位于预计到 2030 年将面临高度或极高度水资源压力的地区。"
+            },
+            {
+              "en": "Sustainability-focused investors manage about $17 trillion in assets by some estimates. As the emphasis shifts from containing global warming to addressing its fallout, it’s not a stretch to imagine some of that money flowing into water. — [Alastair Marsh](https://www.bloomberg.com/authors/AQvVwWuhxcQ/alastair-marsh) and [Coco Liu](https://www.bloomberg.com/authors/AU-LNn94_HY/coco-liu)",
+              "zh": "据部分估算，聚焦可持续投资的机构管理着约 17 万亿美元资产。随着重心从遏制全球变暖转向应对其引发的后果，不难想象其中一部分资金将流入水资源赛道。—— [Alastair Marsh](https://www.bloomberg.com/authors/AQvVwWuhxcQ/alastair-marsh)、[Coco Liu](https://www.bloomberg.com/authors/AU-LNn94_HY/coco-liu)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Munis’ dismal December",
+          "headingZh": "源一 · 彭博 Markets Daily · 美国市政债惨淡的 12 月",
+          "pairs": [
+            {
+              "en": "The year ended on a [decidedly dour note](https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash) for the $4.6 trillion US municipal bond market. A Bloomberg muni index fell 2.2% this month, the worst December return since 1981 as investors sell securities that lost value to offset capital gains in other holdings.",
+              "zh": "对规模 4.6 万亿美元的美国市政债券市场而言，今年收官显得[格外阴郁](https://www.bloomberg.com/news/articles/2026-12-28/worst-december-since-1981-hits-munis-as-investors-yank-cash)。由于投资者抛售亏损证券以抵消其他持仓的资本利得（税损收割），一项彭博市政债指数本月下跌 2.2%，创下 1981 年以来最差 12 月回报。"
+            },
+            {
+              "en": "Compounding the pressure on the municipal market is the record pace of issuance and the Federal Reserve, whose monetary tightening has weighed on broader bond markets. Investors have pulled about $4 billion from municipal bond funds this month, according to LSEG Lipper Global Fund Flows.",
+              "zh": "加剧市政债市场压力的还包括创纪录的发行节奏以及美联储——其货币紧缩政策持续施压整体债市。据 LSEG Lipper 全球基金流向数据显示，投资者本月已从市政债基金撤出约 40 亿美元。"
+            },
+            {
+              "en": "It marks an unusual, if not unheard of, end to the year. Tax-exempt securities typically outperform in December, according to Barclays. This year, the bank says, the market is following a trajectory similar to 2018, when the Fed maintained a hawkish stance that month before pivoting.",
+              "zh": "这标志着一个罕见（即便并非史无前例）的年末收官。巴克莱指出，免税市政债通常在 12 月跑赢大市。该行表示，今年市场的运行轨迹与 2018 年相似——当年 12 月美联储在转向之前同样维持了鹰派立场。",
+              "img": {
+                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/i_CYE32vNvhw/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
+                "caption": "彭博图表：美国市政债 12 月回报创 1981 年以来最差与基金资金外流"
+              }
+            },
+            {
+              "en": "Munis rallied in 2019, and Barclays sees a chance of a repeat. The 4.57% yield on municipal bonds is equivalent to a 7.7% yield on taxable bonds for those in the highest tax bracket. — [Martin Z. Braun](https://www.bloomberg.com/authors/AGEZcu8jnQA/martin-z-braun)",
+              "zh": "市政债随后在 2019 年迎来反弹，巴克莱认为历史有机会重演。对于处于最高税率档位的投资者而言，当前市政债 4.57% 的免税收益率相当于应税债券 7.7% 的收益率。—— [Martin Z. Braun](https://www.bloomberg.com/authors/AGEZcu8jnQA/martin-z-braun)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — Word from Wall Street",
+          "headingZh": "源一 · 彭博 Markets Daily · 华尔街之声",
+          "pairs": [
+            {
+              "en": "“He was a collector, and collectors generally don’t sell unless there’s a change of circumstance.” — David Samson, Former president of the Miami Marlins baseball team, on why Mark Walter, who has built perhaps the world’s most valuable collection of sports teams, [has switched to selling](https://www.bloomberg.com/news/features/2026-12-29/inside-the-rapid-fracturing-of-dodgers-owner-mark-walter-s-sports-empire) his prized assets.",
+              "zh": "“他曾是个收藏家，而收藏家通常不会出手变卖，除非局势发生了变化。”——迈阿密马林鱼棒球队前总裁大卫·萨姆森（David Samson），谈及一手打造了或许是全球最具价值体育球队帝国的马克·沃尔特（Mark Walter）为何[转而出售](https://www.bloomberg.com/news/features/2026-12-29/inside-the-rapid-fracturing-of-dodgers-owner-mark-walter-s-sports-empire)其珍视的资产。"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 1 · Markets Daily — What else we’re reading",
+          "headingZh": "源一 · 彭博 Markets Daily · 延伸阅读",
+          "pairs": [
+            {
+              "en": "[Strategists Downplay Yen Intervention Risk Despite Weakness](https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness)",
+              "zh": "[尽管日元走弱，策略师仍淡化汇市干预风险](https://www.bloomberg.com/news/articles/2026-12-29/strategists-downplay-intervention-threat-despite-yen-weakness)"
+            },
+            {
+              "en": "[BYD’s Europe Expansion Tests Its In-House EV Playbook](https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test)",
+              "zh": "[比亚迪欧洲扩张考验其垂直整合电动车打法](https://www.bloomberg.com/news/articles/2026-12-28/byd-s-europe-expansion-puts-its-in-house-ev-playbook-to-the-test)"
+            },
+            {
+              "en": "[China Property Tycoon’s Tax Bill Is Worth More Than Her Firm](https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company)",
+              "zh": "[中国地产大亨面临的税单金额超过其公司市值](https://www.bloomberg.com/news/articles/2026-12-29/china-property-tycoon-s-tax-bill-is-worth-more-than-her-company)"
+            },
+            {
+              "en": "[War and Rates: Hindsight’s Biggest Trades in 2026](https://www.bloomberg.com/opinion/newsletters/2026-12-29/war-and-rates-hindsight-s-biggest-trades-in-2026)",
+              "zh": "[战争与利率：事后回顾 2026 年最重磅的几笔交易](https://www.bloomberg.com/opinion/newsletters/2026-12-29/war-and-rates-hindsight-s-biggest-trades-in-2026)"
+            },
+            {
+              "en": "[US’s Cuba Strike Tests Bloc Forged by Carney, Lula, Sheinbaum](https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum)",
+              "zh": "[美国空袭古巴考验卡尼、卢拉与辛鲍姆结成的阵营](https://www.bloomberg.com/news/articles/2026-12-29/trump-s-cuba-strike-tests-bloc-forged-by-carney-lula-sheinbaum)"
+            }
+          ]
+        },
+        {
+          "headingEn": "Source 2 · Markets Wrap — Treasuries Fall, Stocks Waver as Crude Oil Rises",
+          "headingZh": "源二 · 官网美股盘前复盘 · 油价走高拖累美债下挫、美股期指震荡",
+          "pairs": [
+            {
+              "en": "[Treasuries Fall, Stocks Waver as Crude Oil Rises: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates) — US equity futures slipped and Treasuries yields rose as investors assessed the impact of US chip-export restrictions and elevated crude oil prices on global markets.",
+              "zh": "[油价走高拖累美债下挫、美股期指震荡：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-28/stock-market-today-dow-s-p-live-updates)——随着投资者评估美国芯片出口限制及高企的原油价格对全球市场的影响，美股期货走低，美国国债收益率攀升。"
+            },
+            {
+              "en": "The 10-year Treasury yield climbed seven basis points to 5.1% and an index of the dollar edged lower, suggesting the haven bid that followed the US strike on Cuba is waning. S&P 500 futures dipped 0.2%, while those on the Nasdaq 100 were down 0.3%, with technology megacaps giving up early gains.",
+              "zh": "美国 10 年期国债收益率攀升 7 个基点至 5.1%，美元指数小幅走低，表明美国空袭古巴后涌现的避险买盘正在消退。标普 500 期货微跌 0.2%，纳斯达克 100 期货下跌 0.3%，大型科技股回吐早盘涨幅。"
+            },
+            {
+              "en": "Europe’s Stoxx 600 benchmark inched 0.1% higher, led by energy majors. The region’s bonds declined, with Germany’s 10-year yield up six basis points to 3.32%.",
+              "zh": "欧洲斯托克 600 基准指数在能源巨头领涨下微升 0.1%。欧洲债市走低，德国 10 年期国债收益率上升 6 个基点至 3.32%。"
+            },
+            {
+              "en": "Legislation tightening restrictions on advanced chip exports to China had fueled worries over renewed trade friction and the potential fallout for the artificial intelligence boom. Meanwhile, rising crude prices in the wake of a flare-up in Middle East tensions are adding to concerns about inflation and the outlook for interest rates, with markets pricing in a quarter-point Federal Reserve hike in January and at least two more in subsequent months.",
+              "zh": "收紧对华先进芯片出口限制的立法引发了市场对贸易摩擦重燃及人工智能热潮可能受冲击的担忧。与此同时，中东紧张局势再度升温推高原油价格，加剧了市场对通胀与利率前景的忧虑，目前市场已定价美联储明年 1 月加息 25 个基点，并在随后数月至少再加息两次。"
+            },
+            {
+              "en": "“With much of January’s Fed tightening already priced in, what matters more is the pace and extent of subsequent hikes in 2027,” said Christopher Wong, a strategist at Oversea-Chinese Banking Corp.",
+              "zh": "华侨银行（OCBC）策略师黄经隆（Christopher Wong）表示：“随着美联储 1 月紧缩已基本被市场计价，更重要的是 2027 年后续加息的节奏与幅度。”"
+            },
+            {
+              "en": "The US airstrikes on a Cuban shipyard, meanwhile, had only a modest impact on markets, with investors largely shrugging off the escalation in geopolitical tensions.",
+              "zh": "与此同时，美军对古巴一座造船厂发动的空袭仅对市场造成温和影响，投资者基本淡化了这一地缘政治紧张局势的升级。"
+            },
+            {
+              "en": "“The reality for Cuba is that its economic and geopolitical importance to the global economy is so diminished these days that markets are likely to shrug at whatever Trump decides to do,” David Bassanese, chief economist at Betashares Holdings Pty, wrote in a note.",
+              "zh": "Betashares Holdings Pty 首席经济学家大卫·巴萨内塞（David Bassanese）在报告中写道：“古巴的现实情况是，如今它对全球经济的经济与地缘政治重要性已大幅削弱，因此无论特朗普决定采取何种行动，市场大概率都会一笑了之。”"
+            },
+            {
+              "en": "Trump said over the weekend that he would allow legislation tightening restrictions on US chip exports to China to become law, but won’t sign it, saying it’s “hostile and insulting” to China.",
+              "zh": "特朗普在周末表示，他将放任收紧美国对华芯片出口限制的法案成为法律，但不会在上面签字，称该法案对中国而言“充满敌意且具侮辱性”。"
+            },
+            {
+              "en": "“We are wary of potential retaliation from the Chinese government, particularly through tighter rare-earth export restrictions,” said Kaidi Meng, a strategist at Vanda Research Ltd. Still, “with the US and China having just agreed to extend their broader trade truce by six months, we suspect neither side has much appetite for a significant escalation,” she said, adding that she expects the S&P 500 to sustain gains into the new year.",
+              "zh": "Vanda Research Ltd. 策略师孟凯迪（Kaidi Meng）表示：“我们对中国政府可能采取的报复措施保持警惕，尤其是进一步收紧稀土出口限制。”不过她同时指出：“鉴于美中刚刚同意将更广泛的贸易休战协议延长六个月，我们预计双方都没有太大意愿让局势大幅升级。”她并补充称，预计标普 500 指数将在进入新年后延续涨势。"
+            },
+            {
+              "en": "With trading volumes thin in the final week of the year, investors are looking to Wednesday’s release of minutes from the Fed’s December policy meeting for clues on the outlook for interest rates.",
+              "zh": "随着年末最后一周成交量清淡，投资者正聚焦周三公布的美联储 12 月政策会议纪要，以寻找利率前景线索。"
+            },
+            {
+              "en": "Fed officials voted unanimously to raise interest rates earlier this month and signaled that more hikes may be needed next year to combat persistent inflation.",
+              "zh": "美联储官员本月早些时候全票通过加息决定，并释放信号称明年可能需要进一步加息以应对顽固通胀。"
+            },
+            {
+              "en": "“Expectations of further Fed tightening should also continue to lend the dollar some support,” said Christopher Wong, a strategist at Oversea-Chinese Banking Corp. in Singapore. “Thin year-end liquidity may also exaggerate currency moves, with markets likely to look to the upcoming FOMC minutes for further policy cues.”",
+              "zh": "新加坡华侨银行策略师黄经隆表示：“对美联储进一步紧缩的预期也应会继续为美元提供一定支撑。年末清淡的流动性可能会放大汇市波动，市场很可能从即将公布的 FOMC 会议纪要中寻找更多政策线索。”"
+            },
+            {
+              "en": "**Market Moves (as of 6:16 a.m. New York time)** — **Stocks**: S&P 500 futures -0.2%; Nasdaq 100 futures -0.3%; Dow futures -0.2%; Stoxx Europe 600 little changed; MSCI World Index little changed. **Currencies**: Bloomberg Dollar Spot Index -0.1%; EUR +0.1% to $1.0684; GBP +0.1% to $1.2792; JPY little changed at 162.71 per dollar. **Bonds**: US 10-year Treasury yield +7 bps to 5.09%; Germany 10-year yield +6 bps to 3.32%; UK 10-year yield +8 bps to 5.11%. **Commodities**: WTI crude +0.6% to $80.34/bbl; Spot gold little changed.",
+              "zh": "**盘前跨市场主要异动（截至纽约时间早 6:16）**——**股市**：标普 500 期货 -0.2%；纳指 100 期货 -0.3%；道指期货 -0.2%；欧洲斯托克 600 指数基本持平；MSCI 全球指数基本持平。**外汇**：彭博美元即期指数 -0.1%；欧元涨 +0.1% 至 $1.0684；英镑涨 +0.1% 至 $1.2792；日元基本持平于 162.71 兑 1 美元。**债市**：美国 10 年期国债收益率升 +7 bps 至 5.09%；德国 10 年期国债收益率升 +6 bps 至 3.32%；英国 10 年期国债收益率升 +8 bps 至 5.11%。**大宗商品**：WTI 原油涨 +0.6% 至 $80.34/桶；现货黄金基本持平。"
+            }
+          ]
+        }
+      ],
+      "schelling": [
+        {
+          "label": "可信承诺（Costly Signal）—— 全球长端主权债与美国市政债同步遭抛售、长鑫存储（CXMT）被移出五角大楼黑名单、沙特资本减持 $20 亿全球股票",
+          "text": "美国 10Y 收益率单日急升 7 bps 站上 5.09%–5.10%（同步带动德 10Y 升至 3.32%、英 10Y 升至 5.11%），且规模达 $4.6 万亿的美国市政债市场 12 月大跌 2.2%、创 1981 年以来最差 12 月并遭遇约 $40 亿基金净流出（LSEG Lipper），显示高利率与年末税损抛压正在实打实重塑全球无风险利率锚；政策面上，五角大楼将中国存储芯片核心企业长鑫存储（CXMT）移出涉军黑名单，属于具备明确法律与供应链松绑成本的硬动作，直接对冲了 S.6088 芯片法案生效带来的双边升级风险；微观资金面上，沙特瓦利德王子旗下机构出售花旗、Meta 等十余只国际持股套现约 $20 亿，是真金白银的年末风险敞口再平衡。"
+        },
+        {
+          "label": "廉价嘴炮 / 待验信号（Cheap Talk）—— 古巴战争升级警告、特朗普“不签字但放行”芯片法案的表态",
+          "text": "古巴总统迪亚斯-卡内尔否认美古谈判并警告华盛顿政客正把两国拖入“造成重大生命损失”的战争，但美债避险买盘反手撤退、美元指数微跌 0.1%、现货黄金持平于 $3,591，说明资本市场判定古巴在全球经济与供应链中权重极低、难以形成外溢冲击；特朗普称 S.6088 芯片出口管制法案“敌对且具侮辱性”并拒绝签字，却放任其自动成为法律，属于典型的“对华口头示好、对国会实质妥协”的双面修辞；瑞士隆奥（Lombard Odier）与 Ninety One 等机构鼓吹 $17 万亿 ESG 资金转向水资源与清洁科技抄底，在 10Y 突破 5.09% 的高贴现率环境下仍属叙事先行、待资金流验真的软信号。"
+        },
+        {
+          "label": "潜在妥协聚点（Schelling Point）",
+          "text": "中美博弈的短期聚点落在“精准定向科技管控 + 守住半年贸易休战底线”——美方以“国会放行 S.6088 + 五角大楼移出 CXMT”进行风险对冲，意在降低北京动用大规模稀土出口管制报复的动机；而利率市场的聚点则锚定明晚（12-30）FOMC 12 月纪要——由于 1 月加息 25 bps 已高度计价，真正决定跨年资产定价的是委员们对 2027 年后续加息节奏与 $80 油价通胀传导 的鹰派措辞边界。"
+        }
+      ],
+      "bdmMatrix": {
+        "scale": "0 = 最鹰派 / 最强硬压制 / 对市场最利空 ｜ 50 = 中性拉锯 ｜ 100 = 最鸽派 / 最全面缓和 / 对市场最利多",
+        "rows": [
+          {
+            "actor": "美联储（FOMC 鹰派多数）",
+            "stance": "18",
+            "influence": "5",
+            "salience": "5",
+            "weight": "25",
+            "notes": "12 月全票加息并释放 2027 年继续加息信号以压制顽固通胀；随 WTI 原油突破 $80.34，市场定价 1 月加息 25 bps 且后续至少再加两次，明晚 FOMC 纪要握有最高定价权。"
+          },
+          {
+            "actor": "全球主权债与市政债空头 / 久期资金",
+            "stance": "24",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "古巴避险买盘退潮叠加油价走高与年末税损抛售，推升美 10Y +7 bps 至 5.09%–5.10%、德 10Y 至 3.32%、英 10Y 至 5.11%；美市政债 12 月跌 2.2%（1981 年来最差）并流出 $40 亿，全面压制长久期资产估值。"
+          },
+          {
+            "actor": "白宫与五角大楼（对华/地缘实务派）",
+            "stance": "52",
+            "influence": "5",
+            "salience": "4",
+            "weight": "20",
+            "notes": "对古巴造船厂发动空袭并放任 S.6088 芯片出口管制法案自动成法，但同步拒绝签字并将中国存储芯片龙头长鑫存储（CXMT）移出五角大楼黑名单，在半年贸易休战框架内刻意避免与北京全面失控。"
+          },
+          {
+            "actor": "全球权益买盘与长线配置机构",
+            "stance": "62",
+            "influence": "4",
+            "salience": "4",
+            "weight": "16",
+            "notes": "淡化古巴地缘外溢（日经 +1.3% 破 60,755、铜价 +0.7%、欧股能源领涨）；巴克莱提示 4.57% 市政债等效 7.7% 应税收益重现 2018–2019 反弹窗口，但沙特瓦利德王子抛售 $20 亿全球股票（含花旗、Meta）构成年末逢高兑现阻力。"
+          },
+          {
+            "actor": "地缘冲击方（中东升温方 & 古巴当局）",
+            "stance": "30",
+            "influence": "3",
+            "salience": "4",
+            "weight": "12",
+            "notes": "中东紧张推升 WTI 原油站上 $80/桶，直接通过通胀预期掣肘债市与央行；古巴当局发出战争警告，但因经济体量与全球供应链权重偏低，市场对其风险溢价定价克制。"
+          }
+        ]
+      },
+      "putnam": [
+        {
+          "label": "国际与商业牌桌（Level I）",
+          "text": "华盛顿与北京正在测试“科技管制与贸易休战并行”的边界——美方既无法在国会压倒性票数面前拦下 S.6088 芯片法案，又试图通过把长鑫存储（CXMT）移出五角大楼黑名单释放定向缓和信号，以换取中方暂缓动用最严厉的稀土出口反制；与此同时，中东地缘摩擦把 WTI 原油推上 $80/桶，直接把能源通胀传导至欧美主权债市场，迫使全球央行与债市在年末薄流动性中重新定价 2027 年紧缩深度。"
+        },
+        {
+          "label": "国内政治牌桌（Level II）",
+          "text": "美国国内处于“国会鹰派立法 + 行政部门留白 + 央行独立控通胀”的三权拉扯——特朗普通过“不签字放行”向国会两党交差，同时为对华谈判保留个人转圜余地；对古巴的军事打击虽在国内展现强硬姿态，但面临拉美地区联盟（卡尼、卢拉、辛鲍姆等领导人阵营）与战争扩大化的政治掣肘；美联储则面临顽固通胀与创纪录发债/市政债抛压的双重考验，在通胀未见明确拐点前几乎没有国内政治空间提前转鸽。"
+        },
+        {
+          "label": "Win-Set 交集判定",
+          "text": "当前中美之间仍存在窄幅但有效的“可控摩擦 Win-Set”（贸易休战延续 + 局部名单松绑对冲芯片立法，双方短期均缺乏升级为全面脱钩的意愿）；但债市与美联储之间暂不存在鸽派 Win-Set——只要油价守在 $80 上方且明晚 FOMC 纪要维持对 2027 年继续加息的强硬表述，10Y 5.0%–5.15% 的高位平台就会继续封顶美股长久期科技估值。"
+        }
+      ],
+      "tetlock": {
+        "baseRate": "历史统计显示，年末最后三个交易日叠加薄流动性环境下，当美国 10Y 收益率突破 5% 整数关口且临近鹰派 FOMC 纪要落地时，美股大盘在跨年一周内维持高位窄幅震荡或温和回撤的概率约 55%–60%，因单一非核心产油国/非核心供应链地缘事件（如古巴）引发全球权益系统性崩盘的历史概率低于 10%，而类似 2018 年 12 月美联储强硬压制下的市政债税损抛售往往在次年 1 月初流动性回补后出现阶段性止跌修复。",
+        "scenarios": [
+          {
+            "kind": "base",
+            "label": "基准情景",
+            "prob": 55,
+            "headline": "高利率高位拉锯，跨年缩量震荡消化纪要。明晚（12-30）FOMC 12 月纪要确认 1 月加息 25 bps 共识，但未超出市场已定价的“2027 年再加两次”上限；美 10Y 收益率在 4.95%–5.15% 区间高位拉锯，中美在 S.6088 与 CXMT 移出黑名单的一紧一松下维持休战克制、未落地全面稀土禁令，标普 500 与纳指 100 在年末薄流动性中维持 ±1.5% 窄幅震荡，能源、防御及超跌高息市政债结构性跑赢高估值科技股。",
+            "detail": ""
+          },
+          {
+            "kind": "bear",
+            "label": "空头情景",
+            "prob": 30,
+            "headline": "纪要超预期鹰派叠加油价/稀土升级，利率冲破 5.20% 压杀估值。FOMC 纪要释放比预期更激进的 2027 年紧缩路径，或中东局势升级推动 WTI 原油冲破 $85/桶，亦或北京针对 S.6088 宣布超预期稀土出口管制反制；美 10Y 收益率上冲突破 5.20%，引发年末薄流动性下的股债双杀，纳指 100 回撤 3%–5%，新兴市场与高贝塔成长股承压。",
+            "detail": ""
+          },
+          {
+            "kind": "bull",
+            "label": "多头情景",
+            "prob": 15,
+            "headline": "纪要措辞偏温和叠加油价回落，税损卖压出清触发跨年修复。FOMC 纪要流露对 1 月加息后“视数据暂停评估”的温和分歧，同时中东局势降温带动 WTI 回落至 $77 下方；美 10Y 收益率跌回 4.90% 以下，叠加 1 月初市政债与科技股税损抛盘结束、机构新年度资金回流，标普 500 与纳指 100 迎来跨年普涨反弹。",
+            "detail": ""
+          }
+        ]
+      },
+      "chartWebp": null
+    },
     {
       "id": "2026-12-29-asia_morning",
       "date": "2026-12-29",
@@ -9003,363 +9317,6 @@ window.BRASSIVO_INTEREST_ANALYSIS = {
             "prob": 15,
             "headline": "今晚美国 CPI 明显低于预期（≤3.5%）、参议院迅速通关 CR 避停摆、以色列新政府平稳就位且下周迈阿密 G20 释放中美及中欧经贸缓和信号",
             "detail": "10Y 有效跌破 4.85%，压制估值的利率与政治双重折价同步消退，权益与黄金迎来共振回暖。"
-          }
-        ]
-      },
-      "chartWebp": null
-    },
-    {
-      "id": "2026-12-09-markets_daily",
-      "date": "2026-12-09",
-      "edition": "markets_daily",
-      "editionLabel": "Markets Daily",
-      "scheduleLabel": "工作日 20:10 CST",
-      "title": "2026-12-09 美股市场趋势研判 · 利益分析法 2.0（Bloomberg Markets Daily）",
-      "source": "Markets Daily: The Fed debate（05:55 AM ET；官网 Markets Wrap 触发验证/掉登录，按安全规则自动降级纯邮件模式）＋ 美联储 FOMC / 英伟达 10-Q / 三星并购外部硬数据核验 ＋ 本地 Data/latest_radar.md",
-      "snapshot": "【美股盘前 · 科技股再度承压，美债收益率跌破 5%】：美联储 2026 年最后一次 FOMC 议息决议与英伟达延期 10-Q 最终死线同日压顶，科技股盘前再度走弱。截至美东 05:55 AM，标普 500 期货报 7,219.00（-0.6%），纳指 100 期货报 26,436.25（-1.0%）。避险情绪叠加债市押注 2027 年经济放缓与政策转向，10 年期美债收益率下行 5bp 至 4.98%，跌回 5% 关口下方。 ｜ 【亚欧股市与跨资产联动】：日经 225 指数收跌 -1.1%（59,354.99）；欧洲斯托克 600 指数小幅走高 +0.2%（654.53）；风险情绪在盘前明显分化，垃圾债投资人因年内重创提前收工，美股散户亦录得 2017 年以来最快速度撤离高风险“YOLO”交易。 ｜ 【今日核心增量催化】：",
-      "bdmScore": 41.0,
-      "bdmSummary": "较 12-08 41.6 微幅下修 -0.6 分，继续锚定在 40–45 弱震荡偏防御区间——美债 10Y 跌破 5% 与三星/Synopsys 的硬科技景气信号托住了底部，但沃什鹰派加息约束、英伟达 10-Q 死线六连跌、消费股连环下调指引与散户加速离场，决定了盘前弱势探底仍占主导）。",
-      "validationWindow": "至 2026-12-18",
-      "highlights": [
-        "【美股盘前 · 科技股再度承压，美债收益率跌破 5%】：美联储 2026 年最后一次 FOMC 议息决议与英伟达延期 10-Q 最终死线同日压顶，科技股盘前再度走弱。截至美东 05:55 AM，标普 500 期货报 7,219.00（-0.6%），纳指 100 期货报 26,436.25（-1.0%）。避险情绪叠加债市押注 2027 年经济放缓与政策转向，10 年期美债收益率下行 5bp 至 4.98%，跌回 5% 关口下方。",
-        "【亚欧股市与跨资产联动】：日经 225 指数收跌 -1.1%（59,354.99）；欧洲斯托克 600 指数小幅走高 +0.2%（654.53）；风险情绪在盘前明显分化，垃圾债投资人因年内重创提前收工，美股散户亦录得 2017 年以来最快速度撤离高风险“YOLO”交易。",
-        "【今日核心增量催化】：",
-        "FOMC 议息决战 + 特朗普直接施压降息 + 债市抢跑“2027 转向”：在 PCE 年率仍处 ~3.8% 高位背景下，市场普遍定价沃什（Kevin Warsh）领衔的美联储今日加息 25bp（联邦基金利率升至 4.00%–4.25%），利率互换仍定价 2027 年年中前累计再加息三次；但特朗普于议息前夜在 Truth Social 公开抨击利率“过高且不可持续”，白宫幕僚亦致邮催促美联储降息。与此同时，美债期权市场出现抢筹久期反弹的拥挤交易，SoFi 与 Rosenberg Research 均警告 2027 年增长下行风险可能倒逼美联储转向（Rosenberg 甚至看低明年底 10Y 至 4%）。",
-        "AI 算力链冷热剧烈分化（治理与现金流警报 vs. 硬基建并购）：英伟达（Nvidia）迎来延期 Q3 Form 10-Q 最终合规死线（涉董事会独立调查与内控重大缺陷，若逾期将危及自动储架发行等核心融资工具与回购安排），盘前迈向连续第六个交易日下跌；AI 云创企 Nscale 因现金流危机砍掉 16.5 亿美元收购 Anyscale 交易。但另一侧，三星电子宣布以 145 亿美元现金收购数据中心温控/液冷商 Modexus（创韩企史上最大海外并购），芯片设计软件商 Synopsys 业绩超预期盘前大涨 +5.9%；盘后 博通（AVGO） 与 Adobe（ADBE） 财报将成为今夜科技链的终极裁判。",
-        "高利率挤压实体消费与企业裁员加速：消费端再现疲软硬证据——Lululemon 新任 CEO 警告需要再花一年才能走出低谷，盘前大跌 -7.4%；Petco 因宠物主削减诊疗与玩具开支下调指引，暴跌 -18%；大众汽车（Volkswagen）预计今年因裁撤数千个岗位计提约 35 亿欧元重组成本。唯一亮点来自欧洲旅游业（德国 TUI 凭定价改善业绩超预期，法兰克福大涨 +14%）。"
-      ],
-      "bilingualEmail": [
-        {
-          "headingEn": "Headline & Preheader",
-          "headingZh": "邮件标题与导语",
-          "pairs": [
-            {
-              "en": "[Bond Investors Are Already Looking Ahead to a Fed Pivot](https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot) — Plus, Bitcoin’s epic crash.",
-              "zh": "[债券投资者已开始前瞻美联储政策转向](https://www.bloomberg.com/news/newsletters/2026-12-09/bond-investors-are-already-looking-ahead-to-a-fed-pivot)——此外，比特币的史诗级崩盘。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Market Snapshot",
-          "headingZh": "盘前市场快照（截至美东 05:55 AM ET）",
-          "pairs": [
-            {
-              "en": "S&P 500 futures: 7,219.00 (-0.6%) | Nasdaq 100 futures: 26,436.25 (-1.0%) | Stoxx Europe 600 Index: 654.53 (+0.2%) | Nikkei 225: 59,354.99 (-1.1%) | US 10-year Treasury yield: 4.98% (-0.05) | Bitcoin: $48,572.64 (+2.5%).",
-              "zh": "标普 500 期货：7,219.00（-0.6%）｜纳斯达克 100 期货：26,436.25（-1.0%）｜欧洲斯托克 600 指数：654.53（+0.2%）｜日经 225 指数：59,354.99（-1.1%）｜美国 10 年期国债收益率：4.98%（-0.05）｜比特币：$48,572.64（+2.5%）。"
-            }
-          ]
-        },
-        {
-          "headingEn": "Five things you need to know",
-          "headingZh": "今日必知五件事",
-          "pairs": [
-            {
-              "en": "[Tech stocks are slumping again](https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates). Nvidia faces a deadline today for its [delayed quarterly financials](https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk) and the stock is on track for six straight days of losses.",
-              "zh": "[科技股再度下挫](https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates)。英伟达（Nvidia）今日迎来其[延期季度财报](https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk)的提交最后期限，该股正迈向连续第六个交易日下跌。"
-            },
-            {
-              "en": "Donald Trump directly pressured Fed governors to abandon what’s widely expected to be an interest rate hike today, [urging them to lower rates](https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike) instead. Check out our [decision day guide](https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide) here.",
-              "zh": "唐纳德·特朗普直接向美联储理事施压，要求他们放弃今日市场普遍预期的加息行动，转而[敦促其降息](https://www.bloomberg.com/news/articles/2026-12-09/trump-scolds-us-federal-reserve-on-eve-of-expected-rate-hike)。点击此处查看我们的[议息决议日指南](https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide)。"
-            },
-            {
-              "en": "Samsung clinched the [largest-ever overseas takeover](https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push) by a South Korean company, buying cooling-systems maker Modexus for $14.5 billion.",
-              "zh": "三星达成了韩国企业[史上最大规模海外收购](https://www.bloomberg.com/news/articles/2026-12-08/samsung-to-buy-modexus-for-14-5-billion-in-data-center-push)，以 145 亿美元收购冷却系统制造商 Modexus。"
-            },
-            {
-              "en": "[Nscale is dropping](https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch) a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch.",
-              "zh": "[Nscale 正放弃](https://www.bloomberg.com/news/articles/2026-12-09/nscale-axes-1-65-billion-anyscale-deal-in-deepening-cash-crunch)以 16.5 亿美元收购软件初创公司 Anyscale 的交易，以帮助缓解现金流吃紧困境。"
-            },
-            {
-              "en": "Volkswagen expects to rack up [roughly €3.5 billion in costs](https://www.bloomberg.com/news/articles/2026-12-08/vw-to-take-3-5-billion-hit-on-job-cuts-as-turnaround-speeds-up) this year from cutting thousands of jobs, as the carmaker accelerates an effort to become more competitive.",
-              "zh": "大众汽车（Volkswagen）预计今年将因裁减数千个工作岗位而产生[约 35 亿欧元成本](https://www.bloomberg.com/news/articles/2026-12-08/vw-to-take-3-5-billion-hit-on-job-cuts-as-turnaround-speeds-up)，这家汽车制造商正加速推进提升竞争力的转型举措。"
-            }
-          ]
-        },
-        {
-          "headingEn": "All about the Fed",
-          "headingZh": "焦点全在美联储",
-          "pairs": [
-            {
-              "en": "It seems like a done deal that the [Fed is going to hike rates](https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide) today. But the real focus for the meeting will be what Chairman Kevin Warsh does or doesn’t signal about what comes next.",
-              "zh": "[美联储今日加息](https://www.bloomberg.com/news/articles/2026-12-09/fed-seen-raising-rates-signaling-2027-hikes-decision-day-guide)似乎已成定局。但本次会议的真正焦点，在于主席凯文·沃什（Kevin Warsh）对后续路径释放——或不释放——何种信号。"
-            },
-            {
-              "en": "One interesting debate happening is that some traders are talking about the potential for future rate cuts — not hikes. The argument goes that financial conditions have already tightened, so there’s a high chance of an economic downturn or AI crunch that forces the Fed to go slower, or even lower rates sometime next year.",
-              "zh": "当前市场上正在上演一场颇具看点的辩论：部分交易员正在讨论未来降息——而非加息——的可能性。其逻辑在于金融条件已经收紧，因此明年某个时候出现经济下行或人工智能信贷/投资紧缩、从而迫使美联储放缓节奏甚至降息的概率很高。"
-            },
-            {
-              "en": "However, it’s still a pretty far out bet. Swap markets are still pricing in three quarter-point hikes by mid next year. Beyond that, [the picture is cloudier](https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net).",
-              "zh": "不过，这目前仍是一个相当遥远的押注。利率互换市场依然定价明年年中前将有三次 25 个基点的加息。而在此之后，[前景则变得更加模糊](https://www.bloomberg.com/news/articles/2026-12-06/bond-traders-guessing-fed-s-path-in-2027-are-casting-a-wide-net)。"
-            },
-            {
-              "en": "“I do think that the risks of the market getting nervous about growth in 2027 are getting higher and higher, and the 10-year is what responds to that,” said SoFi’s Liz Thomas.",
-              "zh": "SoFi 的 Liz Thomas 表示：“我确实认为，市场对 2027 年经济增长感到紧张的风险正越来越高，而 10 年期美债正是对此作出反应的品种。”"
-            },
-            {
-              "en": "The 10-year note could rally more than the two-year, which is most sensitive to Fed policy, if growth fears emerge while the Fed is still in a hiking cycle, she said.",
-              "zh": "她表示，如果在美联储仍处于加息周期时出现经济增长担忧，10 年期美债的上涨幅度可能会超过对美联储政策最敏感的 2 年期美债。"
-            },
-            {
-              "en": "That belief is also showing up in the [options market](https://www.bloomberg.com/news/articles/2026-12-08/bond-traders-bet-on-fed-hikes-while-hedging-against-a-pivot). There’s been a stampede into positions that target a rally in Treasuries in the coming weeks, which would send 10-year yields well below their current level of around 5%.",
-              "zh": "这种信念同样体现在[期权市场](https://www.bloomberg.com/news/articles/2026-12-08/bond-traders-bet-on-fed-hikes-while-hedging-against-a-pivot)中。资金正蜂拥涌入押注未来数周美债反弹的头寸，这可能将 10 年期美债收益率大幅压低至目前 5% 左右的水平下方。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/igbaNeXDBPhE/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博新闻配图：债券市场在押注加息的同时大举对冲美联储政策转向风险"
-              }
-            },
-            {
-              "en": "David Rosenberg of Rosenberg Research has a similar view. He sees the 10-year yield [falling to 4% by the end of next year](https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut) as the economy weakens “precipitously” and the Fed responds by easing. That would equate to returns of roughly 12.5% on the 10-year, if yields follow his forecast.",
-              "zh": "Rosenberg Research 的 David Rosenberg 持类似观点。他预计，随着经济“急剧”走弱、美联储被迫转向宽松，10 年期美债收益率将在[明年年底前跌至 4%](https://www.bloomberg.com/news/articles/2026-12-08/rosenberg-sees-10-year-at-4-by-end-of-2027-as-fed-forced-to-cut)。如果收益率按其预测演变，10 年期美债将录得约 12.5% 的回报。"
-            },
-            {
-              "en": "“I believe that you’ll make an equity-like return in the bond market in 2027,” he said. —Edward Bolingbroke, Michael MacKenzie and Victor Swezey",
-              "zh": "他表示：“我相信 2027 年你在债券市场也能赚到类股票级别的回报。”——Edward Bolingbroke、Michael MacKenzie 与 Victor Swezey 报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "On the move",
-          "headingZh": "盘前异动股",
-          "pairs": [
-            {
-              "en": "**Lululemon** falls 7.4%. Its new CEO warned the company [needs another year](https://www.bloomberg.com/news/articles/2026-12-08/lululemon-trims-outlook-in-new-ceo-s-first-earnings-report) to bounce back.",
-              "zh": "**Lululemon** 下跌 7.4%。其新任首席执行官警告称，公司[还需要再花一年时间](https://www.bloomberg.com/news/articles/2026-12-08/lululemon-trims-outlook-in-new-ceo-s-first-earnings-report)才能重振反弹。"
-            },
-            {
-              "en": "**Synopsys** rises 5.9%. The maker of chip-design software reported results that beat estimates.",
-              "zh": "**新思科技（Synopsys）**上涨 5.9%。这家芯片设计软件制造商公布的业绩超出市场预期。"
-            },
-            {
-              "en": "**Petco** falls 18% after [cutting its outlook](https://www.bloomberg.com/news/articles/2026-12-08/petco-shares-plummet-as-pet-owners-pull-back-on-vet-visits-toys), citing a pullback in consumer spending.",
-              "zh": "**Petco** 在[下调业绩指引](https://www.bloomberg.com/news/articles/2026-12-08/petco-shares-plummet-as-pet-owners-pull-back-on-vet-visits-toys)后暴跌 18%，公司称消费支出出现收缩。"
-            },
-            {
-              "en": "**TUI** jumps 14% in Frankfurt after the German tourism company’s earnings beat analyst estimates, supported by improving pricing.",
-              "zh": "德国旅游巨头 **TUI** 在法兰克福大涨 14%，此前受益于定价能力改善，公司盈利超出分析师预期。"
-            },
-            {
-              "en": "**Chewy** reports before the bell. **Broadcom** and **Adobe** are after the close. —Subrat Patnaik",
-              "zh": "**Chewy** 将于盘前公布财报；**博通（Broadcom）**与 **Adobe** 将于盘后发布业绩。——Subrat Patnaik 报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "Crypto crash, by the numbers",
-          "headingZh": "加密货币崩盘数据透视",
-          "pairs": [
-            {
-              "en": "Bitcoin’s bear market has [broken a string of records](https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger).",
-              "zh": "比特币的熊市已[打破一连串纪录](https://www.bloomberg.com/news/articles/2026-12-08/bitcoin-s-descent-is-now-longest-on-record-as-ai-fears-linger)。"
-            },
-            {
-              "en": "At its low of $40,876 on Saturday, Bitcoin had lost about 68% of its value over 425 days, marking its longest descent from a record high.",
-              "zh": "周六触及 40,876 美元低点时，比特币在 425 天内已蒸发约 68% 的市值，创下自历史高点以来耗时最长的下跌周期。"
-            },
-            {
-              "en": "The token has fallen nine straight weeks.",
-              "zh": "该代币已连续九周下跌。"
-            },
-            {
-              "en": "A gauge of expected volatility has surged beyond levels seen during the collapse of FTX in 2022.",
-              "zh": "一项衡量预期波动率的指标已飙升至超越 2022 年 FTX 崩盘时期的水平。"
-            },
-            {
-              "en": "Inflation, cyberattacks and record thefts have weighed on digital assets this year. The most recent leg down was triggered last week by concerns that advances in AI could threaten the cryptography that secures cryptocurrencies.",
-              "zh": "通胀、网络攻击以及创纪录的失窃事件今年持续拖累数字资产。最新一轮下跌于上周引爆，源于市场担忧人工智能的进展可能威胁保护加密货币安全的密码学体系。"
-            },
-            {
-              "en": "The selloff has been less severe than some of its predecessors — Bitcoin fell 84% in the 2013-2015 bear market and 77% in 2021-2022. **But history suggests investors who bought near the peak could face a long wait to recover their losses.** Past recoveries from bear-market lows have taken 18 to 24 months.",
-              "zh": "本轮抛售的跌幅尚不及前几次熊市——比特币在 2013–2015 年熊市中暴跌 84%，在 2021–2022 年下跌 77%。**但历史表明，在高点附近买入的投资者可能需要漫长等待才能回本。**过去从熊市低点完全修复通常耗时 18 至 24 个月。",
-              "img": {
-                "url": "https://assets.bwbx.io/images/users/iqjWHBFdfxIU/iajzxYOvoYlY/v3/pidjEfPlU1QWZop3vfGKsrX.ke8XuWirGYh1PKgEw44kE/-1x-1.png",
-                "caption": "彭博新闻配图：比特币历次熊市跌幅与持续时长对比"
-              }
-            },
-            {
-              "en": "“Deep, prolonged selloffs leave painful scars on investors, and it may take 2–3 quarters or even 1–3 years before we see the next powerful bull market,” said Alex Kuptsikevich at FxPro. —Sidhartha Shukla",
-              "zh": "FxPro 的 Alex Kuptsikevich 表示：“深度且漫长的抛售会给投资者留下痛苦的创伤，我们可能需要 2–3 个季度甚至 1–3 年，才能看到下一轮强劲牛市。”——Sidhartha Shukla 报道"
-            }
-          ]
-        },
-        {
-          "headingEn": "Word from Wall Street",
-          "headingZh": "华尔街之声",
-          "pairs": [
-            {
-              "en": "“This market is hugely different now than it was in late 2018, which was the stuff of nightmares. Economic and earnings growth is much stronger now.” — Jim Worden, Chief investment officer, Wealth Consulting Group",
-              "zh": "“如今的市场与 2018 年底截然不同，当年简直是噩梦般的场景。现在的经济增长与企业盈利增速要强劲得多。”——Wealth Consulting Group 首席投资官 Jim Worden"
-            },
-            {
-              "en": "There’s a lot of talk on Wall Street about the [similarities with 2018](https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point), when a Fed hike sparked concern the central bank had committed a policy error that would quash growth. Bulls say the comparison is lacking in a crucial way: Powered by the AI boom, the economy is far more resilient now, they say.",
-              "zh": "华尔街眼下热议当前行情与 [2018 年的相似之处](https://www.bloomberg.com/news/articles/2026-12-08/wall-street-s-fear-of-2018-style-meltdown-misses-one-key-point)——当年美联储加息引发市场担忧央行犯下扼杀增长的政策失误。多头则称这种类比忽略了一个关键差异：在人工智能热潮驱动下，如今的经济韧性要强得多。"
-            }
-          ]
-        },
-        {
-          "headingEn": "What else we’re reading",
-          "headingZh": "延伸阅读",
-          "pairs": [
-            {
-              "en": "[US Eases Access to Private Markets in 401(k) Retirement Plans](https://www.bloomberg.com/news/articles/2026-12-08/us-eases-access-to-private-markets-in-401-k-retirement-plans)",
-              "zh": "[美国放宽 401(k) 退休计划投资私募市场的准入限制](https://www.bloomberg.com/news/articles/2026-12-08/us-eases-access-to-private-markets-in-401-k-retirement-plans)"
-            },
-            {
-              "en": "[Mamdani’s Tax Plan Pushes Muni Yields to 11% for NYC’s Rich](https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich)",
-              "zh": "[Mamdani 的加税计划将纽约富人面临的市政债等效收益率推高至 11%](https://www.bloomberg.com/news/articles/2026-12-08/mamdani-s-nyc-tax-plan-pushes-muni-yields-to-11-for-city-s-rich)"
-            },
-            {
-              "en": "[Debt Ceiling Seen Jolting US Funding Markets in Coming Year](https://www.bloomberg.com/news/articles/2026-12-08/debt-ceiling-seen-jolting-us-funding-markets-in-coming-year)",
-              "zh": "[债务上限问题预计将在明年冲击美国货币融资市场](https://www.bloomberg.com/news/articles/2026-12-08/debt-ceiling-seen-jolting-us-funding-markets-in-coming-year)"
-            },
-            {
-              "en": "[The Hunt for ‘Le Cowboy,’ Europe’s Most-Wanted Insider Trader](https://www.bloomberg.com/news/features/2026-12-09/how-authorities-finally-caught-insider-trader-alexis-kuperfis)",
-              "zh": "[追捕欧洲头号通缉内幕交易员“牛仔（Le Cowboy）”](https://www.bloomberg.com/news/features/2026-12-09/how-authorities-finally-caught-insider-trader-alexis-kuperfis)"
-            },
-            {
-              "en": "[Junk Bond Investors Call It a Year After Bruising Losses](https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses)",
-              "zh": "[经历惨重亏损后，垃圾债投资者提前收工结束今年交易](https://www.bloomberg.com/news/articles/2026-12-08/junk-bond-investors-are-calling-it-a-year-after-bruising-losses)"
-            },
-            {
-              "en": "[Retail Traders Ditch ‘YOLO’ Mindset With Fastest Exit Since 2017](https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017)",
-              "zh": "[散户交易员抛弃“YOLO”投机心态，创 2017 年以来最快撤离速度](https://www.bloomberg.com/news/articles/2026-12-08/retail-traders-ditch-yolo-mindset-with-fastest-exit-since-2017)"
-            }
-          ]
-        },
-        {
-          "headingEn": "Markets Wrap (Pre-Market)",
-          "headingZh": "官网美股盘前复盘",
-          "pairs": [
-            {
-              "en": "[Stocks Fall as Tech Worries Swirl Ahead of Fed: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates) — *(Note: Automated Bloomberg web fetch triggered verification/login fallback tonight; safely degraded to pure email mode without retry.)*",
-              "zh": "[美联储议息前科技担忧弥漫，美股走低：Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-08/stock-market-today-dow-s-p-live-updates)——*（注：今晚官网实时抓取触发人机验证/掉登录，已按安全规范自动降级为纯 Gmail 邮件模式完成，未做重刷或绕过。）*"
-            }
-          ]
-        }
-      ],
-      "schelling": [
-        {
-          "label": "廉价嘴炮 / 情绪噪音（低制度约束，谨防误判主趋势）",
-          "text": ""
-        },
-        {
-          "label": "特朗普议息前夜公开施压美联储放弃加息并改弦更张降息（及白宫幕僚邮件催促）",
-          "text": "总统无权直接罢免或替代 FOMC 投票决定，此类公开喊话属于典型的政治甩锅与预期管理施压；在 PCE 仍居 ~3.8% 的现实下，反而强化沃什阵营以偏鹰姿态捍卫美联储独立性的动机，切忌据此押注今夜“意外不加息”。"
-        },
-        {
-          "label": "华尔街多头“2026 不是 2018 噩梦”的乐观类比（如 Wealth Consulting Group 强调 AI 盈利韧性）",
-          "text": "属于顺周期口头安抚；2018 年底抛售的导火索正是“紧缩周期尾部 + 增长放缓担忧”，而今夜恰逢 5% 利率平台上叠加 AI 治理与消费失速，口头辩护无法替代今晚点阵图与 AVGO/ADBE 财报的硬验证。"
-        },
-        {
-          "label": "David Rosenberg 喊出“2027 年底 10Y 跌至 4%、买美债赚 12.5% 类股票回报”",
-          "text": "属于极端周期空头的前瞻推演，距今跨度长达一年，短期内无法改变利率互换仍定价明年上半年三次加息的现实约束。"
-        },
-        {
-          "label": "高权重可信承诺（Costly Signals · 不可逆合规/资金/盈利硬证据）",
-          "text": ""
-        },
-        {
-          "label": "英伟达 12-09 延期 10-Q 法定死线 & 连续六日抛售",
-          "text": "SEC 财报合规与内控缺陷审查具有硬法律约束力，一旦触发自动储架发行资格受限或披露新合规风险，将直接影响机构风控底线与回购节奏。"
-        },
-        {
-          "label": "美债期权市场真金白银抢跑久期反弹，10Y 盘前下行 5bp 跌破 5% 至 4.98%",
-          "text": "在 FOMC 加息 25bp 当日长端收益率反而提前回落，且伴随垃圾债基金提前收工、散户创 2017 年来最快撤离“YOLO”交易，说明跨资产资金正在用真仓位定价“紧缩过头导致 2027 增长失速”。"
-        },
-        {
-          "label": "AI 资本开支内部出现真实优胜劣汰（三星 $145 亿现金收购 Modexus + Synopsys +5.9% vs. Nscale 砍掉 $16.5 亿收购）",
-          "text": "真金白银的并购与财报表明，巨头对数据中心液冷/散热与核心 EDA 工具的投入依然刚性，但缺乏现金流护城河的二线 AI 算力/软件玩家已开始在高利率下出清。"
-        },
-        {
-          "label": "Lululemon（-7.4%）、Petco（-18%）下调指引 + 大众汽车 €35 亿裁员重组",
-          "text": "继昨日 Toll Brothers（-9.8%）与 AT&T（-2.6%）之后，可选消费与欧洲制造业连续交出真金白银的收缩账单，坐实 5% 利率对实体需求的滞后杀伤。"
-        },
-        {
-          "label": "潜在妥协聚点（Schelling Point）",
-          "text": "在今夜 FOMC 决议 + 英伟达 10-Q 落地 + 博通/Adobe 盘后财报 三箭齐发之前，市场收敛于“做多长端美债对冲增长风险、抛售高估值/合规存疑科技股与可选消费、仅保留核心盈利确定性”的防御观望均衡。"
-        }
-      ],
-      "bdmMatrix": {
-        "scale": "0 = 沃什鹰派加息点阵图超预期 + 英伟达 10-Q 违约/AI 融资链断裂引爆二次深杀 ｜ 50 = 加息 25bp 落地与美债抢跑转向信号拉锯震荡 ｜ 100 = 沃什释放鸽派转向预期 + 科技财报与合规双出清带动全面反转",
-        "rows": [
-          {
-            "actor": "美联储沃什阵营与货币政策定调（12-09 加息 25bp + 2027 点阵图）",
-            "stance": "32",
-            "influence": "5",
-            "salience": "5",
-            "weight": "25",
-            "notes": "PCE 仍处 ~3.8% 高位，今日加息 25bp 至 4.00%–4.25% 几乎板上钉钉；面对特朗普点名施压降息，沃什更需通过偏鹰措辞捍卫央行独立性与抗通胀公信力，短期压制风险资产估值"
-          },
-          {
-            "actor": "美债期权与增长担忧抢跑阵营（10Y 4.98% / -5bp + 押注 2027 转向）",
-            "stance": "58",
-            "influence": "5",
-            "salience": "4",
-            "weight": "20",
-            "notes": "尽管利率互换仍定价明年年中前再加息三次，但期权资金大举抢筹美债反弹并压低 10Y 跌破 5%；久期买盘为优质现金流股提供估值缓冲，但也同步映射衰退定价"
-          },
-          {
-            "actor": "AI 算力治理风险与现金流挤压阵营（NVDA 10-Q 死线六连跌 + Nscale 毁约）",
-            "stance": "24",
-            "influence": "4",
-            "salience": "5",
-            "weight": "20",
-            "notes": "英伟达迎 10-Q 最终死线（事关核心融资工具与回购合规），盘前迈向六连跌拖累纳指期货 -1.0%；AI 创企 Nscale 因资金吃紧放弃 $16.5 亿收购，暴露二线 AI 链脆弱性"
-          },
-          {
-            "actor": "白宫行政施压与消费/信用走弱阵营（特朗普炮轰联储 + LULU/WOOF 暴跌）",
-            "stance": "35",
-            "influence": "4",
-            "salience": "4",
-            "weight": "16",
-            "notes": "特朗普公开炮轰利率过高反而抬升制度摩擦；Lululemon（-7.4%）、Petco（-18%）预警消费萎缩，垃圾债机构收工、散户创 2017 年来最快撤离，削弱大盘逢低承接力"
-          },
-          {
-            "actor": "硬科技并购与 AI 工具链盈利韧性阵营（三星 $145 亿收购 + SNPS +5.9%）",
-            "stance": "68",
-            "influence": "3",
-            "salience": "4",
-            "weight": "12",
-            "notes": "三星豪掷 $145 亿现金收购液冷商 Modexus 创韩企海外并购纪录，Synopsys 业绩超预期涨 5.9%，验证 AI 基建与 EDA 刚需；今夜盘后 AVGO/ADBE 将给出终极裁决"
-          }
-        ]
-      },
-      "putnam": [
-        {
-          "label": "国际与商业牌桌（紧缩尾部“利率—盈利”剪刀差 vs. AI 内部结构洗牌）",
-          "text": "商业牌桌今日呈现出罕见的双轨撕裂。一方面，长端美债率先定价“紧缩过头”（10Y 回落至 4.98%），配合 Lululemon、Petco、大众汽车与垃圾债市场的收缩信号，说明高利率已开始咬伤广谱实体盈利与信用边缘；另一方面，AI 产业链并未全面熄火，而是从“普涨叙事”切换为“残酷的现金流与合规大洗牌”——拥有巨额现金流的产业巨头（三星 $145 亿布局数据中心温控、Synopsys 盈利超预期）仍在扩张护城河，而深陷合规审查的英伟达与现金流吃紧的 Nscale 则遭遇无情重估。今夜盘后 博通（AVGO） 与 Adobe（ADBE） 的业绩指引，将决定 AI 资金是彻底转向防御，还是向“无合规瑕疵的硬现金流科技股”回流。"
-        },
-        {
-          "label": "国内政治牌桌（白宫—美联储独立性碰撞 + 国会停摆倒计时 48 小时）",
-          "text": "华盛顿国内牌桌的 Win-Set 在议息日进一步收窄。特朗普选择在 FOMC 决议前夜公开炮轰加息并由幕僚致邮施压，实质上压缩了沃什释放温和信号的政治空间——如果美联储在总统公开施压次日就显得软弱，市场将立即质疑央行独立性并推高长期通胀预期；因此沃什的理性最优解反而是“按计划加息 25bp + 强调数据依赖与独立性”。叠加 12-11 联邦政府 CR 停摆死线与 12-10 黄仁勋众院机密听证，华盛顿短期内难以向市场提供政策红利。"
-        },
-        {
-          "label": "时间窗口与缓和判定",
-          "text": "今日盘前纳指期货 -1.0% 与 10Y 跌破 5% 属于“重磅靴子落地前的风险出清与久期对冲”。未来 36 小时（今夜 FOMC 决议 + 英伟达 10-Q 截止 + AVGO/ADBE 财报 → 明晚 12-10 美国 11 月 CPI + TSM 11 月营收）将是决定年末方向的核心 Win-Set 开启窗——只有当 2027 点阵图未超预期鹰派、英伟达按期交出无重大重述的 10-Q 且明日 CPI 不超预期反弹时，美股才具备真正的右侧企稳条件。"
-        }
-      ],
-      "tetlock": {
-        "baseRate": "历史统计表明，当美联储在通胀黏性与总统公开施压的夹缝中实施加息、同时长端美债期权提前押注周期见顶且领涨龙头面临法定财报合规死线时，美股在决议后 1–2 周内走出“事件靴子落地后先剧烈洗盘、再转入宽幅结构分化（优质现金流与久期资产跑赢高估值/弱消费股）”的历史基准概率约为 50%–55%；因点阵图超预期鹰派或龙头合规/CPI 爆雷触发趋势性破位下杀的概率约 30%–35%；因沃什意外偏鸽叠加科技财报与 CPI 双重惊喜触发大规模空头回补反转的概率约 15%。",
-        "scenarios": [
-          {
-            "kind": "base",
-            "label": "基准情景",
-            "prob": 51,
-            "headline": "25bp 加息与 10-Q 有惊无险落地，市场剧烈洗盘后转入高质量分化震荡",
-            "detail": "今夜沃什如期加息 25bp 至 4.00%–4.25% 并重申独立性与数据依赖（点阵图维持 2027 审慎加息路径而非激进加码），英伟达压线提交 10-Q 避免融资工具失效但治理溢价折价难消，AVGO/ADBE 业绩分化、明日 CPI 贴近 ~3.7% 预期；10Y 围绕 4.85%–5.05% 区间波动，大盘在 12-11 CR 压线通过后止跌转入结构分化。"
-          },
-          {
-            "kind": "bear",
-            "label": "空头情景",
-            "prob": 35,
-            "headline": "鹰派点阵图/10-Q 违约/CPI 超预期共振，2018 式紧缩恐慌重演",
-            "detail": "若沃什为反击白宫施压释放超预期鹰派 2027 路径，或英伟达 10-Q 逾期/披露严重内控重述，叠加上周五以来加速撤离的散户与停摆僵局，若明日 CPI ≥3.9% 且 AVGO/ADBE 指引失手，美股将遭遇盈利下修与估值收缩的戴维斯双杀。"
-          },
-          {
-            "kind": "bull",
-            "label": "多头情景",
-            "prob": 14,
-            "headline": "点阵图暗示紧缩尾声 + 财报与 CPI 双重惊喜，触发年末轧空修复",
-            "detail": "若沃什虽加息 25bp 但在发布会上重点强调就业与消费放缓风险、明日 CPI 回落至 ≤3.5%，配合 AVGO 定制芯片与 TSM 11 月营收强势证伪 AI 需求见顶，10Y 将顺势跌向 4.80% 下方，此前偏空的机构与退场的散户资金将回补推升年末修复行情。"
           }
         ]
       },
