@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-30 16:50:17",
+  "generatedAtBjt": "2026-12-30 16:55:11",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -45,10 +45,27 @@ window.BRASSIVO_FUTURES_DATA = {
       "notes": "auto_s10 Δ=+1.2 BDM=40.3 EMA20=41.5630 VWAP=41.4807 ATR=0.1806"
     }
   ],
-  "workingOrders": [],
+  "workingOrders": [
+    {
+      "order_id": "20261230-MGC-01",
+      "date_bjt": "2026-12-30",
+      "created_at": "2026-12-30 16:55:08",
+      "instrument": "gold",
+      "contract": "MGCG7",
+      "direction": "short",
+      "bdm_score": "38.1",
+      "price": 3568.3,
+      "stop_price": 3574.2,
+      "target_price": 3556.5,
+      "contracts": 8,
+      "initial_risk_local": 472.0,
+      "initial_risk_pts": 5.9,
+      "notes": "auto_s10 Δ=-5.6 BDM=38.1 EMA20=3568.3474 VWAP=3563.6333 ATR=7.3365"
+    }
+  ],
   "signals": {
     "updatedAt": "2026-12-30 08:07 CST",
-    "fetchedAtBjt": "2026-12-30 16:50:17",
+    "fetchedAtBjt": "2026-12-30 16:55:11",
     "cards": [
       {
         "instrument": "hs300_if",
