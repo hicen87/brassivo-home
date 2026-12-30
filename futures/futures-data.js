@@ -1,17 +1,17 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-30 16:45:13",
+  "generatedAtBjt": "2026-12-30 16:50:17",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
     "cme": {
       "currency": "USD",
       "initial": 100000.0,
-      "equity": 99278.5,
+      "equity": 99256.0,
       "peak": 101096.0,
-      "cumPnl": -721.5,
-      "drawdownPct": -1.8,
+      "cumPnl": -744.0,
+      "drawdownPct": -1.82,
       "lastDate": "2026-12-30",
-      "consecLosses": 0
+      "consecLosses": 1
     },
     "if": {
       "currency": "CNY",
@@ -25,25 +25,6 @@ window.BRASSIVO_FUTURES_DATA = {
     }
   },
   "positions": [
-    {
-      "trade_id": "20261230-MNQ-01",
-      "date_bjt": "2026-12-30",
-      "instrument": "nasdaq100",
-      "contract": "MNQH7",
-      "direction": "short",
-      "bdm_score": "39.7",
-      "entry_time_bjt": "2026-12-30 16:10:04",
-      "entry_price": 28086.25,
-      "stop_price": 28120.5,
-      "target_price": 28017.75,
-      "contracts": 5,
-      "initial_contracts": 5,
-      "initial_risk_local": 342.5,
-      "initial_risk_pts": 34.25,
-      "max_r": 1.216,
-      "partial_done": false,
-      "notes": "auto_s10 Δ=-3.7 BDM=39.7 EMA20=28086.2723 VWAP=28052.5336 ATR=42.8788"
-    },
     {
       "trade_id": "20261230-SIL-01",
       "date_bjt": "2026-12-30",
@@ -67,7 +48,7 @@ window.BRASSIVO_FUTURES_DATA = {
   "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-30 08:07 CST",
-    "fetchedAtBjt": "2026-12-30 16:45:13",
+    "fetchedAtBjt": "2026-12-30 16:50:17",
     "cards": [
       {
         "instrument": "hs300_if",
@@ -1244,6 +1225,26 @@ window.BRASSIVO_FUTURES_DATA = {
     ]
   },
   "trades": [
+    {
+      "tradeId": "20261230-MNQ-01",
+      "date": "2026-12-30",
+      "instrument": "nasdaq100",
+      "contract": "MNQH7",
+      "direction": "short",
+      "bdmScore": "39.7",
+      "entryTime": "2026-12-30 16:10:04",
+      "entryPrice": "28086.25",
+      "stopPrice": "28120.5",
+      "targetPrice": "28017.75",
+      "contracts": "5",
+      "exitTime": "2026-12-30 16:50:04",
+      "exitPrice": "28086.0",
+      "exitReason": "protect_0.3R",
+      "netPnlUsd": -22.5,
+      "rMultiple": -0.07,
+      "isFilled": true,
+      "notes": "[paper_ledger] auto_s10 Δ=-3.7 BDM=39.7 EMA20=28086.2723 VWAP=28052.5336 ATR=42.8788 | 平仓:protect_0.3R (-22.50USD)"
+    },
     {
       "tradeId": "20261228-MNQ-07",
       "date": "2026-12-28",
