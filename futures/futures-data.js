@@ -1,17 +1,17 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-30 17:20:13",
+  "generatedAtBjt": "2026-12-30 19:05:05",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
     "cme": {
       "currency": "USD",
       "initial": 100000.0,
-      "equity": 99449.0,
+      "equity": 100017.0,
       "peak": 101096.0,
-      "cumPnl": -551.0,
-      "drawdownPct": -1.63,
+      "cumPnl": 17.0,
+      "drawdownPct": -1.07,
       "lastDate": "2026-12-30",
-      "consecLosses": 2
+      "consecLosses": 0
     },
     "if": {
       "currency": "CNY",
@@ -24,34 +24,11 @@ window.BRASSIVO_FUTURES_DATA = {
       "consecLosses": 0
     }
   },
-  "positions": [
-    {
-      "trade_id": "20261230-MGC-01",
-      "date_bjt": "2026-12-30",
-      "instrument": "gold",
-      "contract": "MGCG7",
-      "direction": "short",
-      "bdm_score": "38.1",
-      "entry_time_bjt": "2026-12-30 17:00:04",
-      "entry_price": 3568.3,
-      "stop_price": 3568.3,
-      "target_price": 3553.6,
-      "contracts": 4,
-      "initial_contracts": 8,
-      "initial_risk_local": 472.0,
-      "initial_risk_pts": 5.9,
-      "max_r": 1.582,
-      "partial_done": true,
-      "notes": "auto_s10 Δ=-5.6 BDM=38.1 EMA20=3568.3474 VWAP=3563.6333 ATR=7.3365 | 2026-12-30 17:20:06 分批平4手@3559.1 净+348.00USD",
-      "partial_net_pnl": 348.0,
-      "partial_gross_pnl": 368.0,
-      "partial_fees": 20.0
-    }
-  ],
+  "positions": [],
   "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-30 08:07 CST",
-    "fetchedAtBjt": "2026-12-30 17:20:13",
+    "fetchedAtBjt": "2026-12-30 19:05:05",
     "cards": [
       {
         "instrument": "hs300_if",
@@ -233,7 +210,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.5,
-        "budgetText": "单笔风险预算 0.50% · ≤$497",
+        "budgetText": "单笔风险预算 0.50% · ≤$500",
         "series": [
           {
             "date": "2026-12-15",
@@ -563,7 +540,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "中性震荡",
         "allowedDirection": "short_only",
         "riskTierPct": 0.25,
-        "budgetText": "单笔风险预算 0.25% · ≤$249",
+        "budgetText": "单笔风险预算 0.25% · ≤$250",
         "series": [
           {
             "date": "2026-12-16",
@@ -716,7 +693,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.35,
-        "budgetText": "单笔风险预算 0.35% · ≤$348",
+        "budgetText": "单笔风险预算 0.35% · ≤$350",
         "series": [
           {
             "date": "2026-12-16",
@@ -869,7 +846,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "中性震荡",
         "allowedDirection": "long_only",
         "riskTierPct": 0.25,
-        "budgetText": "单笔风险预算 0.25% · ≤$249",
+        "budgetText": "单笔风险预算 0.25% · ≤$250",
         "series": [
           {
             "date": "2026-12-16",
@@ -1228,6 +1205,26 @@ window.BRASSIVO_FUTURES_DATA = {
     ]
   },
   "trades": [
+    {
+      "tradeId": "20261230-MGC-01",
+      "date": "2026-12-30",
+      "instrument": "gold",
+      "contract": "MGCG7",
+      "direction": "short",
+      "bdmScore": "38.1",
+      "entryTime": "2026-12-30 17:00:04",
+      "entryPrice": "3568.3",
+      "stopPrice": "3568.3",
+      "targetPrice": "3553.6",
+      "contracts": "8",
+      "exitTime": "2026-12-30 19:05:02",
+      "exitPrice": "3553.6",
+      "exitReason": "take_profit",
+      "netPnlUsd": 916.0,
+      "rMultiple": 1.94,
+      "isFilled": true,
+      "notes": "[paper_ledger] auto_s10 Δ=-5.6 BDM=38.1 EMA20=3568.3474 VWAP=3563.6333 ATR=7.3365 | 2026-12-30 17:20:06 分批平4手@3559.1 净+348.00USD | 平仓:take_profit (+916.00USD)"
+    },
     {
       "tradeId": "20261230-SIL-01",
       "date": "2026-12-30",
