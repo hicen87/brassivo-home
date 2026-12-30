@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-30 09:05:10",
+  "generatedAtBjt": "2026-12-30 10:23:30",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -11,7 +11,7 @@ window.BRASSIVO_FUTURES_DATA = {
       "cumPnl": -721.5,
       "drawdownPct": -1.8,
       "lastDate": "2026-12-30",
-      "consecLosses": 2
+      "consecLosses": 0
     },
     "if": {
       "currency": "CNY",
@@ -28,7 +28,7 @@ window.BRASSIVO_FUTURES_DATA = {
   "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-30 08:07 CST",
-    "fetchedAtBjt": "2026-12-30 09:05:10",
+    "fetchedAtBjt": "2026-12-30 10:23:30",
     "cards": [
       {
         "instrument": "hs300_if",
