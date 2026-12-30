@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-30 16:10:14",
+  "generatedAtBjt": "2026-12-30 16:15:11",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -43,29 +43,31 @@ window.BRASSIVO_FUTURES_DATA = {
       "max_r": 1.216,
       "partial_done": false,
       "notes": "auto_s10 Δ=-3.7 BDM=39.7 EMA20=28086.2723 VWAP=28052.5336 ATR=42.8788"
-    }
-  ],
-  "workingOrders": [
+    },
     {
-      "order_id": "20261230-SIL-01",
+      "trade_id": "20261230-SIL-01",
       "date_bjt": "2026-12-30",
-      "created_at": "2026-12-30 15:30:09",
       "instrument": "silver",
       "contract": "SILH7",
       "direction": "long",
       "bdm_score": "40.3",
-      "price": 41.48,
+      "entry_time_bjt": "2026-12-30 16:15:04",
+      "entry_price": 41.48,
       "stop_price": 41.335,
       "target_price": 41.77,
       "contracts": 1,
+      "initial_contracts": 1,
       "initial_risk_local": 145.0,
       "initial_risk_pts": 0.145,
+      "max_r": 0.759,
+      "partial_done": false,
       "notes": "auto_s10 Δ=+1.2 BDM=40.3 EMA20=41.5630 VWAP=41.4807 ATR=0.1806"
     }
   ],
+  "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-30 08:07 CST",
-    "fetchedAtBjt": "2026-12-30 16:10:14",
+    "fetchedAtBjt": "2026-12-30 16:15:11",
     "cards": [
       {
         "instrument": "hs300_if",
