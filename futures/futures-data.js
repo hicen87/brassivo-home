@@ -1,17 +1,17 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-31 18:20:19",
+  "generatedAtBjt": "2026-12-31 18:55:20",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
     "cme": {
       "currency": "USD",
       "initial": 100000.0,
-      "equity": 100017.0,
+      "equity": 99830.75,
       "peak": 101096.0,
-      "cumPnl": 17.0,
-      "drawdownPct": -1.07,
+      "cumPnl": -169.25,
+      "drawdownPct": -1.25,
       "lastDate": "2026-12-31",
-      "consecLosses": 0
+      "consecLosses": 1
     },
     "if": {
       "currency": "CNY",
@@ -24,27 +24,7 @@ window.BRASSIVO_FUTURES_DATA = {
       "consecLosses": 0
     }
   },
-  "positions": [
-    {
-      "trade_id": "20261231-MHG-04",
-      "date_bjt": "2026-12-31",
-      "instrument": "copper",
-      "contract": "MHGH7",
-      "direction": "long",
-      "bdm_score": "51.9",
-      "entry_time_bjt": "2026-12-31 18:20:03",
-      "entry_price": 6.061,
-      "stop_price": 5.989,
-      "target_price": 6.205,
-      "contracts": 1,
-      "initial_contracts": 1,
-      "initial_risk_local": 180.0,
-      "initial_risk_pts": 0.072,
-      "max_r": 0.0,
-      "partial_done": false,
-      "notes": "auto_s10 Δ=+1.5 BDM=51.9 EMA20=6.0609 VWAP=6.1379 ATR=0.0902"
-    }
-  ],
+  "positions": [],
   "workingOrders": [
     {
       "order_id": "20261231-MGC-01",
@@ -65,7 +45,7 @@ window.BRASSIVO_FUTURES_DATA = {
   ],
   "signals": {
     "updatedAt": "2026-12-31 08:07 CST",
-    "fetchedAtBjt": "2026-12-31 18:20:19",
+    "fetchedAtBjt": "2026-12-31 18:55:20",
     "cards": [
       {
         "instrument": "hs300_if",
@@ -424,7 +404,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.5,
-        "budgetText": "单笔风险预算 0.50% · ≤$500",
+        "budgetText": "单笔风险预算 0.50% · ≤$499",
         "series": [
           {
             "date": "2026-12-15",
@@ -760,7 +740,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.35,
-        "budgetText": "单笔风险预算 0.35% · ≤$350",
+        "budgetText": "单笔风险预算 0.35% · ≤$349",
         "series": [
           {
             "date": "2026-12-16",
@@ -925,7 +905,7 @@ window.BRASSIVO_FUTURES_DATA = {
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.35,
-        "budgetText": "单笔风险预算 0.35% · ≤$350",
+        "budgetText": "单笔风险预算 0.35% · ≤$349",
         "series": [
           {
             "date": "2026-12-16",
@@ -1301,6 +1281,26 @@ window.BRASSIVO_FUTURES_DATA = {
     ]
   },
   "trades": [
+    {
+      "tradeId": "20261231-MHG-04",
+      "date": "2026-12-31",
+      "instrument": "copper",
+      "contract": "MHGH7",
+      "direction": "long",
+      "bdmScore": "51.9",
+      "entryTime": "2026-12-31 18:20:03",
+      "entryPrice": "6.061",
+      "stopPrice": "5.989",
+      "targetPrice": "6.205",
+      "contracts": "1",
+      "exitTime": "2026-12-31 18:55:05",
+      "exitPrice": "5.9885",
+      "exitReason": "stop_loss",
+      "netPnlUsd": -186.25,
+      "rMultiple": -1.03,
+      "isFilled": true,
+      "notes": "[paper_ledger] auto_s10 Δ=+1.5 BDM=51.9 EMA20=6.0609 VWAP=6.1379 ATR=0.0902 | 平仓:stop_loss (-186.25USD)"
+    },
     {
       "tradeId": "20261230-MGC-01",
       "date": "2026-12-30",
