@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-31 17:30:16",
+  "generatedAtBjt": "2026-12-31 18:20:19",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -24,28 +24,48 @@ window.BRASSIVO_FUTURES_DATA = {
       "consecLosses": 0
     }
   },
-  "positions": [],
-  "workingOrders": [
+  "positions": [
     {
-      "order_id": "20261231-MHG-04",
+      "trade_id": "20261231-MHG-04",
       "date_bjt": "2026-12-31",
-      "created_at": "2026-12-31 17:30:11",
       "instrument": "copper",
       "contract": "MHGH7",
       "direction": "long",
       "bdm_score": "51.9",
-      "price": 6.061,
+      "entry_time_bjt": "2026-12-31 18:20:03",
+      "entry_price": 6.061,
       "stop_price": 5.989,
       "target_price": 6.205,
       "contracts": 1,
+      "initial_contracts": 1,
       "initial_risk_local": 180.0,
       "initial_risk_pts": 0.072,
+      "max_r": 0.0,
+      "partial_done": false,
       "notes": "auto_s10 Δ=+1.5 BDM=51.9 EMA20=6.0609 VWAP=6.1379 ATR=0.0902"
+    }
+  ],
+  "workingOrders": [
+    {
+      "order_id": "20261231-MGC-01",
+      "date_bjt": "2026-12-31",
+      "created_at": "2026-12-31 18:20:14",
+      "instrument": "gold",
+      "contract": "MGCG7",
+      "direction": "short",
+      "bdm_score": "36.9",
+      "price": 3570.7,
+      "stop_price": 3578.5,
+      "target_price": 3555.1,
+      "contracts": 3,
+      "initial_risk_local": 234.0,
+      "initial_risk_pts": 7.8,
+      "notes": "auto_s10 Δ=-1.2 BDM=36.9 EMA20=3570.6524 VWAP=3553.1078 ATR=9.7730"
     }
   ],
   "signals": {
     "updatedAt": "2026-12-31 08:07 CST",
-    "fetchedAtBjt": "2026-12-31 17:30:16",
+    "fetchedAtBjt": "2026-12-31 18:20:19",
     "cards": [
       {
         "instrument": "hs300_if",
