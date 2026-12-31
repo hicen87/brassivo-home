@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-31 16:15:13",
+  "generatedAtBjt": "2026-12-31 16:20:15",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -25,27 +25,10 @@ window.BRASSIVO_FUTURES_DATA = {
     }
   },
   "positions": [],
-  "workingOrders": [
-    {
-      "order_id": "20261231-MHG-01",
-      "date_bjt": "2026-12-31",
-      "created_at": "2026-12-31 16:15:09",
-      "instrument": "copper",
-      "contract": "MHGH7",
-      "direction": "long",
-      "bdm_score": "51.9",
-      "price": 6.0435,
-      "stop_price": 5.972,
-      "target_price": 6.1865,
-      "contracts": 1,
-      "initial_risk_local": 178.75,
-      "initial_risk_pts": 0.0715,
-      "notes": "auto_s10 Δ=+1.5 BDM=51.9 EMA20=6.0433 VWAP=6.1311 ATR=0.0893"
-    }
-  ],
+  "workingOrders": [],
   "signals": {
     "updatedAt": "2026-12-31 08:07 CST",
-    "fetchedAtBjt": "2026-12-31 16:15:13",
+    "fetchedAtBjt": "2026-12-31 16:20:15",
     "cards": [
       {
         "instrument": "hs300_if",
