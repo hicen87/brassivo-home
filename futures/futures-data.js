@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2026-12-31 21:05:11",
+  "generatedAtBjt": "2027-01-01 08:40:48",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -10,7 +10,7 @@ window.BRASSIVO_FUTURES_DATA = {
       "peak": 101096.0,
       "cumPnl": -334.25,
       "drawdownPct": -1.41,
-      "lastDate": "2026-12-31",
+      "lastDate": "2027-01-01",
       "consecLosses": 2
     },
     "if": {
@@ -27,8 +27,8 @@ window.BRASSIVO_FUTURES_DATA = {
   "positions": [],
   "workingOrders": [],
   "signals": {
-    "updatedAt": "2026-12-31 20:33 CST",
-    "fetchedAtBjt": "2026-12-31 21:05:11",
+    "updatedAt": "2027-01-01 08:07 CST",
+    "fetchedAtBjt": "2027-01-01 08:40:48",
     "cards": [
       {
         "instrument": "hs300_if",
@@ -37,22 +37,16 @@ window.BRASSIVO_FUTURES_DATA = {
         "subtitle": "亚洲时段 · 本地纯记账模拟",
         "note": "IF 每点 ¥300 · 9:30–11:30 / 13:00–15:00 · 14:55 前平仓不隔夜；按人民币账户当前权益算档位，单笔风险预算下限 ¥5,000，保证 1 手能执行。",
         "currency": "CNY",
-        "pageDate": "2026-12-31 PM",
-        "bdmScore": 40.4,
-        "delta": -6.9,
-        "pageDelta": -7.3,
-        "prevScore": 47.3,
+        "pageDate": "2027-01-01 AM",
+        "bdmScore": 40.0,
+        "delta": -7.7,
+        "pageDelta": -0.4,
+        "prevScore": 47.7,
         "verdict": "中性震荡",
         "allowedDirection": "short_only",
         "riskTierPct": 0.5,
         "budgetText": "单笔风险预算 0.50%档（下限 ¥5,000）· ≤¥5,046",
         "series": [
-          {
-            "date": "2026-12-16",
-            "ampm": "AM",
-            "label": "12-16 AM",
-            "score": 46.3
-          },
           {
             "date": "2026-12-16",
             "ampm": "PM",
@@ -190,16 +184,22 @@ window.BRASSIVO_FUTURES_DATA = {
             "ampm": "PM",
             "label": "12-31 PM",
             "score": 40.4
+          },
+          {
+            "date": "2027-01-01",
+            "ampm": "AM",
+            "label": "01-01 AM",
+            "score": 40.0
           }
         ],
         "players": [
-          "美国对华贸易与科技法制化壁垒阵营（汽车禁令入法 + AI 芯片管制） 20×25",
-          "中国实体制造业与内需基本面（12 月工厂活动三连降） 32×22",
-          "国内稳增长政策与长线托底资金（沪深 300 逼近 4,000 点） 72×20",
-          "全球高利率与强势美元外资流向（10Y 5.15% / DXY 107.05 双超买 ⚠️） 24×18",
-          "估值安全边际与超跌修复买盘（ASHR 周 RSI 31.0） 64×15"
+          "国内宏观政策与年末维稳托底资金（沪深 300 收涨 0.89% 逼近 4,000） 66×24",
+          "中国实体经济与制造业景气（12 月工厂活动三连降） 30×22",
+          "美债长端利率与强势美元外资分母（10Y 5.20% / DXY 107.45 双超买 ⚠️） 18×20",
+          "美国对华贸易与科技封锁法制化（汽车禁令入法 / 本周末 AI 芯片管制生效） 24×18",
+          "离岸中国资产 ETF 与低估值修复资金（ASHR +0.55% 仍处空头排列） 60×16"
         ],
-        "summary": "较前一期 47.7 回落 -7.3 分，中性观望区 0%–25%）：尽管 2026 年收官日沪深 300 小幅反弹近 0.9% 逼近 4,000 点关口，但基本面与外部约束同步收紧：中国 12 月工厂活动连续第三个月收缩且高科技制造放缓，同时特朗普正式签署中国汽车禁令写入联邦法律、本周末对华先进 AI 芯片管制生效，叠加 10Y 美债破 5.15% 与 DXY 107.05 双超买压制离岸汇率与外资流向。IF300 仍处弱势磨底阶段，缺乏趋势反转驱动。"
+        "summary": "较前一期 40.4 回落 -0.4 分，中性观望区 0%–25%）：年末收官内资护盘推动沪深 300 涨 0.89% 逼近 4,000 点关口、ASHR 同步微涨 0.55%；但中国 12 月工厂活动三连降与高科技制造放缓、美国汽车禁令入法及本周末 AI 芯片管制生效，叠加 10Y 美债 5.20% 与双超买美元持续压制外资风险偏好，结构性破局前维持偏空防御姿态。"
       },
       {
         "instrument": "gold",
@@ -208,22 +208,16 @@ window.BRASSIVO_FUTURES_DATA = {
         "subtitle": "美盘 · 微型黄金 MGC（纯记账模拟）",
         "note": "",
         "currency": "USD",
-        "pageDate": "2026-12-31 PM",
-        "bdmScore": 40.5,
-        "delta": 1.0,
-        "pageDelta": 3.6,
-        "prevScore": 39.5,
-        "verdict": "中性震荡",
+        "pageDate": "2027-01-01 AM",
+        "bdmScore": 39.3,
+        "delta": 2.4,
+        "pageDelta": -1.2,
+        "prevScore": 36.9,
+        "verdict": "逆风偏空",
         "allowedDirection": "long_only",
-        "riskTierPct": 0.25,
-        "budgetText": "单笔风险预算 0.25% · ≤$249",
+        "riskTierPct": 0.35,
+        "budgetText": "单笔风险预算 0.35% · ≤$349",
         "series": [
-          {
-            "date": "2026-12-16",
-            "ampm": "AM",
-            "label": "12-16 AM",
-            "score": 46.2
-          },
           {
             "date": "2026-12-16",
             "ampm": "PM",
@@ -361,16 +355,22 @@ window.BRASSIVO_FUTURES_DATA = {
             "ampm": "PM",
             "label": "12-31 PM",
             "score": 40.5
+          },
+          {
+            "date": "2027-01-01",
+            "ampm": "AM",
+            "label": "01-01 AM",
+            "score": 39.3
           }
         ],
         "players": [
-          "美联储 FOMC 与全球债市高利率定价阵营（10Y 5.15%） 20×25",
-          "强势美元多头与汇率套息资金（DXY 107.05 双超买 ⚠️） 18×22",
-          "中东地缘风险与主权去美元央行买盘 78×20",
-          "通胀二次抬头与滞胀对冲配置资金 62×17",
-          "黄金 ETF 机构申赎与 CTA 趋势空头（GLD 连续 2 日流出） 34×16"
+          "美联储 FOMC 与美债长端实际利率阵营（10Y 收报 5.20%） 12×25",
+          "强势美元与全球外汇配置资金（DXY 107.45 双超买 ⚠️） 24×22",
+          "全球央行与主权储备多元化买盘 72×20",
+          "中东地缘避险与滞胀对冲资金（对伊打击传闻 / 油价飙升） 64×18",
+          "欧美黄金 ETF 机构申赎资金（GLD 连续 3 日净流出） 34×15"
         ],
-        "summary": "较前一期 36.9 上升 +3.6 分，中性观望区 0%–25%）：盘前对伊朗重启大规模军事打击的传闻瞬间激活地缘避险买盘，推动 COMEX 黄金反弹近 1% 重回 $3,567；但 10Y 美债收益率同步飙升至 5.15%（25 年来首次年末收于 5% 上方）叠加 DXY 107.05 高位，持续抽走无息资产配置资金，GLD 连续 2 日净流出且日/周均线维持深度空头排列。当前属“地缘脉冲托底 vs. 高实际利率压顶”的偏空震荡格局，严禁追高反弹。"
+        "summary": "较前一期 40.5 回落 -1.2 分，逆风防守区 0%）：长端美债年末收破 5.20% 与美元指数日/周双重超买持续锁死无息资产估值弹性，GLD 短线连续 3 日净流出印证西方资金年末获利了结；但中东对伊威慑升级与 20 日资金仍呈净流入提供下方承接，整体维持偏空震荡，严守右侧突破 MA50 前不追高。"
       },
       {
         "instrument": "crude_oil",
@@ -379,22 +379,16 @@ window.BRASSIVO_FUTURES_DATA = {
         "subtitle": "美盘 · 微型原油 MCL（纯记账模拟）",
         "note": "",
         "currency": "USD",
-        "pageDate": "2026-12-31 PM",
-        "bdmScore": 46.9,
-        "delta": 7.2,
-        "pageDelta": 16.1,
-        "prevScore": 39.7,
+        "pageDate": "2027-01-01 AM",
+        "bdmScore": 49.4,
+        "delta": 18.6,
+        "pageDelta": 2.5,
+        "prevScore": 30.8,
         "verdict": "中性震荡",
         "allowedDirection": "long_only",
         "riskTierPct": 0.5,
         "budgetText": "单笔风险预算 0.50% · ≤$498",
         "series": [
-          {
-            "date": "2026-12-16",
-            "ampm": "AM",
-            "label": "12-16 AM",
-            "score": 28.7
-          },
           {
             "date": "2026-12-16",
             "ampm": "PM",
@@ -532,16 +526,22 @@ window.BRASSIVO_FUTURES_DATA = {
             "ampm": "PM",
             "label": "12-31 PM",
             "score": 46.9
+          },
+          {
+            "date": "2027-01-01",
+            "ampm": "AM",
+            "label": "01-01 AM",
+            "score": 49.4
           }
         ],
         "players": [
-          "白宫中东军事威慑与伊朗地缘风险源（对伊打击传闻） 78×25",
-          "非 OPEC+ 供应增长与 2027 全球库存偏宽基本面 24×22",
-          "全球高利率与中国制造业需求侧（10Y 5.15% / 中国制造三连降） 30×20",
-          "原油期货空头回补与地缘期权买盘（跨年薄流动性放大） 68×18",
-          "白宫国内通胀政治约束与历史“权衡后撤回”先例 26×15"
+          "白宫中东军事威慑与对伊打击预期（NYT 报道待定案） 74×24",
+          "美联储高利率与强美元需求压制（10Y 5.20% / DXY 107.45 双超买 ⚠️） 24×22",
+          "OPEC+ 与非美产油国供给弹性（布油 $90 触发供给博弈） 40×20",
+          "中国与全球实体原油消费（中国 12 月工厂活动三连降） 38×18",
+          "能源期货地缘溢价与 CTA 回补资金（USO 重上 MA200） 72×16"
         ],
-        "summary": "较前一期 30.8 上升 +16.1 分，中性观望区 0%–25%）：昨日布油刚大跌逾 4%，今日盘前《纽约时报》披露特朗普正权衡对伊朗发动新一轮大规模军事打击，瞬间点燃中东供给中断担忧，推动 WTI 飙破 $81、布伦特直逼 $90。但报道明确指出白宫尚未作最终决定且年内已有多次权衡后撤回的先例，属于高爆发力的待验信号；在 2027 年全球供应偏宽与中国制造三连降的基本面下，当前属“地缘脉冲剧烈修复空头仓位”的博弈市，切忌在消息未证实时盲目追高。"
+        "summary": "较前一期 46.9 上升 +2.5 分，中性观望区 0%–25%）：《纽约时报》称特朗普权衡对伊朗新一轮大规模打击，瞬间点燃年末油市风险溢价并推升 WTI 站上 $80、USO 重返 MA200；但该消息尚未定案属待验信号，且 WTI/布油仍处于 MA50/MA200 空头排列、叠加 5.20% 美债与中国制造业走弱，短期呈多空中性博弈，切忌追高赌战事。"
       },
       {
         "instrument": "copper",
@@ -550,22 +550,16 @@ window.BRASSIVO_FUTURES_DATA = {
         "subtitle": "美盘 · 微型铜 MHG（纯记账模拟）",
         "note": "",
         "currency": "USD",
-        "pageDate": "2026-12-31 PM",
-        "bdmScore": 60.8,
-        "delta": 6.1,
-        "pageDelta": 8.9,
-        "prevScore": 54.7,
+        "pageDate": "2027-01-01 AM",
+        "bdmScore": 62.4,
+        "delta": 10.5,
+        "pageDelta": 1.6,
+        "prevScore": 51.9,
         "verdict": "顺风偏多",
         "allowedDirection": "long_only",
         "riskTierPct": 0.5,
         "budgetText": "单笔风险预算 0.50% · ≤$498",
         "series": [
-          {
-            "date": "2026-12-16",
-            "ampm": "AM",
-            "label": "12-16 AM",
-            "score": 40.4
-          },
           {
             "date": "2026-12-16",
             "ampm": "PM",
@@ -703,16 +697,22 @@ window.BRASSIVO_FUTURES_DATA = {
             "ampm": "PM",
             "label": "12-31 PM",
             "score": 60.8
+          },
+          {
+            "date": "2027-01-01",
+            "ampm": "AM",
+            "label": "01-01 AM",
+            "score": 62.4
           }
         ],
         "players": [
-          "白宫关键金属关税立法与贸易壁垒阵营（15% 关税明日生效） 88×25",
-          "COMEX 跨市套利与美国本土铜矿多头（FCX 盘前 +14%） 76×22",
-          "中国实体制造与全球传统基建需求侧（12 月三连降） 28×20",
-          "美联储高利率与强美元宏观压制阵营（10Y 5.15% / DXY 107.05） 25×18",
-          "AI 算力电网基建与长期铜矿供给刚性阵营 80×15"
+          "白宫贸易壁垒与精炼铜 15% 关税（2027-01-01 正式生效） 88×25",
+          "COMEX 逼空/跨市套利与北美供应链抢货资金（HG +10.92% / CPER +10.11%） 76×22",
+          "美联储高利率与强美元压制（10Y 5.20% / DXY 107.45 双超买 ⚠️） 24×20",
+          "中国实体制造与电网基建需求（12 月制造业三连收缩） 40×18",
+          "全球铜矿供给刚性与 AI 数据中心/电力投资长期叙事 78×15"
         ],
-        "summary": "较前一期 51.9 上升 +8.9 分，顺风击球区 25%–50%）：白宫正式落地 2027 年 1 月 1 日生效的 15% 精炼铜进口关税（高沉没成本的不可逆制度信号），瞬间引爆纽约期铜暴力拉升近 10% 并一举收复日 MA50（$5.82），Freeport-McMoRan 盘前大涨 14%。但需清醒区分“美国本土关税溢价重定价”与“全球实体需求复苏”——同期中国 12 月制造业三连降且 10Y 破 5.15%，短线追高需高度防范跨年薄流动性下的获利回吐。"
+        "summary": "较前一期 60.8 上升 +1.6 分，顺风击球区 25%–50%）：白宫 15% 精炼铜进口关税于今日正式生效，作为不可逆的法制化成本信号直接引爆 COMEX 期铜单日大涨 10.92%、CPER 暴涨 10.11% 重夺日 MA50，成为全市场最强品种；但日 RSI 已逼近 67–68 且紧贴 MA200 强阻力，叠加中国制造业三连收缩与 5.20% 美债，1-04 复市后须严防“落地兑现”高波回撤。"
       },
       {
         "instrument": "nasdaq100",
@@ -721,22 +721,16 @@ window.BRASSIVO_FUTURES_DATA = {
         "subtitle": "美盘 · 微型纳指 MNQ（纯记账模拟）",
         "note": "",
         "currency": "USD",
-        "pageDate": "2026-12-31 PM",
-        "bdmScore": 32.9,
-        "delta": -9.6,
-        "pageDelta": -4.0,
-        "prevScore": 42.5,
+        "pageDate": "2027-01-01 AM",
+        "bdmScore": 31.2,
+        "delta": -5.7,
+        "pageDelta": -1.7,
+        "prevScore": 36.9,
         "verdict": "逆风偏空",
         "allowedDirection": "short_only",
         "riskTierPct": 0.5,
         "budgetText": "单笔风险预算 0.50% · ≤$498",
         "series": [
-          {
-            "date": "2026-12-16",
-            "ampm": "AM",
-            "label": "12-16 AM",
-            "score": 30.5
-          },
           {
             "date": "2026-12-16",
             "ampm": "PM",
@@ -874,16 +868,22 @@ window.BRASSIVO_FUTURES_DATA = {
             "ampm": "PM",
             "label": "12-31 PM",
             "score": 32.9
+          },
+          {
+            "date": "2027-01-01",
+            "ampm": "AM",
+            "label": "01-01 AM",
+            "score": 31.2
           }
         ],
         "players": [
-          "美联储 FOMC 鹰派共识与 2027 继续加息定价 15×25",
-          "全球债市“债券义警”（10Y 美债盘前飙至 5.15%） 22×22",
-          "白宫关税壁垒、芯片管制与中东滞胀冲击 20×20",
-          "美股科技巨头盈利与 2027 AI 云资本开支阵营 66×18",
-          "跨年薄流动性与量化/期权防御资金（VIX 17.79） 56×15"
+          "美联储 FOMC 与美债长端利率（10Y 收报 5.20% 压杀估值分母） 10×26",
+          "滞胀冲击与关税/地缘成本阵营（WTI +5.61%、铜关税今日生效） 20×22",
+          "大型科技与 AI 资本开支基本面阵营（盈利韧性对冲估值收缩） 62×20",
+          "量化 CTA 与跨年薄流动性避险资金（NQ 跌 1.25% 破 MA50 / VIX 17.69） 34×17",
+          "强势美元与跨国科技汇兑压力（DXY 107.45 双超买 ⚠️） 40×15"
         ],
-        "summary": "较前一期 36.9 回落 -4.0 分，逆风防守区 0%）：年末收官战美股科技板块遭遇典型“滞胀+高利率”硬挤压：对伊打击传闻引爆油价涨超 6%、精炼铜 15% 关税明日生效，叠加 12 月 FOMC 全票加息纪要，将 10Y 美债收益率推升至 5.15%（自 2001 年以来首次年末收于 5% 上方），VIX 跃升近 6% 至 17.79，标普势将四连跌。NQ=F 已回落至日 MA50（27,606.54）边缘，一旦失守将面临跨年复市后的程序化减仓风险，仅靠云厂商 2027 年 AI 资本开支预期提供结构性缓冲。"
+        "summary": "较前一期 32.9 回落 -1.7 分，逆风防守区 0%）：2026 年末收官战中，油价暴涨与精炼铜 15% 关税强化“滞胀 + 加息”定价，推动 10Y 美债飙升至 5.20%、VIX 跳涨 5.17% 至 17.69，NQ 期货大跌 1.25% 正式失守日 MA50，与 QQQ 形成同步空头排列；在长端利率拐头或大盘放量收复 MA50 前，科技宽基维持看空防守、严守现金安全垫。"
       },
       {
         "instrument": "silver",
@@ -892,22 +892,16 @@ window.BRASSIVO_FUTURES_DATA = {
         "subtitle": "美盘 · 微型白银 SIL（纯记账模拟）",
         "note": "",
         "currency": "USD",
-        "pageDate": "2026-12-31 PM",
-        "bdmScore": 37.0,
-        "delta": -3.5,
-        "pageDelta": 1.2,
-        "prevScore": 40.5,
+        "pageDate": "2027-01-01 AM",
+        "bdmScore": 38.5,
+        "delta": 2.7,
+        "pageDelta": 1.5,
+        "prevScore": 35.8,
         "verdict": "逆风偏空",
-        "allowedDirection": "short_only",
+        "allowedDirection": "long_only",
         "riskTierPct": 0.35,
         "budgetText": "单笔风险预算 0.35% · ≤$349",
         "series": [
-          {
-            "date": "2026-12-16",
-            "ampm": "AM",
-            "label": "12-16 AM",
-            "score": 45.3
-          },
           {
             "date": "2026-12-16",
             "ampm": "PM",
@@ -1045,16 +1039,22 @@ window.BRASSIVO_FUTURES_DATA = {
             "ampm": "PM",
             "label": "12-31 PM",
             "score": 37.0
+          },
+          {
+            "date": "2027-01-01",
+            "ampm": "AM",
+            "label": "01-01 AM",
+            "score": 38.5
           }
         ],
         "players": [
-          "美联储紧缩共识与 5.15% 长端美债定价阵营 20×25",
-          "中国制造业与光伏/电子工业用银需求侧 22×22",
-          "贵金属避险溢出与黄金联动买盘 62×20",
-          "强势美元与 CTA 趋势空头资金（DXY 107.05 双超买 ⚠️） 32×18",
-          "纽约期铜暴涨带动的工业金属情绪溢出 60×15"
+          "美联储 FOMC 与美债长端实际利率（10Y 飙升至 5.20%） 14×25",
+          "工业金属关税溢出与商品套利资金（铜涨 10.92% 带动 SI +5.63%） 66×22",
+          "强势美元指数压制（DXY 107.45 日/周 RSI 73.3/79.7 双超买 ⚠️） 24×20",
+          "光伏/电子与全球制造业需求端（中国 12 月制造业三连收缩） 42×18",
+          "贵金属期货投机与趋势资金（SLV/SI 仍处深幅空头排列） 54×15"
         ],
-        "summary": "较前一期 35.8 上升 +1.2 分，逆风防守区 0%）：尽管盘前黄金因中东局势反弹近 1%、纽约期铜受 15% 关税暴涨近 10%，白银却受制于中国 12 月制造业连续三个月收缩及高科技制造放缓（直接压制光伏/电子用银预期），叠加 10Y 美债飙至 5.15% 与 DXY 107.05 双超买，价格纹丝不动且深陷空头排列。白银兼具金融与工业双弱属性，当前明显弱于金铜。"
+        "summary": "较前一期 37.0 上升 +1.5 分，逆风防守区 0%）：精炼铜 15% 关税引爆工业金属板块，带动 COMEX 期银单日劲升 5.63% 脱离前低；但高波动白银仍深处日 MA50/MA200 空头排列下方，叠加 5.20% 美债利率与中国 12 月制造业三连收缩，此轮反抽暂按超跌修复定性，不宜追高。"
       }
     ]
   },
@@ -1118,6 +1118,11 @@ window.BRASSIVO_FUTURES_DATA = {
       "date": "2026-12-31",
       "equity": 100017.0,
       "pnl": 0.0
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 99665.75,
+      "pnl": 0.0
     }
   ],
   "ifCurve": [
@@ -1143,67 +1148,34 @@ window.BRASSIVO_FUTURES_DATA = {
     }
   ],
   "leaderboard": {
-    "asOfDate": "2026-12-30",
-    "generatedAt": "2026-12-31 08:40 BJT",
+    "asOfDate": "2026-12-31",
+    "generatedAt": "2027-01-01 08:40 BJT",
     "freezePeriod": "2026-12-15 ~ 2027-01-15（代末评审 2027-01-18）",
     "strategies": [
       {
         "rank": 1,
         "strategy": "S6_ema_trend_filter",
-        "totalR": 3.0,
-        "trades": 38,
-        "winRate": "53%",
-        "cmePnl": "-808",
+        "totalR": 1.94,
+        "trades": 39,
+        "winRate": "51%",
+        "cmePnl": "-1,333",
         "ifPnl": "+9,830",
         "maxDdR": 8.05,
         "isLive": false
       },
       {
         "rank": 2,
-        "strategy": "S5_orb",
-        "totalR": 1.51,
-        "trades": 32,
-        "winRate": "44%",
-        "cmePnl": "-306",
-        "ifPnl": "+18,652",
-        "maxDdR": 9.23,
-        "isLive": false
-      },
-      {
-        "rank": 3,
-        "strategy": "S11_orb_marginal",
-        "totalR": 1.43,
-        "trades": 26,
-        "winRate": "50%",
-        "cmePnl": "-466",
-        "ifPnl": "+7,111",
-        "maxDdR": 9.0,
-        "isLive": false
-      },
-      {
-        "rank": 4,
         "strategy": "S2_liquidity_sweep",
-        "totalR": 0.31,
-        "trades": 8,
-        "winRate": "38%",
-        "cmePnl": "-66",
+        "totalR": 1.25,
+        "trades": 10,
+        "winRate": "50%",
+        "cmePnl": "+356",
         "ifPnl": "+2,695",
         "maxDdR": 2.3,
         "isLive": false
       },
       {
-        "rank": 5,
-        "strategy": "S3_breakout_retest",
-        "totalR": 0.0,
-        "trades": 93,
-        "winRate": "51%",
-        "cmePnl": "-446",
-        "ifPnl": "+13,630",
-        "maxDdR": 11.21,
-        "isLive": false
-      },
-      {
-        "rank": 6,
+        "rank": 3,
         "strategy": "S7_sweep_volume",
         "totalR": -0.25,
         "trades": 3,
@@ -1214,56 +1186,89 @@ window.BRASSIVO_FUTURES_DATA = {
         "isLive": false
       },
       {
-        "rank": 7,
-        "strategy": "S9_sweep_30m_confirm",
-        "totalR": -1.11,
-        "trades": 2,
-        "winRate": "0%",
-        "cmePnl": "-318",
-        "ifPnl": "-115",
-        "maxDdR": 1.11,
+        "rank": 4,
+        "strategy": "S5_orb",
+        "totalR": -0.89,
+        "trades": 36,
+        "winRate": "42%",
+        "cmePnl": "-1,433",
+        "ifPnl": "+18,652",
+        "maxDdR": 9.23,
         "isLive": false
       },
       {
-        "rank": 8,
+        "rank": 5,
         "strategy": "S12_sweep30_marginal",
-        "totalR": -1.67,
-        "trades": 4,
-        "winRate": "25%",
-        "cmePnl": "-453",
+        "totalR": -1.3,
+        "trades": 6,
+        "winRate": "33%",
+        "cmePnl": "-413",
         "ifPnl": "-115",
-        "maxDdR": 2.25,
+        "maxDdR": 2.73,
         "isLive": false
       },
       {
-        "rank": 9,
+        "rank": 6,
         "strategy": "S10_ema_vwap_marginal",
-        "totalR": -3.55,
-        "trades": 31,
-        "winRate": "45%",
-        "cmePnl": "-833",
+        "totalR": -2.1,
+        "trades": 33,
+        "winRate": "48%",
+        "cmePnl": "-557",
         "ifPnl": "+4,480",
         "maxDdR": 6.79,
         "isLive": true
       },
       {
+        "rank": 7,
+        "strategy": "S11_orb_marginal",
+        "totalR": -2.14,
+        "trades": 31,
+        "winRate": "45%",
+        "cmePnl": "-1,912",
+        "ifPnl": "+7,111",
+        "maxDdR": 9.0,
+        "isLive": false
+      },
+      {
+        "rank": 8,
+        "strategy": "S3_breakout_retest",
+        "totalR": -2.32,
+        "trades": 100,
+        "winRate": "50%",
+        "cmePnl": "-873",
+        "ifPnl": "+13,630",
+        "maxDdR": 11.21,
+        "isLive": false
+      },
+      {
+        "rank": 9,
+        "strategy": "S9_sweep_30m_confirm",
+        "totalR": -2.66,
+        "trades": 5,
+        "winRate": "20%",
+        "cmePnl": "-509",
+        "ifPnl": "-4,485",
+        "maxDdR": 3.2,
+        "isLive": false
+      },
+      {
         "rank": 10,
         "strategy": "S4_vwap_fade",
-        "totalR": -8.38,
-        "trades": 49,
-        "winRate": "49%",
-        "cmePnl": "-3,358",
-        "ifPnl": "+11,715",
-        "maxDdR": 12.39,
+        "totalR": -7.48,
+        "trades": 58,
+        "winRate": "50%",
+        "cmePnl": "-3,125",
+        "ifPnl": "+13,760",
+        "maxDdR": 12.97,
         "isLive": false
       },
       {
         "rank": 11,
         "strategy": "S1_ema_vwap",
-        "totalR": -8.61,
-        "trades": 47,
+        "totalR": -9.67,
+        "trades": 48,
         "winRate": "38%",
-        "cmePnl": "-3,381",
+        "cmePnl": "-3,801",
         "ifPnl": "+9,830",
         "maxDdR": 13.3,
         "isLive": false
@@ -1271,12 +1276,12 @@ window.BRASSIVO_FUTURES_DATA = {
       {
         "rank": 12,
         "strategy": "S8_bdm_only_benchmark",
-        "totalR": -12.14,
-        "trades": 32,
+        "totalR": -13.65,
+        "trades": 35,
         "winRate": "34%",
-        "cmePnl": "-2,150",
-        "ifPnl": "-12,930",
-        "maxDdR": 12.86,
+        "cmePnl": "-2,245",
+        "ifPnl": "-17,070",
+        "maxDdR": 15.07,
         "isLive": false
       }
     ]
