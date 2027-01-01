@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2027-01-01 08:40:48",
+  "generatedAtBjt": "2027-01-01 09:05:14",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -11,7 +11,7 @@ window.BRASSIVO_FUTURES_DATA = {
       "cumPnl": -334.25,
       "drawdownPct": -1.41,
       "lastDate": "2027-01-01",
-      "consecLosses": 2
+      "consecLosses": 0
     },
     "if": {
       "currency": "CNY",
@@ -28,7 +28,7 @@ window.BRASSIVO_FUTURES_DATA = {
   "workingOrders": [],
   "signals": {
     "updatedAt": "2027-01-01 08:07 CST",
-    "fetchedAtBjt": "2027-01-01 08:40:48",
+    "fetchedAtBjt": "2027-01-01 09:05:14",
     "cards": [
       {
         "instrument": "hs300_if",
@@ -2469,6 +2469,11 @@ window.BRASSIVO_FUTURES_DATA = {
     }
   ],
   "reviews": [
+    {
+      "date": "2027-01-01_breaker_auto_review",
+      "title": "熔断自动复盘与次日恢复记录（2027-01-01 09:05 BJT）",
+      "content": "# 熔断自动复盘与次日恢复记录（2027-01-01 09:05 BJT）\n\n- **触发原因**：IF+CME 合并连亏 2 笔 (2026-12-31 19:45:03)\n- **复盘时双账户权益**：USD `$99,665.75`（峰值 `$101,096.00`）｜ CNY `¥1,009,209.66`\n- **昨日成交笔数**：2 笔\n\n## 昨日成交明细\n- `20261231-MHG-04` copper long @6.061 -> 5.9885 (stop_loss) 净盈亏: `-186.25`\n- `20261231-MHG-05` copper long @6.0375 -> 5.9735 (stop_loss) 净盈亏: `-165.0`\n\n## 处置决议（按 2026-12-31 自动运行规则）\n- 当日触发熔断后已完成当日剩余时段冷静停手；次日 09:05 自动归档复盘并执行 `paper_trade.py unlock` 恢复新交易日运行，周度统一由人工评审汇总数据与策略方向。\n"
+    },
     {
       "date": "2026-12-24",
       "title": "每日复盘 2026-12-24（策略 v2.0 边际 Δ）",
