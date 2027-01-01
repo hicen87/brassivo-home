@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2027-01-01 22:55:26",
+  "generatedAtBjt": "2027-01-01 23:00:23",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -61,7 +61,7 @@ window.BRASSIVO_FUTURES_DATA = {
   ],
   "signals": {
     "updatedAt": "2027-01-01 20:33 CST",
-    "fetchedAtBjt": "2027-01-01 22:55:26",
+    "fetchedAtBjt": "2027-01-01 23:00:23",
     "cards": [
       {
         "instrument": "hs300_if",
