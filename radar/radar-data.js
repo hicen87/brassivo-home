@@ -1,8 +1,8 @@
 window.BRASSIVO_RADAR_DATA = {
-  "updatedAt": "2027-01-01 20:33 CST",
+  "updatedAt": "2027-01-02 06:15 CST",
   "latestDate": "2026-12-26",
   "watchlistSource": "Stock Analysis Watchlist (AI Strategy Radar)",
-  "watchlistSnapshotDate": "2027-01-01",
+  "watchlistSnapshotDate": "2027-01-02",
   "activeWatchlist": [
     "SHA:600519",
     "TSM",
@@ -33,7 +33,7 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "ticker": "SPY",
         "name": "标普 500 基准 · S&P 500 ETF",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "price": "$723.41",
         "changePct": "-0.85%",
         "pe": "TTM 22.0x / Fwd 17.8x",
@@ -51,7 +51,7 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "ticker": "MCHI",
         "name": "MSCI 中国基准 · 含港股/中概",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "price": "$47.33",
         "changePct": "+0.96%",
         "pe": "TTM 10.9x / Fwd 9.8x",
@@ -67,7 +67,7 @@ window.BRASSIVO_RADAR_DATA = {
       {
         "ticker": "ASHR",
         "name": "沪深 300 基准 · 纯 A 股 ETF",
-        "date": "2027-01-01",
+        "date": "2027-01-02",
         "price": "$29.07",
         "changePct": "+0.55%",
         "pe": "TTM 14.2x / Fwd 11.6x",
@@ -293,29 +293,22 @@ window.BRASSIVO_RADAR_DATA = {
       },
       "gldFlows": {
         "source": "SSGA SPDR Gold Shares (GLD) 官方日频申赎数据",
-        "updatedAt": "2027-01-01 06:15 CST",
-        "latestDate": "2026-12-30",
-        "nav": 325.41,
+        "updatedAt": "2027-01-02 06:15 CST",
+        "latestDate": "2026-12-31",
+        "nav": 325.22,
         "sharesM": 363.0,
-        "aumB": 118.12,
-        "flow1dM": -130.2,
-        "flow5dM": -393.5,
-        "flow20dM": 374.3,
-        "flow60dM": -2550.5,
+        "aumB": 118.05,
+        "flow1dM": 0.0,
+        "flow5dM": -295.1,
+        "flow20dM": 575.3,
+        "flow60dM": -3045.8,
         "inflowDays20d": 4,
-        "outflowDays20d": 10,
-        "flatDays20d": 6,
-        "streakText": "连续 3 日净流出",
+        "outflowDays20d": 9,
+        "flatDays20d": 7,
+        "streakText": "最新单日份额持平",
         "signal": "🟡 20日偏多（短线获利回吐）",
         "signalKind": "neutral",
         "recent20": [
-          {
-            "date": "2026-12-02",
-            "flowM": -201.0,
-            "deltaSharesK": -600.0,
-            "aumB": 121.02,
-            "nav": 334.96
-          },
           {
             "date": "2026-12-03",
             "flowM": 344.9,
@@ -448,6 +441,13 @@ window.BRASSIVO_RADAR_DATA = {
             "deltaSharesK": -400.0,
             "aumB": 118.12,
             "nav": 325.41
+          },
+          {
+            "date": "2026-12-31",
+            "flowM": 0.0,
+            "deltaSharesK": 0.0,
+            "aumB": 118.05,
+            "nav": 325.22
           }
         ]
       }
@@ -1688,29 +1688,22 @@ window.BRASSIVO_RADAR_DATA = {
     },
     "gldFlows": {
       "source": "SSGA SPDR Gold Shares (GLD) 官方日频申赎数据",
-      "updatedAt": "2027-01-01 06:15 CST",
-      "latestDate": "2026-12-30",
-      "nav": 325.41,
+      "updatedAt": "2027-01-02 06:15 CST",
+      "latestDate": "2026-12-31",
+      "nav": 325.22,
       "sharesM": 363.0,
-      "aumB": 118.12,
-      "flow1dM": -130.2,
-      "flow5dM": -393.5,
-      "flow20dM": 374.3,
-      "flow60dM": -2550.5,
+      "aumB": 118.05,
+      "flow1dM": 0.0,
+      "flow5dM": -295.1,
+      "flow20dM": 575.3,
+      "flow60dM": -3045.8,
       "inflowDays20d": 4,
-      "outflowDays20d": 10,
-      "flatDays20d": 6,
-      "streakText": "连续 3 日净流出",
+      "outflowDays20d": 9,
+      "flatDays20d": 7,
+      "streakText": "最新单日份额持平",
       "signal": "🟡 20日偏多（短线获利回吐）",
       "signalKind": "neutral",
       "recent20": [
-        {
-          "date": "2026-12-02",
-          "flowM": -201.0,
-          "deltaSharesK": -600.0,
-          "aumB": 121.02,
-          "nav": 334.96
-        },
         {
           "date": "2026-12-03",
           "flowM": 344.9,
@@ -1843,6 +1836,13 @@ window.BRASSIVO_RADAR_DATA = {
           "deltaSharesK": -400.0,
           "aumB": 118.12,
           "nav": 325.41
+        },
+        {
+          "date": "2026-12-31",
+          "flowM": 0.0,
+          "deltaSharesK": 0.0,
+          "aumB": 118.05,
+          "nav": 325.22
         }
       ]
     }
