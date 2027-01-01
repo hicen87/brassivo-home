@@ -1,5 +1,5 @@
 window.BRASSIVO_FUTURES_DATA = {
-  "generatedAtBjt": "2027-01-02 02:00:16",
+  "generatedAtBjt": "2027-01-02 02:05:06",
   "strategyVersion": "v2.0 边际 Δ",
   "executionMode": "本地纯记账模拟盘（免登录低延迟行情）",
   "accounts": {
@@ -25,43 +25,10 @@ window.BRASSIVO_FUTURES_DATA = {
     }
   },
   "positions": [],
-  "workingOrders": [
-    {
-      "order_id": "20270101-MCL-01",
-      "date_bjt": "2027-01-01",
-      "created_at": "2027-01-01 14:30:13",
-      "instrument": "crude_oil",
-      "contract": "MCLG7",
-      "direction": "long",
-      "bdm_score": "49.4",
-      "price": 80.62,
-      "stop_price": 80.31,
-      "target_price": 81.24,
-      "contracts": 10,
-      "initial_risk_local": 310.0,
-      "initial_risk_pts": 0.31,
-      "notes": "auto_s10 Δ=+18.6 BDM=49.4 EMA20=80.6248 VWAP=80.8375 ATR=0.3912"
-    },
-    {
-      "order_id": "20270101-MNQ-01",
-      "date_bjt": "2027-01-01",
-      "created_at": "2027-01-01 14:30:13",
-      "instrument": "nasdaq100",
-      "contract": "MNQH7",
-      "direction": "short",
-      "bdm_score": "31.2",
-      "price": 27501.25,
-      "stop_price": 27565.25,
-      "target_price": 27373.25,
-      "contracts": 3,
-      "initial_risk_local": 384.0,
-      "initial_risk_pts": 64.0,
-      "notes": "auto_s10 Δ=-5.7 BDM=31.2 EMA20=27501.1577 VWAP=27409.3076 ATR=80.1019"
-    }
-  ],
+  "workingOrders": [],
   "signals": {
     "updatedAt": "2027-01-01 20:33 CST",
-    "fetchedAtBjt": "2027-01-02 02:00:16",
+    "fetchedAtBjt": "2027-01-02 02:05:06",
     "cards": [
       {
         "instrument": "hs300_if",
